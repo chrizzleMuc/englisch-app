@@ -953,6 +953,15 @@ table.eval tr.fail td { color: #b3261e; }
 .letter-card { justify-content: flex-start; align-items: flex-start; }
 .letter-card .prompt-text { text-align: left; font-size: 1.05rem; display: block; width: 100%; }
 
+/* Suchsel (ohne Zeit) */
+.ss-words { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 4px auto 10px; max-width: 620px; }
+.ss-word { background: var(--card); color: var(--card-ink); border-radius: 12px; padding: 4px 10px; font-weight: 800; font-size: 16px; }
+.ss-word.done { background: var(--ok-bg); color: #10633a; text-decoration: line-through; }
+.ss-grid { --s: min(calc((100vw - 36px) / var(--cols)), 44px); display: grid; grid-template-columns: repeat(var(--cols), var(--s)); justify-content: center; gap: 0; margin: 0 auto 10px; background: var(--card); border-radius: 14px; padding: 6px; width: max-content; box-shadow: var(--shadow); }
+.ss-cell { width: var(--s); height: var(--s); border: 0; background: transparent; font: 900 calc(var(--s) * .55) system-ui, sans-serif; color: #2a1a4f; padding: 0; cursor: pointer; border-radius: 6px; }
+.ss-cell.start { background: var(--gold); box-shadow: inset 0 0 0 2px #c99a00; }
+.ss-cell.found.f0 { background: #cfe8ff; } .ss-cell.found.f1 { background: #d6f5d6; } .ss-cell.found.f2 { background: #ffe0b3; }
+.ss-cell.found.f3 { background: #f3d1ff; } .ss-cell.found.f4 { background: #ffd1dc; } .ss-cell.found.f5 { background: #fff3a6; }
 /* ---------- Schulformate Mathe 3. Klasse (felder, mauer, dreieck, kontrolle, mehrfach, geheim, sach) ---------- */
 .sb-card { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 6px 8px; color: #2a1a4f; font-weight: 900; --c-u: clamp(46px, 11vw, 64px); }
 .sb-vis { width: min(480px, 78vw); display: flex; justify-content: center; }

@@ -1902,6 +1902,136 @@ UNITS["hsu/k3-erde.json"] = unit(p, "Die Erde: Kontinente und Ozeane", "🌍", "
 ])
 
 
+# =====================================================================
+# 3. KLASSE: Oktoberfest und Bavaria (nach Nathans Schulblättern, Texte selbst geschrieben)
+# =====================================================================
+def lueckentext(p, task, paras, words, extra=(), image=None, w=400, h=300):
+    """Lückentext mit Wortkasten (Aufgabenart label ohne Nummern). words in Reihenfolge der Lücken."""
+    assert sum(x.count("__") for x in paras) == len(words), task
+    t = {"kind": "label", "id": uid(f"{p}-{slug(task + ' ' + words[0])}"), "task": task, "w": w, "h": h,
+         "spots": [{"answer": a} for a in words], "text": list(paras)}
+    if image: t["image"] = image
+    if extra: t["extra"] = list(extra)
+    return t
+
+
+def suchsel(p, task, woerter, rows=11, cols=14, seed=1):
+    """Suchsel: Wörter waagerecht (→) und senkrecht (↓) verstecken, Rest mit Buchstaben füllen. Ohne Zeit."""
+    R = __import__("random").Random(seed)
+    for _ in range(2000):
+        g = [[""] * cols for _ in range(rows)]
+        placed = []
+        ok = True
+        for show in sorted(woerter, key=len, reverse=True):
+            wd = show.upper()
+            opts = []
+            for d in ((0, 1), (1, 0)):
+                for r in range(rows - (len(wd) - 1) * d[0]):
+                    for c in range(cols - (len(wd) - 1) * d[1]):
+                        cells = [(r + i * d[0], c + i * d[1]) for i in range(len(wd))]
+                        if all(g[y][x] in ("", wd[i]) for i, (y, x) in enumerate(cells)) and sum(g[y][x] == wd[i] for i, (y, x) in enumerate(cells)) <= 1:
+                            opts.append(cells)
+            if not opts: ok = False; break
+            cells = R.choice(opts)
+            for i, (y, x) in enumerate(cells): g[y][x] = wd[i]
+            placed.append({"w": wd, "show": show, "r": cells[0][0], "c": cells[0][1], "dr": cells[1][0] - cells[0][0], "dc": cells[1][1] - cells[0][1]})
+        if ok and sum(1 for x in placed if x["dr"]) >= 3: break
+    abc = "ABCDEFGHIJKLMNOPRSTUVWZÄÖÜ"
+    grid = ["".join(ch or R.choice(abc) for ch in row) for row in g]
+    placed.sort(key=lambda x: woerter.index(x["show"]))
+    return {"kind": "suchsel", "id": uid(f"{p}-suchsel"), "task": task, "prompt": task, "grid": grid, "words": placed,
+            "answer": ", ".join(woerter)}
+
+
+p = "h3-wiesn"
+wissen("hsu-oktoberfest", "🎡", "Wie das Oktoberfest entstand", [
+    "Am **12. Oktober 1810** heiratete **Kronprinz Ludwig** die **Prinzessin Therese** von Sachsen-Hildburghausen. Ludwig wurde später **König Ludwig I.**",
+    "Zur Hochzeit wurde **fünf Tage** lang gefeiert. Alle Bürgerinnen und Bürger von München waren eingeladen.",
+    "Zum Abschluss gab es am **17. Oktober 1810** ein großes **Pferderennen** auf einer Wiese vor den Toren Münchens.",
+    "Die Wiese wurde nach der Braut benannt: **Theresienwiese**. Die Münchner sagen kurz **„Wiesn“**.",
+    "Das Fest gefiel allen so gut, dass es **jedes Jahr** wiederholt wurde. Ein paar Jahre später kamen das erste **Karussell** und zwei **Schaukeln** dazu.",
+    "Heute ist das Oktoberfest das **größte Volksfest der Welt**. Es beginnt schon im **September**.",
+], ["1835 feierten Ludwig und Therese **Silberhochzeit** (25 Jahre verheiratet). Dazu gab es auf der Wiesn einen großen **Trachtenumzug**."],
+   [f"{p}/Wie das Oktoberfest begann", f"{p}/Das Oktoberfest heute"])
+wissen("hsu-bavaria", "🗽", "Die Bavaria", [
+    "Die **Bavaria** ist eine riesige **Bronzestatue**. Sie steht am Rand der **Theresienwiese** auf der **Schwanthalerhöhe**, vor der **Ruhmeshalle**.",
+    "**König Ludwig I.** gab sie in Auftrag. Der Künstler **Ludwig von Schwanthaler** hat sie entworfen. **1850** war sie fertig.",
+    "Sie ist ungefähr **18 Meter** hoch, so hoch wie ein Haus mit sechs Stockwerken.",
+    "Die Figur ist ein **Symbol für Bayern**. „Bavaria“ ist das **lateinische** Wort für Bayern.",
+    "An ihrer Seite sitzt ein **Löwe**. Er steht für **Stärke** und **Mut**.",
+    "In der **rechten Hand** hält sie ein **Schwert**, in der erhobenen **linken Hand** einen **Eichenkranz**. Über den Schultern trägt sie ein **Bärenfell**.",
+], ["Innen führt eine Treppe bis in den **Kopf**. Durch kleine Fenster kann man auf die Theresienwiese schauen."],
+   [f"{p}/Die Bavaria", f"{p}/Bavaria beschriften"], bilder=[("bavaria", "Die Bavaria vor der Ruhmeshalle")])
+BAV = [(40, 40, "Eichenkranz", 252, 34), (40, 120, "Löwe", 112, 190), (360, 200, "Schwert", 170, 196)]
+UNITS["hsu/k3-oktoberfest.json"] = unit(p, "Oktoberfest und Bavaria", "🎡", "#2f7fd0", [
+    lesson("Wie das Oktoberfest begann", "💍", [
+        lueckentext(p, "Setze die richtigen Wörter ein!", [
+            "Im Jahr __ heiratete Kronprinz __ die Prinzessin __.",
+            "Die Hochzeit wurde __ Tage lang gefeiert. Zum Abschluss gab es ein großes __.",
+            "Die Wiese bekam den Namen der Braut. Sie heißt seitdem __.",
+        ], ["1810", "Ludwig", "Therese", "fünf", "Pferderennen", "Theresienwiese"], extra=["1850", "drei", "Ludwigswiese"]),
+        ch(p, "Was stimmt?", "In welchem Jahr fand die Hochzeit statt?", ["1810", "1812", "1835"], "1810", keep=True),
+        ch(p, "Was stimmt?", "Wie lange wurde die Hochzeit gefeiert?", ["1 Tag", "3 Tage", "5 Tage"], "5 Tage", keep=True),
+        ch(p, "Was stimmt?", "Wer heiratete 1810?", ["Kronprinz Ludwig und Prinzessin Therese", "König Max und Königin Sisi", "Ludwig von Schwanthaler und Therese"], "Kronprinz Ludwig und Prinzessin Therese"),
+        ch(p, "Was stimmt?", "Was fand am 17. Oktober 1810 vor den Toren Münchens statt?", ["ein Pferderennen", "ein Fußballspiel", "ein Feuerwerk"], "ein Pferderennen"),
+        ch(p, "Was stimmt?", "Wer war zum Fest eingeladen?", ["alle Bürgerinnen und Bürger von München", "nur Könige und Prinzen", "nur Kinder"], "alle Bürgerinnen und Bürger von München"),
+        reihe(p, "Was geschah zuerst? Bring es in die richtige Reihenfolge!", [
+            "Ludwig und Therese heiraten", "Pferderennen auf der Wiese", "Die Wiese heißt Theresienwiese", "Erstes Karussell und zwei Schaukeln", "Größtes Volksfest der Welt"]),
+        wahr(p, "Die Theresienwiese wurde nach Kronprinz Ludwig benannt.", False, "Sie wurde nach der Braut benannt, nach Prinzessin Therese."),
+        wahr(p, "1835 feierten Ludwig und Therese Silberhochzeit.", True, "Silberhochzeit feiert man nach 25 Jahren Ehe: 1810 + 25 = 1835."),
+        wahr(p, "Ludwig wurde später König von Bayern.", True, "Er hieß dann König Ludwig I. (der Erste)."),
+        wahr(p, "Das Pferderennen fand mitten in der Altstadt statt.", False, "Es fand auf einer Wiese vor den Toren der Stadt statt."),
+    ], mix=False),
+    lesson("Das Oktoberfest heute", "🎡", [
+        ch(p, "Was stimmt?", "Wie sagen die Münchner kurz zum Oktoberfest?", ["Wiesn", "Dult", "Kirta"], "Wiesn"),
+        ch(p, "Was stimmt?", "Wann beginnt das Oktoberfest heute?", ["im September", "im Dezember", "im Mai"], "im September", "Früher war es im Oktober. Heute beginnt es im September, weil das Wetter dann meistens schöner ist."),
+        ch(p, "Was stimmt?", "Was kam einige Jahre nach 1810 als Erstes zum Fest dazu?", ["ein Karussell und zwei Schaukeln", "eine Achterbahn", "ein Riesenrad aus Stahl"], "ein Karussell und zwei Schaukeln"),
+        ch(p, "Was stimmt?", "Welche Kleidung tragen viele Menschen auf der Wiesn?", ["Dirndl und Lederhose", "Taucheranzug", "Ritterrüstung"], "Dirndl und Lederhose"),
+        sort(p, "Früher oder heute?", "Gab es das schon 1810 oder erst später?", ["schon 1810", "erst später"], [
+            ("Pferderennen", "schon 1810"), ("Hochzeitsfeier", "schon 1810"),
+            ("Karussell", "erst später"), ("Riesenrad", "erst später"), ("Achterbahn", "erst später"),
+        ]),
+        wahr(p, "Das Oktoberfest ist heute das größte Volksfest der Welt.", True),
+        wahr(p, "Das Oktoberfest findet auf der Theresienwiese statt.", True),
+        wahr(p, "Das Oktoberfest gibt es erst seit ein paar Jahren.", False, "Es geht auf die Hochzeit von 1810 zurück. Es ist über 200 Jahre alt."),
+    ], mix=False),
+    lesson("Die Bavaria", "🦁", [
+        lueckentext(p, "Setze die richtigen Wörter ein! Das Bild hilft dir.", [
+            "Die Bavaria ist eine Statue aus __. Sie steht an der __.",
+            "König __ gab sie in Auftrag. 1850 war sie fertig.",
+            "An ihrer Seite sitzt ein __. Er steht für Stärke und Mut.",
+        ], ["Bronze", "Theresienwiese", "Ludwig I.", "Löwe"], extra=["Holz", "Bär"], image="bavaria"),
+        ch(p, "Was stimmt?", "Was bedeutet das Wort „Bavaria“?", ["Bayern (auf Latein)", "Königin", "Riesin"], "Bayern (auf Latein)"),
+        ch(p, "Was stimmt?", "Wer hat die Bavaria entworfen?", ["Ludwig von Schwanthaler", "Prinzessin Therese", "Kronprinz Ludwig"], "Ludwig von Schwanthaler",
+           "Nach ihm ist auch der Stadtteil benannt: die Schwanthalerhöhe."),
+        ch(p, "Was stimmt?", "Wie hoch ist die Bavaria ungefähr?", ["18 Meter", "2 Meter", "180 Meter"], "18 Meter", keep=True),
+        ch(p, "Was stimmt?", "Wann war die Bavaria fertig?", ["1850", "1810", "1950"], "1850", keep=True),
+        ch(p, "Was stimmt?", "Wofür steht der Löwe?", ["für Stärke und Mut", "für Faulheit", "für Hunger"], "für Stärke und Mut"),
+        ch(p, "Was stimmt?", "Was hält die Bavaria in der erhobenen linken Hand?", ["einen Eichenkranz", "ein Schwert", "einen Bierkrug"], "einen Eichenkranz"),
+        wahr(p, "Die Bavaria ist aus Holz geschnitzt.", False, "Sie ist aus Bronze gegossen."),
+        wahr(p, "Die Bavaria ist ein Symbol für Bayern.", True),
+        wahr(p, "Man kann innen bis in den Kopf der Bavaria hinaufsteigen.", True, "Durch kleine Fenster im Kopf sieht man auf die Theresienwiese."),
+    ], mix=False),
+    lesson("Bavaria beschriften", "✏️", [
+        schaubild(p, "Beschrifte die Bavaria! Tipp eine Nummer an und dann den passenden Begriff.", "bavaria", BAV, w=400, h=300, extra=["Krone", "Hund"]),
+        pairs(p, "Steckbrief der Bavaria: Was gehört zusammen?", "Steckbrief der Bavaria: Was gehört dazu?", [
+            ("Material", "Bronze"), ("Höhe", "etwa 18 Meter"), ("Künstler", "Ludwig von Schwanthaler"),
+            ("Auftraggeber", "König Ludwig I."), ("fertig im Jahr", "1850"),
+        ]),
+        sort(p, "Welche Hand?", "Was hält die Bavaria in dieser Hand?", ["rechte Hand", "linke Hand"], [
+            ("Schwert", "rechte Hand"), ("Eichenkranz", "linke Hand"),
+        ]),
+        ch(p, "Was stimmt?", "Was trägt die Bavaria über den Schultern?", ["ein Bärenfell", "einen Rucksack", "eine Ritterrüstung"], "ein Bärenfell"),
+        ch(p, "Was stimmt?", "Welches Gebäude steht hinter der Bavaria?", ["die Ruhmeshalle", "das Rathaus", "die Frauenkirche"], "die Ruhmeshalle"),
+    ], mix=False),
+    lesson("Suchsel", "🔍", [
+        suchsel(p, "Finde die 8 Wörter! Tipp den ersten und dann den letzten Buchstaben an.",
+                ["Ludwig", "Kronprinz", "Therese", "Hochzeit", "Theresienwiese", "Pferderennen", "1810", "München"], seed=7),
+    ], mix=False),
+    test(12),
+])
+
+
 # ---------- Schreiben ----------
 os.makedirs(f"{OUT}/hsu", exist_ok=True)
 for path, u in UNITS.items():

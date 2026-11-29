@@ -9,7 +9,7 @@ import { pic, zeichImg } from "./pics.js";
 import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 43;
+const APP_VERSION = 44;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -1217,7 +1217,7 @@ STEPS.label = (lesson, step) => {
   const W = q.w || 300, H = q.h || 200;
   const token = lessonRender(lesson, `
     ${taskHead(q.task || "Beschrifte das Bild!")}
-    <div class="label-pic ${q.text ? "small" : ""}"><img src="img/zeichnungen/${q.image}.svg" alt="">${leaderLines(q.spots, W, H)}${q.spots.map((s, k) => s.x == null ? "" : q.labels ? `<span class="label-tag" style="${tagPos(s, W, H)}">${esc(s.answer)}</span>` : `<button class="label-dot" data-k="${k}" style="left:${(s.x / W) * 100}%;top:${(s.y / H) * 100}%">${k + 1}</button>`).join("")}</div>
+    ${q.image ? `<div class="label-pic ${q.text ? "small" : ""}"><img src="img/zeichnungen/${q.image}.svg" alt="">${leaderLines(q.spots, W, H)}${q.spots.map((s, k) => s.x == null ? "" : q.labels ? `<span class="label-tag" style="${tagPos(s, W, H)}">${esc(s.answer)}</span>` : `<button class="label-dot" data-k="${k}" style="left:${(s.x / W) * 100}%;top:${(s.y / H) * 100}%">${k + 1}</button>`).join("")}</div>` : ""}
     ${q.text && readAloud ? `<button class="say-btn say-cloze" data-text="${esc(q.text.join(" ").replace(/__/g, "Lücke"))}" aria-label="Vorlesen">🔊</button>` : ""}
     <div class="${q.text ? "label-cloze" : "label-rows"}" id="rows"></div>
     <div class="build-pool" id="pool"></div>
@@ -1720,7 +1720,7 @@ STEPS.column = (lesson, step) => {
 // Erst „Prüfen“ zeigt, was stimmt (grün) und was nicht (rot). Rote Kästchen darf es einmal verbessern,
 // danach stehen die richtigen Zahlen gelb da. Gewertet wird jedes Kästchen beim ersten Prüfen.
 // Falsche Rechnungen kommen einzeln in die Lernkartei (ID "rr:7·?=56") und am Ende der Lektion nochmal.
-const PUZZLE_KINDS = ["gitter", "schlange"];
+const PUZZLE_KINDS = ["gitter", "schlange", "suchsel"];
 const opShow = (o) => (o === "-" ? "−" : o);
 const calc = (o, a, b) => ({ "+": a + b, "-": a - b, "·": a * b, ":": a / b })[o];
 
@@ -1884,6 +1884,60 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow, single
 
 // Rechengitter: grid = Zeilen aus "" (leer), Rechenzeichen, "=", Zahl (vorgegeben) oder "?Zahl" (zu finden).
 // Rechnungen sind zusammenhängende Felder einer Zeile oder Spalte: Zahl Zeichen Zahl = Zahl.
+// ---------- Übung: Suchsel (ohne Zeit, Wunsch Christin: kein Zeitdruck) ----------
+// Aufgabe: { kind: "suchsel", grid: ["ABC…", …], words: [{ w: "LUDWIG", show: "Ludwig", r, c, dr, dc }] }
+// Ersten und letzten Buchstaben antippen. Wörter stehen waagerecht (→) oder senkrecht (↓).
+STEPS.suchsel = (lesson, step) => {
+  const q = step.q;
+  const G = q.grid.map((row) => [...row]);
+  const found = new Set();
+  let start = null;
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Finde die Wörter!")}
+    <div class="ss-words" id="ssw"></div>
+    <div class="ss-grid" id="ssg" style="--cols:${G[0].length}">${G.map((row, r) => row.map((ch, c) => `<button class="ss-cell" data-r="${r}" data-c="${c}">${esc(ch)}</button>`).join("")).join("")}</div>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Finde die Wörter!"), q.task || "suchsel");
+  const cell = (r, c) => app.querySelector(`.ss-cell[data-r="${r}"][data-c="${c}"]`);
+  const cellsOf = (w) => [...w.w].map((_, i) => [w.r + i * w.dr, w.c + i * w.dc]);
+  const drawWords = () => ($("ssw").innerHTML = q.words.map((w, i) => `<span class="ss-word ${found.has(i) ? "done" : ""}">${found.has(i) ? "✓ " : ""}${esc(w.show)}</span>`).join(""));
+  drawWords();
+  on(".ss-cell", "click", async (e) => {
+    const r = +e.currentTarget.dataset.r, c = +e.currentTarget.dataset.c;
+    if (!start) {
+      start = [r, c];
+      e.currentTarget.classList.add("start");
+      chime("pop");
+      return;
+    }
+    const [r0, c0] = start;
+    cell(r0, c0)?.classList.remove("start");
+    start = null;
+    if (r0 === r && c0 === c) return;
+    const k = q.words.findIndex((w, i) => {
+      if (found.has(i)) return false;
+      const cs = cellsOf(w), a = cs[0], b = cs[cs.length - 1];
+      return (a[0] === r0 && a[1] === c0 && b[0] === r && b[1] === c) || (b[0] === r0 && b[1] === c0 && a[0] === r && a[1] === c);
+    });
+    if (k < 0) {
+      $("fb").innerHTML = `<span class="try">Das ist keins der Wörter. Such weiter!</span>`;
+      return;
+    }
+    found.add(k);
+    cellsOf(q.words[k]).forEach(([y, x]) => cell(y, x)?.classList.add("found", "f" + (k % 6)));
+    chime("good");
+    drawWords();
+    $("fb").innerHTML = `<span class="ok">${esc(q.words[k].show)} gefunden!</span>`;
+    if (found.size === q.words.length) {
+      score(lesson, step, q.id, true);
+      $("fb").innerHTML = `<span class="ok">${pick(PRAISE)} Du hast alle Wörter gefunden.</span>`;
+      $("next").hidden = false;
+    }
+  });
+  $("next").onclick = () => advance(lesson);
+};
+
 STEPS.gitter = (lesson, step) => {
   const q = step.q;
   const g = q.grid;

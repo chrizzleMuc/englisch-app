@@ -1,0 +1,672 @@
+{
+ "id": "h3-wiesn",
+ "type": "schule",
+ "title_de": "Oktoberfest und Bavaria",
+ "image": "🎡",
+ "color": "#2f7fd0",
+ "lessons": [
+  {
+   "title": "Wie das Oktoberfest begann",
+   "icon": "💍",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-wiesn-setze-die-richtigen-woerter",
+     "task": "Setze die richtigen Wörter ein!",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "answer": "1810"
+      },
+      {
+       "answer": "Ludwig"
+      },
+      {
+       "answer": "Therese"
+      },
+      {
+       "answer": "fünf"
+      },
+      {
+       "answer": "Pferderennen"
+      },
+      {
+       "answer": "Theresienwiese"
+      }
+     ],
+     "text": [
+      "Im Jahr __ heiratete Kronprinz __ die Prinzessin __.",
+      "Die Hochzeit wurde __ Tage lang gefeiert. Zum Abschluss gab es ein großes __.",
+      "Die Wiese bekam den Namen der Braut. Sie heißt seitdem __."
+     ],
+     "extra": [
+      "1850",
+      "drei",
+      "Ludwigswiese"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-in-welchem-jahr-fand-die-hoc",
+     "task": "Was stimmt?",
+     "prompt": "In welchem Jahr fand die Hochzeit statt?",
+     "options": [
+      "1810",
+      "1812",
+      "1835"
+     ],
+     "answer": "1810",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wie-lange-wurde-die-hochzeit",
+     "task": "Was stimmt?",
+     "prompt": "Wie lange wurde die Hochzeit gefeiert?",
+     "options": [
+      "1 Tag",
+      "3 Tage",
+      "5 Tage"
+     ],
+     "answer": "5 Tage",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wer-heiratete-1810",
+     "task": "Was stimmt?",
+     "prompt": "Wer heiratete 1810?",
+     "options": [
+      "Kronprinz Ludwig und Prinzessin Therese",
+      "König Max und Königin Sisi",
+      "Ludwig von Schwanthaler und Therese"
+     ],
+     "answer": "Kronprinz Ludwig und Prinzessin Therese"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-was-fand-am-17-oktober-1810",
+     "task": "Was stimmt?",
+     "prompt": "Was fand am 17. Oktober 1810 vor den Toren Münchens statt?",
+     "options": [
+      "ein Pferderennen",
+      "ein Fußballspiel",
+      "ein Feuerwerk"
+     ],
+     "answer": "ein Pferderennen"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wer-war-zum-fest-eingeladen",
+     "task": "Was stimmt?",
+     "prompt": "Wer war zum Fest eingeladen?",
+     "options": [
+      "alle Bürgerinnen und Bürger von München",
+      "nur Könige und Prinzen",
+      "nur Kinder"
+     ],
+     "answer": "alle Bürgerinnen und Bürger von München"
+    },
+    {
+     "kind": "order",
+     "id": "h3-wiesn-was-geschah-zuerst-bring-es",
+     "task": "Was geschah zuerst? Bring es in die richtige Reihenfolge!",
+     "tiles": [
+      "Ludwig und Therese heiraten",
+      "Pferderennen auf der Wiese",
+      "Die Wiese heißt Theresienwiese",
+      "Erstes Karussell und zwei Schaukeln",
+      "Größtes Volksfest der Welt"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-die-theresienwiese-wurde-nac",
+     "task": "Richtig oder falsch?",
+     "prompt": "Die Theresienwiese wurde nach Kronprinz Ludwig benannt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Sie wurde nach der Braut benannt, nach Prinzessin Therese."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-1835-feierten-ludwig-und-the",
+     "task": "Richtig oder falsch?",
+     "prompt": "1835 feierten Ludwig und Therese Silberhochzeit.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Silberhochzeit feiert man nach 25 Jahren Ehe: 1810 + 25 = 1835."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-ludwig-wurde-spaeter-koenig",
+     "task": "Richtig oder falsch?",
+     "prompt": "Ludwig wurde später König von Bayern.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Er hieß dann König Ludwig I. (der Erste)."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-das-pferderennen-fand-mitten",
+     "task": "Richtig oder falsch?",
+     "prompt": "Das Pferderennen fand mitten in der Altstadt statt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Es fand auf einer Wiese vor den Toren der Stadt statt."
+    }
+   ]
+  },
+  {
+   "title": "Das Oktoberfest heute",
+   "icon": "🎡",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wie-sagen-die-muenchner-kurz",
+     "task": "Was stimmt?",
+     "prompt": "Wie sagen die Münchner kurz zum Oktoberfest?",
+     "options": [
+      "Wiesn",
+      "Dult",
+      "Kirta"
+     ],
+     "answer": "Wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wann-beginnt-das-oktoberfest",
+     "task": "Was stimmt?",
+     "prompt": "Wann beginnt das Oktoberfest heute?",
+     "options": [
+      "im September",
+      "im Dezember",
+      "im Mai"
+     ],
+     "answer": "im September",
+     "explain": "Früher war es im Oktober. Heute beginnt es im September, weil das Wetter dann meistens schöner ist."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-was-kam-einige-jahre-nach-18",
+     "task": "Was stimmt?",
+     "prompt": "Was kam einige Jahre nach 1810 als Erstes zum Fest dazu?",
+     "options": [
+      "ein Karussell und zwei Schaukeln",
+      "eine Achterbahn",
+      "ein Riesenrad aus Stahl"
+     ],
+     "answer": "ein Karussell und zwei Schaukeln"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-welche-kleidung-tragen-viele",
+     "task": "Was stimmt?",
+     "prompt": "Welche Kleidung tragen viele Menschen auf der Wiesn?",
+     "options": [
+      "Dirndl und Lederhose",
+      "Taucheranzug",
+      "Ritterrüstung"
+     ],
+     "answer": "Dirndl und Lederhose"
+    },
+    {
+     "kind": "sort",
+     "task": "Früher oder heute?",
+     "review": "Gab es das schon 1810 oder erst später?",
+     "groups": [
+      "schon 1810",
+      "erst später"
+     ],
+     "items": [
+      {
+       "id": "h3-wiesn-pferderennen",
+       "text": "Pferderennen",
+       "group": "schon 1810"
+      },
+      {
+       "id": "h3-wiesn-hochzeitsfeier",
+       "text": "Hochzeitsfeier",
+       "group": "schon 1810"
+      },
+      {
+       "id": "h3-wiesn-karussell",
+       "text": "Karussell",
+       "group": "erst später"
+      },
+      {
+       "id": "h3-wiesn-riesenrad",
+       "text": "Riesenrad",
+       "group": "erst später"
+      },
+      {
+       "id": "h3-wiesn-achterbahn",
+       "text": "Achterbahn",
+       "group": "erst später"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-das-oktoberfest-ist-heute-da",
+     "task": "Richtig oder falsch?",
+     "prompt": "Das Oktoberfest ist heute das größte Volksfest der Welt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-das-oktoberfest-findet-auf-d",
+     "task": "Richtig oder falsch?",
+     "prompt": "Das Oktoberfest findet auf der Theresienwiese statt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-das-oktoberfest-gibt-es-erst",
+     "task": "Richtig oder falsch?",
+     "prompt": "Das Oktoberfest gibt es erst seit ein paar Jahren.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Es geht auf die Hochzeit von 1810 zurück. Es ist über 200 Jahre alt."
+    }
+   ]
+  },
+  {
+   "title": "Die Bavaria",
+   "icon": "🦁",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-wiesn-setze-die-richtigen-woerter-2",
+     "task": "Setze die richtigen Wörter ein! Das Bild hilft dir.",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "answer": "Bronze"
+      },
+      {
+       "answer": "Theresienwiese"
+      },
+      {
+       "answer": "Ludwig I."
+      },
+      {
+       "answer": "Löwe"
+      }
+     ],
+     "text": [
+      "Die Bavaria ist eine Statue aus __. Sie steht an der __.",
+      "König __ gab sie in Auftrag. 1850 war sie fertig.",
+      "An ihrer Seite sitzt ein __. Er steht für Stärke und Mut."
+     ],
+     "image": "bavaria",
+     "extra": [
+      "Holz",
+      "Bär"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-was-bedeutet-das-wort-bavari",
+     "task": "Was stimmt?",
+     "prompt": "Was bedeutet das Wort „Bavaria“?",
+     "options": [
+      "Bayern (auf Latein)",
+      "Königin",
+      "Riesin"
+     ],
+     "answer": "Bayern (auf Latein)"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wer-hat-die-bavaria-entworfe",
+     "task": "Was stimmt?",
+     "prompt": "Wer hat die Bavaria entworfen?",
+     "options": [
+      "Ludwig von Schwanthaler",
+      "Prinzessin Therese",
+      "Kronprinz Ludwig"
+     ],
+     "answer": "Ludwig von Schwanthaler",
+     "explain": "Nach ihm ist auch der Stadtteil benannt: die Schwanthalerhöhe."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wie-hoch-ist-die-bavaria-ung",
+     "task": "Was stimmt?",
+     "prompt": "Wie hoch ist die Bavaria ungefähr?",
+     "options": [
+      "18 Meter",
+      "2 Meter",
+      "180 Meter"
+     ],
+     "answer": "18 Meter",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wann-war-die-bavaria-fertig",
+     "task": "Was stimmt?",
+     "prompt": "Wann war die Bavaria fertig?",
+     "options": [
+      "1850",
+      "1810",
+      "1950"
+     ],
+     "answer": "1850",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-wofuer-steht-der-loewe",
+     "task": "Was stimmt?",
+     "prompt": "Wofür steht der Löwe?",
+     "options": [
+      "für Stärke und Mut",
+      "für Faulheit",
+      "für Hunger"
+     ],
+     "answer": "für Stärke und Mut"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-was-haelt-die-bavaria-in-der",
+     "task": "Was stimmt?",
+     "prompt": "Was hält die Bavaria in der erhobenen linken Hand?",
+     "options": [
+      "einen Eichenkranz",
+      "ein Schwert",
+      "einen Bierkrug"
+     ],
+     "answer": "einen Eichenkranz"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-die-bavaria-ist-aus-holz-ges",
+     "task": "Richtig oder falsch?",
+     "prompt": "Die Bavaria ist aus Holz geschnitzt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Sie ist aus Bronze gegossen."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-die-bavaria-ist-ein-symbol-f",
+     "task": "Richtig oder falsch?",
+     "prompt": "Die Bavaria ist ein Symbol für Bayern.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-man-kann-innen-bis-in-den-ko",
+     "task": "Richtig oder falsch?",
+     "prompt": "Man kann innen bis in den Kopf der Bavaria hinaufsteigen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Durch kleine Fenster im Kopf sieht man auf die Theresienwiese."
+    }
+   ]
+  },
+  {
+   "title": "Bavaria beschriften",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-wiesn-beschrifte-die-bavaria-tipp",
+     "task": "Beschrifte die Bavaria! Tipp eine Nummer an und dann den passenden Begriff.",
+     "image": "bavaria",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "x": 40,
+       "y": 40,
+       "tx": 252,
+       "ty": 34,
+       "answer": "Eichenkranz"
+      },
+      {
+       "x": 40,
+       "y": 120,
+       "tx": 112,
+       "ty": 190,
+       "answer": "Löwe"
+      },
+      {
+       "x": 360,
+       "y": 200,
+       "tx": 170,
+       "ty": 196,
+       "answer": "Schwert"
+      }
+     ],
+     "extra": [
+      "Krone",
+      "Hund"
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Steckbrief der Bavaria: Was gehört zusammen?",
+     "review": "Steckbrief der Bavaria: Was gehört dazu?",
+     "pairs": [
+      {
+       "id": "h3-wiesn-material",
+       "a": "Material",
+       "b": "Bronze"
+      },
+      {
+       "id": "h3-wiesn-hoehe",
+       "a": "Höhe",
+       "b": "etwa 18 Meter"
+      },
+      {
+       "id": "h3-wiesn-kuenstler",
+       "a": "Künstler",
+       "b": "Ludwig von Schwanthaler"
+      },
+      {
+       "id": "h3-wiesn-auftraggeber",
+       "a": "Auftraggeber",
+       "b": "König Ludwig I."
+      },
+      {
+       "id": "h3-wiesn-fertig-im-jahr",
+       "a": "fertig im Jahr",
+       "b": "1850"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Welche Hand?",
+     "review": "Was hält die Bavaria in dieser Hand?",
+     "groups": [
+      "rechte Hand",
+      "linke Hand"
+     ],
+     "items": [
+      {
+       "id": "h3-wiesn-schwert",
+       "text": "Schwert",
+       "group": "rechte Hand"
+      },
+      {
+       "id": "h3-wiesn-eichenkranz",
+       "text": "Eichenkranz",
+       "group": "linke Hand"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-was-traegt-die-bavaria-ueber",
+     "task": "Was stimmt?",
+     "prompt": "Was trägt die Bavaria über den Schultern?",
+     "options": [
+      "ein Bärenfell",
+      "einen Rucksack",
+      "eine Ritterrüstung"
+     ],
+     "answer": "ein Bärenfell"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-wiesn-welches-gebaeude-steht-hinte",
+     "task": "Was stimmt?",
+     "prompt": "Welches Gebäude steht hinter der Bavaria?",
+     "options": [
+      "die Ruhmeshalle",
+      "das Rathaus",
+      "die Frauenkirche"
+     ],
+     "answer": "die Ruhmeshalle"
+    }
+   ]
+  },
+  {
+   "title": "Suchsel",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "suchsel",
+     "id": "h3-wiesn-suchsel",
+     "task": "Finde die 8 Wörter! Tipp den ersten und dann den letzten Buchstaben an.",
+     "prompt": "Finde die 8 Wörter! Tipp den ersten und dann den letzten Buchstaben an.",
+     "grid": [
+      "AOLFUTDLPBGÖJE",
+      "1ÄHMMHPUCFOMSI",
+      "8ENSIEZDNLWMHE",
+      "1CFEHRWWHAPTFI",
+      "0JAENESILUTKEZ",
+      "RUVWÄSBGOÖWÜSM",
+      "PFERDERENNENMM",
+      "MDPMÜNCHENVMBG",
+      "CKRONPRINZGOFD",
+      "KUBHOCHZEITDAT",
+      "THERESIENWIESE"
+     ],
+     "words": [
+      {
+       "w": "LUDWIG",
+       "show": "Ludwig",
+       "r": 0,
+       "c": 7,
+       "dr": 1,
+       "dc": 0
+      },
+      {
+       "w": "KRONPRINZ",
+       "show": "Kronprinz",
+       "r": 8,
+       "c": 1,
+       "dr": 0,
+       "dc": 1
+      },
+      {
+       "w": "THERESE",
+       "show": "Therese",
+       "r": 0,
+       "c": 5,
+       "dr": 1,
+       "dc": 0
+      },
+      {
+       "w": "HOCHZEIT",
+       "show": "Hochzeit",
+       "r": 9,
+       "c": 3,
+       "dr": 0,
+       "dc": 1
+      },
+      {
+       "w": "THERESIENWIESE",
+       "show": "Theresienwiese",
+       "r": 10,
+       "c": 0,
+       "dr": 0,
+       "dc": 1
+      },
+      {
+       "w": "PFERDERENNEN",
+       "show": "Pferderennen",
+       "r": 6,
+       "c": 0,
+       "dr": 0,
+       "dc": 1
+      },
+      {
+       "w": "1810",
+       "show": "1810",
+       "r": 1,
+       "c": 0,
+       "dr": 1,
+       "dc": 0
+      },
+      {
+       "w": "MÜNCHEN",
+       "show": "München",
+       "r": 7,
+       "c": 3,
+       "dr": 0,
+       "dc": 1
+      }
+     ],
+     "answer": "Ludwig, Kronprinz, Therese, Hochzeit, Theresienwiese, Pferderennen, 1810, München"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

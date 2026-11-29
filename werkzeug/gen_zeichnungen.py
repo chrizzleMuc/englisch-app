@@ -822,6 +822,59 @@ def auge_schnitt():
 auge_vorn(); auge_schnitt()
 
 
+# ---------------- Bavaria (Schaubild zum Beschriften, 400 x 300) ----------------
+# Eigene, vereinfachte Zeichnung der Bronzestatue: Löwe an ihrer rechten Seite,
+# Schwert in der rechten Hand, erhobener Eichenkranz in der linken Hand, hinten die Ruhmeshalle.
+def bavaria():
+    defs = (grad("bsky", "#cfe6ff", "#eef6ff") + grad("bz", "#b07a3e", "#6e4520", "1", "1")
+            + grad("bzd", "#8a5a2b", "#4f3016", "1", "1") + grad("stone", "#efe6d4", "#cfc2a6"))
+    b = '<rect width="400" height="300" rx="18" fill="url(#bsky)"/>'
+    # Ruhmeshalle (Säulenhalle) im Hintergrund
+    b += '<rect x="0" y="150" width="400" height="18" fill="url(#stone)" stroke="#b8a888"/>'
+    for x in range(8, 400, 30):
+        b += f'<rect x="{x}" y="168" width="12" height="70" fill="url(#stone)" stroke="#b8a888" stroke-width="1"/>'
+    b += '<rect x="0" y="238" width="400" height="62" fill="#a9c97a"/>'
+    # Sockel
+    b += '<path d="M118,236 L282,236 L292,284 L108,284 Z" fill="url(#stone)" stroke="#a89878" stroke-width="2"/>'
+    b += '<rect x="112" y="228" width="176" height="10" rx="2" fill="#ddd0b4" stroke="#a89878"/>'
+    # Löwe (sitzend, links)
+    b += '<path d="M78,228 Q74,186 104,176 Q132,170 142,196 L146,228 Z" fill="url(#bz)" stroke="#4f3016" stroke-width="2"/>'
+    b += '<path d="M88,228 L90,206 L100,206 L100,228 Z M124,228 L124,204 L134,204 L136,228 Z" fill="url(#bzd)" stroke="#4f3016" stroke-width="1.5"/>'
+    b += '<path d="M78,222 Q56,214 62,190 Q66,206 80,210" fill="none" stroke="#6e4520" stroke-width="5" stroke-linecap="round"/>'
+    mane = " ".join(f"{f(120 + (24 if k % 2 else 18) * math.cos(math.radians(k * 20)))},{f(160 + (24 if k % 2 else 18) * math.sin(math.radians(k * 20)))}" for k in range(18))
+    b += f'<polygon points="{mane}" fill="url(#bzd)" stroke="#4f3016" stroke-width="1.5"/>'
+    b += '<circle cx="120" cy="160" r="14" fill="url(#bz)" stroke="#4f3016" stroke-width="1.5"/>'
+    b += '<circle cx="115" cy="156" r="2" fill="#2a170a"/><circle cx="125" cy="156" r="2" fill="#2a170a"/>'
+    b += '<path d="M116,164 Q120,168 124,164" fill="none" stroke="#2a170a" stroke-width="1.6"/>'
+    # Kleid
+    b += '<path d="M182,96 Q170,170 158,230 L244,230 Q232,170 220,96 Z" fill="url(#bz)" stroke="#4f3016" stroke-width="2"/>'
+    for x0, x1 in [(188, 176), (198, 194), (206, 210), (214, 228)]:
+        b += f'<path d="M{x0},110 Q{(x0 + x1) / 2},170 {x1},228" fill="none" stroke="#5a3818" stroke-width="1.4" opacity=".7"/>'
+    # Bärenfell über Schultern und Rücken
+    b += '<path d="M176,88 Q200,78 226,88 L234,150 Q218,138 206,150 Q194,138 170,150 Z" fill="url(#bzd)" stroke="#4f3016" stroke-width="2"/>'
+    # Kopf mit Kranz im Haar
+    b += '<rect x="194" y="68" width="12" height="14" fill="url(#bz)"/>'
+    b += '<circle cx="200" cy="58" r="14" fill="url(#bz)" stroke="#4f3016" stroke-width="1.5"/>'
+    b += '<path d="M186,52 Q200,38 214,52" fill="none" stroke="#4f3016" stroke-width="4"/>'
+    # Linker Arm hoch mit Eichenkranz (für den Betrachter rechts)
+    b += '<path d="M220,92 Q244,70 258,44 L268,50 Q254,80 228,104 Z" fill="url(#bz)" stroke="#4f3016" stroke-width="2"/>'
+    b += '<circle cx="270" cy="34" r="20" fill="none" stroke="#5b4a1a" stroke-width="7"/>'
+    for k in range(12):
+        a = math.radians(k * 30)
+        x, y = 270 + 20 * math.cos(a), 34 + 20 * math.sin(a)
+        b += f'<ellipse cx="{f(x)}" cy="{f(y)}" rx="7" ry="3.6" transform="rotate({f(k * 30 + 90)} {f(x)} {f(y)})" fill="#8a7a2a" stroke="#4f3e10" stroke-width="1"/>'
+    b += '<circle cx="262" cy="47" r="6" fill="url(#bz)" stroke="#4f3016" stroke-width="1.5"/>'
+    # Rechter Arm unten mit Schwert (für den Betrachter links)
+    b += '<path d="M182,94 Q168,120 170,146 L180,146 Q180,122 190,100 Z" fill="url(#bz)" stroke="#4f3016" stroke-width="2"/>'
+    b += '<path d="M171,154 L177,154 L170,226 L166,232 L164,226 Z" fill="#c9c2b0" stroke="#6b6250" stroke-width="1.5"/>'
+    b += '<rect x="162" y="150" width="24" height="5" rx="2" fill="#6e4520" stroke="#4f3016"/>'
+    b += '<circle cx="174" cy="146" r="6" fill="url(#bz)" stroke="#4f3016" stroke-width="1.5"/>'
+    svg("bavaria", b, defs, "0 0 400 300")
+
+
+bavaria()
+
+
 for name, s in ALL.items():
     with open(f"{OUT}/{name}.svg", "w", encoding="utf-8") as fh:
         fh.write(s)
