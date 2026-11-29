@@ -9,7 +9,7 @@ import { pic, zeichImg } from "./pics.js";
 import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 41;
+const APP_VERSION = 43;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 

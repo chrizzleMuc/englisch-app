@@ -1,5 +1,5 @@
 // Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-41";
+const VERSION = "learnino-43";
 const FILES = [
   "./",
   "index.html",

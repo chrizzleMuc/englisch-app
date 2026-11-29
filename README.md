@@ -48,7 +48,7 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
-## Version 41
+## Version 43
 - **Mathe 3. Klasse wie auf den Arbeitsblättern der Schule** (nichts auf Zeit): neue Einheiten Teilen mit Rest (mit Bild, Probe, Hinweis wenn der Rest zu groß ist, Teilen-Häuser), Zahlen bis 1000 mit Bildern (Stellentafel, Geheimschrift lesen und schreiben, Entbündeln), Sachaufgaben Frage–Rechnung–Antwort (auch zwei Schritte), Halbschriftlich bis 100, Einmaleins knobeln (Rechendreiecke, Mal-Tabellen, Rechenzeichen, Vergleichen, „Welche Zahlen passen?“, Kernaufgaben, magische Päckchen, Punkt vor Strich, Lösungswort, „Eine Zahl bleibt übrig“), Zahlenmauern und Muster.
 - Neue Aufgabenarten `felder` (Lücken `[5]`, Tabelle `table`, Teilen-Haus `haus`, Rest-Hinweis `teiler`), `mauer`, `dreieck`, `kontrolle`, `mehrfach`, `geheim`, `sach`. Neue Bilder `geheim:3:4:5`, `pack:38:7`, `hze:8,0,11`.
 - Erzeuger: `werkzeug/gen_mathe_k3_schule.py`.
