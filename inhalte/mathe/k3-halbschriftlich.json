@@ -1,0 +1,662 @@
+{
+ "id": "m3-halbschriftlich",
+ "type": "schule",
+ "title_de": "Halbschriftlich bis 100",
+ "image": "🪜",
+ "color": "#5f3dc4",
+ "lessons": [
+  {
+   "title": "Plus: erst Zehner, dann Einer",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-34-25",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "34 + 25",
+     "lines": [
+      [
+       "34 + 20 =",
+       "54"
+      ],
+      [
+       "54 + 5 =",
+       "59"
+      ]
+     ],
+     "answer": "59"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-52-36",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "52 + 36",
+     "lines": [
+      [
+       "52 + 30 =",
+       "82"
+      ],
+      [
+       "82 + 6 =",
+       "88"
+      ]
+     ],
+     "answer": "88"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-41-47",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "41 + 47",
+     "lines": [
+      [
+       "41 + 40 =",
+       "81"
+      ],
+      [
+       "81 + 7 =",
+       "88"
+      ]
+     ],
+     "answer": "88"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-23-64",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "23 + 64",
+     "lines": [
+      [
+       "23 + 60 =",
+       "83"
+      ],
+      [
+       "83 + 4 =",
+       "87"
+      ]
+     ],
+     "answer": "87"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-15-72",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "15 + 72",
+     "lines": [
+      [
+       "15 + 70 =",
+       "85"
+      ],
+      [
+       "85 + 2 =",
+       "87"
+      ]
+     ],
+     "answer": "87"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-60-28",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "60 + 28",
+     "lines": [
+      [
+       "60 + 20 =",
+       "80"
+      ],
+      [
+       "80 + 8 =",
+       "88"
+      ]
+     ],
+     "answer": "88"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-43-33",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "43 + 33",
+     "lines": [
+      [
+       "43 + 30 =",
+       "73"
+      ],
+      [
+       "73 + 3 =",
+       "76"
+      ]
+     ],
+     "answer": "76"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-26-52",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "26 + 52",
+     "lines": [
+      [
+       "26 + 50 =",
+       "76"
+      ],
+      [
+       "76 + 2 =",
+       "78"
+      ]
+     ],
+     "answer": "78"
+    }
+   ]
+  },
+  {
+   "title": "Minus: erst Zehner, dann Einer",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-67-14",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "67 − 14",
+     "lines": [
+      [
+       "67 − 10 =",
+       "57"
+      ],
+      [
+       "57 − 4 =",
+       "53"
+      ]
+     ],
+     "answer": "53"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-89-35",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "89 − 35",
+     "lines": [
+      [
+       "89 − 30 =",
+       "59"
+      ],
+      [
+       "59 − 5 =",
+       "54"
+      ]
+     ],
+     "answer": "54"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-78-46",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "78 − 46",
+     "lines": [
+      [
+       "78 − 40 =",
+       "38"
+      ],
+      [
+       "38 − 6 =",
+       "32"
+      ]
+     ],
+     "answer": "32"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-95-42",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "95 − 42",
+     "lines": [
+      [
+       "95 − 40 =",
+       "55"
+      ],
+      [
+       "55 − 2 =",
+       "53"
+      ]
+     ],
+     "answer": "53"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-58-27",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "58 − 27",
+     "lines": [
+      [
+       "58 − 20 =",
+       "38"
+      ],
+      [
+       "38 − 7 =",
+       "31"
+      ]
+     ],
+     "answer": "31"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-76-53",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "76 − 53",
+     "lines": [
+      [
+       "76 − 50 =",
+       "26"
+      ],
+      [
+       "26 − 3 =",
+       "23"
+      ]
+     ],
+     "answer": "23"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-99-61",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "99 − 61",
+     "lines": [
+      [
+       "99 − 60 =",
+       "39"
+      ],
+      [
+       "39 − 1 =",
+       "38"
+      ]
+     ],
+     "answer": "38"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-84-23",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "84 − 23",
+     "lines": [
+      [
+       "84 − 20 =",
+       "64"
+      ],
+      [
+       "64 − 3 =",
+       "61"
+      ]
+     ],
+     "answer": "61"
+    }
+   ]
+  },
+  {
+   "title": "Plus mit Übergang",
+   "icon": "🚀",
+   "tasks": [
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-38-25",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "38 + 25",
+     "lines": [
+      [
+       "38 + 20 =",
+       "58"
+      ],
+      [
+       "58 + 5 =",
+       "63"
+      ]
+     ],
+     "answer": "63"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-47-36",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "47 + 36",
+     "lines": [
+      [
+       "47 + 30 =",
+       "77"
+      ],
+      [
+       "77 + 6 =",
+       "83"
+      ]
+     ],
+     "answer": "83"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-29-44",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "29 + 44",
+     "lines": [
+      [
+       "29 + 40 =",
+       "69"
+      ],
+      [
+       "69 + 4 =",
+       "73"
+      ]
+     ],
+     "answer": "73"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-56-27",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "56 + 27",
+     "lines": [
+      [
+       "56 + 20 =",
+       "76"
+      ],
+      [
+       "76 + 7 =",
+       "83"
+      ]
+     ],
+     "answer": "83"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-18-65",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "18 + 65",
+     "lines": [
+      [
+       "18 + 60 =",
+       "78"
+      ],
+      [
+       "78 + 5 =",
+       "83"
+      ]
+     ],
+     "answer": "83"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-65-29",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "65 + 29",
+     "lines": [
+      [
+       "65 + 20 =",
+       "85"
+      ],
+      [
+       "85 + 9 =",
+       "94"
+      ]
+     ],
+     "answer": "94"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-37-47",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "37 + 47",
+     "lines": [
+      [
+       "37 + 40 =",
+       "77"
+      ],
+      [
+       "77 + 7 =",
+       "84"
+      ]
+     ],
+     "answer": "84"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-p-49-46",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "49 + 46",
+     "lines": [
+      [
+       "49 + 40 =",
+       "89"
+      ],
+      [
+       "89 + 6 =",
+       "95"
+      ]
+     ],
+     "answer": "95"
+    }
+   ]
+  },
+  {
+   "title": "Minus mit Übergang",
+   "icon": "🛝",
+   "tasks": [
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-62-27",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "62 − 27",
+     "lines": [
+      [
+       "62 − 20 =",
+       "42"
+      ],
+      [
+       "42 − 7 =",
+       "35"
+      ]
+     ],
+     "answer": "35"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-81-35",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "81 − 35",
+     "lines": [
+      [
+       "81 − 30 =",
+       "51"
+      ],
+      [
+       "51 − 5 =",
+       "46"
+      ]
+     ],
+     "answer": "46"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-73-48",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "73 − 48",
+     "lines": [
+      [
+       "73 − 40 =",
+       "33"
+      ],
+      [
+       "33 − 8 =",
+       "25"
+      ]
+     ],
+     "answer": "25"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-94-56",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "94 − 56",
+     "lines": [
+      [
+       "94 − 50 =",
+       "44"
+      ],
+      [
+       "44 − 6 =",
+       "38"
+      ]
+     ],
+     "answer": "38"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-55-19",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "55 − 19",
+     "lines": [
+      [
+       "55 − 10 =",
+       "45"
+      ],
+      [
+       "45 − 9 =",
+       "36"
+      ]
+     ],
+     "answer": "36"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-70-34",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "70 − 34",
+     "lines": [
+      [
+       "70 − 30 =",
+       "40"
+      ],
+      [
+       "40 − 4 =",
+       "36"
+      ]
+     ],
+     "answer": "36"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-86-39",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "86 − 39",
+     "lines": [
+      [
+       "86 − 30 =",
+       "56"
+      ],
+      [
+       "56 − 9 =",
+       "47"
+      ]
+     ],
+     "answer": "47"
+    },
+    {
+     "kind": "chain",
+     "id": "m3s-hs-m-43-26",
+     "task": "Rechne in Schritten: erst die Zehner, dann die Einer.",
+     "prompt": "43 − 26",
+     "lines": [
+      [
+       "43 − 20 =",
+       "23"
+      ],
+      [
+       "23 − 6 =",
+       "17"
+      ]
+     ],
+     "answer": "17"
+    }
+   ]
+  },
+  {
+   "title": "Selbst zerlegen",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-67-14",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "67 − 14",
+      "67 − [10] = [57]",
+      "[57] − [4] = [53]"
+     ],
+     "prompt": "67 − 14",
+     "answer": "67 − 14 | 67 − 10 = 57 | 57 − 4 = 53"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-45-38",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "45 + 38",
+      "45 + [30] = [75]",
+      "[75] + [8] = [83]"
+     ],
+     "prompt": "45 + 38",
+     "answer": "45 + 38 | 45 + 30 = 75 | 75 + 8 = 83"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-83-27",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "83 − 27",
+      "83 − [20] = [63]",
+      "[63] − [7] = [56]"
+     ],
+     "prompt": "83 − 27",
+     "answer": "83 − 27 | 83 − 20 = 63 | 63 − 7 = 56"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-36-47",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "36 + 47",
+      "36 + [40] = [76]",
+      "[76] + [7] = [83]"
+     ],
+     "prompt": "36 + 47",
+     "answer": "36 + 47 | 36 + 40 = 76 | 76 + 7 = 83"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-91-45",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "91 − 45",
+      "91 − [40] = [51]",
+      "[51] − [5] = [46]"
+     ],
+     "prompt": "91 − 45",
+     "answer": "91 − 45 | 91 − 40 = 51 | 51 − 5 = 46"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-hs-selbst-28-56",
+     "task": "Zerlege selbst: Welche Zehner, welche Einer?",
+     "lines": [
+      "28 + 56",
+      "28 + [50] = [78]",
+      "[78] + [6] = [84]"
+     ],
+     "prompt": "28 + 56",
+     "answer": "28 + 56 | 28 + 50 = 78 | 78 + 6 = 84"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

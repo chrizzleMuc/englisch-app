@@ -24,6 +24,9 @@
 //   bau:2,1;1,1   Würfelgebäude, Höhen je Feld, Reihen von hinten nach vorn
 //   linien:parallel   zwei Linien (parallel, parallel2, senkrecht, schief)
 //   flaeche:4x3   Fläche aus Kästchen (oder einzelne Kästchen 0,0;1,0;...)
+//   hze:8,0,11    einzeln gezählt (zum Entbündeln: 8 H 0 Z 11 E)
+//   geheim:3:4:5  Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer
+//   pack:38:7     38 Dinge in Päckchen zu 7, der Rest liegt daneben (Teilen mit Rest)
 //   tafel:340:362 Ausschnitt der Tausendertafel ab 340 (5 Spalten, 3 Reihen), ? bei 362
 import { pic } from "./pics.js";
 
@@ -298,8 +301,9 @@ function placeTable(arg, dots) {
 
 // Hunderterplatten, Zehnerstangen, Einerwürfel
 function blocks(arg) {
+  // "352" oder einzeln gezählt "8,0,11" (Hunderter, Zehner, Einer, auch mehr als 9 zum Entbündeln)
   const n = Number(arg) || 0;
-  const [h, z, e] = [Math.floor(n / 100), Math.floor(n / 10) % 10, n % 10];
+  const [h, z, e] = arg.includes(",") ? arg.split(",").map(Number) : [Math.floor(n / 100), Math.floor(n / 10) % 10, n % 10];
   const u = 9;
   let x = 6;
   let out = "";
@@ -476,6 +480,49 @@ function area(arg) {
   return svg(w * s + 8, h * s + 8, out, "vis-area");
 }
 
+// Geheimschrift wie im Schulheft: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer
+export function geheimSvg(h, z, e) {
+  let x = 8;
+  let out = "";
+  for (let i = 0; i < h; i++) { out += `<rect x="${x}" y="14" width="34" height="34" fill="${PLACE[0].col}" rx="3"/>`; x += 44; }
+  if (h && (z || e)) x += 10;
+  for (let i = 0; i < z; i++) { out += `<rect x="${x}" y="8" width="9" height="46" fill="${PLACE[1].col}" rx="3"/>`; x += 18; }
+  if (z && e) x += 10;
+  for (let i = 0; i < e; i++) { out += `<circle cx="${x + 7}" cy="31" r="7" fill="${PLACE[2].col}"/>`; x += 20; }
+  return svg(Math.max(x + 4, 40), 62, out, "vis-geheim");
+}
+function geheim(arg) {
+  const [h, z, e] = arg.split(":").map(Number);
+  return geheimSvg(h || 0, z || 0, e || 0);
+}
+
+// Teilen mit Rest: n Kekse, in Päckchen zu je k gepackt, der Rest liegt daneben
+function pack(arg) {
+  const [n, k] = arg.split(":").map(Number);
+  const full = Math.floor(n / k);
+  const rest = n % k;
+  const cols = k <= 5 ? k : Math.ceil(k / 2);
+  const rows = Math.ceil(k / cols);
+  const d = 16;
+  const bw = cols * d + 10;
+  const bh = rows * d + 10;
+  const per = Math.max(1, Math.min(5, Math.floor(520 / (bw + 10))));
+  let out = "";
+  const dot = (cx, cy) => `<circle cx="${cx}" cy="${cy}" r="6" fill="#c77b45" stroke="#8a4f22" stroke-width="1.5"/>`;
+  const boxes = full + (rest ? 1 : 0);
+  for (let b = 0; b < boxes; b++) {
+    const x = 6 + (b % per) * (bw + 10);
+    const y = 6 + Math.floor(b / per) * (bh + 10);
+    const isRest = b === full;
+    out += isRest ? "" : `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="8" fill="#fff8d6" stroke="${C.gold}" stroke-width="2.5"/>`;
+    const cnt = isRest ? rest : k;
+    for (let i = 0; i < cnt; i++) out += dot(x + 5 + d / 2 + (i % cols) * d, y + 5 + d / 2 + Math.floor(i / cols) * d);
+  }
+  const W = Math.min(boxes, per) * (bw + 10) + 6;
+  const H = Math.ceil(boxes / per) * (bh + 10) + 6;
+  return svg(W, H, out, "vis-pack");
+}
+
 export function vis(code) {
   if (!code) return "";
   const i = code.indexOf(":");
@@ -508,6 +555,8 @@ export function vis(code) {
     case "bau": return building(arg);
     case "linien": return lines(arg);
     case "flaeche": return area(arg);
+    case "geheim": return geheim(arg);
+    case "pack": return pack(arg);
     default: return `<span>${esc(code)}</span>`;
   }
 }
@@ -525,7 +574,9 @@ export function visText(code) {
   if (kind === "feld" || kind === "zf") return `${arg} Punkte`;
   if (kind === "menge") return arg.split("+").map((g) => g.split("*").reverse().join(" × ")).join(" + ");
   if (kind === "st" || kind === "stp") return `Stellentafel ${arg}`;
-  if (kind === "hze") return `${arg} (Hunderter, Zehner, Einer)`;
+  if (kind === "hze") return arg.includes(",") ? `${arg.split(",").map((v, i) => v + " " + "HZE"[i]).join(" ")}` : `${arg} (Hunderter, Zehner, Einer)`;
+  if (kind === "geheim") return `Geheimschrift ${arg.split(":").map((v, i) => v + " " + "HZE"[i]).join(" ")}`;
+  if (kind === "pack") return `${arg.split(":")[0]} Dinge, Päckchen zu ${arg.split(":")[1]}`;
   if (kind === "strahl") return `Zahlenstrahl ${arg.split(":")[0]} bis ${arg.split(":")[1]}`;
   if (kind === "koerper" || kind === "linien") return arg;
   if (kind === "netz") return "Netz";

@@ -1,0 +1,606 @@
+{
+ "id": "m3-zahlenbilder",
+ "type": "schule",
+ "title_de": "Zahlen bis 1000 mit Bildern",
+ "image": "🧱",
+ "color": "#1c7ed6",
+ "lessons": [
+  {
+   "title": "Bild ablesen",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-234",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [234]."
+     ],
+     "vis": "hze:234",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?2",
+       "?3",
+       "?4"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 234",
+     "answer": "Die Zahl heißt 234."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-152",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [152]."
+     ],
+     "vis": "hze:152",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?1",
+       "?5",
+       "?2"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 152",
+     "answer": "Die Zahl heißt 152."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-307",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [307]."
+     ],
+     "vis": "hze:307",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?3",
+       "?0",
+       "?7"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 307",
+     "answer": "Die Zahl heißt 307."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-421",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [421]."
+     ],
+     "vis": "hze:421",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?4",
+       "?2",
+       "?1"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 421",
+     "answer": "Die Zahl heißt 421."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-260",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [260]."
+     ],
+     "vis": "hze:260",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?2",
+       "?6",
+       "?0"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 260",
+     "answer": "Die Zahl heißt 260."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-513",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [513]."
+     ],
+     "vis": "hze:513",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?5",
+       "?1",
+       "?3"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 513",
+     "answer": "Die Zahl heißt 513."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-145",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [145]."
+     ],
+     "vis": "hze:145",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?1",
+       "?4",
+       "?5"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 145",
+     "answer": "Die Zahl heißt 145."
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-hze-333",
+     "task": "Wie viele Hunderter, Zehner und Einer siehst du? Trag sie in die Stellentafel ein.",
+     "lines": [
+      "Die Zahl heißt [333]."
+     ],
+     "vis": "hze:333",
+     "table": [
+      [
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "?3",
+       "?3",
+       "?3"
+      ]
+     ],
+     "headRow": true,
+     "prompt": "Bild 333",
+     "answer": "Die Zahl heißt 333."
+    }
+   ]
+  },
+  {
+   "title": "Geheimschrift lesen",
+   "icon": "🕵️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-345",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "345",
+     "num": true,
+     "vis": "geheim:3:4:5"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-213",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "213",
+     "num": true,
+     "vis": "geheim:2:1:3"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-502",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "502",
+     "num": true,
+     "vis": "geheim:5:0:2"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-160",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "160",
+     "num": true,
+     "vis": "geheim:1:6:0"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-431",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "431",
+     "num": true,
+     "vis": "geheim:4:3:1"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-207",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "207",
+     "num": true,
+     "vis": "geheim:2:0:7"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-614",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "614",
+     "num": true,
+     "vis": "geheim:6:1:4"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-gl-38",
+     "task": "Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer. Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "38",
+     "num": true,
+     "vis": "geheim:0:3:8"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Geheimschrift schreiben",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-234",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "234",
+     "answer": "234"
+    },
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-142",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "142",
+     "answer": "142"
+    },
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-305",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "305",
+     "answer": "305"
+    },
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-520",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "520",
+     "answer": "520"
+    },
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-413",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "413",
+     "answer": "413"
+    },
+    {
+     "kind": "geheim",
+     "id": "m3s-zb-gs-61",
+     "task": "Schreib die Zahl in Geheimschrift: Quadrat = Hunderter, Strich = Zehner, Punkt = Einer.",
+     "prompt": "61",
+     "answer": "61"
+    }
+   ]
+  },
+  {
+   "title": "Entbündeln",
+   "icon": "📦",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-8-0-11",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "8 H 11 E = [811]"
+     ],
+     "vis": "hze:8,0,11",
+     "prompt": "8 H 11 E",
+     "answer": "8 H 11 E = 811"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-2-13-4",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "2 H 13 Z 4 E = [334]"
+     ],
+     "vis": "hze:2,13,4",
+     "prompt": "2 H 13 Z 4 E",
+     "answer": "2 H 13 Z 4 E = 334"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-3-4-15",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "3 H 4 Z 15 E = [355]"
+     ],
+     "vis": "hze:3,4,15",
+     "prompt": "3 H 4 Z 15 E",
+     "answer": "3 H 4 Z 15 E = 355"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-1-10-6",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "1 H 10 Z 6 E = [206]"
+     ],
+     "vis": "hze:1,10,6",
+     "prompt": "1 H 10 Z 6 E",
+     "answer": "1 H 10 Z 6 E = 206"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-4-12-10",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "4 H 12 Z 10 E = [530]"
+     ],
+     "vis": "hze:4,12,10",
+     "prompt": "4 H 12 Z 10 E",
+     "answer": "4 H 12 Z 10 E = 530"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-6-0-23",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner, 10 Zehner sind 1 Hunderter. Welche Zahl ist das?",
+     "lines": [
+      "6 H 23 E = [623]"
+     ],
+     "vis": "hze:6,0,23",
+     "prompt": "6 H 23 E",
+     "answer": "6 H 23 E = 623"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-z2-10",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner. Welche Zahl ist das?",
+     "lines": [
+      "2 Z 10 E = [30]"
+     ],
+     "prompt": "2 Z 10 E",
+     "answer": "2 Z 10 E = 30"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-z5-12",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner. Welche Zahl ist das?",
+     "lines": [
+      "5 Z 12 E = [62]"
+     ],
+     "prompt": "5 Z 12 E",
+     "answer": "5 Z 12 E = 62"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-z0-25",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner. Welche Zahl ist das?",
+     "lines": [
+      "0 Z 25 E = [25]"
+     ],
+     "prompt": "0 Z 25 E",
+     "answer": "0 Z 25 E = 25"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-zb-ent-z7-14",
+     "task": "Entbündeln: 10 Einer sind 1 Zehner. Welche Zahl ist das?",
+     "lines": [
+      "7 Z 14 E = [84]"
+     ],
+     "prompt": "7 Z 14 E",
+     "answer": "7 Z 14 E = 84"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-entg-2-13-4",
+     "task": "Geheimschrift mit zu vielen Zeichen: Bündle zuerst! Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "334",
+     "num": true,
+     "vis": "geheim:2:13:4"
+    },
+    {
+     "kind": "type",
+     "id": "m3s-zb-entg-1-4-12",
+     "task": "Geheimschrift mit zu vielen Zeichen: Bündle zuerst! Welche Zahl ist das?",
+     "prompt": "",
+     "answer": "152",
+     "num": true,
+     "vis": "geheim:1:4:12"
+    }
+   ]
+  },
+  {
+   "title": "Zahl, Wort, Zerlegung",
+   "icon": "🔗",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Zahl und Zahlwort.",
+     "pairs": [
+      {
+       "id": "m3s-zb-wort-345",
+       "a": "345",
+       "b": "dreihundertfünfundvierzig"
+      },
+      {
+       "id": "m3s-zb-wort-354",
+       "a": "354",
+       "b": "dreihundertvierundfünfzig"
+      },
+      {
+       "id": "m3s-zb-wort-435",
+       "a": "435",
+       "b": "vierhundertfünfunddreißig"
+      },
+      {
+       "id": "m3s-zb-wort-543",
+       "a": "543",
+       "b": "fünfhundertdreiundvierzig"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Zahl und Zahlwort.",
+     "pairs": [
+      {
+       "id": "m3s-zb-wort-208",
+       "a": "208",
+       "b": "zweihundertacht"
+      },
+      {
+       "id": "m3s-zb-wort-280",
+       "a": "280",
+       "b": "zweihundertachtzig"
+      },
+      {
+       "id": "m3s-zb-wort-820",
+       "a": "820",
+       "b": "achthundertzwanzig"
+      },
+      {
+       "id": "m3s-zb-wort-802",
+       "a": "802",
+       "b": "achthundertzwei"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Zahl und Zahlwort.",
+     "pairs": [
+      {
+       "id": "m3s-zb-wort-117",
+       "a": "117",
+       "b": "einhundertsiebzehn"
+      },
+      {
+       "id": "m3s-zb-wort-171",
+       "a": "171",
+       "b": "einhunderteinundsiebzig"
+      },
+      {
+       "id": "m3s-zb-wort-711",
+       "a": "711",
+       "b": "siebenhundertelf"
+      },
+      {
+       "id": "m3s-zb-wort-107",
+       "a": "107",
+       "b": "einhundertsieben"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Zahl und Zerlegung.",
+     "pairs": [
+      {
+       "id": "m3s-zb-zer-345",
+       "a": "345",
+       "b": "300 + 40 + 5"
+      },
+      {
+       "id": "m3s-zb-zer-305",
+       "a": "305",
+       "b": "300 + 5"
+      },
+      {
+       "id": "m3s-zb-zer-450",
+       "a": "450",
+       "b": "400 + 50"
+      },
+      {
+       "id": "m3s-zb-zer-504",
+       "a": "504",
+       "b": "500 + 4"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Zahl und Zerlegung.",
+     "pairs": [
+      {
+       "id": "m3s-zb-zer-612",
+       "a": "612",
+       "b": "600 + 10 + 2"
+      },
+      {
+       "id": "m3s-zb-zer-621",
+       "a": "621",
+       "b": "600 + 20 + 1"
+      },
+      {
+       "id": "m3s-zb-zer-162",
+       "a": "162",
+       "b": "100 + 60 + 2"
+      },
+      {
+       "id": "m3s-zb-zer-216",
+       "a": "216",
+       "b": "200 + 10 + 6"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

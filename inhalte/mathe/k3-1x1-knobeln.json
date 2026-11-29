@@ -1,0 +1,1198 @@
+{
+ "id": "m3-1x1-knobeln",
+ "type": "schule",
+ "title_de": "Einmaleins knobeln",
+ "image": "🔺",
+ "color": "#c2255c",
+ "lessons": [
+  {
+   "title": "Rechendreiecke",
+   "icon": "🔺",
+   "tasks": [
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-0",
+     "op": "·",
+     "inner": [
+      "3",
+      "4",
+      "5"
+     ],
+     "outer": [
+      "?12",
+      "?20",
+      "?15"
+     ],
+     "prompt": "Rechendreieck · (3, 4, 5)",
+     "answer": "3, 4, 5, 12, 20, 15"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-1",
+     "op": "·",
+     "inner": [
+      "2",
+      "6",
+      "7"
+     ],
+     "outer": [
+      "?12",
+      "?42",
+      "?14"
+     ],
+     "prompt": "Rechendreieck · (2, 6, 7)",
+     "answer": "2, 6, 7, 12, 42, 14"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-2",
+     "op": "·",
+     "inner": [
+      "4",
+      "5",
+      "?8"
+     ],
+     "outer": [
+      "?20",
+      "40",
+      "32"
+     ],
+     "prompt": "Rechendreieck · (4, 5, 8)",
+     "answer": "4, 5, 8, 20, 40, 32"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-3",
+     "op": "·",
+     "inner": [
+      "6",
+      "3",
+      "?9"
+     ],
+     "outer": [
+      "?18",
+      "27",
+      "54"
+     ],
+     "prompt": "Rechendreieck · (6, 3, 9)",
+     "answer": "6, 3, 9, 18, 27, 54"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-4",
+     "op": "·",
+     "inner": [
+      "?7",
+      "?2",
+      "5"
+     ],
+     "outer": [
+      "14",
+      "?10",
+      "35"
+     ],
+     "prompt": "Rechendreieck · (7, 2, 5)",
+     "answer": "7, 2, 5, 14, 10, 35"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-5",
+     "op": "·",
+     "inner": [
+      "?8",
+      "?4",
+      "3"
+     ],
+     "outer": [
+      "32",
+      "?12",
+      "24"
+     ],
+     "prompt": "Rechendreieck · (8, 4, 3)",
+     "answer": "8, 4, 3, 32, 12, 24"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-6",
+     "op": "+",
+     "inner": [
+      "24",
+      "13",
+      "35"
+     ],
+     "outer": [
+      "?37",
+      "?48",
+      "?59"
+     ],
+     "prompt": "Rechendreieck + (24, 13, 35)",
+     "answer": "24, 13, 35, 37, 48, 59"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m3s-1k-dr-7",
+     "op": "+",
+     "inner": [
+      "18",
+      "27",
+      "?32"
+     ],
+     "outer": [
+      "?45",
+      "59",
+      "50"
+     ],
+     "prompt": "Rechendreieck + (18, 27, 32)",
+     "answer": "18, 27, 32, 45, 59, 50"
+    }
+   ]
+  },
+  {
+   "title": "Mal-Tabellen",
+   "icon": "▦",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-1k-tab-0",
+     "task": "Mal-Tabelle: Rechne Zeile mal Spalte.",
+     "table": [
+      [
+       "·",
+       "2",
+       "5",
+       "10"
+      ],
+      [
+       "3",
+       "?6",
+       "?15",
+       "?30"
+      ],
+      [
+       "4",
+       "?8",
+       "?20",
+       "?40"
+      ]
+     ],
+     "headRow": true,
+     "headCol": true,
+     "prompt": "Mal-Tabelle 2 5 10",
+     "answer": ""
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-tab-1",
+     "task": "Mal-Tabelle: Rechne Zeile mal Spalte.",
+     "table": [
+      [
+       "·",
+       "3",
+       "4",
+       "6"
+      ],
+      [
+       "6",
+       "?18",
+       "?24",
+       "?36"
+      ],
+      [
+       "7",
+       "?21",
+       "?28",
+       "?42"
+      ]
+     ],
+     "headRow": true,
+     "headCol": true,
+     "prompt": "Mal-Tabelle 3 4 6",
+     "answer": ""
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-tab-2",
+     "task": "Mal-Tabelle: Rechne Zeile mal Spalte.",
+     "table": [
+      [
+       "·",
+       "2",
+       "5",
+       "7"
+      ],
+      [
+       "8",
+       "?16",
+       "40",
+       "?56"
+      ],
+      [
+       "9",
+       "18",
+       "?45",
+       "63"
+      ]
+     ],
+     "headRow": true,
+     "headCol": true,
+     "prompt": "Mal-Tabelle 2 5 7",
+     "answer": ""
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-tab-3",
+     "task": "Mal-Tabelle: Rechne Zeile mal Spalte.",
+     "table": [
+      [
+       "·",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "?12",
+       "?32"
+      ],
+      [
+       "6",
+       "?18",
+       "?48"
+      ],
+      [
+       "7",
+       "?21",
+       "?56"
+      ]
+     ],
+     "headRow": true,
+     "headCol": true,
+     "prompt": "Mal-Tabelle 3 8",
+     "answer": ""
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-tab-4",
+     "task": "Mal-Tabelle: Rechne Zeile mal Spalte.",
+     "table": [
+      [
+       "·",
+       "4",
+       "6",
+       "9"
+      ],
+      [
+       "5",
+       "20",
+       "?30",
+       "45"
+      ],
+      [
+       "9",
+       "36",
+       "?54",
+       "81"
+      ]
+     ],
+     "headRow": true,
+     "headCol": true,
+     "prompt": "Mal-Tabelle 4 6 9",
+     "answer": ""
+    }
+   ]
+  },
+  {
+   "title": "Rechenzeichen einsetzen",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-6-7",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "6 [·] 7 = 42"
+     ],
+     "prompt": "6 _ 7 = 42",
+     "answer": "6 · 7 = 42"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-42-6",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "42 [:] 6 = 7"
+     ],
+     "prompt": "42 _ 6 = 7",
+     "answer": "42 : 6 = 7"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-8-9",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "8 [+] 9 = 17"
+     ],
+     "prompt": "8 _ 9 = 17",
+     "answer": "8 + 9 = 17"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-35-5",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "35 [:] 5 = 7"
+     ],
+     "prompt": "35 _ 5 = 7",
+     "answer": "35 : 5 = 7"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-9-4",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "9 [·] 4 = 36"
+     ],
+     "prompt": "9 _ 4 = 36",
+     "answer": "9 · 4 = 36"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-15-7",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "15 [−] 7 = 8"
+     ],
+     "prompt": "15 _ 7 = 8",
+     "answer": "15 − 7 = 8"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-7-7",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "7 [·] 7 = 49"
+     ],
+     "prompt": "7 _ 7 = 49",
+     "answer": "7 · 7 = 49"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-48-8",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "48 [:] 8 = 6"
+     ],
+     "prompt": "48 _ 8 = 6",
+     "answer": "48 : 8 = 6"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-24-18",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "24 [−] 18 = 6"
+     ],
+     "prompt": "24 _ 18 = 6",
+     "answer": "24 − 18 = 6"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-zeichen-5-9",
+     "task": "Welches Rechenzeichen fehlt? Tipp das Kästchen an und wähl + − · oder :",
+     "lines": [
+      "5 [·] 9 = 45"
+     ],
+     "prompt": "5 _ 9 = 45",
+     "answer": "5 · 9 = 45"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Vergleichen",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-7-6-36",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": ">",
+     "prompt": "7 · 6  ○  36",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "7 · 6 = 42, also 7 · 6 > 36."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-8-4-32",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "=",
+     "prompt": "8 · 4  ○  32",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "8 · 4 = 32, also 8 · 4 = 32."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-9-3-28",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "<",
+     "prompt": "9 · 3  ○  28",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "9 · 3 = 27, also 9 · 3 < 28."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-6-6-37",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "<",
+     "prompt": "6 · 6  ○  37",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "6 · 6 = 36, also 6 · 6 < 37."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-5-8-45",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "<",
+     "prompt": "5 · 8  ○  45",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "5 · 8 = 40, also 5 · 8 < 45."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-4-9-36",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "=",
+     "prompt": "4 · 9  ○  36",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "4 · 9 = 36, also 4 · 9 = 36."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-7-8-54",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": ">",
+     "prompt": "7 · 8  ○  54",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "7 · 8 = 56, also 7 · 8 > 54."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-1k-vgl-3-9-30",
+     "task": "Vergleiche: Ist die Malaufgabe kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      "=",
+      ">"
+     ],
+     "answer": "<",
+     "prompt": "3 · 9  ○  30",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "3 · 9 = 27, also 3 · 9 < 30."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Welche Zahlen passen?",
+   "icon": "🎯",
+   "tasks": [
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-7-30",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "7 · __ < 30",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "1, 2, 3, 4"
+    },
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-6-40",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "6 · __ < 40",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "1, 2, 3, 4, 5, 6"
+    },
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-8-50",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "8 · __ > 50",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "7, 8, 9, 10"
+    },
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-9-50",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "9 · __ < 50",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1, 2, 3, 4, 5"
+    },
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-5-32",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "5 · __ > 32",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "7, 8, 9, 10"
+    },
+    {
+     "kind": "mehrfach",
+     "id": "m3s-1k-passt-4-21",
+     "task": "Welche Zahlen passen in die Lücke? Tipp alle an, die passen.",
+     "prompt": "4 · __ < 21",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "answers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1, 2, 3, 4, 5"
+    }
+   ]
+  },
+  {
+   "title": "Kernaufgaben",
+   "icon": "🔑",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-7-6",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "5 · 6 = [30]",
+      "2 · 6 = [12]",
+      "7 · 6 = [30] + [12] = [42]"
+     ],
+     "prompt": "7 · 6",
+     "answer": "5 · 6 = 30 | 2 · 6 = 12 | 7 · 6 = 30 + 12 = 42"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-6-8",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "5 · 8 = [40]",
+      "1 · 8 = [8]",
+      "6 · 8 = [40] + [8] = [48]"
+     ],
+     "prompt": "6 · 8",
+     "answer": "5 · 8 = 40 | 1 · 8 = 8 | 6 · 8 = 40 + 8 = 48"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-9-7",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "10 · 7 = [70]",
+      "1 · 7 = [7]",
+      "9 · 7 = [70] − [7] = [63]"
+     ],
+     "prompt": "9 · 7",
+     "answer": "10 · 7 = 70 | 1 · 7 = 7 | 9 · 7 = 70 − 7 = 63"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-4-8",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "2 · 8 = [16]",
+      "2 · 8 = [16]",
+      "4 · 8 = [16] + [16] = [32]"
+     ],
+     "prompt": "4 · 8",
+     "answer": "2 · 8 = 16 | 2 · 8 = 16 | 4 · 8 = 16 + 16 = 32"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-8-9",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "10 · 9 = [90]",
+      "2 · 9 = [18]",
+      "8 · 9 = [90] − [18] = [72]"
+     ],
+     "prompt": "8 · 9",
+     "answer": "10 · 9 = 90 | 2 · 9 = 18 | 8 · 9 = 90 − 18 = 72"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kern-3-7",
+     "task": "Kernaufgaben helfen: Rechne zuerst die leichten Aufgaben, dann die schwere.",
+     "lines": [
+      "2 · 7 = [14]",
+      "1 · 7 = [7]",
+      "3 · 7 = [14] + [7] = [21]"
+     ],
+     "prompt": "3 · 7",
+     "answer": "2 · 7 = 14 | 1 · 7 = 7 | 3 · 7 = 14 + 7 = 21"
+    }
+   ]
+  },
+  {
+   "title": "Magische Päckchen",
+   "icon": "✨",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-1k-mp-1",
+     "task": "Magisches Päckchen: Was fällt dir auf? Setze fort.",
+     "lines": [
+      "1 · 9 = 9",
+      "2 · 9 = 18",
+      "3 · 9 = 27",
+      "[4] · 9 = [36]",
+      "[5] · [9] = [45]"
+     ],
+     "prompt": "1·9, 2·9, 3·9 …",
+     "answer": "1 · 9 = 9 | 2 · 9 = 18 | 3 · 9 = 27 | 4 · 9 = 36 | 5 · 9 = 45"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-mp-2",
+     "task": "Magisches Päckchen: Was fällt dir auf? Setze fort.",
+     "lines": [
+      "2 · 4 = 8",
+      "4 · 4 = 16",
+      "6 · 4 = 24",
+      "[8] · 4 = [32]",
+      "[10] · [4] = [40]"
+     ],
+     "prompt": "2·4, 4·4, 6·4 …",
+     "answer": "2 · 4 = 8 | 4 · 4 = 16 | 6 · 4 = 24 | 8 · 4 = 32 | 10 · 4 = 40"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-mp-3",
+     "task": "Magisches Päckchen: Was fällt dir auf? Setze fort.",
+     "lines": [
+      "10 · 6 = 60",
+      "9 · 6 = 54",
+      "8 · 6 = 48",
+      "[7] · 6 = [42]",
+      "[6] · [6] = [36]"
+     ],
+     "prompt": "10·6, 9·6, 8·6 …",
+     "answer": "10 · 6 = 60 | 9 · 6 = 54 | 8 · 6 = 48 | 7 · 6 = 42 | 6 · 6 = 36"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-mp-4",
+     "task": "Magisches Päckchen: Was fällt dir auf? Setze fort.",
+     "lines": [
+      "5 · 5 = 25",
+      "5 · 6 = 30",
+      "5 · 7 = 35",
+      "5 · [8] = [40]",
+      "[5] · [9] = [45]"
+     ],
+     "prompt": "5·5, 5·6, 5·7 …",
+     "answer": "5 · 5 = 25 | 5 · 6 = 30 | 5 · 7 = 35 | 5 · 8 = 40 | 5 · 9 = 45"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-mp-5",
+     "task": "Magisches Päckchen: Was fällt dir auf? Setze fort.",
+     "lines": [
+      "80 : 8 = 10",
+      "72 : 8 = 9",
+      "64 : 8 = 8",
+      "[56] : 8 = [7]",
+      "[48] : [8] = [6]"
+     ],
+     "prompt": "80:8, 72:8, 64:8 …",
+     "answer": "80 : 8 = 10 | 72 : 8 = 9 | 64 : 8 = 8 | 56 : 8 = 7 | 48 : 8 = 6"
+    }
+   ]
+  },
+  {
+   "title": "Punkt vor Strich",
+   "icon": "⚫",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-0",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "3 · 4 + 5 · 2",
+      "= [12] + [10]",
+      "= [22]"
+     ],
+     "prompt": "3 · 4 + 5 · 2",
+     "answer": "3 · 4 + 5 · 2 | = 12 + 10 | = 22"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-1",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "20 − 3 · 4",
+      "= 20 − [12]",
+      "= [8]"
+     ],
+     "prompt": "20 − 3 · 4",
+     "answer": "20 − 3 · 4 | = 20 − 12 | = 8"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-2",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "6 · 5 + 18 : 3",
+      "= [30] + [6]",
+      "= [36]"
+     ],
+     "prompt": "6 · 5 + 18 : 3",
+     "answer": "6 · 5 + 18 : 3 | = 30 + 6 | = 36"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-3",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "40 : 8 + 7 · 3",
+      "= [5] + [21]",
+      "= [26]"
+     ],
+     "prompt": "40 : 8 + 7 · 3",
+     "answer": "40 : 8 + 7 · 3 | = 5 + 21 | = 26"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-4",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "50 − 6 · 7 + 4",
+      "= 50 − [42] + 4",
+      "= [12]"
+     ],
+     "prompt": "50 − 6 · 7 + 4",
+     "answer": "50 − 6 · 7 + 4 | = 50 − 42 + 4 | = 12"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-5",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "9 · 9 − 36 : 4",
+      "= [81] − [9]",
+      "= [72]"
+     ],
+     "prompt": "9 · 9 − 36 : 4",
+     "answer": "9 · 9 − 36 : 4 | = 81 − 9 | = 72"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-6",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "8 + 2 · 8 − 10",
+      "= 8 + [16] − 10",
+      "= [14]"
+     ],
+     "prompt": "8 + 2 · 8 − 10",
+     "answer": "8 + 2 · 8 − 10 | = 8 + 16 − 10 | = 14"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-1k-kette-7",
+     "task": "Punkt vor Strich: Rechne zuerst mal und geteilt, dann plus und minus.",
+     "lines": [
+      "7 · 4 − 2 · 9",
+      "= [28] − [18]",
+      "= [10]"
+     ],
+     "prompt": "7 · 4 − 2 · 9",
+     "answer": "7 · 4 − 2 · 9 | = 28 − 18 | = 10"
+    }
+   ]
+  },
+  {
+   "title": "Lösungswort",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-wort-0",
+     "items": [
+      [
+       "6 · 7",
+       42
+      ],
+      [
+       "9 · 4",
+       36
+      ],
+      [
+       "8 · 8",
+       64
+      ],
+      [
+       "7 · 5",
+       35
+      ],
+      [
+       "6 · 9",
+       54
+      ]
+     ],
+     "key": {
+      "42": "P",
+      "36": "I",
+      "64": "R",
+      "35": "A",
+      "54": "T",
+      "41": "K",
+      "37": "U",
+      "63": "X",
+      "34": "L",
+      "53": "B"
+     },
+     "prompt": "Lösungswort: 6 · 7, 9 · 4, 8 · 8, 7 · 5, 6 · 9",
+     "answer": "PIRAT"
+    },
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-wort-1",
+     "items": [
+      [
+       "4 · 8",
+       32
+      ],
+      [
+       "7 · 7",
+       49
+      ],
+      [
+       "6 · 8",
+       48
+      ],
+      [
+       "8 · 6",
+       48
+      ],
+      [
+       "9 · 3",
+       27
+      ]
+     ],
+     "key": {
+      "32": "S",
+      "49": "O",
+      "48": "N",
+      "27": "E",
+      "31": "K",
+      "50": "U",
+      "47": "X",
+      "26": "B"
+     },
+     "prompt": "Lösungswort: 4 · 8, 7 · 7, 6 · 8, 8 · 6, 9 · 3",
+     "answer": "SONNE"
+    },
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-wort-2",
+     "items": [
+      [
+       "56 : 7",
+       8
+      ],
+      [
+       "45 : 9",
+       5
+      ],
+      [
+       "36 : 6",
+       6
+      ],
+      [
+       "63 : 9",
+       7
+      ],
+      [
+       "72 : 8",
+       9
+      ]
+     ],
+     "key": {
+      "8": "M",
+      "5": "A",
+      "6": "T",
+      "7": "H",
+      "9": "E",
+      "4": "U",
+      "10": "B"
+     },
+     "prompt": "Lösungswort: 56 : 7, 45 : 9, 36 : 6, 63 : 9, 72 : 8",
+     "answer": "MATHE"
+    }
+   ]
+  },
+  {
+   "title": "Eine Zahl bleibt übrig",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-rest-0",
+     "items": [
+      [
+       "7 · 8",
+       56
+      ],
+      [
+       "6 · 6",
+       36
+      ],
+      [
+       "9 · 5",
+       45
+      ],
+      [
+       "4 · 7",
+       28
+      ],
+      [
+       "3 · 8",
+       24
+      ]
+     ],
+     "pool": [
+      24,
+      28,
+      36,
+      45,
+      56,
+      63
+     ],
+     "extra": 63,
+     "prompt": "Eine Zahl bleibt übrig: 7 · 8, 6 · 6, 9 · 5, 4 · 7, 3 · 8",
+     "answer": "63"
+    },
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-rest-1",
+     "items": [
+      [
+       "42 : 7",
+       6
+      ],
+      [
+       "81 : 9",
+       9
+      ],
+      [
+       "32 : 4",
+       8
+      ],
+      [
+       "35 : 5",
+       7
+      ],
+      [
+       "18 : 6",
+       3
+      ]
+     ],
+     "pool": [
+      3,
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "extra": 4,
+     "prompt": "Eine Zahl bleibt übrig: 42 : 7, 81 : 9, 32 : 4, 35 : 5, 18 : 6",
+     "answer": "4"
+    },
+    {
+     "kind": "kontrolle",
+     "id": "m3s-1k-rest-2",
+     "items": [
+      [
+       "8 · 9",
+       72
+      ],
+      [
+       "6 · 7",
+       42
+      ],
+      [
+       "5 · 8",
+       40
+      ],
+      [
+       "9 · 6",
+       54
+      ],
+      [
+       "7 · 7",
+       49
+      ]
+     ],
+     "pool": [
+      40,
+      42,
+      48,
+      49,
+      54,
+      72
+     ],
+     "extra": 48,
+     "prompt": "Eine Zahl bleibt übrig: 8 · 9, 6 · 7, 5 · 8, 9 · 6, 7 · 7",
+     "answer": "48"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 14
+  }
+ ]
+}

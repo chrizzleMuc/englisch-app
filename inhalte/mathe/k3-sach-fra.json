@@ -1,0 +1,484 @@
+{
+ "id": "m3-sach-fra",
+ "type": "schule",
+ "title_de": "Sachaufgaben: Frage, Rechnung, Antwort",
+ "image": "📝",
+ "color": "#2b8a3e",
+ "lessons": [
+  {
+   "title": "Welche Frage passt?",
+   "icon": "❓",
+   "tasks": [
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f1",
+     "text": "Mia hat 45 Euro gespart. Sie kauft ein Buch für 12 Euro.",
+     "rechnung": [
+      [
+       45,
+       "−",
+       12,
+       33
+      ]
+     ],
+     "antwort": "Mia hat noch [33] Euro.",
+     "prompt": "Mia hat 45 Euro gespart. Sie kauft ein Buch für 12 Euro.",
+     "answer": "45 − 12 = 33 – Mia hat noch 33 Euro.",
+     "fragen": [
+      "Wie viel Geld hat Mia noch?",
+      "Wie heißt das Buch?",
+      "Wie alt ist Mia?"
+     ]
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f2",
+     "text": "In der Klasse 3a sind 14 Mädchen und 13 Jungen.",
+     "rechnung": [
+      [
+       14,
+       "+",
+       13,
+       27
+      ]
+     ],
+     "antwort": "In der Klasse sind [27] Kinder.",
+     "prompt": "In der Klasse 3a sind 14 Mädchen und 13 Jungen.",
+     "answer": "14 + 13 = 27 – In der Klasse sind 27 Kinder.",
+     "fragen": [
+      "Wie viele Kinder sind in der Klasse?",
+      "Wie heißt die Lehrerin?",
+      "Wie viele Tische gibt es?"
+     ]
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f3",
+     "text": "Ein Bus hat 6 Reihen. In jeder Reihe sind 4 Sitze.",
+     "rechnung": [
+      [
+       6,
+       "·",
+       4,
+       24
+      ]
+     ],
+     "antwort": "Im Bus sind [24] Sitze.",
+     "prompt": "Ein Bus hat 6 Reihen. In jeder Reihe sind 4 Sitze.",
+     "answer": "6 · 4 = 24 – Im Bus sind 24 Sitze.",
+     "fragen": [
+      "Wie viele Sitze hat der Bus?",
+      "Wohin fährt der Bus?",
+      "Wie schnell fährt der Bus?"
+     ]
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f4",
+     "text": "Papa kauft 3 Packungen Saft. In jeder Packung sind 6 Flaschen.",
+     "rechnung": [
+      [
+       3,
+       "·",
+       6,
+       18
+      ]
+     ],
+     "antwort": "Papa kauft [18] Flaschen.",
+     "prompt": "Papa kauft 3 Packungen Saft. In jeder Packung sind 6 Flaschen.",
+     "answer": "3 · 6 = 18 – Papa kauft 18 Flaschen.",
+     "fragen": [
+      "Wie viele Flaschen kauft Papa?",
+      "Was kostet der Saft?",
+      "Welcher Saft schmeckt am besten?"
+     ]
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f5",
+     "text": "Auf dem Parkplatz stehen 63 Autos. 28 Autos fahren weg.",
+     "rechnung": [
+      [
+       63,
+       "−",
+       28,
+       35
+      ]
+     ],
+     "antwort": "Es stehen noch [35] Autos da.",
+     "prompt": "Auf dem Parkplatz stehen 63 Autos. 28 Autos fahren weg.",
+     "answer": "63 − 28 = 35 – Es stehen noch 35 Autos da.",
+     "fragen": [
+      "Wie viele Autos stehen noch da?",
+      "Welche Farbe haben die Autos?",
+      "Wie lange parken die Autos?"
+     ]
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-f6",
+     "text": "Ben liest am Montag 24 Seiten und am Dienstag 35 Seiten.",
+     "rechnung": [
+      [
+       24,
+       "+",
+       35,
+       59
+      ]
+     ],
+     "antwort": "Ben liest [59] Seiten.",
+     "prompt": "Ben liest am Montag 24 Seiten und am Dienstag 35 Seiten.",
+     "answer": "24 + 35 = 59 – Ben liest 59 Seiten.",
+     "fragen": [
+      "Wie viele Seiten liest Ben zusammen?",
+      "Wie heißt Bens Buch?",
+      "Wie viele Seiten hat das Buch?"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rechnen und antworten",
+   "icon": "📝",
+   "tasks": [
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r1",
+     "text": "Lea hat 36 Murmeln. Sie schenkt ihrer Freundin 15.",
+     "rechnung": [
+      [
+       36,
+       "−",
+       15,
+       21
+      ]
+     ],
+     "antwort": "Lea hat noch [21] Murmeln.",
+     "prompt": "Lea hat 36 Murmeln. Sie schenkt ihrer Freundin 15.",
+     "answer": "36 − 15 = 21 – Lea hat noch 21 Murmeln.",
+     "frage": "Wie viele Murmeln hat Lea noch?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r2",
+     "text": "Im Zoo sind 48 Erwachsene und 37 Kinder.",
+     "rechnung": [
+      [
+       48,
+       "+",
+       37,
+       85
+      ]
+     ],
+     "antwort": "Im Zoo sind [85] Menschen.",
+     "prompt": "Im Zoo sind 48 Erwachsene und 37 Kinder.",
+     "answer": "48 + 37 = 85 – Im Zoo sind 85 Menschen.",
+     "frage": "Wie viele Menschen sind im Zoo?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r3",
+     "text": "Ein Heft kostet 3 Euro. Nathan kauft 7 Hefte.",
+     "rechnung": [
+      [
+       7,
+       "·",
+       3,
+       21
+      ]
+     ],
+     "antwort": "Nathan bezahlt [21] Euro.",
+     "prompt": "Ein Heft kostet 3 Euro. Nathan kauft 7 Hefte.",
+     "answer": "7 · 3 = 21 – Nathan bezahlt 21 Euro.",
+     "frage": "Wie viel bezahlt Nathan?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r4",
+     "text": "Der Bäcker backt 92 Brezen. Bis Mittag verkauft er 57.",
+     "rechnung": [
+      [
+       92,
+       "−",
+       57,
+       35
+      ]
+     ],
+     "antwort": "Es sind noch [35] Brezen übrig.",
+     "prompt": "Der Bäcker backt 92 Brezen. Bis Mittag verkauft er 57.",
+     "answer": "92 − 57 = 35 – Es sind noch 35 Brezen übrig.",
+     "frage": "Wie viele Brezen sind noch übrig?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r5",
+     "text": "Eine Woche hat 7 Tage. Wie viele Tage sind 5 Wochen?",
+     "rechnung": [
+      [
+       5,
+       "·",
+       7,
+       35
+      ]
+     ],
+     "antwort": "5 Wochen haben [35] Tage.",
+     "prompt": "Eine Woche hat 7 Tage. Wie viele Tage sind 5 Wochen?",
+     "answer": "5 · 7 = 35 – 5 Wochen haben 35 Tage.",
+     "frage": "Wie viele Tage haben 5 Wochen?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-r6",
+     "text": "Opa ist 68 Jahre alt. Oma ist 5 Jahre jünger.",
+     "rechnung": [
+      [
+       68,
+       "−",
+       5,
+       63
+      ]
+     ],
+     "antwort": "Oma ist [63] Jahre alt.",
+     "prompt": "Opa ist 68 Jahre alt. Oma ist 5 Jahre jünger.",
+     "answer": "68 − 5 = 63 – Oma ist 63 Jahre alt.",
+     "frage": "Wie alt ist Oma?"
+    }
+   ]
+  },
+  {
+   "title": "Geteilt-Geschichten",
+   "icon": "➗",
+   "tasks": [
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g1",
+     "text": "24 Kinder machen 4 gleich große Gruppen.",
+     "rechnung": [
+      [
+       24,
+       ":",
+       4,
+       6
+      ]
+     ],
+     "antwort": "In jeder Gruppe sind [6] Kinder.",
+     "prompt": "24 Kinder machen 4 gleich große Gruppen.",
+     "answer": "24 : 4 = 6 – In jeder Gruppe sind 6 Kinder.",
+     "frage": "Wie viele Kinder sind in einer Gruppe?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g2",
+     "text": "Mama verteilt 30 Erdbeeren gerecht an 5 Kinder.",
+     "rechnung": [
+      [
+       30,
+       ":",
+       5,
+       6
+      ]
+     ],
+     "antwort": "Jedes Kind bekommt [6] Erdbeeren.",
+     "prompt": "Mama verteilt 30 Erdbeeren gerecht an 5 Kinder.",
+     "answer": "30 : 5 = 6 – Jedes Kind bekommt 6 Erdbeeren.",
+     "frage": "Wie viele Erdbeeren bekommt jedes Kind?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g3",
+     "text": "42 Stühle werden in Reihen zu je 7 Stühlen aufgestellt.",
+     "rechnung": [
+      [
+       42,
+       ":",
+       7,
+       6
+      ]
+     ],
+     "antwort": "Es gibt [6] Reihen.",
+     "prompt": "42 Stühle werden in Reihen zu je 7 Stühlen aufgestellt.",
+     "answer": "42 : 7 = 6 – Es gibt 6 Reihen.",
+     "frage": "Wie viele Reihen gibt es?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g4",
+     "text": "Ein Seil ist 56 Meter lang. Es wird in 8 gleich lange Stücke geschnitten.",
+     "rechnung": [
+      [
+       56,
+       ":",
+       8,
+       7
+      ]
+     ],
+     "antwort": "Jedes Stück ist [7] Meter lang.",
+     "prompt": "Ein Seil ist 56 Meter lang. Es wird in 8 gleich lange Stücke geschnitten.",
+     "answer": "56 : 8 = 7 – Jedes Stück ist 7 Meter lang.",
+     "frage": "Wie lang ist jedes Stück?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g5",
+     "text": "Für 9 Kinder gibt es 81 Bonbons, gerecht verteilt.",
+     "rechnung": [
+      [
+       81,
+       ":",
+       9,
+       9
+      ]
+     ],
+     "antwort": "Jedes Kind bekommt [9] Bonbons.",
+     "prompt": "Für 9 Kinder gibt es 81 Bonbons, gerecht verteilt.",
+     "answer": "81 : 9 = 9 – Jedes Kind bekommt 9 Bonbons.",
+     "frage": "Wie viele Bonbons bekommt jedes Kind?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-g6",
+     "text": "In einen Eierkarton passen 6 Eier. Der Bauer hat 48 Eier.",
+     "rechnung": [
+      [
+       48,
+       ":",
+       6,
+       8
+      ]
+     ],
+     "antwort": "Der Bauer braucht [8] Kartons.",
+     "prompt": "In einen Eierkarton passen 6 Eier. Der Bauer hat 48 Eier.",
+     "answer": "48 : 6 = 8 – Der Bauer braucht 8 Kartons.",
+     "frage": "Wie viele Kartons braucht der Bauer?"
+    }
+   ]
+  },
+  {
+   "title": "Zwei Schritte",
+   "icon": "🪜",
+   "tasks": [
+    {
+     "kind": "sach",
+     "id": "m3s-sa-z1",
+     "text": "Im Bus sitzen 88 Leute. An der Haltestelle steigen 44 aus und 45 ein.",
+     "rechnung": [
+      [
+       88,
+       "−",
+       44,
+       44
+      ],
+      [
+       44,
+       "+",
+       45,
+       89
+      ]
+     ],
+     "antwort": "Jetzt sitzen [89] Leute im Bus.",
+     "prompt": "Im Bus sitzen 88 Leute. An der Haltestelle steigen 44 aus und 45 ein.",
+     "answer": "88 − 44 = 44; 44 + 45 = 89 – Jetzt sitzen 89 Leute im Bus.",
+     "frage": "Wie viele Leute sitzen jetzt im Bus?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-z2",
+     "text": "Nathan hat 50 Euro. Er kauft ein Spiel für 23 Euro und ein Buch für 9 Euro.",
+     "rechnung": [
+      [
+       50,
+       "−",
+       23,
+       27
+      ],
+      [
+       27,
+       "−",
+       9,
+       18
+      ]
+     ],
+     "antwort": "Nathan hat noch [18] Euro.",
+     "prompt": "Nathan hat 50 Euro. Er kauft ein Spiel für 23 Euro und ein Buch für 9 Euro.",
+     "answer": "50 − 23 = 27; 27 − 9 = 18 – Nathan hat noch 18 Euro.",
+     "frage": "Wie viel Geld hat Nathan noch?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-z3",
+     "text": "Eine Kiste Äpfel hat 4 Reihen mit je 8 Äpfeln. 5 Äpfel sind schon gegessen.",
+     "rechnung": [
+      [
+       4,
+       "·",
+       8,
+       32
+      ],
+      [
+       32,
+       "−",
+       5,
+       27
+      ]
+     ],
+     "antwort": "In der Kiste sind noch [27] Äpfel.",
+     "prompt": "Eine Kiste Äpfel hat 4 Reihen mit je 8 Äpfeln. 5 Äpfel sind schon gegessen.",
+     "answer": "4 · 8 = 32; 32 − 5 = 27 – In der Kiste sind noch 27 Äpfel.",
+     "frage": "Wie viele Äpfel sind noch in der Kiste?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-z4",
+     "text": "Lisa hat 3 Tüten mit je 6 Murmeln. Dann bekommt sie noch 7 dazu.",
+     "rechnung": [
+      [
+       3,
+       "·",
+       6,
+       18
+      ],
+      [
+       18,
+       "+",
+       7,
+       25
+      ]
+     ],
+     "antwort": "Lisa hat jetzt [25] Murmeln.",
+     "prompt": "Lisa hat 3 Tüten mit je 6 Murmeln. Dann bekommt sie noch 7 dazu.",
+     "answer": "3 · 6 = 18; 18 + 7 = 25 – Lisa hat jetzt 25 Murmeln.",
+     "frage": "Wie viele Murmeln hat Lisa jetzt?"
+    },
+    {
+     "kind": "sach",
+     "id": "m3s-sa-z5",
+     "text": "Am Kiosk sind 60 Eis. Am Vormittag werden 24 verkauft, am Nachmittag 19.",
+     "rechnung": [
+      [
+       60,
+       "−",
+       24,
+       36
+      ],
+      [
+       36,
+       "−",
+       19,
+       17
+      ]
+     ],
+     "antwort": "Es sind noch [17] Eis übrig.",
+     "prompt": "Am Kiosk sind 60 Eis. Am Vormittag werden 24 verkauft, am Nachmittag 19.",
+     "answer": "60 − 24 = 36; 36 − 19 = 17 – Es sind noch 17 Eis übrig.",
+     "frage": "Wie viele Eis sind noch übrig?"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}
