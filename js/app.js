@@ -71,7 +71,6 @@ function showProfiles() {
         ${PROFILES.map((p) => `<button class="profile-card" data-id="${p.id}">
             <span class="pname">${esc(pname(p))}</span>
             ${pname(p) !== p.title ? `<span class="pclass">${esc(p.title)}</span>` : ""}
-            <span class="small">⭐ ${store.totalStars(p.id)} · 💎 ${store.diamonds(p.id)}</span>
           </button>`).join("")}
       </div>
       <button class="link-btn" id="parents">🔒 Elternbereich</button>
