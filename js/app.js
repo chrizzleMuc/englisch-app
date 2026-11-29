@@ -9,7 +9,7 @@ import { pic, zeichImg } from "./pics.js";
 import { vis, visText } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 40;
+const APP_VERSION = 41;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -71,7 +71,6 @@ function showProfiles() {
         ${PROFILES.map((p) => `<button class="profile-card" data-id="${p.id}">
             <span class="pname">${esc(pname(p))}</span>
             ${pname(p) !== p.title ? `<span class="pclass">${esc(p.title)}</span>` : ""}
-            <span class="small">⭐ ${store.totalStars(p.id)} · 💎 ${store.diamonds(p.id)}</span>
           </button>`).join("")}
       </div>
       <button class="link-btn" id="parents">🔒 Elternbereich</button>
