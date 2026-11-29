@@ -1,0 +1,719 @@
+{
+ "id": "m3-teilen-rest",
+ "type": "schule",
+ "title_de": "Teilen mit Rest",
+ "image": "🍪",
+ "color": "#e8590c",
+ "lessons": [
+  {
+   "title": "Teilen mit Bild",
+   "icon": "🍪",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-38-7",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [5]",
+      "Übrig: [3]",
+      "38 : 7 = [5] R [3]"
+     ],
+     "vis": "pack:38:7",
+     "text": "38 Kekse werden in Päckchen zu je 7 gepackt.",
+     "teiler": 7,
+     "prompt": "38 : 7 (mit Bild)",
+     "answer": "Volle Päckchen: 5 | Übrig: 3 | 38 : 7 = 5 R 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-23-5",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [4]",
+      "Übrig: [3]",
+      "23 : 5 = [4] R [3]"
+     ],
+     "vis": "pack:23:5",
+     "text": "23 Kekse werden in Päckchen zu je 5 gepackt.",
+     "teiler": 5,
+     "prompt": "23 : 5 (mit Bild)",
+     "answer": "Volle Päckchen: 4 | Übrig: 3 | 23 : 5 = 4 R 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-17-3",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [5]",
+      "Übrig: [2]",
+      "17 : 3 = [5] R [2]"
+     ],
+     "vis": "pack:17:3",
+     "text": "17 Kekse werden in Päckchen zu je 3 gepackt.",
+     "teiler": 3,
+     "prompt": "17 : 3 (mit Bild)",
+     "answer": "Volle Päckchen: 5 | Übrig: 2 | 17 : 3 = 5 R 2"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-29-4",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [7]",
+      "Übrig: [1]",
+      "29 : 4 = [7] R [1]"
+     ],
+     "vis": "pack:29:4",
+     "text": "29 Kekse werden in Päckchen zu je 4 gepackt.",
+     "teiler": 4,
+     "prompt": "29 : 4 (mit Bild)",
+     "answer": "Volle Päckchen: 7 | Übrig: 1 | 29 : 4 = 7 R 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-44-6",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [7]",
+      "Übrig: [2]",
+      "44 : 6 = [7] R [2]"
+     ],
+     "vis": "pack:44:6",
+     "text": "44 Kekse werden in Päckchen zu je 6 gepackt.",
+     "teiler": 6,
+     "prompt": "44 : 6 (mit Bild)",
+     "answer": "Volle Päckchen: 7 | Übrig: 2 | 44 : 6 = 7 R 2"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-31-8",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [3]",
+      "Übrig: [7]",
+      "31 : 8 = [3] R [7]"
+     ],
+     "vis": "pack:31:8",
+     "text": "31 Kekse werden in Päckchen zu je 8 gepackt.",
+     "teiler": 8,
+     "prompt": "31 : 8 (mit Bild)",
+     "answer": "Volle Päckchen: 3 | Übrig: 7 | 31 : 8 = 3 R 7"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-26-9",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [2]",
+      "Übrig: [8]",
+      "26 : 9 = [2] R [8]"
+     ],
+     "vis": "pack:26:9",
+     "text": "26 Kekse werden in Päckchen zu je 9 gepackt.",
+     "teiler": 9,
+     "prompt": "26 : 9 (mit Bild)",
+     "answer": "Volle Päckchen: 2 | Übrig: 8 | 26 : 9 = 2 R 8"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-bild-35-6",
+     "task": "Teilen mit Bild: Zähle die Päckchen und was übrig bleibt.",
+     "lines": [
+      "Volle Päckchen: [5]",
+      "Übrig: [5]",
+      "35 : 6 = [5] R [5]"
+     ],
+     "vis": "pack:35:6",
+     "text": "35 Kekse werden in Päckchen zu je 6 gepackt.",
+     "teiler": 6,
+     "prompt": "35 : 6 (mit Bild)",
+     "answer": "Volle Päckchen: 5 | Übrig: 5 | 35 : 6 = 5 R 5"
+    }
+   ]
+  },
+  {
+   "title": "Rest finden",
+   "icon": "🧮",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-38-7",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "38 : 7 = [5] R [3]"
+     ],
+     "teiler": 7,
+     "prompt": "38 : 7",
+     "answer": "38 : 7 = 5 R 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-25-4",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "25 : 4 = [6] R [1]"
+     ],
+     "teiler": 4,
+     "prompt": "25 : 4",
+     "answer": "25 : 4 = 6 R 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-47-5",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "47 : 5 = [9] R [2]"
+     ],
+     "teiler": 5,
+     "prompt": "47 : 5",
+     "answer": "47 : 5 = 9 R 2"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-19-3",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "19 : 3 = [6] R [1]"
+     ],
+     "teiler": 3,
+     "prompt": "19 : 3",
+     "answer": "19 : 3 = 6 R 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-53-6",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "53 : 6 = [8] R [5]"
+     ],
+     "teiler": 6,
+     "prompt": "53 : 6",
+     "answer": "53 : 6 = 8 R 5"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-60-8",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "60 : 8 = [7] R [4]"
+     ],
+     "teiler": 8,
+     "prompt": "60 : 8",
+     "answer": "60 : 8 = 7 R 4"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-44-9",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "44 : 9 = [4] R [8]"
+     ],
+     "teiler": 9,
+     "prompt": "44 : 9",
+     "answer": "44 : 9 = 4 R 8"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-33-7",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "33 : 7 = [4] R [5]"
+     ],
+     "teiler": 7,
+     "prompt": "33 : 7",
+     "answer": "33 : 7 = 4 R 5"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-29-6",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "29 : 6 = [4] R [5]"
+     ],
+     "teiler": 6,
+     "prompt": "29 : 6",
+     "answer": "29 : 6 = 4 R 5"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-rest-71-8",
+     "task": "Teile mit Rest. Denk dran: Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+     "lines": [
+      "71 : 8 = [8] R [7]"
+     ],
+     "teiler": 8,
+     "prompt": "71 : 8",
+     "answer": "71 : 8 = 8 R 7"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Rest und Probe",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-38-7",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "38 : 7 = [5] R [3]",
+      "Probe: [5] · 7 + [3] = [38]"
+     ],
+     "teiler": 7,
+     "prompt": "38 : 7",
+     "answer": "38 : 7 = 5 R 3 | Probe: 5 · 7 + 3 = 38"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-27-5",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "27 : 5 = [5] R [2]",
+      "Probe: [5] · 5 + [2] = [27]"
+     ],
+     "teiler": 5,
+     "prompt": "27 : 5",
+     "answer": "27 : 5 = 5 R 2 | Probe: 5 · 5 + 2 = 27"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-43-6",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "43 : 6 = [7] R [1]",
+      "Probe: [7] · 6 + [1] = [43]"
+     ],
+     "teiler": 6,
+     "prompt": "43 : 6",
+     "answer": "43 : 6 = 7 R 1 | Probe: 7 · 6 + 1 = 43"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-58-9",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "58 : 9 = [6] R [4]",
+      "Probe: [6] · 9 + [4] = [58]"
+     ],
+     "teiler": 9,
+     "prompt": "58 : 9",
+     "answer": "58 : 9 = 6 R 4 | Probe: 6 · 9 + 4 = 58"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-35-4",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "35 : 4 = [8] R [3]",
+      "Probe: [8] · 4 + [3] = [35]"
+     ],
+     "teiler": 4,
+     "prompt": "35 : 4",
+     "answer": "35 : 4 = 8 R 3 | Probe: 8 · 4 + 3 = 35"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-62-8",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "62 : 8 = [7] R [6]",
+      "Probe: [7] · 8 + [6] = [62]"
+     ],
+     "teiler": 8,
+     "prompt": "62 : 8",
+     "answer": "62 : 8 = 7 R 6 | Probe: 7 · 8 + 6 = 62"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-22-3",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "22 : 3 = [7] R [1]",
+      "Probe: [7] · 3 + [1] = [22]"
+     ],
+     "teiler": 3,
+     "prompt": "22 : 3",
+     "answer": "22 : 3 = 7 R 1 | Probe: 7 · 3 + 1 = 22"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-probe-50-7",
+     "task": "Teile mit Rest und mach die Probe: Ergebnis mal Teiler, plus Rest.",
+     "lines": [
+      "50 : 7 = [7] R [1]",
+      "Probe: [7] · 7 + [1] = [50]"
+     ],
+     "teiler": 7,
+     "prompt": "50 : 7",
+     "answer": "50 : 7 = 7 R 1 | Probe: 7 · 7 + 1 = 50"
+    }
+   ]
+  },
+  {
+   "title": "Stimmt der Rest?",
+   "icon": "🕵️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-38-7-4",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Der Rest ist zu groß",
+     "prompt": "38 : 7 = 4 R 10",
+     "keepOrder": true,
+     "explain": "Der Rest 10 ist größer als 7. Da passt noch eine 7 hinein! Richtig: 38 : 7 = 5 R 3."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-38-7-5",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Stimmt",
+     "prompt": "38 : 7 = 5 R 3",
+     "keepOrder": true,
+     "explain": "Richtig: 5 · 7 = 35, plus Rest 3 sind 38. Und 3 ist kleiner als 7."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-29-4-6",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Der Rest ist zu groß",
+     "prompt": "29 : 4 = 6 R 5",
+     "keepOrder": true,
+     "explain": "Der Rest 5 ist größer als 4. Da passt noch eine 4 hinein! Richtig: 29 : 4 = 7 R 1."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-29-4-7",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Stimmt",
+     "prompt": "29 : 4 = 7 R 1",
+     "keepOrder": true,
+     "explain": "Richtig: 7 · 4 = 28, plus Rest 1 sind 29. Und 1 ist kleiner als 4."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-45-6-7",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Stimmt",
+     "prompt": "45 : 6 = 7 R 3",
+     "keepOrder": true,
+     "explain": "Richtig: 7 · 6 = 42, plus Rest 3 sind 45. Und 3 ist kleiner als 6."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-45-6-6",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Der Rest ist zu groß",
+     "prompt": "45 : 6 = 6 R 9",
+     "keepOrder": true,
+     "explain": "Der Rest 9 ist größer als 6. Da passt noch eine 6 hinein! Richtig: 45 : 6 = 7 R 3."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-33-5-6",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Stimmt",
+     "prompt": "33 : 5 = 6 R 3",
+     "keepOrder": true,
+     "explain": "Richtig: 6 · 5 = 30, plus Rest 3 sind 33. Und 3 ist kleiner als 5."
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-tr-check-52-8-5",
+     "task": "Lena hat gerechnet. Stimmt das? Mach die Probe!",
+     "options": [
+      "Stimmt",
+      "Der Rest ist zu groß",
+      "Falsch gerechnet"
+     ],
+     "answer": "Der Rest ist zu groß",
+     "prompt": "52 : 8 = 5 R 12",
+     "keepOrder": true,
+     "explain": "Der Rest 12 ist größer als 8. Da passt noch eine 8 hinein! Richtig: 52 : 8 = 6 R 4."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Teilen-Häuser",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-tr-haus-5",
+     "task": "Teilen-Haus: Teile jede Zahl durch 5. Fehlt links etwas, rechne mal 5.",
+     "haus": ": 5",
+     "table": [
+      [
+       "35",
+       "?7"
+      ],
+      [
+       "?40",
+       "8"
+      ],
+      [
+       "45",
+       "?9"
+      ],
+      [
+       "20",
+       "?4"
+      ],
+      [
+       "?30",
+       "6"
+      ]
+     ],
+     "prompt": "Teilen-Haus : 5",
+     "answer": "35 : 5 = 7, 40 : 5 = 8, 45 : 5 = 9, 20 : 5 = 4, 30 : 5 = 6"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-haus-4",
+     "task": "Teilen-Haus: Teile jede Zahl durch 4. Fehlt links etwas, rechne mal 4.",
+     "haus": ": 4",
+     "table": [
+      [
+       "28",
+       "?7"
+      ],
+      [
+       "?36",
+       "9"
+      ],
+      [
+       "16",
+       "?4"
+      ],
+      [
+       "36",
+       "?9"
+      ],
+      [
+       "?28",
+       "7"
+      ]
+     ],
+     "prompt": "Teilen-Haus : 4",
+     "answer": "28 : 4 = 7, 36 : 4 = 9, 16 : 4 = 4, 36 : 4 = 9, 28 : 4 = 7"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-haus-7",
+     "task": "Teilen-Haus: Teile jede Zahl durch 7. Fehlt links etwas, rechne mal 7.",
+     "haus": ": 7",
+     "table": [
+      [
+       "49",
+       "?7"
+      ],
+      [
+       "21",
+       "?3"
+      ],
+      [
+       "?56",
+       "8"
+      ],
+      [
+       "63",
+       "?9"
+      ],
+      [
+       "?35",
+       "5"
+      ]
+     ],
+     "prompt": "Teilen-Haus : 7",
+     "answer": "49 : 7 = 7, 21 : 7 = 3, 56 : 7 = 8, 63 : 7 = 9, 35 : 7 = 5"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-haus-8",
+     "task": "Teilen-Haus: Teile jede Zahl durch 8. Fehlt links etwas, rechne mal 8.",
+     "haus": ": 8",
+     "table": [
+      [
+       "56",
+       "?7"
+      ],
+      [
+       "?32",
+       "4"
+      ],
+      [
+       "72",
+       "?9"
+      ],
+      [
+       "32",
+       "?4"
+      ],
+      [
+       "?72",
+       "9"
+      ]
+     ],
+     "prompt": "Teilen-Haus : 8",
+     "answer": "56 : 8 = 7, 32 : 8 = 4, 72 : 8 = 9, 32 : 8 = 4, 72 : 8 = 9"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-haus-6",
+     "task": "Teilen-Haus: Teile jede Zahl durch 6. Fehlt links etwas, rechne mal 6.",
+     "haus": ": 6",
+     "table": [
+      [
+       "42",
+       "?7"
+      ],
+      [
+       "?36",
+       "6"
+      ],
+      [
+       "54",
+       "?9"
+      ],
+      [
+       "18",
+       "?3"
+      ],
+      [
+       "?60",
+       "10"
+      ]
+     ],
+     "prompt": "Teilen-Haus : 6",
+     "answer": "42 : 6 = 7, 36 : 6 = 6, 54 : 6 = 9, 18 : 6 = 3, 60 : 6 = 10"
+    }
+   ]
+  },
+  {
+   "title": "Sachaufgaben mit Rest",
+   "icon": "🚣",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-0",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Achtung: Die übrigen brauchen auch noch einen Platz!",
+     "lines": [
+      "29 : 4 = [7] R [1]",
+      "Antwort: [8] Boote"
+     ],
+     "text": "29 Kinder fahren Boot. In jedes Boot passen 4 Kinder. Wie viele Boote brauchen sie?",
+     "teiler": 4,
+     "prompt": "29 Kinder fahren Boot. In jedes Boot passen 4 Kinder. Wie viele Boote brauchen sie?",
+     "answer": "29 : 4 = 7 R 1 | Antwort: 8 Boote"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-1",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Was übrig bleibt, zählt nicht mit.",
+     "lines": [
+      "34 : 6 = [5] R [4]",
+      "Antwort: [5] volle Kartons"
+     ],
+     "text": "Oma hat 34 Eier. Sie legt immer 6 in einen Karton. Wie viele volle Kartons gibt es?",
+     "teiler": 6,
+     "prompt": "Oma hat 34 Eier. Sie legt immer 6 in einen Karton. Wie viele volle Kartons gibt es?",
+     "answer": "34 : 6 = 5 R 4 | Antwort: 5 volle Kartons"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-2",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Achtung: Die übrigen brauchen auch noch einen Platz!",
+     "lines": [
+      "50 : 8 = [6] R [2]",
+      "Antwort: [7] Teller"
+     ],
+     "text": "50 Muffins kommen auf Teller. Auf einen Teller passen 8. Wie viele Teller braucht man für alle Muffins?",
+     "teiler": 8,
+     "prompt": "50 Muffins kommen auf Teller. Auf einen Teller passen 8. Wie viele Teller braucht man für alle Muffins?",
+     "answer": "50 : 8 = 6 R 2 | Antwort: 7 Teller"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-3",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Was übrig bleibt, zählt nicht mit.",
+     "lines": [
+      "23 : 5 = [4] R [3]",
+      "Antwort: [4] Sticker"
+     ],
+     "text": "Tom hat 23 Sticker. Er verteilt sie gerecht an 5 Freunde. Wie viele bekommt jeder?",
+     "teiler": 5,
+     "prompt": "Tom hat 23 Sticker. Er verteilt sie gerecht an 5 Freunde. Wie viele bekommt jeder?",
+     "answer": "23 : 5 = 4 R 3 | Antwort: 4 Sticker"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-4",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Was übrig bleibt, zählt nicht mit.",
+     "lines": [
+      "41 : 7 = [5] R [6]",
+      "Antwort: [5] volle Mannschaften"
+     ],
+     "text": "41 Fußballer sollen in Mannschaften zu je 7 spielen. Wie viele volle Mannschaften gibt es?",
+     "teiler": 7,
+     "prompt": "41 Fußballer sollen in Mannschaften zu je 7 spielen. Wie viele volle Mannschaften gibt es?",
+     "answer": "41 : 7 = 5 R 6 | Antwort: 5 volle Mannschaften"
+    },
+    {
+     "kind": "felder",
+     "id": "m3s-tr-sach-5",
+     "task": "Rechne mit Rest. Dann überlege: Was heißt der Rest für die Antwort? Achtung: Die übrigen brauchen auch noch einen Platz!",
+     "lines": [
+      "26 : 3 = [8] R [2]",
+      "Antwort: [9] Autos"
+     ],
+     "text": "Für den Ausflug sind 26 Kinder da. In ein Auto passen 3 Kinder. Wie viele Autos brauchen sie?",
+     "teiler": 3,
+     "prompt": "Für den Ausflug sind 26 Kinder da. In ein Auto passen 3 Kinder. Wie viele Autos brauchen sie?",
+     "answer": "26 : 3 = 8 R 2 | Antwort: 9 Autos"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

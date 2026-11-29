@@ -6,10 +6,10 @@ import { content, loadContent, puzzleItem } from "./content.js";
 import * as store from "./store.js";
 import * as photos from "./photos.js";
 import { pic, zeichImg } from "./pics.js";
-import { vis, visText } from "./mathpics.js";
+import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 41;
+const APP_VERSION = 44;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -1724,20 +1724,27 @@ const PUZZLE_KINDS = ["gitter", "schlange", "suchsel"];
 const opShow = (o) => (o === "-" ? "−" : o);
 const calc = (o, a, b) => ({ "+": a + b, "-": a - b, "·": a * b, ":": a / b })[o];
 
-function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
+// Zusatz für Schulformate: single = die ganze Aufgabe zählt einmal (wie eine Einzelfrage, auch in Tests/Proben),
+// precheck(cells) = Hinweis vor dem Werten (z. B. „Rest zu groß“), onChange(cells) = nach jeder Eingabe,
+// Kästchen mit ops = true bekommen Rechenzeichen statt Ziffern.
+const eqVal = (c) => c.val !== "" && (typeof c.sol === "number" ? Number(c.val) === c.sol : c.val === String(c.sol));
+function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow, single, precheck, onChange }) {
   const q = step.q;
   let active = cells.find((c) => !c.done)?.k ?? null;
   let round = 0;
   let warnedEmpty = false;
+  let first = true;
+  const hasOps = cells.some((c) => c.ops);
   const token = lessonRender(lesson, `
     ${taskHead(task)}
-    <div class="puzzle-area">
+    <div class="puzzle-area ${single ? "pz-school" : ""}">
       <div class="puzzle-wrap"><div class="puzzle-card" id="pz" data-id="${esc(q.id)}">${board}</div></div>
       <div class="puzzle-dock">
         <div class="feedback" id="fb"></div>
         <div class="keypad pz-keys" id="kp">
           ${[1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map((d) => `<button class="key" data-d="${d}">${d}</button>`).join("")}
           <button class="key back" id="del" aria-label="Löschen">⌫</button>
+          ${hasOps ? ["+", "−", "·", ":"].map((o) => `<button class="key op" data-o="${o}">${o}</button>`).join("") : ""}
         </div>
         <button class="go-btn" id="check">Prüfen ✓</button>
         <button class="go-btn" id="next" hidden>Weiter ➜</button>
@@ -1748,11 +1755,21 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
   const paint = () => {
     app.querySelectorAll(".pz-in").forEach((b) => b.classList.toggle("active", Number(b.dataset.k) === active));
     $("kp").classList.toggle("off", active === null);
+    const opMode = !!cells[active]?.ops;
+    app.querySelectorAll("#kp .key[data-d]").forEach((b) => (b.hidden = opMode));
+    app.querySelectorAll("#kp .key[data-o]").forEach((b) => (b.hidden = !opMode));
   };
   const setVal = (c, v) => {
     c.val = v;
     el(c.k).querySelector("span").textContent = v;
+    if (onChange) onChange(cells);
   };
+  on("#kp .key[data-o]", "click", (e) => {
+    const c = cells[active];
+    if (!c || c.locked || !c.ops) return;
+    setVal(c, e.currentTarget.dataset.o);
+    el(c.k).classList.remove("wrong");
+  });
   on(".pz-in", "click", (e) => {
     const c = cells[Number(e.currentTarget.dataset.k)];
     if (c.locked) return;
@@ -1763,7 +1780,7 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
   on("#kp .key[data-d]", "click", (e) => {
     const c = cells[active];
     if (!c || c.locked) return;
-    if (c.val.length >= 4) return;
+    if (c.ops || c.val.length >= 4) return;
     setVal(c, (c.val === "0" ? "" : c.val) + e.currentTarget.dataset.d);
     el(c.k).classList.remove("wrong", "follow");
     warnedEmpty = false;
@@ -1773,6 +1790,15 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
     if (c && !c.locked) setVal(c, c.val.slice(0, -1));
   };
   $("check").onclick = async () => {
+    if (precheck && !lesson.exam) {
+      const hint = precheck(cells);
+      if (hint) {
+        first = false;
+        chime("bad");
+        $("fb").innerHTML = `<span class="try">${esc(hint)}</span>`;
+        return;
+      }
+    }
     const open = cells.filter((c) => !c.locked);
     const empty = open.filter((c) => !c.val).length;
     if (empty && !warnedEmpty) {
@@ -1780,7 +1806,13 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
       $("fb").innerHTML = `<span class="try">${empty === 1 ? "Ein Kästchen ist" : `${empty} Kästchen sind`} noch leer. Drück nochmal auf Prüfen, wenn du trotzdem prüfen willst.</span>`;
       return;
     }
-    const oks = new Map(open.map((c) => [c.k, Number(c.val) === c.sol && c.val !== ""]));
+    const oks = new Map(open.map((c) => [c.k, eqVal(c)]));
+    if (single && lesson.exam) {
+      open.forEach((c) => (c.locked = true));
+      $("check").hidden = true;
+      $("kp").hidden = true;
+      return examAnswer(lesson, step, q.id, open.every((c) => oks.get(c.k)), open.map((c) => c.val || "_").join(" "), token);
+    }
     open.forEach((c) => {
       const b = el(c.k);
       b.classList.remove("active", "wrong", "follow");
@@ -1790,7 +1822,10 @@ function puzzleBoard(lesson, step, { board, cells, task, cardFor, follow }) {
       } else b.classList.add(round === 0 && follow && follow(c) ? "follow" : "wrong");
     });
     const bad = open.filter((c) => !oks.get(c.k));
-    if (round === 0) {
+    if (round === 0 && single) {
+      if (bad.length) miss(lesson, step, q.id, open.map((c) => c.val || "_").join(" "));
+      score(lesson, step, q.id, first && !bad.length);
+    } else if (round === 0) {
       // Wertung: jedes Kästchen zählt
       lesson.total += open.length;
       lesson.right += open.length - bad.length;
@@ -1991,6 +2026,391 @@ STEPS.schlange = (lesson, step) => {
   });
   b += "</div>";
   puzzleBoard(lesson, step, { board: b, cells, task: q.task || "Folge den Pfeilen und rechne.", cardFor, follow });
+};
+
+// ---------- Schulformate Mathe 3. Klasse (nach Nathans Arbeitsblättern) ----------
+// Alle nutzen das Rätsel-Brett (Zifferntastatur, Prüfen, einmal verbessern, gelbe Lösung),
+// zählen aber als eine Aufgabe (single) und dürfen deshalb auch in Tests und Proben.
+// Lücken schreibt man in eckige Klammern: "38 : 7 = [5] R [3]", Rechenzeichen als Lücke: "6 [·] 7 = 42".
+const OPS = ["+", "−", "·", ":"];
+function blankCell(cells, sol, extra = {}) {
+  const c = { k: cells.length, sol: OPS.includes(sol) ? sol : Number(sol), val: "", ops: OPS.includes(sol), ...extra };
+  cells.push(c);
+  return `<button class="pz-in sb-in ${c.ops ? "sb-op" : ""}" data-k="${c.k}" style="--n:${Math.max(2, String(sol).length)}"><span></span></button>`;
+}
+function lineHtml(cells, line) {
+  let h = "";
+  let last = 0;
+  const re = /\[([^\]]+)\]/g;
+  let m;
+  while ((m = re.exec(line))) {
+    const before = line.slice(last, m.index);
+    if (before) h += `<span class="sb-t">${esc(before)}</span>`;
+    h += blankCell(cells, m[1], { rest: /R\s*$/.test(before) });
+    last = re.lastIndex;
+  }
+  if (last < line.length) h += `<span class="sb-t">${esc(line.slice(last))}</span>`;
+  return `<div class="sb-line">${h}</div>`;
+}
+function tableHtml(cells, q) {
+  const cols = Math.max(...q.table.map((r) => r.length));
+  let h = q.haus ? `<div class="sb-roof"><span>${esc(q.haus)}</span></div>` : "";
+  h += `<div class="sb-table ${q.haus ? "sb-house" : ""}" style="grid-template-columns:repeat(${cols}, auto)">`;
+  q.table.forEach((row, r) => row.forEach((v, c) => {
+    const head = (q.headRow && r === 0) || (q.headCol && c === 0);
+    if (v === "") h += `<span class="sb-cell sb-empty"></span>`;
+    else if (String(v).startsWith("?")) h += `<span class="sb-cell">${blankCell(cells, String(v).slice(1))}</span>`;
+    else h += `<span class="sb-cell ${head ? "sb-head" : "sb-given"}">${esc(v)}</span>`;
+  }));
+  return h + "</div>";
+}
+// Rest-Hinweis (Nathans häufigster Fehler): Rest größer oder gleich dem Teiler
+const restCheck = (q) => (cells) => {
+  if (!q.teiler) return null;
+  const bad = cells.find((c) => c.rest && c.val !== "" && Number(c.val) >= q.teiler);
+  return bad ? `Der Rest ${bad.val} ist zu groß! Der Rest muss kleiner als ${q.teiler} sein. Passt die ${q.teiler} noch einmal hinein?` : null;
+};
+
+// Lückenrechnungen, Tabellen, Teilen-Häuser: { kind: "felder", vis?, text?, table?, haus?, headRow?, headCol?, lines? }
+STEPS.felder = (lesson, step) => {
+  const q = step.q;
+  const cells = [];
+  let b = `<div class="sb-card">`;
+  if (q.vis) b += `<div class="sb-vis">${vis(q.vis)}</div>`;
+  if (q.text) b += `<p class="sb-text">${esc(q.text)}</p>`;
+  if (q.table) b += tableHtml(cells, q);
+  if (q.lines) b += `<div class="sb-lines">${q.lines.map((l) => lineHtml(cells, l)).join("")}</div>`;
+  b += "</div>";
+  puzzleBoard(lesson, step, { board: b, cells, task: q.task || "Fülle die Lücken aus.", single: true, precheck: restCheck(q) });
+};
+
+// Zahlenmauer: rows von oben nach unten, z. B. [["?40"], ["?18", "22"], ["7", "11", "?11"]]
+STEPS.mauer = (lesson, step) => {
+  const q = step.q;
+  const cells = [];
+  const W = Math.max(...q.rows.map((r) => r.length));
+  let b = `<div class="sb-card"><div class="sb-wall" style="grid-template-columns:repeat(${2 * W}, calc(var(--b) / 2))">`;
+  q.rows.forEach((row, r) => row.forEach((v, i) => {
+    const pos = `grid-row:${r + 1};grid-column:${W - row.length + 2 * i + 1} / span 2`;
+    b += String(v).startsWith("?")
+      ? `<span class="sb-brick" style="${pos}">${blankCell(cells, String(v).slice(1))}</span>`
+      : `<span class="sb-brick sb-given" style="${pos}">${esc(v)}</span>`;
+  }));
+  b += `</div>${q.lines ? `<div class="sb-lines">${q.lines.map((l) => lineHtml(cells, l)).join("")}</div>` : ""}</div>`;
+  puzzleBoard(lesson, step, { board: b, cells, task: q.task || "Rechne die Zahlenmauer aus. Zwei Steine nebeneinander ergeben den Stein darüber.", single: true });
+};
+
+// Rechendreieck: inner = [oben, links, rechts], outer = [Seite links (oben+links), unten (links+rechts), Seite rechts (oben+rechts)]
+STEPS.dreieck = (lesson, step) => {
+  const q = step.q;
+  const cells = [];
+  const at = [[50, 30], [28, 70], [72, 70], [17, 40], [50, 95], [83, 40]];
+  const vals = [...q.inner, ...q.outer];
+  let b = `<div class="sb-card"><div class="sb-tri"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="50,6 6,86 94,86" fill="#f4eeff" stroke="#5b3fa6" stroke-width="1.2"/></svg>`;
+  b += `<span class="sb-tri-op">${esc(q.op || "+")}</span>`;
+  vals.forEach((v, i) => {
+    const [x, y] = at[i];
+    const st = `left:${x}%;top:${y}%`;
+    b += String(v).startsWith("?")
+      ? `<span class="sb-tri-f ${i < 3 ? "in" : "out"}" style="${st}">${blankCell(cells, String(v).slice(1))}</span>`
+      : `<span class="sb-tri-f sb-given ${i < 3 ? "in" : "out"}" style="${st}">${esc(v)}</span>`;
+  });
+  b += "</div></div>";
+  const t = q.op === "·" ? "Rechendreieck: Malnehmen! Die zwei Zahlen innen ergeben mal genommen die Zahl außen an der Seite." : "Rechendreieck: Die zwei Zahlen innen ergeben zusammen die Zahl außen an der Seite.";
+  puzzleBoard(lesson, step, { board: b, cells, task: q.task || t, single: true });
+};
+
+// Selbstkontrolle wie im Arbeitsblatt: { kind: "kontrolle", items: [["6 · 7", 42], …], key: {"42": "S", …} }  → Lösungswort
+//                              oder  { kind: "kontrolle", items, pool: [42, 36, 25, …] } → eine Zahl bleibt übrig (extra)
+STEPS.kontrolle = (lesson, step) => {
+  const q = step.q;
+  const cells = [];
+  let b = `<div class="sb-card sb-ctrl"><div class="sb-lines">`;
+  q.items.forEach(([t, r]) => {
+    b += `<div class="sb-line"><span class="sb-t">${esc(t)} = </span>${blankCell(cells, String(r))}${q.key ? `<span class="sb-letter" data-k="${cells.length - 1}">?</span>` : ""}</div>`;
+  });
+  b += "</div>";
+  if (q.key) {
+    const keys = Object.entries(q.key).sort((a, z) => Number(a[0]) - Number(z[0]));
+    b += `<div class="sb-key">${keys.map(([n, l]) => `<span><b>${esc(n)}</b> ${esc(l)}</span>`).join("")}</div>`;
+    b += `<div class="sb-word">${q.items.map((_, i) => `<span data-w="${i}"></span>`).join("")}</div>`;
+  }
+  if (q.pool) {
+    b += `<div class="sb-pool">${q.pool.map((n) => `<span data-n="${n}">${n}</span>`).join("")}</div>`;
+    b += `<div class="sb-lines"><div class="sb-line"><span class="sb-t">Übrig bleibt: </span>${blankCell(cells, String(q.extra))}</div></div>`;
+  }
+  b += "</div>";
+  const onChange = (cs) => {
+    if (q.key) cs.slice(0, q.items.length).forEach((c, i) => {
+      const l = c.val ? q.key[c.val] || "✗" : "";
+      const sp = app.querySelector(`.sb-letter[data-k="${c.k}"]`);
+      if (sp) sp.textContent = l || "?";
+      const w = app.querySelector(`.sb-word [data-w="${i}"]`);
+      if (w) w.textContent = l === "✗" ? "" : l;
+    });
+    if (q.pool) {
+      const used = new Set(cs.slice(0, q.items.length).map((c) => c.val).filter(Boolean));
+      app.querySelectorAll(".sb-pool [data-n]").forEach((s) => s.classList.toggle("used", used.has(s.dataset.n)));
+    }
+  };
+  const t = q.key ? "Rechne. Jede Zahl hat einen Buchstaben. Ergibt sich ein Lösungswort?" : "Rechne und streiche die Ergebnisse durch. Eine Zahl bleibt übrig!";
+  puzzleBoard(lesson, step, { board: b, cells, task: q.task || t, single: true, onChange });
+};
+
+// Mehrere Antworten antippen: { kind: "mehrfach", prompt: "7 · _ < 30", options: [1,…,10], answers: [1,2,3,4] }
+STEPS.mehrfach = (lesson, step) => {
+  const q = step.q;
+  const sel = new Set();
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Welche Zahlen passen? Tipp alle an, die passen.")}
+    ${promptCard(q.prompt)}
+    <div class="choices text-choices multi-choices">${q.options.map((o) => `<button class="choice" data-v="${esc(o)}"><span class="word">${esc(o)}</span></button>`).join("")}</div>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check">Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Welche Zahlen passen? Tipp alle an, die passen."), q.task || "mehrfach");
+  const want = new Set(q.answers.map(String));
+  on(".multi-choices .choice", "click", (e) => {
+    const v = e.currentTarget.dataset.v;
+    if (sel.has(v)) sel.delete(v); else sel.add(v);
+    e.currentTarget.classList.toggle("sel", sel.has(v));
+    chime("pop");
+  });
+  $("check").onclick = async () => {
+    if (!sel.size) return;
+    const ok = sel.size === want.size && [...sel].every((v) => want.has(v));
+    app.querySelectorAll(".multi-choices .choice").forEach((b) => (b.disabled = true));
+    $("check").hidden = true;
+    const picked = [...sel].join(", ");
+    if (lesson.exam) return examAnswer(lesson, step, q.id, ok, picked, token);
+    app.querySelectorAll(".multi-choices .choice").forEach((b) => {
+      const v = b.dataset.v;
+      b.classList.remove("sel");
+      if (want.has(v)) b.classList.add(sel.has(v) ? "right" : "shown");
+      else if (sel.has(v)) b.classList.add("wrong");
+    });
+    score(lesson, step, q.id, ok);
+    if (ok) {
+      chime("good");
+      $("fb").innerHTML = `<span class="ok">${pick(PRAISE)} Alle gefunden!</span>`;
+      await wait(1100);
+      if (alive(token)) advance(lesson);
+    } else {
+      miss(lesson, step, q.id, picked);
+      $("fb").innerHTML = `<span class="try">Richtig sind: <span class="solution">${esc(q.answers.join(", "))}</span>. Gelb = hast du vergessen, rot = passt nicht.</span>`;
+      $("next").hidden = false;
+    }
+  };
+  $("next").onclick = () => advance(lesson);
+};
+
+// Geheimschrift schreiben: { kind: "geheim", prompt: "345", answer: "345" } – Quadrat, Strich, Punkt antippen
+STEPS.geheim = (lesson, step) => {
+  const q = step.q;
+  const n = [0, 0, 0];
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Schreib die Zahl in Geheimschrift.")}
+    ${promptCard(q.prompt)}
+    <div class="prompt-card geheim-out" id="out"></div>
+    <div class="geheim-keys">
+      <button class="choice" data-i="0"><span class="g-sym g-q"></span><small>Hunderter</small></button>
+      <button class="choice" data-i="1"><span class="g-sym g-s"></span><small>Zehner</small></button>
+      <button class="choice" data-i="2"><span class="g-sym g-p"></span><small>Einer</small></button>
+      <button class="choice" id="undo"><span class="word">⌫</span><small>weg</small></button>
+    </div>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check">Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Schreib die Zahl in Geheimschrift."), q.task || "geheim");
+  const hist = [];
+  const draw = () => ($("out").innerHTML = n.some(Boolean) ? geheimSvg(...n) : `<span class="hint">Tipp unten Quadrat, Strich oder Punkt an.</span>`);
+  draw();
+  on(".geheim-keys [data-i]", "click", (e) => {
+    const i = Number(e.currentTarget.dataset.i);
+    if (n[i] >= 9) return;
+    n[i]++;
+    hist.push(i);
+    chime("pop");
+    draw();
+  });
+  $("undo").onclick = () => {
+    if (hist.length) n[hist.pop()]--;
+    draw();
+  };
+  const sol = String(q.answer).padStart(3, "0").split("").map(Number);
+  $("check").onclick = async () => {
+    if (!n.some(Boolean)) return;
+    const ok = n.every((v, i) => v === sol[i]);
+    const picked = `${n[0]} H ${n[1]} Z ${n[2]} E`;
+    app.querySelectorAll(".geheim-keys button").forEach((b) => (b.disabled = true));
+    $("check").hidden = true;
+    if (lesson.exam) return examAnswer(lesson, step, q.id, ok, picked, token);
+    score(lesson, step, q.id, ok);
+    if (ok) {
+      chime("good");
+      $("fb").innerHTML = `<span class="ok">${pick(PRAISE)}</span>`;
+      await wait(1000);
+      if (alive(token)) advance(lesson);
+    } else {
+      miss(lesson, step, q.id, picked);
+      $("fb").innerHTML = `<span class="try">Du hast ${esc(picked)}. Richtig ist:</span><div class="prompt-card">${geheimSvg(...sol)}</div>`;
+      $("next").hidden = false;
+    }
+  };
+  $("next").onclick = () => advance(lesson);
+};
+
+// Sachaufgabe wie im Heft: Frage – Rechnung – Antwort
+// { kind: "sach", text, fragen?: [richtige, …], frage?, rechnung: [[a, "−", b, c], …] (mehrere = Zwei-Schritt), antwort: "Lea hat noch [12] Euro." }
+const OPC = { "+": (a, b) => a + b, "−": (a, b) => a - b, "·": (a, b) => a * b, ":": (a, b) => a / b };
+STEPS.sach = (lesson, step) => {
+  const q = step.q;
+  let first = true;
+  let stage = q.fragen ? 0 : 1;
+  const frage = q.fragen ? q.fragen[0] : q.frage;
+  const fragen = q.fragen ? shuffle(q.fragen) : [];
+  const ansParts = q.antwort.split(/\[([^\]]+)\]/);
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Lies genau. Dann Frage, Rechnung, Antwort.")}
+    <div class="prompt-card sach-card">
+      <p class="sach-text">${esc(q.text)}</p>
+      <div class="sach-step" id="s0" ${q.fragen ? "" : "hidden"}>
+        <p class="sach-lab">F: Welche Frage passt?</p>
+        <div class="choices text-choices sach-q">${fragen.map((f) => `<button class="choice" data-v="${esc(f)}"><span class="word">${esc(f)}</span></button>`).join("")}</div>
+      </div>
+      <p class="sach-frage" id="fr" ${q.fragen ? "hidden" : ""}><b>F:</b> ${esc(frage)}</p>
+      <div class="sach-step" id="s1" ${q.fragen ? "hidden" : ""}>
+        <p class="sach-lab">R: Schreib die Rechnung.${q.rechnung.length > 1 ? " Es sind zwei Schritte." : ""}</p>
+        ${q.rechnung.map((_, r) => `<div class="sach-r" data-r="${r}">
+          <input class="input sach-n" data-p="0" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+          <span class="sach-ops">${OPS.map((o) => `<button class="sach-op" data-o="${o}">${o}</button>`).join("")}</span>
+          <input class="input sach-n" data-p="1" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+          <span>=</span>
+          <input class="input sach-n" data-p="2" inputmode="numeric" pattern="[0-9]*" autocomplete="off">
+        </div>`).join("")}
+      </div>
+      <div class="sach-step" id="s2" hidden>
+        <p class="sach-lab">A: Schreib den Antwortsatz fertig.</p>
+        <p class="sach-a">${ansParts.map((p, i) => (i % 2 ? `<input class="input sach-n sach-ai" inputmode="numeric" pattern="[0-9]*" autocomplete="off" data-sol="${esc(p)}">` : esc(p))).join("")}</p>
+      </div>
+    </div>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check" ${q.fragen ? "hidden" : ""}>Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Lies genau. Dann Frage, Rechnung, Antwort."), q.task || "sach");
+  const fb = (h) => ($("fb").innerHTML = h);
+  const done = async (ok) => {
+    $("check").hidden = true;
+    if (lesson.exam) return examAnswer(lesson, step, q.id, ok && first, "", token);
+    score(lesson, step, q.id, ok && first);
+    if (ok && first) {
+      chime("win");
+      fb(`<span class="ok">${pick(PRAISE)} Frage, Rechnung und Antwort stimmen!</span>`);
+      await wait(1300);
+      if (alive(token)) advance(lesson);
+    } else {
+      fb(ok ? `<span class="ok">Jetzt stimmt alles!</span>` : fbWrong);
+      $("next").hidden = false;
+    }
+  };
+  let fbWrong = "";
+  on(".sach-q .choice", "click", (e) => {
+    if (stage !== 0) return;
+    const el = e.currentTarget;
+    if (el.dataset.v === frage || lesson.exam) {
+      if (el.dataset.v !== frage) first = false;
+      stage = 1;
+      chime(lesson.exam ? "pop" : "good");
+      $("s0").hidden = true;
+      $("fr").hidden = false;
+      $("s1").hidden = false;
+      $("check").hidden = false;
+      fb("");
+    } else {
+      first = false;
+      el.classList.add("wrong");
+      el.disabled = true;
+      miss(lesson, step, q.id, el.dataset.v);
+      fb(`<span class="try">Diese Frage kann man mit dem Text nicht beantworten, oder sie passt nicht. Lies nochmal!</span>`);
+    }
+  });
+  const opOf = {};
+  on(".sach-op", "click", (e) => {
+    const r = e.currentTarget.closest(".sach-r");
+    r.querySelectorAll(".sach-op").forEach((b) => b.classList.remove("sel"));
+    e.currentTarget.classList.add("sel");
+    opOf[r.dataset.r] = e.currentTarget.dataset.o;
+    chime("pop");
+  });
+  // Rechnung prüfen: richtige Zahlen und Zeichen, Plus und Mal dürfen getauscht sein
+  const rowOk = (r) => {
+    const [a, o, b, c] = q.rechnung[r];
+    const ins = [...app.querySelectorAll(`.sach-r[data-r="${r}"] .sach-n`)].map((x) => Number(norm(x.value)));
+    const op = opOf[r];
+    if (op !== o || ins[2] !== c) return false;
+    if (ins[0] === a && ins[1] === b) return true;
+    return (o === "+" || o === "·") && ins[0] === b && ins[1] === a;
+  };
+  let tries = 0;
+  $("check").onclick = () => {
+    if (stage === 1) {
+      const filled = [...app.querySelectorAll(".sach-r .sach-n")].every((x) => norm(x.value)) && q.rechnung.every((_, r) => opOf[r]);
+      if (!filled) return fb(`<span class="try">Trag alle Zahlen ein und tipp ein Rechenzeichen an.</span>`);
+      let oks = q.rechnung.map((_, r) => rowOk(r));
+      // Zwei Schritte: auch ein anderer richtiger Weg zählt (z. B. erst plus, dann minus),
+      // wenn jede Zeile stimmt, nur Zahlen aus dem Text oder Zwischenergebnisse vorkommen und das Endergebnis passt
+      if (q.rechnung.length > 1 && !oks.every(Boolean)) {
+        const known = new Set((q.text.match(/\d+/g) || []).map(Number));
+        const rows = q.rechnung.map((_, r) => [...app.querySelectorAll(`.sach-r[data-r="${r}"] .sach-n`)].map((x) => Number(norm(x.value))));
+        const fine = rows.every(([a, b, c], r) => {
+          const ok = opOf[r] && OPC[opOf[r]](a, b) === c && known.has(a) && known.has(b);
+          known.add(c);
+          return ok;
+        }) && rows[rows.length - 1][2] === q.rechnung[q.rechnung.length - 1][3];
+        if (fine) oks = oks.map(() => true);
+      }
+      if (lesson.exam) {
+        if (!oks.every(Boolean)) first = false;
+      } else if (!oks.every(Boolean)) {
+        first = false;
+        tries++;
+        miss(lesson, step, q.id, "Rechnung");
+        oks.forEach((ok, r) => app.querySelector(`.sach-r[data-r="${r}"]`).classList.toggle("wrong", !ok));
+        if (tries < 2) return fb(`<span class="try">Die Rechnung stimmt noch nicht. Welche Zahlen brauchst du? Plus, minus, mal oder geteilt?</span>`);
+        // nach dem zweiten Versuch Lösung zeigen
+        q.rechnung.forEach(([a, o, b, c], r) => {
+          const row = app.querySelector(`.sach-r[data-r="${r}"]`);
+          const ins = row.querySelectorAll(".sach-n");
+          [a, b, c].forEach((v, i) => (ins[i].value = v));
+          row.querySelectorAll(".sach-op").forEach((x) => x.classList.toggle("sel", x.dataset.o === o));
+          row.classList.remove("wrong");
+          row.classList.add("shown");
+        });
+      }
+      app.querySelectorAll(".sach-r input, .sach-op").forEach((x) => (x.disabled = true));
+      app.querySelectorAll(".sach-r").forEach((x) => !x.classList.contains("shown") && x.classList.add("right"));
+      stage = 2;
+      $("s2").hidden = false;
+      fb(oks.every(Boolean) && !lesson.exam ? `<span class="ok">Rechnung stimmt!</span>` : lesson.exam ? "" : `<span class="try">So ist die Rechnung richtig (gelb). Jetzt der Antwortsatz.</span>`);
+      app.querySelector(".sach-ai")?.focus();
+      return;
+    }
+    if (stage === 2) {
+      const ins = [...app.querySelectorAll(".sach-ai")];
+      if (ins.some((x) => !norm(x.value))) return;
+      const ok = ins.every((x) => norm(x.value) === norm(x.dataset.sol));
+      ins.forEach((x) => (x.disabled = true));
+      if (!lesson.exam) ins.forEach((x) => x.classList.add(norm(x.value) === norm(x.dataset.sol) ? "right" : "wrong"));
+      if (!ok && !lesson.exam) {
+        miss(lesson, step, q.id, ins.map((x) => x.value).join(" "));
+        ins.forEach((x) => (x.value = x.dataset.sol));
+        fbWrong = `<span class="try">Richtig ist:</span> <span class="solution">${esc(q.antwort.replace(/\[([^\]]+)\]/g, "$1"))}</span>`;
+      }
+      stage = 3;
+      return done(ok);
+    }
+  };
+  $("next").onclick = () => advance(lesson);
 };
 
 // ---------- Übung: Rechenweg in Schritten (halbschriftlich) ----------

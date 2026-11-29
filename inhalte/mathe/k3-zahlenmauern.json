@@ -1,0 +1,512 @@
+{
+ "id": "m3-zahlenmauern",
+ "type": "schule",
+ "title_de": "Zahlenmauern und Muster",
+ "image": "🧱",
+ "color": "#d9480f",
+ "lessons": [
+  {
+   "title": "Zahlenmauern rechnen",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-oben-12-15-9",
+     "rows": [
+      [
+       "?51"
+      ],
+      [
+       "?27",
+       "?24"
+      ],
+      [
+       "12",
+       "15",
+       "9"
+      ]
+     ],
+     "prompt": "Zahlenmauer 12 15 9",
+     "answer": "51 / 27 24 / 12 15 9"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-oben-23-18-14",
+     "rows": [
+      [
+       "?73"
+      ],
+      [
+       "?41",
+       "?32"
+      ],
+      [
+       "23",
+       "18",
+       "14"
+      ]
+     ],
+     "prompt": "Zahlenmauer 23 18 14",
+     "answer": "73 / 41 32 / 23 18 14"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-oben-31-9-26",
+     "rows": [
+      [
+       "?75"
+      ],
+      [
+       "?40",
+       "?35"
+      ],
+      [
+       "31",
+       "9",
+       "26"
+      ]
+     ],
+     "prompt": "Zahlenmauer 31 9 26",
+     "answer": "75 / 40 35 / 31 9 26"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-oben-17-24-8",
+     "rows": [
+      [
+       "?73"
+      ],
+      [
+       "?41",
+       "?32"
+      ],
+      [
+       "17",
+       "24",
+       "8"
+      ]
+     ],
+     "prompt": "Zahlenmauer 17 24 8",
+     "answer": "73 / 41 32 / 17 24 8"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-unten-14-16-21",
+     "rows": [
+      [
+       "?67"
+      ],
+      [
+       "30",
+       "?37"
+      ],
+      [
+       "?14",
+       "16",
+       "21"
+      ]
+     ],
+     "prompt": "Zahlenmauer 14 16 21",
+     "answer": "67 / 30 37 / 14 16 21",
+     "task": "Hier fehlen auch Steine unten. Rechne rückwärts mit Minus."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-unten-25-13-19",
+     "rows": [
+      [
+       "?70"
+      ],
+      [
+       "?38",
+       "32"
+      ],
+      [
+       "25",
+       "13",
+       "?19"
+      ]
+     ],
+     "prompt": "Zahlenmauer 25 13 19",
+     "answer": "70 / 38 32 / 25 13 19",
+     "task": "Hier fehlen auch Steine unten. Rechne rückwärts mit Minus."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-unten-8-27-15",
+     "rows": [
+      [
+       "?77"
+      ],
+      [
+       "35",
+       "?42"
+      ],
+      [
+       "8",
+       "?27",
+       "15"
+      ]
+     ],
+     "prompt": "Zahlenmauer 8 27 15",
+     "answer": "77 / 35 42 / 8 27 15",
+     "task": "Hier fehlen auch Steine unten. Rechne rückwärts mit Minus."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-unten-32-11-24",
+     "rows": [
+      [
+       "?78"
+      ],
+      [
+       "43",
+       "35"
+      ],
+      [
+       "?32",
+       "11",
+       "?24"
+      ]
+     ],
+     "prompt": "Zahlenmauer 32 11 24",
+     "answer": "78 / 43 35 / 32 11 24",
+     "task": "Hier fehlen auch Steine unten. Rechne rückwärts mit Minus."
+    }
+   ]
+  },
+  {
+   "title": "Steine in der Mitte",
+   "icon": "🏗️",
+   "tasks": [
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-mitte-15-20-12",
+     "rows": [
+      [
+       "67"
+      ],
+      [
+       "?35",
+       "?32"
+      ],
+      [
+       "15",
+       "?20",
+       "12"
+      ]
+     ],
+     "prompt": "Zahlenmauer 15 20 12",
+     "answer": "67 / 35 32 / 15 20 12",
+     "task": "Nur oben und unten stehen Zahlen. Finde die Steine in der Mitte."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-mitte-24-13-30",
+     "rows": [
+      [
+       "80"
+      ],
+      [
+       "?37",
+       "?43"
+      ],
+      [
+       "24",
+       "?13",
+       "30"
+      ]
+     ],
+     "prompt": "Zahlenmauer 24 13 30",
+     "answer": "80 / 37 43 / 24 13 30",
+     "task": "Nur oben und unten stehen Zahlen. Finde die Steine in der Mitte."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-mitte-18-26-11",
+     "rows": [
+      [
+       "81"
+      ],
+      [
+       "?44",
+       "?37"
+      ],
+      [
+       "18",
+       "?26",
+       "11"
+      ]
+     ],
+     "prompt": "Zahlenmauer 18 26 11",
+     "answer": "81 / 44 37 / 18 26 11",
+     "task": "Nur oben und unten stehen Zahlen. Finde die Steine in der Mitte."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-vier-5-8-6-9",
+     "rows": [
+      [
+       "?56"
+      ],
+      [
+       "?27",
+       "?29"
+      ],
+      [
+       "?13",
+       "?14",
+       "?15"
+      ],
+      [
+       "5",
+       "8",
+       "6",
+       "9"
+      ]
+     ],
+     "prompt": "Zahlenmauer 5 8 6 9",
+     "answer": "56 / 27 29 / 13 14 15 / 5 8 6 9",
+     "task": "Eine große Mauer mit vier Reihen."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-vier-12-7-10-4",
+     "rows": [
+      [
+       "?67"
+      ],
+      [
+       "?36",
+       "?31"
+      ],
+      [
+       "?19",
+       "17",
+       "?14"
+      ],
+      [
+       "12",
+       "?7",
+       "10",
+       "4"
+      ]
+     ],
+     "prompt": "Zahlenmauer 12 7 10 4",
+     "answer": "67 / 36 31 / 19 17 14 / 12 7 10 4",
+     "task": "Eine große Mauer mit vier Reihen."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-vier-3-11-9-14",
+     "rows": [
+      [
+       "?77"
+      ],
+      [
+       "34",
+       "?43"
+      ],
+      [
+       "?14",
+       "20",
+       "?23"
+      ],
+      [
+       "3",
+       "?11",
+       "9",
+       "14"
+      ]
+     ],
+     "prompt": "Zahlenmauer 3 11 9 14",
+     "answer": "77 / 34 43 / 14 20 23 / 3 11 9 14",
+     "task": "Eine große Mauer mit vier Reihen."
+    }
+   ]
+  },
+  {
+   "title": "Muster entdecken",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-0a",
+     "rows": [
+      [
+       "?12"
+      ],
+      [
+       "?5",
+       "?7"
+      ],
+      [
+       "2",
+       "3",
+       "4"
+      ]
+     ],
+     "prompt": "Zahlenmauer 2 3 4",
+     "answer": "12 / 5 7 / 2 3 4",
+     "task": "Rechne die Mauer aus. Gleich kommt eine zweite!"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-0b",
+     "rows": [
+      [
+       "?16"
+      ],
+      [
+       "?7",
+       "?9"
+      ],
+      [
+       "3",
+       "4",
+       "5"
+      ]
+     ],
+     "prompt": "Zahlenmauer 3 4 5",
+     "answer": "16 / 7 9 / 3 4 5",
+     "task": "Jetzt die zweite Mauer. Vergleiche mit der ersten!"
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-zm-muster-0q",
+     "task": "Alle drei Basiszahlen werden um 1 größer. Was passiert mit der Zielzahl oben?",
+     "options": [
+      "Sie wird um 1 größer",
+      "Sie wird um 2 größer",
+      "Sie wird um 4 größer",
+      "Sie bleibt gleich"
+     ],
+     "answer": "Sie wird um 4 größer",
+     "prompt": "2 3 4 → 3 4 5",
+     "keepOrder": true,
+     "explain": "Zielzahl vorher 12, jetzt 16: 4 mehr. Die mittlere Zahl zählt doppelt, die äußeren einfach: 1 + 2 + 1 = 4."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-1a",
+     "rows": [
+      [
+       "?80"
+      ],
+      [
+       "?30",
+       "?50"
+      ],
+      [
+       "10",
+       "20",
+       "30"
+      ]
+     ],
+     "prompt": "Zahlenmauer 10 20 30",
+     "answer": "80 / 30 50 / 10 20 30",
+     "task": "Rechne die Mauer aus. Gleich kommt eine zweite!"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-1b",
+     "rows": [
+      [
+       "?82"
+      ],
+      [
+       "?31",
+       "?51"
+      ],
+      [
+       "10",
+       "21",
+       "30"
+      ]
+     ],
+     "prompt": "Zahlenmauer 10 21 30",
+     "answer": "82 / 31 51 / 10 21 30",
+     "task": "Jetzt die zweite Mauer. Vergleiche mit der ersten!"
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-zm-muster-1q",
+     "task": "Nur die mittlere Basiszahl wird um 1 größer. Was passiert mit der Zielzahl oben?",
+     "options": [
+      "Sie wird um 1 größer",
+      "Sie wird um 2 größer",
+      "Sie wird um 4 größer",
+      "Sie bleibt gleich"
+     ],
+     "answer": "Sie wird um 2 größer",
+     "prompt": "10 20 30 → 10 21 30",
+     "keepOrder": true,
+     "explain": "Zielzahl vorher 80, jetzt 82: 2 mehr. Die mittlere Zahl steckt in beiden Steinen darüber, deshalb zählt sie doppelt."
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-2a",
+     "rows": [
+      [
+       "?24"
+      ],
+      [
+       "?11",
+       "?13"
+      ],
+      [
+       "5",
+       "6",
+       "7"
+      ]
+     ],
+     "prompt": "Zahlenmauer 5 6 7",
+     "answer": "24 / 11 13 / 5 6 7",
+     "task": "Rechne die Mauer aus. Gleich kommt eine zweite!"
+    },
+    {
+     "kind": "mauer",
+     "id": "m3s-zm-muster-2b",
+     "rows": [
+      [
+       "?25"
+      ],
+      [
+       "?12",
+       "?13"
+      ],
+      [
+       "6",
+       "6",
+       "7"
+      ]
+     ],
+     "prompt": "Zahlenmauer 6 6 7",
+     "answer": "25 / 12 13 / 6 6 7",
+     "task": "Jetzt die zweite Mauer. Vergleiche mit der ersten!"
+    },
+    {
+     "kind": "choice",
+     "id": "m3s-zm-muster-2q",
+     "task": "Nur die linke Basiszahl wird um 1 größer. Was passiert mit der Zielzahl oben?",
+     "options": [
+      "Sie wird um 1 größer",
+      "Sie wird um 2 größer",
+      "Sie wird um 4 größer",
+      "Sie bleibt gleich"
+     ],
+     "answer": "Sie wird um 1 größer",
+     "prompt": "5 6 7 → 6 6 7",
+     "keepOrder": true,
+     "explain": "Zielzahl vorher 24, jetzt 25: 1 mehr. Eine äußere Zahl steckt nur in einem Stein darüber, sie zählt einfach."
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}
