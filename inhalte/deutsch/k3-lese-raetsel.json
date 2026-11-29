@@ -1,0 +1,690 @@
+{
+ "id": "d3-lese-raetsel",
+ "type": "schule",
+ "title_de": "Rätsel zu den Lesetexten (freiwillig)",
+ "image": "🧩",
+ "color": "#c99a00",
+ "texts": {
+  "martin": {
+   "title": "Sankt Martin",
+   "lines": [
+    "Martin lebte vor über 1600 Jahren. Er",
+    "war ein römischer Soldat und ritt auf",
+    "einem Pferd durch das Land.",
+    "An einem eiskalten Winterabend kam er",
+    "an das Stadttor von Amiens. Dort saß",
+    "ein armer Bettler im Schnee. Er hatte",
+    "nur Lumpen an und zitterte vor Kälte.",
+    "Viele Menschen gingen an ihm vorbei,",
+    "aber niemand half ihm.",
+    "Martin hielt sein Pferd an. Er hatte",
+    "kein Geld und kein Essen dabei, nur",
+    "seinen warmen roten Mantel. Da nahm er",
+    "sein Schwert und teilte den Mantel in",
+    "zwei Hälften. Eine Hälfte schenkte er",
+    "dem Bettler. Manche Leute lachten",
+    "Martin aus, weil er nur noch einen",
+    "halben Mantel trug.",
+    "Später sollte Martin Bischof werden.",
+    "Er wollte das aber nicht und",
+    "versteckte sich in einem Gänsestall.",
+    "Doch die Gänse schnatterten so laut,",
+    "dass sie ihn verrieten. So wurde",
+    "Martin Bischof in der Stadt Tours.",
+    "Sein ganzes Leben lang half er armen",
+    "und kranken Menschen.",
+    "Heute denken wir am 11. November an",
+    "Martin. Die Kinder ziehen mit ihren",
+    "Laternen durch die Straßen und singen",
+    "Martinslieder. Oft reitet ein Mann als",
+    "Martin auf einem Pferd voraus."
+   ]
+  },
+  "wiesn": {
+   "title": "Lena auf der Wiesn",
+   "lines": [
+    "Am Samstag fährt Lena mit ihrem Opa",
+    "Sepp auf das Oktoberfest. Die Münchner",
+    "sagen dazu einfach „die Wiesn“. Lena",
+    "trägt ihr neues Dirndl und Opa seine",
+    "Lederhose.",
+    "Das Fest findet auf der Theresienwiese",
+    "statt. Opa erzählt: „Das erste Fest",
+    "gab es im Jahr 1810. Damals heiratete",
+    "Kronprinz Ludwig seine Therese. Darum",
+    "heißt die Wiese nach ihr.“",
+    "Am Eingang staunt Lena. Überall",
+    "leuchten bunte Lichter, und es riecht",
+    "nach gebrannten Mandeln. Zuerst fahren",
+    "die beiden mit dem Riesenrad. Von ganz",
+    "oben sieht Lena die großen Bierzelte",
+    "und die riesige Statue der Bavaria.",
+    "„Die ist über 18 Meter hoch“, sagt",
+    "Opa. „Man kann sogar in ihren Kopf",
+    "hinaufsteigen.“",
+    "Danach will Lena unbedingt Achterbahn",
+    "fahren. Opa schüttelt den Kopf: „Da",
+    "schaue ich lieber zu.“ Lena fährt",
+    "mutig allein und winkt ihm von oben",
+    "zu. Ihr Herz klopft ganz schnell.",
+    "Zum Schluss kauft Opa ihr ein",
+    "Lebkuchenherz. Darauf steht „Für mein",
+    "Schatzerl“. Müde, aber glücklich",
+    "fahren die beiden mit der U-Bahn nach",
+    "Hause. Lena hängt das Herz über ihr",
+    "Bett."
+   ]
+  },
+  "flocke": {
+   "title": "Flocke sorgt vor",
+   "lines": [
+    "Im Herbst hat das Eichhörnchen Flocke",
+    "viel zu tun. Den ganzen Tag huscht es",
+    "durch den Wald und sammelt Nüsse,",
+    "Eicheln und Bucheckern. Mit seinen",
+    "scharfen Zähnen knackt es die Schalen.",
+    "Doch die meisten Nüsse frisst Flocke",
+    "nicht sofort. Es vergräbt sie in der",
+    "Erde oder versteckt sie in",
+    "Baumlöchern. So hat es im Winter genug",
+    "Futter.",
+    "Flocke hat einen buschigen Schwanz.",
+    "Beim Springen von Ast zu Ast hält es",
+    "damit das Gleichgewicht. Nachts",
+    "wickelt sich Flocke darin ein wie in",
+    "eine Decke. Das Eichhörnchen schläft",
+    "in einem runden Nest aus Zweigen und",
+    "Moos. Dieses Nest heißt Kobel.",
+    "Auch andere Tiere bereiten sich auf",
+    "den Winter vor. Der Igel frisst sich",
+    "ein dickes Fettpolster an. Dann",
+    "kriecht er unter einen Laubhaufen und",
+    "hält Winterschlaf bis zum Frühling.",
+    "Das Eichhörnchen hält keinen",
+    "Winterschlaf, sondern Winterruhe. An",
+    "warmen Wintertagen wacht es auf und",
+    "sucht seine Vorräte.",
+    "Manche Verstecke findet Flocke aber",
+    "nie wieder. Aus den vergessenen Nüssen",
+    "wachsen im Frühling kleine Bäume. So",
+    "pflanzt das Eichhörnchen einen neuen",
+    "Wald, ohne es zu wissen."
+   ]
+  },
+  "pilze": {
+   "title": "Mit Papa im Pilzwald",
+   "lines": [
+    "An einem nebligen Sonntagmorgen gehen",
+    "Tim und seine Schwester Mia mit Papa",
+    "in den Wald. Sie wollen Pilze sammeln.",
+    "Jeder hat einen Korb und ein kleines",
+    "Messer dabei.",
+    "Papa kennt sich gut mit Pilzen aus. Er",
+    "sagt: „Wir nehmen nur Pilze mit, die",
+    "wir ganz sicher kennen. Manche Pilze",
+    "sind giftig!“",
+    "Unter einer großen Fichte entdeckt Mia",
+    "drei braune Steinpilze. Vorsichtig",
+    "schneidet sie die Stiele ab. Tim",
+    "findet einen roten Pilz mit weißen",
+    "Punkten. „Der ist aber schön!“, ruft",
+    "er. „Fass ihn nicht an“, sagt Papa.",
+    "„Das ist ein Fliegenpilz. Er ist",
+    "giftig.“ Tim lässt ihn stehen.",
+    "Nach zwei Stunden sind die Körbe halb",
+    "voll. Sie haben acht Steinpilze und",
+    "viele Pfifferlinge gefunden. Zu Hause",
+    "zeigen sie die Pilze noch einer",
+    "Nachbarin. Sie ist Pilzberaterin und",
+    "sagt: „Alles essbar.“",
+    "Am Abend brät Papa die Pilze mit",
+    "Zwiebeln in der Pfanne. Dazu gibt es",
+    "Semmelknödel. Mia isst zwei Portionen.",
+    "Tim ist ganz stolz: „Nächstes Mal",
+    "finde ich die meisten Pilze!“"
+   ]
+  },
+  "drachen": {
+   "title": "Der Herbstdrachen",
+   "lines": [
+    "Endlich ist es windig! Jonas und seine",
+    "Freundin Aylin haben in den",
+    "Herbstferien einen Drachen gebastelt.",
+    "Er ist gelb und rot und hat einen",
+    "langen Schwanz aus Schleifen. Am",
+    "Nachmittag laufen die beiden auf das",
+    "Stoppelfeld hinter dem Dorf.",
+    "Der Wind bläst kräftig. Aylin hält den",
+    "Drachen hoch, und Jonas rennt mit der",
+    "Schnur los. Doch der Drachen stürzt",
+    "sofort wieder ab. „Du musst mehr",
+    "Schnur geben“, ruft Aylin. Beim",
+    "zweiten Mal lässt Jonas die Schnur",
+    "langsam laufen. Da steigt der Drachen",
+    "höher und höher. Er tanzt am Himmel",
+    "wie ein bunter Vogel.",
+    "Plötzlich kommt ein starker Windstoß.",
+    "Die Schnur reißt Jonas fast aus der",
+    "Hand. Aylin hilft ihm, und gemeinsam",
+    "halten sie den Drachen fest. Nach",
+    "einer Stunde sind ihre Hände kalt und",
+    "ihre Nasen rot.",
+    "Auf dem Heimweg sammeln die beiden",
+    "bunte Blätter und glänzende Kastanien.",
+    "Zu Hause gibt es heißen Kakao. Aylin",
+    "malt den Drachen in ihr Tagebuch.",
+    "Jonas legt die Kastanien auf die",
+    "Fensterbank. „Morgen lassen wir ihn",
+    "wieder steigen“, sagt er."
+   ]
+  },
+  "sofia": {
+   "title": "Die neue Mitschülerin",
+   "lines": [
+    "Am Montag steht ein fremdes Mädchen",
+    "neben Frau Huber an der Tafel. Es hat",
+    "lange schwarze Haare und schaut",
+    "schüchtern auf den Boden. „Das ist",
+    "Sofia“, sagt Frau Huber. „Sie kommt",
+    "aus Italien und ist neu in unserer",
+    "Klasse 3b.“",
+    "Sofia spricht noch nicht gut Deutsch.",
+    "Sie darf sich neben Ben setzen. Ben",
+    "ist sonst eher laut und frech. Aber",
+    "heute ist er sehr freundlich. Er leiht",
+    "Sofia seinen Radiergummi und zeigt ihr",
+    "den Werkraum.",
+    "In der Pause steht Sofia allein am",
+    "Zaun. Da kommt Emma mit einem",
+    "Springseil. „Willst du mitspielen?“,",
+    "fragt sie. Sofia nickt und lächelt zum",
+    "ersten Mal. Sie springt schneller als",
+    "alle anderen. Die Kinder klatschen.",
+    "Im Musikunterricht singt Sofia ein",
+    "Lied auf Italienisch vor. Die Klasse",
+    "hört ganz still zu. Danach bringt",
+    "Sofia allen ein italienisches Wort",
+    "bei: „Ciao“ heißt „Hallo“ und auch",
+    "„Tschüss“.",
+    "Nach einer Woche hat Sofia schon viele",
+    "Freunde. Am Freitag sagt sie zu Ben:",
+    "„Grazie!“ Das heißt „Danke“. Ben wird",
+    "ein bisschen rot."
+   ]
+  }
+ },
+ "frei": true,
+ "lessons": [
+  {
+   "title": "Rätsel: Sankt Martin und Lena auf der Wiesn",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-martin",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Wie hieß der Soldat?",
+       "answer": "MARTIN",
+       "key": 0
+      },
+      {
+       "clue": "In welcher Stadt saß der Bettler am Tor?",
+       "answer": "AMIENS",
+       "key": 0
+      },
+      {
+       "clue": "In welchem Monat feiern wir Martin?",
+       "answer": "NOVEMBER",
+       "key": 0
+      },
+      {
+       "clue": "Wo versteckte sich Martin? Im Gänse…",
+       "answer": "STALL",
+       "key": 1
+      },
+      {
+       "clue": "Was tragen die Kinder beim Umzug?",
+       "answer": "LATERNEN",
+       "key": 3
+      },
+      {
+       "clue": "Was singen die Kinder? Martins…",
+       "answer": "LIEDER",
+       "key": 0
+      }
+     ],
+     "solution": "MANTEL",
+     "text": "martin"
+    },
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-wiesn",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Was trägt Opa Sepp?",
+       "answer": "LEDERHOSE",
+       "key": 5
+      },
+      {
+       "clue": "Wonach riecht es? Nach gebrannten …",
+       "answer": "MANDELN",
+       "key": 4
+      },
+      {
+       "clue": "Womit fahren die beiden zuerst?",
+       "answer": "RIESENRAD",
+       "key": 0
+      },
+      {
+       "clue": "Was sieht Lena von oben? Die großen Bier…",
+       "answer": "ZELTE",
+       "key": 0
+      }
+     ],
+     "solution": "HERZ",
+     "text": "wiesn"
+    },
+    {
+     "kind": "pairs",
+     "task": "Silbenrätsel: Welche Silben gehören zusammen? Alle Wörter stehen in den Lesetexten.",
+     "review": "Wie geht das Wort weiter?",
+     "pairs": [
+      {
+       "id": "d3-rz-sil-bett",
+       "a": "Bett",
+       "b": "ler"
+      },
+      {
+       "id": "d3-rz-sil-man",
+       "a": "Man",
+       "b": "tel"
+      },
+      {
+       "id": "d3-rz-sil-la",
+       "a": "La",
+       "b": "ter-ne"
+      },
+      {
+       "id": "d3-rz-sil-bi",
+       "a": "Bi",
+       "b": "schof"
+      },
+      {
+       "id": "d3-rz-sil-rie",
+       "a": "Rie",
+       "b": "sen-rad"
+      }
+     ]
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-l-l-a-a-t-t-e-e-r-r-n-n-e-e",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Sankt Martin“ ist versteckt?",
+     "head": [
+      "12",
+      "1",
+      "20",
+      "5",
+      "18",
+      "14",
+      "5"
+     ],
+     "rows": [
+      [
+       "?L|l",
+       "?A|a",
+       "?T|t",
+       "?E|e",
+       "?R|r",
+       "?N|n",
+       "?E|e"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "martin"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-w-w-i-i-e-e-s-s-n-n",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Lena auf der Wiesn“ ist versteckt?",
+     "head": [
+      "23",
+      "9",
+      "5",
+      "19",
+      "14"
+     ],
+     "rows": [
+      [
+       "?W|w",
+       "?I|i",
+       "?E|e",
+       "?S|s",
+       "?N|n"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "wiesn"
+    }
+   ]
+  },
+  {
+   "title": "Rätsel: Flocke sorgt vor und Mit Papa im Pilzwald",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-flocke",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Was macht Flocke mit den Schalen?",
+       "answer": "KNACKT",
+       "key": 0
+      },
+      {
+       "clue": "Woraus ist das Nest? Aus Zweigen und …",
+       "answer": "MOOS",
+       "key": 1
+      },
+      {
+       "clue": "Was wächst aus vergessenen Nüssen?",
+       "answer": "BÄUME",
+       "key": 0
+      },
+      {
+       "clue": "Was sammelt Flocke? Nüsse, Bucheckern und …",
+       "answer": "EICHELN",
+       "key": 0
+      },
+      {
+       "clue": "Worunter kriecht der Igel? Unter einen …",
+       "answer": "LAUBHAUFEN",
+       "key": 0
+      }
+     ],
+     "solution": "KOBEL",
+     "text": "flocke"
+    },
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-pilze",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Worin brät Papa die Pilze?",
+       "answer": "PFANNE",
+       "key": 0
+      },
+      {
+       "clue": "Wer findet die Steinpilze?",
+       "answer": "MIA",
+       "key": 1
+      },
+      {
+       "clue": "Welcher Pilz ist rot mit weißen Punkten?",
+       "answer": "FLIEGENPILZ",
+       "key": 1
+      },
+      {
+       "clue": "Womit brät Papa die Pilze?",
+       "answer": "ZWIEBELN",
+       "key": 0
+      }
+     ],
+     "solution": "PILZ",
+     "text": "pilze"
+    },
+    {
+     "kind": "pairs",
+     "task": "Silbenrätsel: Welche Silben gehören zusammen? Alle Wörter stehen in den Lesetexten.",
+     "review": "Wie geht das Wort weiter?",
+     "pairs": [
+      {
+       "id": "d3-rz-sil-le",
+       "a": "Le",
+       "b": "der-ho-se"
+      },
+      {
+       "id": "d3-rz-sil-eich",
+       "a": "Eich",
+       "b": "hörn-chen"
+      },
+      {
+       "id": "d3-rz-sil-gaen",
+       "a": "Gän",
+       "b": "se-stall"
+      },
+      {
+       "id": "d3-rz-sil-pfif",
+       "a": "Pfif",
+       "b": "fer-lin-ge"
+      },
+      {
+       "id": "d3-rz-sil-zwie",
+       "a": "Zwie",
+       "b": "beln"
+      }
+     ]
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-k-k-o-o-b-b-e-e-l-l",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Flocke sorgt vor“ ist versteckt?",
+     "head": [
+      "11",
+      "15",
+      "2",
+      "5",
+      "12"
+     ],
+     "rows": [
+      [
+       "?K|k",
+       "?O|o",
+       "?B|b",
+       "?E|e",
+       "?L|l"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-k-k-o-o-r-r-b-b",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Mit Papa im Pilzwald“ ist versteckt?",
+     "head": [
+      "11",
+      "15",
+      "18",
+      "2"
+     ],
+     "rows": [
+      [
+       "?K|k",
+       "?O|o",
+       "?R|r",
+       "?B|b"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "pilze"
+    }
+   ]
+  },
+  {
+   "title": "Rätsel: Der Herbstdrachen und Die neue Mitschülerin",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-drachen",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Wo tanzt der Drachen? Am …",
+       "answer": "HIMMEL",
+       "key": 0
+      },
+      {
+       "clue": "Wann basteln sie? In den Herbst…",
+       "answer": "FERIEN",
+       "key": 1
+      },
+      {
+       "clue": "Welche Farbe haben die Nasen am Ende?",
+       "answer": "ROT",
+       "key": 0
+      },
+      {
+       "clue": "Was sammeln sie? Bunte …",
+       "answer": "BLÄTTER",
+       "key": 0
+      },
+      {
+       "clue": "Woraus ist der Drachenschwanz?",
+       "answer": "SCHLEIFEN",
+       "key": 0
+      },
+      {
+       "clue": "Worin malt Aylin den Drachen?",
+       "answer": "TAGEBUCH",
+       "key": 0
+      }
+     ],
+     "solution": "HERBST",
+     "text": "drachen"
+    },
+    {
+     "kind": "kreuz",
+     "id": "d3-rz-kz-sofia",
+     "task": "Kreuzworträtsel: Die gelben Kästchen ergeben das Lösungswort.",
+     "rows": [
+      {
+       "clue": "Was leiht Ben Sofia?",
+       "answer": "RADIERGUMMI",
+       "key": 6
+      },
+      {
+       "clue": "Welche Farbe haben Sofias Haare?",
+       "answer": "SCHWARZ",
+       "key": 5
+      },
+      {
+       "clue": "Was zeigt Ben ihr?",
+       "answer": "WERKRAUM",
+       "key": 5
+      },
+      {
+       "clue": "Wo steht Sofia in der Pause? Am …",
+       "answer": "ZAUN",
+       "key": 0
+      },
+      {
+       "clue": "Woher kommt Sofia?",
+       "answer": "ITALIEN",
+       "key": 0
+      },
+      {
+       "clue": "Womit kommt Emma?",
+       "answer": "SPRINGSEIL",
+       "key": 7
+      }
+     ],
+     "solution": "GRAZIE",
+     "text": "sofia"
+    },
+    {
+     "kind": "pairs",
+     "task": "Silbenrätsel: Welche Silben gehören zusammen? Alle Wörter stehen in den Lesetexten.",
+     "review": "Wie geht das Wort weiter?",
+     "pairs": [
+      {
+       "id": "d3-rz-sil-dra",
+       "a": "Dra",
+       "b": "chen"
+      },
+      {
+       "id": "d3-rz-sil-kas",
+       "a": "Kas",
+       "b": "ta-ni-en"
+      },
+      {
+       "id": "d3-rz-sil-ta",
+       "a": "Ta",
+       "b": "fel"
+      },
+      {
+       "id": "d3-rz-sil-spring",
+       "a": "Spring",
+       "b": "seil"
+      },
+      {
+       "id": "d3-rz-sil-ra",
+       "a": "Ra",
+       "b": "dier-gum-mi"
+      }
+     ]
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-d-d-r-r-a-a-c-c-h-h-e-e-n-n",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Der Herbstdrachen“ ist versteckt?",
+     "head": [
+      "4",
+      "18",
+      "1",
+      "3",
+      "8",
+      "5",
+      "14"
+     ],
+     "rows": [
+      [
+       "?D|d",
+       "?R|r",
+       "?A|a",
+       "?C|c",
+       "?H|h",
+       "?E|e",
+       "?N|n"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-rz-gh-c-c-i-i-a-a-o-o",
+     "task": "Geheimcode: Jede Zahl ist ein Buchstabe. Welches Wort aus dem Text „Die neue Mitschülerin“ ist versteckt?",
+     "head": [
+      "3",
+      "9",
+      "1",
+      "15"
+     ],
+     "rows": [
+      [
+       "?C|c",
+       "?I|i",
+       "?A|a",
+       "?O|o"
+      ]
+     ],
+     "prompt": "A=1 B=2 C=3 D=4 E=5 F=6 G=7 H=8 I=9 J=10 K=11 L=12 M=13 N=14 O=15 P=16 Q=17 R=18 S=19 T=20 U=21 V=22 W=23 X=24 Y=25 Z=26",
+     "showPrompt": true,
+     "text": "sofia"
+    }
+   ]
+  }
+ ]
+}

@@ -13,9 +13,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-haus",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Haus",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Haus",
       "Maus",
@@ -26,9 +26,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-baum",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Baum",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Baum",
       "Raum",
@@ -39,9 +39,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-hund",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Hund",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Hund",
       "Mund",
@@ -52,9 +52,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-tisch",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Tisch",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Tisch",
       "Fisch",
@@ -65,9 +65,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-wald",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Wald",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Wald",
       "Wand",
@@ -78,9 +78,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-rose",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Rose",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Rose",
       "Hose",
@@ -91,9 +91,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-nase",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Nase",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Nase",
       "Hase",
@@ -104,9 +104,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-kanne",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Kanne",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Kanne",
       "Tanne",
@@ -117,9 +117,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-ziege",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Ziege",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Ziege",
       "Wiege",
@@ -130,9 +130,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-ball",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Ball",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Ball",
       "Bild",
@@ -143,9 +143,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-stein",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Stein",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Stein",
       "Stern",
@@ -156,9 +156,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-k-zahn",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Zahn",
-     "ms": 900,
+     "stay": true,
      "options": [
       "Zahn",
       "Zahl",
@@ -176,9 +176,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-schneemann",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Schneemann",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Schneemann",
       "Schneeball",
@@ -189,9 +189,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-kinderwagen",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Kinderwagen",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Kinderwagen",
       "Kindergarten",
@@ -202,9 +202,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-sonnenblume",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Sonnenblume",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Sonnenblume",
       "Sonnenbrille",
@@ -215,9 +215,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-regenbogen",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Regenbogen",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Regenbogen",
       "Regenschirm",
@@ -228,9 +228,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-feuerwehr",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Feuerwehr",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Feuerwehr",
       "Feuerwerk",
@@ -241,9 +241,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-briefmarke",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Briefmarke",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Briefmarke",
       "Briefkasten",
@@ -254,9 +254,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-bahnhof",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Bahnhof",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Bahnhof",
       "Bauernhof",
@@ -267,9 +267,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-tierheim",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Tierheim",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Tierheim",
       "Tierarzt",
@@ -280,9 +280,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-turnschuh",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Turnschuh",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Turnschuh",
       "Handschuh",
@@ -293,9 +293,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-l-haustuer",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Haustür",
-     "ms": 1100,
+     "stay": true,
      "options": [
       "Haustür",
       "Hausnummer",
@@ -313,9 +313,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-biene",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Biene",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Biene",
       "Birne",
@@ -326,9 +326,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-stuhl",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Stuhl",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Stuhl",
       "Stahl",
@@ -339,9 +339,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-wiese",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Wiese",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Wiese",
       "Riese",
@@ -352,9 +352,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-leiter",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Leiter",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Leiter",
       "Liter",
@@ -365,9 +365,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-nebel",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Nebel",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Nebel",
       "Nabel",
@@ -378,9 +378,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-feder",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Feder",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Feder",
       "Fieber",
@@ -391,9 +391,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-bruder",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Bruder",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Bruder",
       "Ruder",
@@ -404,9 +404,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-mantel",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Mantel",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Mantel",
       "Mandel",
@@ -417,9 +417,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-kiste",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Kiste",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Kiste",
       "Küste",
@@ -430,9 +430,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-mond",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Mond",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Mond",
       "Mund",
@@ -443,9 +443,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-ofen",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Ofen",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Ofen",
       "offen",
@@ -456,9 +456,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-f-schaf",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Schaf",
-     "ms": 700,
+     "stay": true,
      "options": [
       "Schaf",
       "Schal",
@@ -476,9 +476,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-der-rote-ball",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "der rote Ball",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "der rote Ball",
       "der rote Bus",
@@ -489,9 +489,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-ein-kleiner-hund",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "ein kleiner Hund",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "ein kleiner Hund",
       "ein kleiner Mund",
@@ -502,9 +502,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-im-gruenen-wald",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "im grünen Wald",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "im grünen Wald",
       "im grünen Feld",
@@ -515,9 +515,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-drei-bunte-voegel",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "drei bunte Vögel",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "drei bunte Vögel",
       "drei bunte Kugeln",
@@ -528,9 +528,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-auf-dem-tisch",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "auf dem Tisch",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "auf dem Tisch",
       "unter dem Tisch",
@@ -541,9 +541,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-mit-dem-fahrrad",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "mit dem Fahrrad",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "mit dem Fahrrad",
       "mit dem Fußball",
@@ -554,9 +554,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-eine-warme-jacke",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "eine warme Jacke",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "eine warme Jacke",
       "eine warme Decke",
@@ -567,9 +567,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-g-hinter-dem-haus",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "hinter dem Haus",
-     "ms": 1300,
+     "stay": true,
      "options": [
       "hinter dem Haus",
       "hinter der Maus",
@@ -587,9 +587,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-der-hund-schlaeft-im-korb",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Der Hund schläft im Korb.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Der Hund schläft im Korb.",
       "Der Hund spielt im Korb.",
@@ -600,9 +600,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-lisa-trinkt-warmen-tee",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Lisa trinkt warmen Tee.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Lisa trinkt warmen Tee.",
       "Lisa trinkt warme Milch.",
@@ -613,9 +613,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-wir-fahren-ans-meer",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Wir fahren ans Meer.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Wir fahren ans Meer.",
       "Wir fahren aufs Meer.",
@@ -626,9 +626,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-die-katze-faengt-eine-maus",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Die Katze fängt eine Maus.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Die Katze fängt eine Maus.",
       "Die Katze sieht eine Maus.",
@@ -639,9 +639,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-im-winter-schneit-es-oft",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Im Winter schneit es oft.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Im Winter schneit es oft.",
       "Im Winter regnet es oft.",
@@ -652,9 +652,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-opa-liest-die-zeitung",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Opa liest die Zeitung.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Opa liest die Zeitung.",
       "Oma liest die Zeitung.",
@@ -665,9 +665,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-der-zug-kommt-zu-spaet",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Der Zug kommt zu spät.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Der Zug kommt zu spät.",
       "Der Zug kommt zu früh.",
@@ -678,9 +678,9 @@
     {
      "kind": "flash",
      "id": "d3-bz-s-mein-bruder-baut-eine-burg",
-     "task": "Blitzlesen: Was stand da?",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
      "word": "Mein Bruder baut eine Burg.",
-     "ms": 1800,
+     "stay": true,
      "options": [
       "Mein Bruder baut eine Burg.",
       "Mein Bruder malt eine Burg.",

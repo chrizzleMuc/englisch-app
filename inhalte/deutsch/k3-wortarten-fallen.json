@@ -1,0 +1,847 @@
+{
+ "id": "d3-wortarten-fallen",
+ "type": "schule",
+ "title_de": "Wortarten-Fallen und Regelfragen",
+ "image": "🪤",
+ "color": "#3b6fd8",
+ "lessons": [
+  {
+   "title": "Wortarten-Fallen",
+   "icon": "🪤",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-sehr",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„sehr“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-viel",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„viel“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-trotzdem",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„trotzdem“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-oft",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„oft“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-gern",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„gern“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-nicht",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„nicht“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-dort",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„dort“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-fa-auch",
+     "task": "Welche Wortart ist das? Pass auf, das ist eine Falle!",
+     "prompt": "„auch“",
+     "options": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "answer": "keins davon",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+     "regel": "wortarten-fallen"
+    }
+   ],
+   "regel": "wortarten-fallen"
+  },
+  {
+   "title": "Sortieren mit Fallen 1",
+   "icon": "🗂️",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Nomen, Verb, Adjektiv oder keins davon? Sortiere!",
+     "review": "Welche Wortart?",
+     "groups": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "items": [
+      {
+       "id": "d3-wf-s1-schule",
+       "text": "Schule",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s1-freude",
+       "text": "Freude",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s1-hund",
+       "text": "Hund",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s1-blume",
+       "text": "Blume",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s1-springen",
+       "text": "springen",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s1-steht",
+       "text": "steht",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s1-lacht",
+       "text": "lacht",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s1-malen",
+       "text": "malen",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s1-rot",
+       "text": "rot",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s1-roter",
+       "text": "roter",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s1-muede",
+       "text": "müde",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s1-schnell",
+       "text": "schnell",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s1-sehr",
+       "text": "sehr",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s1-oft",
+       "text": "oft",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s1-nicht",
+       "text": "nicht",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s1-dort",
+       "text": "dort",
+       "group": "keins davon"
+      }
+     ],
+     "regel": "wortarten-fallen"
+    }
+   ]
+  },
+  {
+   "title": "Sortieren mit Fallen 2",
+   "icon": "🗂️",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Nomen, Verb, Adjektiv oder keins davon? Sortiere!",
+     "review": "Welche Wortart?",
+     "groups": [
+      "Nomen",
+      "Verb",
+      "Adjektiv",
+      "keins davon"
+     ],
+     "items": [
+      {
+       "id": "d3-wf-s2-mut",
+       "text": "Mut",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s2-tante",
+       "text": "Tante",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s2-wald",
+       "text": "Wald",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s2-kakao",
+       "text": "Kakao",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-wf-s2-isst",
+       "text": "isst",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s2-singen",
+       "text": "singen",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s2-fliegt",
+       "text": "fliegt",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s2-weiss",
+       "text": "weiß",
+       "group": "Verb"
+      },
+      {
+       "id": "d3-wf-s2-blauen",
+       "text": "blauen",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s2-kalt",
+       "text": "kalt",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s2-lustige",
+       "text": "lustige",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s2-weich",
+       "text": "weich",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d3-wf-s2-viel",
+       "text": "viel",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s2-trotzdem",
+       "text": "trotzdem",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s2-gern",
+       "text": "gern",
+       "group": "keins davon"
+      },
+      {
+       "id": "d3-wf-s2-auch",
+       "text": "auch",
+       "group": "keins davon"
+      }
+     ],
+     "regel": "wortarten-fallen"
+    }
+   ]
+  },
+  {
+   "title": "Im Text: blau, rot, grün",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-wf-mk-der-hund-nomen-steht-verb-se",
+     "task": "Male Nomen blau, Verben rot und Adjektive grün an. Achtung, Fallen: Manche Wörter bekommen keine Farbe!",
+     "text": "Der [Hund|Nomen] [steht|Verb] sehr [still|Adjektiv] im [Garten|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-wf-mk-lea-malt-verb-oft-mit-dem-ro",
+     "task": "Male Nomen blau, Verben rot und Adjektive grün an. Achtung, Fallen: Manche Wörter bekommen keine Farbe!",
+     "text": "Lea [malt|Verb] oft mit dem [roten|Adjektiv] [Stift|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-wf-mk-ich-esse-verb-gern-suesse-ad",
+     "task": "Male Nomen blau, Verben rot und Adjektive grün an. Achtung, Fallen: Manche Wörter bekommen keine Farbe!",
+     "text": "Ich [esse|Verb] gern [süße|Adjektiv] [Kirschen|Nomen], aber nicht [saure|Adjektiv].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-wf-mk-dort-liegt-verb-auch-ein-bla",
+     "task": "Male Nomen blau, Verben rot und Adjektive grün an. Achtung, Fallen: Manche Wörter bekommen keine Farbe!",
+     "text": "Dort [liegt|Verb] auch ein [blauer|Adjektiv] [Ball|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "regel": "wortarten-fallen"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-wf-mk-es-regnet-verb-trotzdem-spie",
+     "task": "Male Nomen blau, Verben rot und Adjektive grün an. Achtung, Fallen: Manche Wörter bekommen keine Farbe!",
+     "text": "Es [regnet|Verb], trotzdem [spielen|Verb] die [Kinder|Nomen] viel im [nassen|Adjektiv] [Sand|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "regel": "wortarten-fallen"
+    }
+   ]
+  },
+  {
+   "title": "Nomen sortieren",
+   "icon": "👥",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Sind es Menschen, Tiere, Pflanzen oder Dinge?",
+     "review": "Menschen, Tiere, Pflanzen oder Dinge?",
+     "groups": [
+      "Menschen",
+      "Tiere",
+      "Pflanzen",
+      "Dinge"
+     ],
+     "items": [
+      {
+       "id": "d3-wf-ns-lehrerin",
+       "text": "Lehrerin",
+       "group": "Menschen"
+      },
+      {
+       "id": "d3-wf-ns-opa",
+       "text": "Opa",
+       "group": "Menschen"
+      },
+      {
+       "id": "d3-wf-ns-baecker",
+       "text": "Bäcker",
+       "group": "Menschen"
+      },
+      {
+       "id": "d3-wf-ns-freundin",
+       "text": "Freundin",
+       "group": "Menschen"
+      },
+      {
+       "id": "d3-wf-ns-fuchs",
+       "text": "Fuchs",
+       "group": "Tiere"
+      },
+      {
+       "id": "d3-wf-ns-igel",
+       "text": "Igel",
+       "group": "Tiere"
+      },
+      {
+       "id": "d3-wf-ns-schnecke",
+       "text": "Schnecke",
+       "group": "Tiere"
+      },
+      {
+       "id": "d3-wf-ns-adler",
+       "text": "Adler",
+       "group": "Tiere"
+      },
+      {
+       "id": "d3-wf-ns-tulpe",
+       "text": "Tulpe",
+       "group": "Pflanzen"
+      },
+      {
+       "id": "d3-wf-ns-eiche",
+       "text": "Eiche",
+       "group": "Pflanzen"
+      },
+      {
+       "id": "d3-wf-ns-gras",
+       "text": "Gras",
+       "group": "Pflanzen"
+      },
+      {
+       "id": "d3-wf-ns-kaktus",
+       "text": "Kaktus",
+       "group": "Pflanzen"
+      },
+      {
+       "id": "d3-wf-ns-schere",
+       "text": "Schere",
+       "group": "Dinge"
+      },
+      {
+       "id": "d3-wf-ns-tasse",
+       "text": "Tasse",
+       "group": "Dinge"
+      },
+      {
+       "id": "d3-wf-ns-fahrrad",
+       "text": "Fahrrad",
+       "group": "Dinge"
+      },
+      {
+       "id": "d3-wf-ns-lampe",
+       "text": "Lampe",
+       "group": "Dinge"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wortwolke: Adjektive finden",
+   "icon": "☁️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-wf-wo-haus-bunt-adjektiv-laufen-kl",
+     "task": "Wortwolke: Finde alle Adjektive und male sie grün an!",
+     "text": "Haus [bunt|Adjektiv] laufen [klein|Adjektiv] Baum sehr [lustig|Adjektiv] singt [weich|Adjektiv] Katze oft [hell|Adjektiv] Tisch [nass|Adjektiv] gern",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "cloud": true
+    },
+    {
+     "kind": "mark",
+     "id": "d3-wf-wo-schnelle-adjektiv-wolke-spri",
+     "task": "Wortwolke: Finde alle Adjektive und male sie grün an!",
+     "text": "[schnelle|Adjektiv] Wolke springen [dunkel|Adjektiv] auch [süß|Adjektiv] Ball schreibt [laute|Adjektiv] nicht Blume [freundlich|Adjektiv] dort",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "why": {
+      "sehr": "„sehr“ ist kein Verb (man sagt nicht „ich sehre“) und kein Adjektiv („Der Ball ist sehr“ geht nicht).",
+      "viel": "„viel“ sagt, wie viel. Ein Verb ist es nicht: Man sagt nicht „ich viele“.",
+      "trotzdem": "„trotzdem“ ist weder Nomen noch Verb noch Adjektiv. Es verbindet Gedanken.",
+      "oft": "„oft“ sagt, wie häufig etwas passiert. „ich ofte“ gibt es nicht, also kein Verb.",
+      "gern": "„gern“ ist kein Verb: „ich gerne“ ist kein Tun. Das Verb im Satz ist ein anderes Wort.",
+      "nicht": "„nicht“ verneint nur. Man kann nichts damit tun, also kein Verb.",
+      "dort": "„dort“ sagt, wo etwas ist. Kein Nomen (kein der/die/das davor), kein Verb.",
+      "auch": "„auch“ ist ein kleines Füllwort. Keine der drei Wortarten.",
+      "und": "„und“ verbindet Wörter. Keine der drei Wortarten."
+     },
+     "cloud": true
+    }
+   ]
+  },
+  {
+   "title": "Regelfragen",
+   "icon": "❓",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-woran-erkennst-du-nomen",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Woran erkennst du Nomen?",
+     "options": [
+      "Man kann der, die oder das davorsetzen.",
+      "Sie sagen, was jemand tut.",
+      "Sie sagen, wie etwas ist.",
+      "Sie stehen immer am Satzanfang."
+     ],
+     "answer": "Man kann der, die oder das davorsetzen.",
+     "bigOptions": true,
+     "explain": "Artikelprobe: der Hund, die Freude. Nomen schreibt man groß."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-woran-erkennst-du-verben",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Woran erkennst du Verben?",
+     "options": [
+      "Man kann ich, du, er davorsetzen, und das Wort verändert sich.",
+      "Man schreibt sie groß.",
+      "Sie stehen immer hinter einem Artikel.",
+      "Jedes kurze Wort ist ein Verb."
+     ],
+     "answer": "Man kann ich, du, er davorsetzen, und das Wort verändert sich.",
+     "bigOptions": true,
+     "explain": "ich-Probe: ich laufe, du läufst, er läuft. „sehr“ oder „oft“ kann man so nicht verändern."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-woran-erkennst-du-adjektive",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Woran erkennst du Adjektive?",
+     "options": [
+      "Man kann fragen: Wie ist es? Und man kann sie oft steigern.",
+      "Sie haben immer einen Artikel.",
+      "Sie sagen, was jemand tut.",
+      "Sie enden immer auf -en."
+     ],
+     "answer": "Man kann fragen: Wie ist es? Und man kann sie oft steigern.",
+     "bigOptions": true,
+     "explain": "Wie ist der Ball? rot. schnell – schneller – am schnellsten."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-vor-welcher-wortart-stehen-a",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Vor welcher Wortart stehen Artikel?",
+     "options": [
+      "vor Nomen",
+      "vor Verben",
+      "vor Adjektiven allein",
+      "am Satzende"
+     ],
+     "answer": "vor Nomen",
+     "bigOptions": true,
+     "explain": "Artikel begleiten Nomen. Manchmal steht ein Adjektiv dazwischen: der rote Ball."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-wie-schreibt-man-nomen",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Wie schreibt man Nomen?",
+     "options": [
+      "groß",
+      "klein",
+      "mal groß, mal klein"
+     ],
+     "answer": "groß",
+     "bigOptions": true,
+     "explain": "Nomen schreibt man immer groß."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-welches-wort-kann-man-steige",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Welches Wort kann man steigern?",
+     "options": [
+      "schnell",
+      "laufen",
+      "Tisch",
+      "sehr"
+     ],
+     "answer": "schnell",
+     "bigOptions": true,
+     "explain": "schnell – schneller – am schnellsten. Das geht nur mit Adjektiven."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-ist-sehr-ein-verb",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Ist „sehr“ ein Verb?",
+     "options": [
+      "Nein, man kann nicht „ich sehre“ sagen.",
+      "Ja, weil es kurz ist.",
+      "Ja, weil es klein geschrieben wird."
+     ],
+     "answer": "Nein, man kann nicht „ich sehre“ sagen.",
+     "bigOptions": true,
+     "explain": "Klein geschrieben heißt nicht Verb. Mach die ich-Probe!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-welche-wortart-ist-blauen-in",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Welche Wortart ist „blauen“ in „die blauen Schuhe“?",
+     "options": [
+      "Adjektiv",
+      "Nomen",
+      "Verb"
+     ],
+     "answer": "Adjektiv",
+     "bigOptions": true,
+     "explain": "Wie sind die Schuhe? blau. Die Endung -en ändert nichts: Es bleibt ein Adjektiv."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-welche-wortart-ist-steht-in",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Welche Wortart ist „steht“ in „Der Baum steht im Wald“?",
+     "options": [
+      "Verb",
+      "Adjektiv",
+      "Nomen"
+     ],
+     "answer": "Verb",
+     "bigOptions": true,
+     "explain": "ich stehe, er steht: Das ist ein Verb."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-wf-rf-welche-probe-zeigt-dir-ein-v",
+     "task": "Regelfrage: Was stimmt?",
+     "prompt": "Welche Probe zeigt dir ein Verb?",
+     "options": [
+      "ich-Probe: ich laufe",
+      "Artikelprobe: der Lauf",
+      "Wie-Probe: Wie ist es?"
+     ],
+     "answer": "ich-Probe: ich laufe",
+     "bigOptions": true,
+     "explain": "Mit der ich-Probe findest du Verben."
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

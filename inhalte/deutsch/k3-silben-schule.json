@@ -1,0 +1,787 @@
+{
+ "id": "d3-silben-schule",
+ "type": "schule",
+ "title_de": "Silbenhäuschen und Silben trennen",
+ "image": "🏠",
+ "color": "#d9a400",
+ "lessons": [
+  {
+   "title": "Die drei Silbenhäuschen",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-sh-was-ma-len-die-erste-silbe-endet",
+     "task": "Silbenhäuschen A",
+     "prompt": "ma-len: Die erste Silbe endet mit einem Selbstlaut. Wie klingt das a?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Häuschen A: Die erste Silbe ist offen (ma-), der Selbstlaut klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-was-hal-ten-zwischen-den-selbstl",
+     "task": "Silbenhäuschen B",
+     "prompt": "hal-ten: Zwischen den Selbstlauten stehen zwei Mitlaute. Sind sie gleich?",
+     "options": [
+      "nein, l und t sind verschieden",
+      "ja, zweimal der gleiche"
+     ],
+     "answer": "nein, l und t sind verschieden",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Häuschen B: Zwei verschiedene Mitlaute. Einer kommt in die erste Silbe, einer in die zweite: hal-ten."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-was-ren-nen-welche-mitlaute-steh",
+     "task": "Silbenhäuschen C",
+     "prompt": "ren-nen: Welche Mitlaute stehen zwischen den Selbstlauten?",
+     "options": [
+      "zweimal n",
+      "n und t",
+      "gar keiner"
+     ],
+     "answer": "zweimal n",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Häuschen C: Doppelter Mitlaut. Man trennt genau dazwischen: ren-nen. Der Selbstlaut davor klingt kurz."
+    },
+    {
+     "kind": "sort",
+     "task": "Sprich und klatsche das Wort. In welches Silbenhäuschen gehört es?",
+     "review": "Welches Silbenhäuschen? A: langer Selbstlaut am Silbenende, B: zwei verschiedene Mitlaute, C: doppelter Mitlaut",
+     "groups": [
+      "Häuschen A: ma-len",
+      "Häuschen B: hal-ten",
+      "Häuschen C: ren-nen"
+     ],
+     "items": [
+      {
+       "id": "d3-sh-1-ma-len",
+       "text": "ma-len",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-1-ta-fel",
+       "text": "Ta-fel",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-1-le-sen",
+       "text": "le-sen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-1-ho-se",
+       "text": "Ho-se",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-1-hal-ten",
+       "text": "hal-ten",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-1-tin-te",
+       "text": "Tin-te",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-1-gar-ten",
+       "text": "Gar-ten",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-1-kan-te",
+       "text": "Kan-te",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-1-ren-nen",
+       "text": "ren-nen",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-1-num-mer",
+       "text": "Num-mer",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-1-son-ne",
+       "text": "Son-ne",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-1-pup-pe",
+       "text": "Pup-pe",
+       "group": "Häuschen C: ren-nen"
+      }
+     ]
+    }
+   ],
+   "regel": "silbenhaeuschen"
+  },
+  {
+   "title": "Silbenhäuschen üben",
+   "icon": "🏡",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Sprich und klatsche das Wort. In welches Silbenhäuschen gehört es?",
+     "review": "Welches Silbenhäuschen? A: langer Selbstlaut am Silbenende, B: zwei verschiedene Mitlaute, C: doppelter Mitlaut",
+     "groups": [
+      "Häuschen A: ma-len",
+      "Häuschen B: hal-ten",
+      "Häuschen C: ren-nen"
+     ],
+     "items": [
+      {
+       "id": "d3-sh-2-na-se",
+       "text": "Na-se",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-ro-se",
+       "text": "Ro-se",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-blu-me",
+       "text": "Blu-me",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-sa-gen",
+       "text": "sa-gen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-ha-se",
+       "text": "Ha-se",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-re-gen",
+       "text": "Re-gen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-2-wol-ke",
+       "text": "Wol-ke",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-lam-pe",
+       "text": "Lam-pe",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-hun-de",
+       "text": "Hun-de",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-ker-ze",
+       "text": "Ker-ze",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-bir-ne",
+       "text": "Bir-ne",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-kin-der",
+       "text": "Kin-der",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-2-tan-ne",
+       "text": "Tan-ne",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-2-mut-ter",
+       "text": "Mut-ter",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-2-kas-se",
+       "text": "Kas-se",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-2-wel-le",
+       "text": "Wel-le",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-2-rol-ler",
+       "text": "Rol-ler",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-2-mes-ser",
+       "text": "Mes-ser",
+       "group": "Häuschen C: ren-nen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Silbenhäuschen: Profi",
+   "icon": "🏘️",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Sprich und klatsche das Wort. In welches Silbenhäuschen gehört es?",
+     "review": "Welches Silbenhäuschen? A: langer Selbstlaut am Silbenende, B: zwei verschiedene Mitlaute, C: doppelter Mitlaut",
+     "groups": [
+      "Häuschen A: ma-len",
+      "Häuschen B: hal-ten",
+      "Häuschen C: ren-nen"
+     ],
+     "items": [
+      {
+       "id": "d3-sh-3-bo-den",
+       "text": "Bo-den",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-tra-gen",
+       "text": "tra-gen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-o-fen",
+       "text": "O-fen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-ru-fen",
+       "text": "ru-fen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-kro-ne",
+       "text": "Kro-ne",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-wa-gen",
+       "text": "Wa-gen",
+       "group": "Häuschen A: ma-len"
+      },
+      {
+       "id": "d3-sh-3-pil-ze",
+       "text": "Pil-ze",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-ber-ge",
+       "text": "Ber-ge",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-mar-ke",
+       "text": "Mar-ke",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-hel-fer",
+       "text": "Hel-fer",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-wur-zel",
+       "text": "Wur-zel",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-tan-te",
+       "text": "Tan-te",
+       "group": "Häuschen B: hal-ten"
+      },
+      {
+       "id": "d3-sh-3-zim-mer",
+       "text": "Zim-mer",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-3-him-mel",
+       "text": "Him-mel",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-3-tas-se",
+       "text": "Tas-se",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-3-loef-fel",
+       "text": "Löf-fel",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-3-bril-le",
+       "text": "Bril-le",
+       "group": "Häuschen C: ren-nen"
+      },
+      {
+       "id": "d3-sh-3-wip-pe",
+       "text": "Wip-pe",
+       "group": "Häuschen C: ren-nen"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-ro-se",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Ro-se",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-rol-ler",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Rol-ler",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-bo-den",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Bo-den",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-bril-le",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Bril-le",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-kro-ne",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Kro-ne",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-sh-kl-wip-pe",
+     "task": "Sprich langsam und klatsche: Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Wip-pe",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Offene Silbe (Häuschen A): lang. Doppelter Mitlaut (Häuschen C): kurz."
+    }
+   ]
+  },
+  {
+   "title": "Trenne die Silben durch Striche",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "syllables",
+     "id": "d3-st-erdbeere",
+     "word": "Erdbeere",
+     "answer": "Erd-bee-re"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-himbeere",
+     "word": "Himbeere",
+     "answer": "Him-bee-re"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-brombeere",
+     "word": "Brombeere",
+     "answer": "Brom-bee-re"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-zebra",
+     "word": "Zebra",
+     "answer": "Ze-bra"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-schlange",
+     "word": "Schlange",
+     "answer": "Schlan-ge"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-sandburg",
+     "word": "Sandburg",
+     "answer": "Sand-burg"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-weintrauben",
+     "word": "Weintrauben",
+     "answer": "Wein-trau-ben"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-elefant",
+     "word": "Elefant",
+     "answer": "E-le-fant"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-kaenguru",
+     "word": "Känguru",
+     "answer": "Kän-gu-ru"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-leopard",
+     "word": "Leopard",
+     "answer": "Le-o-pard"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-jaguar",
+     "word": "Jaguar",
+     "answer": "Ja-gu-ar"
+    }
+   ],
+   "regel": "trennen"
+  },
+  {
+   "title": "Klatschen: Wie viele Silben?",
+   "icon": "👏",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-elefant",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Elefant",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: E-le-fant"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-kaenguru",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Känguru",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Kän-gu-ru"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-leopard",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Leopard",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Le-o-pard"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-jaguar",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Jaguar",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Ja-gu-ar"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-schmetterling",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Schmetterling",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Schmet-ter-ling"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-nest",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Nest",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Nest hat nur eine Silbe. Man kann es nicht trennen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-frosch",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Frosch",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Frosch hat nur eine Silbe. Man kann es nicht trennen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-weintrauben",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Weintrauben",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Wein-trau-ben"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-hai",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Hai",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Hai hat nur eine Silbe. Man kann es nicht trennen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-st-anz-zebra",
+     "task": "Klatsche das Wort langsam. Wie viele Silben hat es?",
+     "prompt": "Zebra",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "2",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Geklatscht: Ze-bra"
+    }
+   ]
+  },
+  {
+   "title": "Trennen oder nicht?",
+   "icon": "🐸",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "syllables",
+     "id": "d3-st-giraffe",
+     "word": "Giraffe",
+     "answer": "Gi-raf-fe"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-krokodil",
+     "word": "Krokodil",
+     "answer": "Kro-ko-dil"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-banane",
+     "word": "Banane",
+     "answer": "Ba-na-ne"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-apfel",
+     "word": "Apfel",
+     "answer": "Ap-fel"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-schmetterling",
+     "word": "Schmetterling",
+     "answer": "Schmet-ter-ling"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-eidechse",
+     "word": "Eidechse",
+     "answer": "Ei-dech-se"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-kaninchen",
+     "word": "Kaninchen",
+     "answer": "Ka-nin-chen"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-kirsche",
+     "word": "Kirsche",
+     "answer": "Kir-sche"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-erbse",
+     "word": "Erbse",
+     "answer": "Erb-se"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-nest",
+     "word": "Nest",
+     "answer": "Nest"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-frosch",
+     "word": "Frosch",
+     "answer": "Frosch"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-hai",
+     "word": "Hai",
+     "answer": "Hai"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-ball",
+     "word": "Ball",
+     "answer": "Ball"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-pferd",
+     "word": "Pferd",
+     "answer": "Pferd"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-schaf",
+     "word": "Schaf",
+     "answer": "Schaf"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-wurm",
+     "word": "Wurm",
+     "answer": "Wurm"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-st-ein-fuchs",
+     "word": "Fuchs",
+     "answer": "Fuchs"
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

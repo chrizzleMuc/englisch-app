@@ -1,0 +1,875 @@
+{
+ "id": "d3-fachwoerter",
+ "type": "schule",
+ "title_de": "Fachwörter: Steigern, Einzahl, Artikel",
+ "image": "🎓",
+ "color": "#1f9d5c",
+ "lessons": [
+  {
+   "title": "Grundstufe und Vergleichsstufen",
+   "icon": "🪜",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-gross-groesser-am-groessten",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "groß – größer – am größten: Was ist „größer“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "1. Vergleichsstufe (Komparativ)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-schnell-schneller-am-schnell",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "schnell – schneller – am schnellsten: Was ist „am schnellsten“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "2. Vergleichsstufe (Superlativ)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-klein-kleiner-am-kleinsten-w",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "klein – kleiner – am kleinsten: Was ist „klein“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "Grundstufe",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-laut-lauter-am-lautesten-was",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "laut – lauter – am lautesten: Was ist „lauter“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "1. Vergleichsstufe (Komparativ)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-hell-heller-am-hellsten-was",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "hell – heller – am hellsten: Was ist „am hellsten“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "2. Vergleichsstufe (Superlativ)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-st-dick-dicker-am-dicksten-was",
+     "task": "Wie heißt das Fachwort?",
+     "prompt": "dick – dicker – am dicksten: Was ist „dick“?",
+     "options": [
+      "Grundstufe",
+      "1. Vergleichsstufe (Komparativ)",
+      "2. Vergleichsstufe (Superlativ)"
+     ],
+     "answer": "Grundstufe",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Grundstufe: so ist es. 1. Vergleichsstufe (Komparativ): -er. 2. Vergleichsstufe (Superlativ): am …sten.",
+     "regel": "fachwoerter"
+    }
+   ],
+   "regel": "fachwoerter"
+  },
+  {
+   "title": "Steigerungstabelle",
+   "icon": "📋",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fw-tab-klein-kleiner-am-kleinsten",
+     "task": "Fülle die Lücken aus: Grundstufe – 1. Vergleichsstufe – 2. Vergleichsstufe",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "klein",
+       "?kleiner",
+       "?am kleinsten"
+      ],
+      [
+       "?schnell",
+       "schneller",
+       "?am schnellsten"
+      ],
+      [
+       "?hell",
+       "?heller",
+       "am hellsten"
+      ],
+      [
+       "leise",
+       "?leiser",
+       "?am leisesten"
+      ]
+     ],
+     "regel": "fachwoerter"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fw-tab-schoen-schoener-am-schoenste",
+     "task": "Fülle die Lücken aus: Grundstufe – 1. Vergleichsstufe – 2. Vergleichsstufe",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "?schön",
+       "schöner",
+       "?am schönsten"
+      ],
+      [
+       "?dick",
+       "?dicker",
+       "am dicksten"
+      ],
+      [
+       "lang",
+       "?länger",
+       "?am längsten"
+      ],
+      [
+       "?weich",
+       "weicher",
+       "?am weichsten"
+      ]
+     ],
+     "regel": "fachwoerter"
+    }
+   ]
+  },
+  {
+   "title": "Ausnahmen: gut, viel, hoch",
+   "icon": "⭐",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fw-aus-gut-besser-am-besten",
+     "task": "Diese Wörter steigert man ganz anders. Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "gut",
+       "?besser",
+       "?am besten"
+      ],
+      [
+       "?viel",
+       "mehr",
+       "?am meisten"
+      ],
+      [
+       "hoch",
+       "?höher",
+       "?am höchsten"
+      ]
+     ],
+     "explain": "Ausnahmen: gut – besser – am besten, viel – mehr – am meisten, hoch – höher – am höchsten (ohne c!)."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-aus-mein-bild-ist-gut-aber-deins",
+     "task": "Was ist richtig?",
+     "prompt": "Mein Bild ist gut, aber deins ist …",
+     "options": [
+      "besser",
+      "guter",
+      "güter"
+     ],
+     "answer": "besser",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-aus-tim-hat-viele-murmeln-lea-ha",
+     "task": "Was ist richtig?",
+     "prompt": "Tim hat viele Murmeln, Lea hat noch …",
+     "options": [
+      "mehr",
+      "vieler",
+      "mehrer"
+     ],
+     "answer": "mehr",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-aus-der-turm-ist-am",
+     "task": "Was ist richtig?",
+     "prompt": "Der Turm ist am …",
+     "options": [
+      "höchsten",
+      "hochsten",
+      "hochesten"
+     ],
+     "answer": "höchsten",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Steigern mit Umlaut",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fw-uml-alt-aelter-am-aeltesten",
+     "task": "Hier kommt ein Umlaut dazu (a → ä, o → ö, u → ü). Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "alt",
+       "?älter",
+       "?am ältesten"
+      ],
+      [
+       "?kalt",
+       "kälter",
+       "?am kältesten"
+      ],
+      [
+       "?warm",
+       "?wärmer",
+       "am wärmsten"
+      ]
+     ]
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fw-uml-gross-groesser-am-groessten",
+     "task": "Hier kommt ein Umlaut dazu (a → ä, o → ö, u → ü). Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "groß",
+       "?größer",
+       "?am größten"
+      ],
+      [
+       "?klug",
+       "klüger",
+       "?am klügsten"
+      ],
+      [
+       "?krank",
+       "?kränker",
+       "am kränksten"
+      ]
+     ]
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fw-uml-kurz-kuerzer-am-kuerzesten",
+     "task": "Hier kommt ein Umlaut dazu (a → ä, o → ö, u → ü). Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "kurz",
+       "?kürzer",
+       "?am kürzesten"
+      ],
+      [
+       "?gesund",
+       "gesünder|gesunder",
+       "?am gesündesten|am gesundesten"
+      ],
+      [
+       "?schwarz",
+       "?schwärzer",
+       "am schwärzesten"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Steigern mit -esten",
+   "icon": "🔥",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fw-est-heiss-heisser-am-heissesten",
+     "task": "Nach s, ß, sch, t und z kommt -esten. Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "?heiß",
+       "heißer",
+       "?am heißesten"
+      ],
+      [
+       "?süß",
+       "?süßer",
+       "am süßesten"
+      ],
+      [
+       "nass",
+       "?nasser|nässer",
+       "?am nassesten|am nässesten"
+      ]
+     ],
+     "explain": "am heißesten, am süßesten, am frischesten: So kann man es besser sprechen."
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fw-est-frisch-frischer-am-frischest",
+     "task": "Nach s, ß, sch, t und z kommt -esten. Fülle die Lücken aus!",
+     "head": [
+      "Grundstufe",
+      "1. Vergleichsstufe",
+      "2. Vergleichsstufe"
+     ],
+     "rows": [
+      [
+       "?frisch",
+       "frischer",
+       "?am frischesten"
+      ],
+      [
+       "?laut",
+       "?lauter",
+       "am lautesten"
+      ],
+      [
+       "bunt",
+       "?bunter",
+       "?am buntesten"
+      ]
+     ],
+     "explain": "am heißesten, am süßesten, am frischesten: So kann man es besser sprechen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-est-der-sommer-war-am",
+     "task": "Was ist richtig?",
+     "prompt": "Der Sommer war am …",
+     "options": [
+      "heißesten",
+      "heißten",
+      "heißsten"
+     ],
+     "answer": "heißesten",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-est-dieses-brot-ist-am",
+     "task": "Was ist richtig?",
+     "prompt": "Dieses Brot ist am …",
+     "options": [
+      "frischesten",
+      "frischsten",
+      "frischten"
+     ],
+     "answer": "frischesten",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Umformen",
+   "icon": "🔁",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-der-schauer-ist-kalt",
+     "task": "Forme um: der kalte Schauer",
+     "prompt": "Der Schauer ist ___.",
+     "answer": "kalt",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-das-blatt-ist-bunt",
+     "task": "Forme um: das bunte Blatt",
+     "prompt": "Das Blatt ist ___.",
+     "answer": "bunt",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-die-katze-ist-muede",
+     "task": "Forme um: die müde Katze",
+     "prompt": "Die Katze ist ___.",
+     "answer": "müde",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-der-turm-ist-hoch",
+     "task": "Forme um: der hohe Turm",
+     "prompt": "Der Turm ist ___.",
+     "answer": "hoch",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-der-tee-heisse",
+     "task": "Forme um: Der Tee ist heiß.",
+     "prompt": "der ___ Tee",
+     "answer": "heiße",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-die-suppe-warme",
+     "task": "Forme um: Die Suppe ist warm.",
+     "prompt": "die ___ Suppe",
+     "answer": "warme",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-das-auto-schnelle",
+     "task": "Forme um: Das Auto ist schnell.",
+     "prompt": "das ___ Auto",
+     "answer": "schnelle",
+     "regel": "adjektive"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-umf-der-hund-kleine",
+     "task": "Forme um: Der Hund ist klein.",
+     "prompt": "der ___ Hund",
+     "answer": "kleine",
+     "regel": "adjektive"
+    }
+   ]
+  },
+  {
+   "title": "Adjektive grün markieren",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-fw-mk-der-alte-adjektiv-baum-hat-b",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Der [alte|Adjektiv] Baum hat [bunte|Adjektiv] Blätter. Der Wind ist [kalt|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ]
+    },
+    {
+     "kind": "mark",
+     "id": "d3-fw-mk-lena-trinkt-heissen-adjektiv",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Lena trinkt [heißen|Adjektiv] Kakao. Ihr [kleiner|Adjektiv] Bruder ist [müde|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ]
+    },
+    {
+     "kind": "mark",
+     "id": "d3-fw-mk-der-igel-ist-rund-adjektiv-u",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Der Igel ist [rund|Adjektiv] und [stachelig|Adjektiv]. Er frisst [dicke|Adjektiv] Käfer.",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Einzahl (Singular) und Mehrzahl (Plural)",
+   "icon": "👥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-fw-ez-die-kinder",
+     "task": "Einzahl (Singular) oder Mehrzahl (Plural)?",
+     "prompt": "die Kinder",
+     "options": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "answer": "Mehrzahl (Plural)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-ez-der-vogel",
+     "task": "Einzahl (Singular) oder Mehrzahl (Plural)?",
+     "prompt": "der Vogel",
+     "options": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "answer": "Einzahl (Singular)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-ez-die-blume",
+     "task": "Einzahl (Singular) oder Mehrzahl (Plural)?",
+     "prompt": "die Blume",
+     "options": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "answer": "Einzahl (Singular)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-fw-ez-die-blumen",
+     "task": "Einzahl (Singular) oder Mehrzahl (Plural)?",
+     "prompt": "die Blumen",
+     "options": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "answer": "Mehrzahl (Plural)",
+     "keepOrder": true,
+     "bigOptions": true,
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-der-baum-di",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): der Baum",
+     "answer": "die Bäume",
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-das-kind-di",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): das Kind",
+     "answer": "die Kinder",
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-die-maus-di",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): die Maus",
+     "answer": "die Mäuse",
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-der-apfel-d",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): der Apfel",
+     "answer": "die Äpfel",
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-das-buch-di",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): das Buch",
+     "answer": "die Bücher",
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-mz-einzahl-singular-die-blume-d",
+     "task": "Schreib die Mehrzahl (Plural) immer mit Artikel!",
+     "prompt": "Einzahl (Singular): die Blume",
+     "answer": "die Blumen",
+     "regel": "mehrzahl"
+    }
+   ],
+   "regel": "mehrzahl"
+  },
+  {
+   "title": "Mehrzahl-Tabelle",
+   "icon": "📋",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fw-mzt-der-baum-die-baeume",
+     "task": "Fülle die Tabelle aus. Immer mit Artikel!",
+     "head": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "rows": [
+      [
+       "der Baum",
+       "?die Bäume"
+      ],
+      [
+       "?das Kind",
+       "die Kinder"
+      ],
+      [
+       "die Maus",
+       "?die Mäuse"
+      ],
+      [
+       "?der Apfel",
+       "die Äpfel"
+      ],
+      [
+       "das Buch",
+       "?die Bücher"
+      ]
+     ],
+     "regel": "mehrzahl"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fw-mzt-die-blume-die-blumen",
+     "task": "Fülle die Tabelle aus. Immer mit Artikel!",
+     "head": [
+      "Einzahl (Singular)",
+      "Mehrzahl (Plural)"
+     ],
+     "rows": [
+      [
+       "die Blume",
+       "?die Blumen"
+      ],
+      [
+       "?der Vogel",
+       "die Vögel"
+      ],
+      [
+       "das Haus",
+       "?die Häuser"
+      ],
+      [
+       "?die Nuss",
+       "die Nüsse"
+      ],
+      [
+       "der Fuchs",
+       "?die Füchse"
+      ]
+     ],
+     "regel": "mehrzahl"
+    }
+   ]
+  },
+  {
+   "title": "Artikel (Begleiter)",
+   "icon": "🎩",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-fw-art-wie-nennt-man-artikel-noch",
+     "task": "Fachwörter",
+     "prompt": "Wie nennt man Artikel noch?",
+     "options": [
+      "Begleiter",
+      "Tunwörter",
+      "Wiewörter"
+     ],
+     "answer": "Begleiter",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Artikel begleiten das Nomen: der Hund, eine Katze.",
+     "regel": "artikel"
+    },
+    {
+     "kind": "sort",
+     "task": "Bestimmter oder unbestimmter Artikel?",
+     "review": "Bestimmter oder unbestimmter Artikel?",
+     "groups": [
+      "bestimmter Artikel",
+      "unbestimmter Artikel"
+     ],
+     "items": [
+      {
+       "id": "d3-fw-art-der",
+       "text": "der",
+       "group": "bestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-die",
+       "text": "die",
+       "group": "bestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-das",
+       "text": "das",
+       "group": "bestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-den",
+       "text": "den",
+       "group": "bestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-dem",
+       "text": "dem",
+       "group": "bestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-ein",
+       "text": "ein",
+       "group": "unbestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-eine",
+       "text": "eine",
+       "group": "unbestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-einen",
+       "text": "einen",
+       "group": "unbestimmter Artikel"
+      },
+      {
+       "id": "d3-fw-art-einem",
+       "text": "einem",
+       "group": "unbestimmter Artikel"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artu-der-hund-hund-ein",
+     "task": "Setze den unbestimmten Artikel ein.",
+     "prompt": "der Hund → ___ Hund",
+     "answer": "ein",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artu-die-katze-katze-eine",
+     "task": "Setze den unbestimmten Artikel ein.",
+     "prompt": "die Katze → ___ Katze",
+     "answer": "eine",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artu-das-pferd-pferd-ein",
+     "task": "Setze den unbestimmten Artikel ein.",
+     "prompt": "das Pferd → ___ Pferd",
+     "answer": "ein",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artu-die-schule-schule-eine",
+     "task": "Setze den unbestimmten Artikel ein.",
+     "prompt": "die Schule → ___ Schule",
+     "answer": "eine",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artb-ein-apfel-apfel-der",
+     "task": "Setze den bestimmten Artikel ein.",
+     "prompt": "ein Apfel → ___ Apfel",
+     "answer": "der",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artb-eine-birne-birne-die",
+     "task": "Setze den bestimmten Artikel ein.",
+     "prompt": "eine Birne → ___ Birne",
+     "answer": "die",
+     "regel": "artikel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fw-artb-ein-buch-buch-das",
+     "task": "Setze den bestimmten Artikel ein.",
+     "prompt": "ein Buch → ___ Buch",
+     "answer": "das",
+     "regel": "artikel"
+    }
+   ],
+   "regel": "artikel"
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

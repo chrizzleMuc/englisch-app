@@ -1,0 +1,301 @@
+{
+ "id": "d3-einladung-stichpunkte",
+ "type": "schule",
+ "title_de": "Einladung: Stichpunkte",
+ "image": "💌",
+ "color": "#7a4fd6",
+ "lessons": [
+  {
+   "title": "Stichpunkte in 5 Farben",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-es-mk-liebe-lea-wer-ich-lade-dich",
+     "task": "Stichpunkt-Farben (keine Wortarten!): Wer rot, Anlass blau, Wann grün, Ort gelb, Mitbringen braun. Markiere!",
+     "text": "Liebe [Lea|Wer], ich lade dich zu meinem [Geburtstag|Anlass] ein. Wir feiern [am Samstag, 6. Dezember, um 15 Uhr|Wann] [im Hallenbad|Ort]. Bitte bring [deine Badesachen|Mitbringen] mit. Dein [Nathan|Wer]",
+     "colors": [
+      {
+       "key": "Wer",
+       "label": "Wer?",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Anlass",
+       "label": "Anlass",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Wann",
+       "label": "Wann?",
+       "color": "#1f9d5c"
+      },
+      {
+       "key": "Ort",
+       "label": "Ort",
+       "color": "#f2b705"
+      },
+      {
+       "key": "Mitbringen",
+       "label": "Mitbringen",
+       "color": "#8b5a2b"
+      }
+     ],
+     "explain": "Mit den Stichpunkten vergisst du nichts: Wer, Anlass, Wann (Datum und Uhrzeit!), Ort und was man mitbringen soll.",
+     "gehoert": true
+    },
+    {
+     "kind": "mark",
+     "id": "d3-es-mk-hallo-ben-wer-wir-machen-ein",
+     "task": "Stichpunkt-Farben (keine Wortarten!): Wer rot, Anlass blau, Wann grün, Ort gelb, Mitbringen braun. Markiere!",
+     "text": "Hallo [Ben|Wer], wir machen eine [Halloween-Party|Anlass]! Sie ist [am Freitag, 31. Oktober, um 17 Uhr|Wann] [bei uns im Garten|Ort]. Bring [eine Taschenlampe|Mitbringen] mit! Viele Grüße von [Mia|Wer]",
+     "colors": [
+      {
+       "key": "Wer",
+       "label": "Wer?",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Anlass",
+       "label": "Anlass",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Wann",
+       "label": "Wann?",
+       "color": "#1f9d5c"
+      },
+      {
+       "key": "Ort",
+       "label": "Ort",
+       "color": "#f2b705"
+      },
+      {
+       "key": "Mitbringen",
+       "label": "Mitbringen",
+       "color": "#8b5a2b"
+      }
+     ],
+     "explain": "Mit den Stichpunkten vergisst du nichts: Wer, Anlass, Wann (Datum und Uhrzeit!), Ort und was man mitbringen soll.",
+     "gehoert": true
+    },
+    {
+     "kind": "mark",
+     "id": "d3-es-mk-liebe-oma-wer-wir-laden-dich",
+     "task": "Stichpunkt-Farben (keine Wortarten!): Wer rot, Anlass blau, Wann grün, Ort gelb, Mitbringen braun. Markiere!",
+     "text": "Liebe [Oma|Wer], wir laden dich zu unserem [Weihnachtskonzert|Anlass] ein. Es beginnt [am 18. Dezember um 18 Uhr|Wann] [in der Turnhalle|Ort]. Bitte bring [ein Kissen|Mitbringen] mit. Deine [Klasse 3b|Wer]",
+     "colors": [
+      {
+       "key": "Wer",
+       "label": "Wer?",
+       "color": "#e5484d"
+      },
+      {
+       "key": "Anlass",
+       "label": "Anlass",
+       "color": "#3b6fd8"
+      },
+      {
+       "key": "Wann",
+       "label": "Wann?",
+       "color": "#1f9d5c"
+      },
+      {
+       "key": "Ort",
+       "label": "Ort",
+       "color": "#f2b705"
+      },
+      {
+       "key": "Mitbringen",
+       "label": "Mitbringen",
+       "color": "#8b5a2b"
+      }
+     ],
+     "explain": "Mit den Stichpunkten vergisst du nichts: Wer, Anlass, Wann (Datum und Uhrzeit!), Ort und was man mitbringen soll.",
+     "gehoert": true
+    }
+   ],
+   "regel": "einladung"
+  },
+  {
+   "title": "Stichpunkte ergänzen",
+   "icon": "📝",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-es-st-liebe-lea-ich-lade-dich-zu-m",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Anlass?",
+     "prompt": "Liebe Lea, ich lade dich zu meinem Geburtstag ein. Wir feiern am Samstag, 6. Dezember, um 15 Uhr im Hallenbad. Bitte bring deine Badesachen mit. Dein Nathan",
+     "answer": "Geburtstag",
+     "also": [
+      "mein Geburtstag",
+      "Nathans Geburtstag"
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-liebe-lea-ich-lade-dich-zu-m-2",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Wann? Die Uhrzeit:",
+     "prompt": "Liebe Lea, ich lade dich zu meinem Geburtstag ein. Wir feiern am Samstag, 6. Dezember, um 15 Uhr im Hallenbad. Bitte bring deine Badesachen mit. Dein Nathan",
+     "answer": "15 Uhr",
+     "also": [
+      "um 15 Uhr",
+      "15:00 Uhr",
+      "15.00 Uhr"
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-liebe-lea-ich-lade-dich-zu-m-3",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Ort?",
+     "prompt": "Liebe Lea, ich lade dich zu meinem Geburtstag ein. Wir feiern am Samstag, 6. Dezember, um 15 Uhr im Hallenbad. Bitte bring deine Badesachen mit. Dein Nathan",
+     "answer": "Hallenbad",
+     "also": [
+      "im Hallenbad",
+      "das Hallenbad"
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-liebe-lea-ich-lade-dich-zu-m-4",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Mitbringen?",
+     "prompt": "Liebe Lea, ich lade dich zu meinem Geburtstag ein. Wir feiern am Samstag, 6. Dezember, um 15 Uhr im Hallenbad. Bitte bring deine Badesachen mit. Dein Nathan",
+     "answer": "Badesachen",
+     "also": [
+      "deine Badesachen",
+      "die Badesachen"
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-hallo-ben-wir-machen-eine-ha",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Wer lädt ein?",
+     "prompt": "Hallo Ben, wir machen eine Halloween-Party! Sie ist am Freitag, 31. Oktober, um 17 Uhr bei uns im Garten. Bring eine Taschenlampe mit! Viele Grüße von Mia",
+     "answer": "Mia",
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-hallo-ben-wir-machen-eine-ha-2",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Wann? Das Datum:",
+     "prompt": "Hallo Ben, wir machen eine Halloween-Party! Sie ist am Freitag, 31. Oktober, um 17 Uhr bei uns im Garten. Bring eine Taschenlampe mit! Viele Grüße von Mia",
+     "answer": "31. Oktober",
+     "also": [
+      "Freitag, 31. Oktober",
+      "am Freitag, 31. Oktober",
+      "31.10."
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-hallo-ben-wir-machen-eine-ha-3",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Ort?",
+     "prompt": "Hallo Ben, wir machen eine Halloween-Party! Sie ist am Freitag, 31. Oktober, um 17 Uhr bei uns im Garten. Bring eine Taschenlampe mit! Viele Grüße von Mia",
+     "answer": "Garten",
+     "also": [
+      "im Garten",
+      "bei uns im Garten",
+      "bei Mia im Garten"
+     ],
+     "letter": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-es-st-hallo-ben-wir-machen-eine-ha-4",
+     "task": "Lies die Einladung und ergänze den Stichpunkt: Mitbringen?",
+     "prompt": "Hallo Ben, wir machen eine Halloween-Party! Sie ist am Freitag, 31. Oktober, um 17 Uhr bei uns im Garten. Bring eine Taschenlampe mit! Viele Grüße von Mia",
+     "answer": "Taschenlampe",
+     "also": [
+      "eine Taschenlampe"
+     ],
+     "letter": true
+    }
+   ]
+  },
+  {
+   "title": "Was fehlt?",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-es-fehlt-liebe-emma-ich-lade-dich-zu",
+     "task": "Welcher Stichpunkt fehlt in dieser Einladung?",
+     "prompt": "Liebe Emma, ich lade dich zu meiner Übernachtungsparty ein. Wir feiern am Freitag, 9. Januar, bei mir zu Hause. Bring deinen Schlafsack mit. Deine Sofia",
+     "options": [
+      "die Uhrzeit",
+      "der Ort",
+      "der Anlass",
+      "wer einlädt"
+     ],
+     "answer": "die Uhrzeit",
+     "keepOrder": true,
+     "explain": "Bei Wann? immer Datum UND Uhrzeit aufschreiben!",
+     "letter": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-es-fehlt-lieber-tim-ich-lade-dich-zu",
+     "task": "Welcher Stichpunkt fehlt in dieser Einladung?",
+     "prompt": "Lieber Tim, ich lade dich zu meinem Geburtstag ein. Wir feiern am Sonntag, 14. Juni, um 14 Uhr. Bring gute Laune mit! Dein Jonas",
+     "options": [
+      "der Ort",
+      "die Uhrzeit",
+      "der Anlass",
+      "der Gruß"
+     ],
+     "answer": "der Ort",
+     "keepOrder": true,
+     "explain": "Wo? Ohne Ort weiß Tim nicht, wohin er gehen soll.",
+     "letter": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-es-fehlt-liebe-klasse-3a-wir-laden-eu",
+     "task": "Welcher Stichpunkt fehlt in dieser Einladung?",
+     "prompt": "Liebe Klasse 3a, wir laden euch am Montag, 2. März, um 10 Uhr in die Aula ein. Bitte bringt etwas zu trinken mit. Eure Klasse 3b",
+     "options": [
+      "der Anlass",
+      "der Ort",
+      "das Datum",
+      "die Uhrzeit"
+     ],
+     "answer": "der Anlass",
+     "keepOrder": true,
+     "explain": "Wozu? Die 3a weiß nicht, was gefeiert wird.",
+     "letter": true
+    }
+   ]
+  },
+  {
+   "title": "Meine eigene Einladung",
+   "icon": "💌",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d3-es-eigene",
+     "task": "Schreib eine eigene Einladung auf ein Blatt. Denk an alles in der Denkblase! Mach dann ein Foto.",
+     "show": [
+      "Wen lade ich ein?",
+      "Wozu? (Anlass)",
+      "Wann? Datum und Uhrzeit!",
+      "Wo?",
+      "Woran denken? (Mitbringen)",
+      "Wer lädt ein?",
+      "Gruß!"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 10
+  }
+ ]
+}
