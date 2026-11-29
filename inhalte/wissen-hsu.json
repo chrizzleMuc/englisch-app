@@ -823,6 +823,52 @@
     "h3-erde/Die sieben Kontinente",
     "h3-erde/Die Ozeane"
    ]
+  },
+  {
+   "id": "hsu-oktoberfest",
+   "icon": "🎡",
+   "title": "Wie das Oktoberfest entstand",
+   "merke": [
+    "Am **12. Oktober 1810** heiratete **Kronprinz Ludwig** die **Prinzessin Therese** von Sachsen-Hildburghausen. Ludwig wurde später **König Ludwig I.**",
+    "Zur Hochzeit wurde **fünf Tage** lang gefeiert. Alle Bürgerinnen und Bürger von München waren eingeladen.",
+    "Zum Abschluss gab es am **17. Oktober 1810** ein großes **Pferderennen** auf einer Wiese vor den Toren Münchens.",
+    "Die Wiese wurde nach der Braut benannt: **Theresienwiese**. Die Münchner sagen kurz **„Wiesn“**.",
+    "Das Fest gefiel allen so gut, dass es **jedes Jahr** wiederholt wurde. Ein paar Jahre später kamen das erste **Karussell** und zwei **Schaukeln** dazu.",
+    "Heute ist das Oktoberfest das **größte Volksfest der Welt**. Es beginnt schon im **September**."
+   ],
+   "beispiele": [
+    "1835 feierten Ludwig und Therese **Silberhochzeit** (25 Jahre verheiratet). Dazu gab es auf der Wiesn einen großen **Trachtenumzug**."
+   ],
+   "lektionen": [
+    "h3-wiesn/Wie das Oktoberfest begann",
+    "h3-wiesn/Das Oktoberfest heute"
+   ]
+  },
+  {
+   "id": "hsu-bavaria",
+   "icon": "🗽",
+   "title": "Die Bavaria",
+   "merke": [
+    "Die **Bavaria** ist eine riesige **Bronzestatue**. Sie steht am Rand der **Theresienwiese** auf der **Schwanthalerhöhe**, vor der **Ruhmeshalle**.",
+    "**König Ludwig I.** gab sie in Auftrag. Der Künstler **Ludwig von Schwanthaler** hat sie entworfen. **1850** war sie fertig.",
+    "Sie ist ungefähr **18 Meter** hoch, so hoch wie ein Haus mit sechs Stockwerken.",
+    "Die Figur ist ein **Symbol für Bayern**. „Bavaria“ ist das **lateinische** Wort für Bayern.",
+    "An ihrer Seite sitzt ein **Löwe**. Er steht für **Stärke** und **Mut**.",
+    "In der **rechten Hand** hält sie ein **Schwert**, in der erhobenen **linken Hand** einen **Eichenkranz**. Über den Schultern trägt sie ein **Bärenfell**."
+   ],
+   "beispiele": [
+    "Innen führt eine Treppe bis in den **Kopf**. Durch kleine Fenster kann man auf die Theresienwiese schauen."
+   ],
+   "lektionen": [
+    "h3-wiesn/Die Bavaria",
+    "h3-wiesn/Bavaria beschriften"
+   ],
+   "bilder": [
+    [
+     "bavaria",
+     "Die Bavaria vor der Ruhmeshalle"
+    ]
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 // Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-40";
+const VERSION = "learnino-41";
 const FILES = [
   "./",
   "index.html",
@@ -522,6 +522,7 @@ const FILES = [
   "img/zeichnungen/apfel-quer.svg",
   "img/zeichnungen/auge-schnitt.svg",
   "img/zeichnungen/auge-vorn.svg",
+  "img/zeichnungen/bavaria.svg",
   "img/zeichnungen/baerlauch.svg",
   "img/zeichnungen/blatt-ahorn.svg",
   "img/zeichnungen/blatt-birke.svg",
@@ -578,6 +579,7 @@ const FILES = [
   "inhalte/hsu/k3-giftpflanzen.json",
   "inhalte/hsu/k3-himmel.json",
   "inhalte/hsu/k3-erde.json",
+  "inhalte/hsu/k3-oktoberfest.json",
   "inhalte/hsu/k3-wald.json",
   "inhalte/hsu/k3-wasser.json",
   "inhalte/hsu/k3-zeit.json",

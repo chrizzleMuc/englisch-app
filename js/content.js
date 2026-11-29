@@ -8,7 +8,7 @@ export const content = { subjects: [], items: new Map(), units: new Map(), photo
 // Eine Schul-Einheit hat "type": "schule" und eine Liste "lessons" mit Aufgaben ("tasks").
 // Jede bewertbare Aufgabe kommt als Einzelfrage in die Lernkartei (content.items, kind "task").
 
-const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label"];
+const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label", "suchsel"];
 
 function sharedStart(a, b) {
   const wa = a.split(" ");
@@ -79,7 +79,7 @@ function checkSchool(unit, path) {
       }
       // Schaubild beschriften: image (img/zeichnungen/<image>.svg), spots mit x, y, answer
       if (t.kind === "label") {
-        if (!t.image || (t.spots || []).length < 2) err(`${t.id}: Schaubild braucht image und mindestens 2 spots.`);
+        if ((!t.image && !t.text) || (t.spots || []).length < 2) err(`${t.id}: Schaubild braucht image (oder text) und mindestens 2 spots.`);
         t.prompt = t.prompt || t.task;
         t.answer = (t.spots || []).map((s, k) => `${k + 1} ${s.answer}`).join(", ");
         // Lückentext zum Bild: text = Absätze, jede "__" ist die nächste Lücke (Reihenfolge wie spots)
@@ -88,6 +88,13 @@ function checkSchool(unit, path) {
           if (gaps !== t.spots.length) err(`${t.id}: Lückentext hat ${gaps} Lücken, aber ${t.spots.length} spots.`);
           let k = 0;
           t.answer = t.text.join(" ").replace(/__/g, () => t.spots[k++]?.answer || "?");
+        }
+      }
+      if (t.kind === "suchsel") {
+        const g = t.grid || [];
+        for (const w of t.words || []) {
+          const got = [...w.w].map((_, i) => [...(g[w.r + i * w.dr] || "")][w.c + i * w.dc]).join("");
+          if (got !== w.w) err(`${t.id}: Suchsel-Wort ${w.w} steht nicht im Gitter.`);
         }
       }
       if (t.kind === "flash") {
