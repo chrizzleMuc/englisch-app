@@ -1,5 +1,5 @@
 // Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-41";
+const VERSION = "learnino-43";
 const FILES = [
   "./",
   "index.html",
@@ -331,6 +331,12 @@ const FILES = [
   "inhalte/mathe/k3-geometrie.json",
   "inhalte/mathe/k3-daten.json",
   "inhalte/mathe/k3-raetsel.json",
+  "inhalte/mathe/k3-teilen-rest.json",
+  "inhalte/mathe/k3-zahlenbilder.json",
+  "inhalte/mathe/k3-sach-fra.json",
+  "inhalte/mathe/k3-halbschriftlich.json",
+  "inhalte/mathe/k3-1x1-knobeln.json",
+  "inhalte/mathe/k3-zahlenmauern.json",
   "inhalte/mathe/k3-extra.json",
   "inhalte/mathe/k3-sachaufgaben.json",
   "inhalte/mathe/k3-zahlen1000.json",
