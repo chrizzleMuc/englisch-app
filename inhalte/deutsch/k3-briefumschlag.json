@@ -1,0 +1,466 @@
+{
+ "id": "d3-brief",
+ "type": "schule",
+ "title_de": "Briefumschlag beschriften",
+ "image": "✉️",
+ "color": "#d6453d",
+ "lessons": [
+  {
+   "title": "Was steht wo?",
+   "icon": "✉️",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "d3-brief-beschrifte-den-briefumschlag",
+     "task": "Beschrifte den Briefumschlag! Tipp eine Nummer an und dann das passende Wort.",
+     "image": "umschlag",
+     "w": 400,
+     "h": 260,
+     "spots": [
+      {
+       "x": 14,
+       "y": 46,
+       "answer": "Absender",
+       "tx": 52,
+       "ty": 44
+      },
+      {
+       "x": 386,
+       "y": 120,
+       "answer": "Briefmarke",
+       "tx": 330,
+       "ty": 70
+      },
+      {
+       "x": 190,
+       "y": 110,
+       "answer": "Poststempel",
+       "tx": 272,
+       "ty": 72
+      },
+      {
+       "x": 386,
+       "y": 200,
+       "answer": "Empfänger",
+       "tx": 330,
+       "ty": 190
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wo-klebt-die-briefmarke",
+     "task": "Was stimmt?",
+     "prompt": "Wo klebt die Briefmarke?",
+     "options": [
+      "oben rechts",
+      "oben links",
+      "unten rechts"
+     ],
+     "answer": "oben rechts",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wo-steht-der-absender",
+     "task": "Was stimmt?",
+     "prompt": "Wo steht der Absender?",
+     "options": [
+      "oben links, klein",
+      "unten rechts, groß",
+      "auf der Briefmarke"
+     ],
+     "answer": "oben links, klein",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Der Absender ist die Person, die den Brief schickt."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wo-steht-der-empfaenger",
+     "task": "Was stimmt?",
+     "prompt": "Wo steht der Empfänger?",
+     "options": [
+      "unten rechts, groß",
+      "oben links, klein",
+      "ganz oben in der Mitte"
+     ],
+     "answer": "unten rechts, groß",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Der Empfänger bekommt den Brief. Seine Adresse steht groß, damit die Post sie gut lesen kann."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wer-ist-der-absender",
+     "task": "Was stimmt?",
+     "prompt": "Wer ist der Absender?",
+     "options": [
+      "wer den Brief schickt",
+      "wer den Brief bekommt",
+      "wer den Brief austrägt"
+     ],
+     "answer": "wer den Brief schickt",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wer-ist-der-empfaenger",
+     "task": "Was stimmt?",
+     "prompt": "Wer ist der Empfänger?",
+     "options": [
+      "wer den Brief bekommt",
+      "wer den Brief schickt",
+      "der Briefkasten"
+     ],
+     "answer": "wer den Brief bekommt",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wer-macht-den-poststempel-au",
+     "task": "Was stimmt?",
+     "prompt": "Wer macht den Poststempel auf die Briefmarke?",
+     "options": [
+      "die Post",
+      "der Absender",
+      "der Empfänger"
+     ],
+     "answer": "die Post",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Mit dem Stempel zeigt die Post: Diese Briefmarke ist benutzt."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-welcher-briefumschlag-ist-ri",
+     "task": "Welcher Briefumschlag ist richtig beschriftet?",
+     "prompt": "Welcher Briefumschlag ist richtig beschriftet?",
+     "options": [
+      "[[umschlag-marke-falsch]]",
+      "[[umschlag-richtig]]",
+      "[[umschlag-vertauscht]]",
+      "[[umschlag-marke-links]]"
+     ],
+     "answer": "[[umschlag-richtig]]",
+     "picOptions": true,
+     "explain": "Absender klein oben links, Briefmarke oben rechts, Empfänger groß unten rechts."
+    }
+   ],
+   "regel": "briefumschlag"
+  },
+  {
+   "title": "Die Adresse",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "d3-brief-beschrifte-die-adresse-vom-e",
+     "task": "Beschrifte die Adresse vom Empfänger!",
+     "image": "umschlag",
+     "w": 400,
+     "h": 260,
+     "spots": [
+      {
+       "x": 150,
+       "y": 152,
+       "answer": "Vorname",
+       "tx": 215,
+       "ty": 153
+      },
+      {
+       "x": 386,
+       "y": 140,
+       "answer": "Nachname",
+       "tx": 280,
+       "ty": 153
+      },
+      {
+       "x": 150,
+       "y": 182,
+       "answer": "Straße",
+       "tx": 230,
+       "ty": 173
+      },
+      {
+       "x": 386,
+       "y": 172,
+       "answer": "Hausnummer",
+       "tx": 322,
+       "ty": 173
+      },
+      {
+       "x": 150,
+       "y": 214,
+       "answer": "Postleitzahl",
+       "tx": 215,
+       "ty": 193
+      },
+      {
+       "x": 386,
+       "y": 206,
+       "answer": "Ort",
+       "tx": 310,
+       "ty": 193
+      },
+      {
+       "x": 150,
+       "y": 244,
+       "answer": "Land",
+       "tx": 230,
+       "ty": 214
+      }
+     ]
+    },
+    {
+     "kind": "order",
+     "id": "d3-brief-bring-die-adresse-in-die-ric",
+     "task": "Bring die Adresse in die richtige Reihenfolge!",
+     "tiles": [
+      "Jonas Wagner",
+      "Rosenstraße 18",
+      "93047 Regensburg",
+      "Deutschland"
+     ],
+     "explain": "Zuerst der Name, dann Straße und Hausnummer, dann Postleitzahl und Ort, zuletzt das Land."
+    },
+    {
+     "kind": "order",
+     "id": "d3-brief-bring-die-adresse-in-die-ric-2",
+     "task": "Bring die Adresse in die richtige Reihenfolge!",
+     "tiles": [
+      "Frau Emma Roth",
+      "Bergstraße 5",
+      "80331 München",
+      "Deutschland"
+     ]
+    },
+    {
+     "kind": "order",
+     "id": "d3-brief-bring-die-adresse-in-die-ric-3",
+     "task": "Bring die Adresse in die richtige Reihenfolge!",
+     "tiles": [
+      "Herr Ali Demir",
+      "Gartenweg 21",
+      "1120 Wien",
+      "Österreich"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-was-steht-in-der-adresse-dir",
+     "task": "Was stimmt?",
+     "prompt": "Was steht in der Adresse direkt hinter dem Straßennamen?",
+     "options": [
+      "die Hausnummer",
+      "die Postleitzahl",
+      "das Land"
+     ],
+     "answer": "die Hausnummer",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-was-steht-vor-dem-ort",
+     "task": "Was stimmt?",
+     "prompt": "Was steht vor dem Ort?",
+     "options": [
+      "die Postleitzahl",
+      "die Hausnummer",
+      "der Vorname"
+     ],
+     "answer": "die Postleitzahl",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wie-viele-ziffern-hat-eine-p",
+     "task": "Was stimmt?",
+     "prompt": "Wie viele Ziffern hat eine Postleitzahl in Deutschland?",
+     "options": [
+      "5",
+      "4",
+      "3"
+     ],
+     "answer": "5",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "In Österreich hat die Postleitzahl nur 4 Ziffern, zum Beispiel 1120 Wien."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-welche-zeile-ist-richtig",
+     "task": "Was stimmt?",
+     "prompt": "Welche Zeile ist richtig?",
+     "options": [
+      "80331 München",
+      "München 80331",
+      "80331, München"
+     ],
+     "answer": "80331 München",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-welche-zeile-ist-richtig-2",
+     "task": "Was stimmt?",
+     "prompt": "Welche Zeile ist richtig?",
+     "options": [
+      "Rosenstraße 18",
+      "18 Rosenstraße",
+      "Rosenstraße, 18"
+     ],
+     "answer": "Rosenstraße 18",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-brief-lena-huber-ahornweg-4-85540",
+     "task": "Lies die Adresse.",
+     "prompt": "Lena Huber, Ahornweg 4, 85540 Haar. Wie heißt die Postleitzahl?",
+     "answer": "85540"
+    },
+    {
+     "kind": "type",
+     "id": "d3-brief-lena-huber-ahornweg-4-85540-2",
+     "task": "Lies die Adresse.",
+     "prompt": "Lena Huber, Ahornweg 4, 85540 Haar. Wie heißt der Ort?",
+     "answer": "Haar"
+    },
+    {
+     "kind": "type",
+     "id": "d3-brief-lena-huber-ahornweg-4-85540-3",
+     "task": "Lies die Adresse.",
+     "prompt": "Lena Huber, Ahornweg 4, 85540 Haar. Wie heißt die Hausnummer?",
+     "answer": "4"
+    }
+   ],
+   "regel": "briefumschlag"
+  },
+  {
+   "title": "Briefumschlag zur Einladung",
+   "icon": "💌",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-brief-wer-ist-der-absender-2",
+     "task": "Ben lädt Susi zur Halloweenparty ein.",
+     "prompt": "Wer ist der Absender?",
+     "options": [
+      "Ben",
+      "Susi"
+     ],
+     "answer": "Ben",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-wessen-adresse-steht-gross-u",
+     "task": "Ben lädt Susi zur Halloweenparty ein.",
+     "prompt": "Wessen Adresse steht groß unten rechts?",
+     "options": [
+      "die von Susi",
+      "die von Ben"
+     ],
+     "answer": "die von Susi",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "sort",
+     "task": "Was gehört zum Absender, was zum Empfänger?",
+     "review": "Ben schickt Susi eine Einladung. Wohin gehört das?",
+     "groups": [
+      "Absender (Ben)",
+      "Empfänger (Susi)"
+     ],
+     "items": [
+      {
+       "id": "d3-brief-ben-brodar",
+       "text": "Ben Brodar",
+       "group": "Absender (Ben)"
+      },
+      {
+       "id": "d3-brief-plaetterstrasse-9",
+       "text": "Plätterstraße 9",
+       "group": "Absender (Ben)"
+      },
+      {
+       "id": "d3-brief-10115-berlin",
+       "text": "10115 Berlin",
+       "group": "Absender (Ben)"
+      },
+      {
+       "id": "d3-brief-susi-seifert",
+       "text": "Susi Seifert",
+       "group": "Empfänger (Susi)"
+      },
+      {
+       "id": "d3-brief-schubertstrasse-306",
+       "text": "Schubertstraße 306",
+       "group": "Empfänger (Susi)"
+      },
+      {
+       "id": "d3-brief-49074-osnabrueck",
+       "text": "49074 Osnabrück",
+       "group": "Empfänger (Susi)"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-was-fehlt-auf-diesem-umschla",
+     "task": "Was stimmt?",
+     "prompt": "Was fehlt auf diesem Umschlag? Absender: ja. Empfänger: ja. Briefmarke: nein.",
+     "options": [
+      "die Briefmarke",
+      "der Absender",
+      "der Empfänger"
+     ],
+     "answer": "die Briefmarke",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-brief-warum-schreibt-man-den-absen",
+     "task": "Was stimmt?",
+     "prompt": "Warum schreibt man den Absender auf den Umschlag?",
+     "options": [
+      "Damit der Brief zurückkommt, wenn er nicht ankommt.",
+      "Damit der Brief schwerer wird.",
+      "Weil es schön aussieht."
+     ],
+     "answer": "Damit der Brief zurückkommt, wenn er nicht ankommt.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "photo",
+     "id": "d3-brief-heft",
+     "task": "Zeichne einen Briefumschlag ins Heft (oder nimm einen echten). Schreib deinen Absender und die Adresse von einem Freund richtig darauf. Mach ein Foto!",
+     "show": [
+      "Absender: oben links, klein",
+      "Briefmarke: oben rechts",
+      "Empfänger: unten rechts, groß",
+      "Name – Straße Hausnummer – Postleitzahl Ort – Land"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

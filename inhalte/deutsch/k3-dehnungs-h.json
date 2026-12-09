@@ -1,0 +1,704 @@
+{
+ "id": "d3-dehn",
+ "type": "schule",
+ "title_de": "Das stumme Dehnungs-h",
+ "image": "🤫",
+ "color": "#2f7fd1",
+ "lessons": [
+  {
+   "title": "Das stumme h vor l, m, n, r",
+   "icon": "🤫",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "fahren",
+      "faren"
+     ],
+     "answer": "fahren",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-2",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Zahl",
+      "die Zal"
+     ],
+     "answer": "die Zahl",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-3",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "nehmen",
+      "nemen"
+     ],
+     "answer": "nehmen",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-4",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "wohnen",
+      "wonen"
+     ],
+     "answer": "wohnen",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-5",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "fühlen",
+      "fülen"
+     ],
+     "answer": "fühlen",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-6",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Lehrer",
+      "der Lerer"
+     ],
+     "answer": "der Lehrer",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-7",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Sohn",
+      "der Son"
+     ],
+     "answer": "der Sohn",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-8",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "das Huhn",
+      "das Hun"
+     ],
+     "answer": "das Huhn",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-9",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Uhr",
+      "die Ur"
+     ],
+     "answer": "die Uhr",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-10",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "das Ohr",
+      "das Or"
+     ],
+     "answer": "das Ohr",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-11",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Bohne",
+      "die Bone"
+     ],
+     "answer": "die Bohne",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-12",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Sahne",
+      "die Sane"
+     ],
+     "answer": "die Sahne",
+     "bigOptions": true,
+     "explain": "Das Dehnungs-h steht vor l, m, n oder r."
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Kein h nach qu, sch, sp, t",
+   "icon": "🚫",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-13",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "quählen",
+      "quälen"
+     ],
+     "answer": "quälen",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-14",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Schuhle",
+      "die Schule"
+     ],
+     "answer": "die Schule",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-15",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "spahren",
+      "sparen"
+     ],
+     "answer": "sparen",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-16",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "das Tahl",
+      "das Tal"
+     ],
+     "answer": "das Tal",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-17",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "das Tohr",
+      "das Tor"
+     ],
+     "answer": "das Tor",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-18",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Schahl",
+      "der Schal"
+     ],
+     "answer": "der Schal",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-19",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Spuhr",
+      "die Spur"
+     ],
+     "answer": "die Spur",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-20",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Tohn",
+      "der Ton"
+     ],
+     "answer": "der Ton",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-21",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "quehr",
+      "quer"
+     ],
+     "answer": "quer",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-22",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Schehre",
+      "die Schere"
+     ],
+     "answer": "die Schere",
+     "bigOptions": true,
+     "explain": "Wörter mit qu, sch, sp oder t am Anfang haben normalerweise kein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-mit-welchen-buchstaben-begin",
+     "task": "Was stimmt?",
+     "prompt": "Mit welchen Buchstaben beginnen Wörter, die normalerweise kein Dehnungs-h haben?",
+     "options": [
+      "qu, sch, sp, t",
+      "l, m, n, r",
+      "a, e, i, o, u"
+     ],
+     "answer": "qu, sch, sp, t",
+     "bigOptions": true,
+     "keepOrder": true
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Nicht jedes lange Wort hat ein h",
+   "icon": "📏",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-23",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Bluhme",
+      "die Blume"
+     ],
+     "answer": "die Blume",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-24",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Nahme",
+      "der Name"
+     ],
+     "answer": "der Name",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-25",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Rohse",
+      "die Rose"
+     ],
+     "answer": "die Rose",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-26",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "das Broht",
+      "das Brot"
+     ],
+     "answer": "das Brot",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-27",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Hahse",
+      "der Hase"
+     ],
+     "answer": "der Hase",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-28",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Tafel",
+      "die Tahfel"
+     ],
+     "answer": "die Tafel",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-29",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Behsen",
+      "der Besen"
+     ],
+     "answer": "der Besen",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-30",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "rufen",
+      "ruhfen"
+     ],
+     "answer": "rufen",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-31",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "der Plahn",
+      "der Plan"
+     ],
+     "answer": "der Plan",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-welches-wort-ist-richtig-32",
+     "task": "Mit h oder ohne? Tipp auf das richtige Wort.",
+     "prompt": "Welches Wort ist richtig?",
+     "options": [
+      "die Hohse",
+      "die Hose"
+     ],
+     "answer": "die Hose",
+     "bigOptions": true,
+     "explain": "Nicht jedes Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-dehn-jedes-wort-mit-einem-langen",
+     "task": "Richtig oder falsch?",
+     "prompt": "Jedes Wort mit einem langen Selbstlaut hat ein Dehnungs-h.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Nein: Blume, malen, Schule haben kein h. Viele Wörter mit Dehnungs-h muss man sich merken."
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Sortieren: mit h oder ohne h",
+   "icon": "🗂️",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Mit oder ohne Dehnungs-h? Sortiere!",
+     "review": "Hat das Wort ein Dehnungs-h?",
+     "groups": [
+      "mit h",
+      "ohne h"
+     ],
+     "items": [
+      {
+       "id": "d3-dehn-fa-ren",
+       "text": "fa_ren",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-die-scha-le",
+       "text": "die Scha_le",
+       "group": "ohne h"
+      },
+      {
+       "id": "d3-dehn-wo-nen",
+       "text": "wo_nen",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-das-ta-l",
+       "text": "das Ta_l",
+       "group": "ohne h"
+      },
+      {
+       "id": "d3-dehn-die-za-l",
+       "text": "die Za_l",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-die-blu-me",
+       "text": "die Blu_me",
+       "group": "ohne h"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Mit oder ohne Dehnungs-h? Sortiere!",
+     "review": "Hat das Wort ein Dehnungs-h?",
+     "groups": [
+      "mit h",
+      "ohne h"
+     ],
+     "items": [
+      {
+       "id": "d3-dehn-der-so-n",
+       "text": "der So_n",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-spa-ren",
+       "text": "spa_ren",
+       "group": "ohne h"
+      },
+      {
+       "id": "d3-dehn-das-o-r",
+       "text": "das O_r",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-quae-len",
+       "text": "quä_len",
+       "group": "ohne h"
+      },
+      {
+       "id": "d3-dehn-ne-men",
+       "text": "ne_men",
+       "group": "mit h"
+      },
+      {
+       "id": "d3-dehn-der-na-me",
+       "text": "der Na_me",
+       "group": "ohne h"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Warum hat das Wort kein h? Sortiere!",
+     "review": "Warum hat das Wort kein h?",
+     "groups": [
+      "beginnt mit qu, sch, sp, t",
+      "einfach so merken"
+     ],
+     "items": [
+      {
+       "id": "d3-dehn-die-schule",
+       "text": "die Schule",
+       "group": "beginnt mit qu, sch, sp, t"
+      },
+      {
+       "id": "d3-dehn-sparen",
+       "text": "sparen",
+       "group": "beginnt mit qu, sch, sp, t"
+      },
+      {
+       "id": "d3-dehn-das-tor",
+       "text": "das Tor",
+       "group": "beginnt mit qu, sch, sp, t"
+      },
+      {
+       "id": "d3-dehn-die-blume",
+       "text": "die Blume",
+       "group": "einfach so merken"
+      },
+      {
+       "id": "d3-dehn-der-name",
+       "text": "der Name",
+       "group": "einfach so merken"
+      },
+      {
+       "id": "d3-dehn-holen",
+       "text": "holen",
+       "group": "einfach so merken"
+      }
+     ]
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Lückensätze",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-dehn-wir-fa-ren-mit-dem-rad-fa-re",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Wir fa_ren mit dem Rad. → fa_ren",
+     "answer": "fahren"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-die-schu-le-beginnt-um-acht",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Die Schu_le beginnt um acht. → Schu_le",
+     "answer": "Schule"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-ich-wo-ne-in-haar-wo-ne-wohn",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Ich wo_ne in Haar. → wo_ne",
+     "answer": "wohne"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-im-ta-l-fliesst-ein-bach-ta",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Im Ta_l fließt ein Bach. → Ta_l",
+     "answer": "Tal"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-mama-backt-mit-me-l-me-l-meh",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Mama backt mit Me_l. → Me_l",
+     "answer": "Mehl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-ich-spa-re-mein-taschengeld",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Ich spa_re mein Taschengeld. → spa_re",
+     "answer": "spare"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-die-blu-me-blueht-blu-me-blu",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Die Blu_me blüht. → Blu_me",
+     "answer": "Blume"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-der-loe-we-hat-eine-mae-ne-m",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Der Lö_we hat eine Mä_ne. → Mä_ne",
+     "answer": "Mähne"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-wir-ma-len-ein-bild-ma-len-m",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Wir ma_len ein Bild. → ma_len",
+     "answer": "malen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-dehn-das-to-r-ist-offen-to-r-tor",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Das To_r ist offen. → To_r",
+     "answer": "Tor"
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "📒",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d3-dehn-heft",
+     "task": "Schreib ins Heft: 5 Wörter mit Dehnungs-h (vor l, m, n, r) und 5 Wörter mit qu, sch, sp oder t am Anfang, die kein h haben. Mach ein Foto!",
+     "show": [
+      "mit h: fahren, Zahl, nehmen, wohnen, Sohn …",
+      "ohne h: quälen, Schule, sparen, Tal, Tor …"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

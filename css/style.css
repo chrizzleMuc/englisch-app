@@ -913,6 +913,7 @@ table.eval tr.fail td { color: #b3261e; }
 .label-num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: #7a4fd6; color: #fff; text-align: center; line-height: 26px; font-size: 15px; }
 .label-word { overflow-wrap: anywhere; }
 .huge-pic .emo.zeich { width: min(76vw, 360px); height: auto; max-height: 210px; }
+.huge-pic .emo.zeich[src*="/tm-"] { width: min(88vw, 460px); max-height: 290px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0, 0, 0, .15); }
 .pic-choices .emo.zeich { width: 100%; max-width: 150px; height: auto; max-height: 140px; }
 .pic-choices .mid-pic:has(.zeich) { display: block; width: 100%; }
 .pic-choices .mid-pic .emo.zeich { display: block; margin: 0 auto; width: 100%; max-width: 160px; height: auto; max-height: 150px; }

@@ -933,6 +933,430 @@
    ]
   },
   {
+   "title": "Was Augen sehen",
+   "icon": "👀",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h3-sinne-die-ampel-ist-rot-was-erkenn",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Die Ampel ist rot. Was erkennst du mit den Augen?",
+     "options": [
+      "eine Farbe",
+      "eine Bewegung",
+      "nah und fern"
+     ],
+     "answer": "eine Farbe"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-ein-ball-rollt-ueber-die-str",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Ein Ball rollt über die Straße. Was erkennst du?",
+     "options": [
+      "eine Bewegung",
+      "eine Farbe",
+      "hell und dunkel"
+     ],
+     "answer": "eine Bewegung"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-das-verkehrsschild-ist-ein-d",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Das Verkehrsschild ist ein Dreieck. Was erkennst du?",
+     "options": [
+      "eine Form",
+      "eine Bewegung",
+      "nah und fern"
+     ],
+     "answer": "eine Form"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-der-elefant-ist-viel-groesse",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Der Elefant ist viel größer als die Maus. Was erkennst du?",
+     "options": [
+      "groß und klein",
+      "hell und dunkel",
+      "eine Farbe"
+     ],
+     "answer": "groß und klein"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-abends-geht-die-sonne-unter",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Abends geht die Sonne unter, es wird Nacht. Was erkennst du?",
+     "options": [
+      "hell und dunkel",
+      "eine Form",
+      "groß und klein"
+     ],
+     "answer": "hell und dunkel"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-das-auto-ist-noch-weit-weg-d",
+     "task": "Was erkennen die Augen hier?",
+     "prompt": "Das Auto ist noch weit weg, das Fahrrad ist schon ganz nah. Was erkennst du?",
+     "options": [
+      "nah und fern",
+      "eine Farbe",
+      "eine Form"
+     ],
+     "answer": "nah und fern"
+    },
+    {
+     "kind": "sort",
+     "task": "Was erkennen die Augen?",
+     "review": "Was erkennen die Augen hier?",
+     "groups": [
+      "Farben",
+      "Formen",
+      "Bewegung"
+     ],
+     "items": [
+      {
+       "id": "h3-sinne-regenbogen",
+       "text": "Regenbogen",
+       "group": "Farben"
+      },
+      {
+       "id": "h3-sinne-kreis-und-viereck",
+       "text": "Kreis und Viereck",
+       "group": "Formen"
+      },
+      {
+       "id": "h3-sinne-kinder-tanzen",
+       "text": "Kinder tanzen",
+       "group": "Bewegung"
+      },
+      {
+       "id": "h3-sinne-rote-erdbeere",
+       "text": "rote Erdbeere",
+       "group": "Farben"
+      },
+      {
+       "id": "h3-sinne-spitzes-dach",
+       "text": "spitzes Dach",
+       "group": "Formen"
+      },
+      {
+       "id": "h3-sinne-vogel-fliegt",
+       "text": "Vogel fliegt",
+       "group": "Bewegung"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Was erkennen die Augen?",
+     "review": "Was erkennen die Augen hier?",
+     "groups": [
+      "groß – klein",
+      "hell – dunkel",
+      "nah – fern"
+     ],
+     "items": [
+      {
+       "id": "h3-sinne-riese-und-zwerg",
+       "text": "Riese und Zwerg",
+       "group": "groß – klein"
+      },
+      {
+       "id": "h3-sinne-tag-und-nacht",
+       "text": "Tag und Nacht",
+       "group": "hell – dunkel"
+      },
+      {
+       "id": "h3-sinne-der-berg-in-der-ferne",
+       "text": "der Berg in der Ferne",
+       "group": "nah – fern"
+      },
+      {
+       "id": "h3-sinne-ameise-und-hund",
+       "text": "Ameise und Hund",
+       "group": "groß – klein"
+      },
+      {
+       "id": "h3-sinne-taschenlampe-im-keller",
+       "text": "Taschenlampe im Keller",
+       "group": "hell – dunkel"
+      },
+      {
+       "id": "h3-sinne-das-buch-vor-meiner-nase",
+       "text": "das Buch vor meiner Nase",
+       "group": "nah – fern"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-was-hilft-uns-entfernungen-z",
+     "task": "Was stimmt?",
+     "prompt": "Was hilft uns, Entfernungen zu schätzen (nah – fern)?",
+     "options": [
+      "dass wir zwei Augen haben",
+      "die Wimpern",
+      "die Augenbraue"
+     ],
+     "answer": "dass wir zwei Augen haben"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-im-dunkeln-koennen-wir-farbe",
+     "task": "Richtig oder falsch?",
+     "prompt": "Im Dunkeln können wir Farben schlecht erkennen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Bei wenig Licht sehen wir fast nur noch Grau."
+    }
+   ]
+  },
+  {
+   "title": "Optische Täuschungen",
+   "icon": "🌀",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welche-linie-ist-laenger-tm",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Welche Linie ist länger?",
+     "options": [
+      "Linie A",
+      "Linie B",
+      "Beide sind gleich lang."
+     ],
+     "answer": "Beide sind gleich lang.",
+     "keepOrder": true,
+     "explain": "Die Pfeilspitzen täuschen dein Gehirn. Mit dem Lineal sieht man: Beide Linien sind gleich lang.",
+     "pic": "[[tm-pfeile]]",
+     "showText": true,
+     "after": "[[tm-pfeile-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welcher-orange-kreis-ist-gro",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Welcher orange Kreis ist größer?",
+     "options": [
+      "Kreis A",
+      "Kreis B",
+      "Beide sind gleich groß."
+     ],
+     "answer": "Beide sind gleich groß.",
+     "keepOrder": true,
+     "explain": "Neben großen Kreisen wirkt der orange Kreis klein, neben kleinen Kreisen groß.",
+     "pic": "[[tm-kreise]]",
+     "showText": true,
+     "after": "[[tm-kreise-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-sind-die-roten-linien-gerade",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Sind die roten Linien gerade?",
+     "options": [
+      "Ja, sie sind gerade.",
+      "Nein, sie sind gebogen."
+     ],
+     "answer": "Ja, sie sind gerade.",
+     "keepOrder": true,
+     "explain": "Die vielen Strahlen lassen die Linien gebogen aussehen. Leg ein Lineal an: Sie sind gerade.",
+     "pic": "[[tm-strahlen]]",
+     "showText": true,
+     "after": "[[tm-strahlen-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-sind-die-seiten-des-roten-vi",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Sind die Seiten des roten Vierecks krumm?",
+     "options": [
+      "Nein, sie sind gerade.",
+      "Ja, sie sind krumm."
+     ],
+     "answer": "Nein, sie sind gerade.",
+     "keepOrder": true,
+     "explain": "Die Kreise dahinter lassen die Seiten krumm wirken.",
+     "pic": "[[tm-quadrat]]",
+     "showText": true,
+     "after": "[[tm-quadrat-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wie-viele-dreiecke-sind-wirk",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Wie viele Dreiecke sind wirklich gezeichnet?",
+     "options": [
+      "eins",
+      "zwei",
+      "drei"
+     ],
+     "answer": "eins",
+     "keepOrder": true,
+     "explain": "Gezeichnet ist nur ein Dreieck mit schwarzem Rand. Das weiße Dreieck darüber denkt sich dein Gehirn dazu. Oft sehen wir mehr, als da ist.",
+     "pic": "[[tm-dreieck]]",
+     "showText": true,
+     "after": "[[tm-dreieck-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welches-graue-feld-ist-helle",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Welches graue Feld ist heller?",
+     "options": [
+      "Feld A",
+      "Feld B",
+      "Beide sind gleich hell."
+     ],
+     "answer": "Beide sind gleich hell.",
+     "keepOrder": true,
+     "explain": "Auf dunklem Grund wirkt Grau heller, auf hellem Grund dunkler.",
+     "pic": "[[tm-grau]]",
+     "showText": true,
+     "after": "[[tm-grau-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-bei-einer-optischen-taeuschu",
+     "task": "Richtig oder falsch?",
+     "prompt": "Bei einer optischen Täuschung sind die Augen kaputt.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Die Augen sind gesund. Das Gehirn deutet das Bild nur falsch."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wer-laesst-sich-bei-einer-op",
+     "task": "Was stimmt?",
+     "prompt": "Wer lässt sich bei einer optischen Täuschung in die Irre führen?",
+     "options": [
+      "unser Gehirn",
+      "das Lineal",
+      "die Tränendrüse"
+     ],
+     "answer": "unser Gehirn"
+    }
+   ]
+  },
+  {
+   "title": "Täuschungen nachmessen",
+   "icon": "📏",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welcher-rote-balken-ist-laen",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Welcher rote Balken ist länger?",
+     "options": [
+      "Balken A (hinten)",
+      "Balken B (vorne)",
+      "Beide sind gleich lang."
+     ],
+     "answer": "Beide sind gleich lang.",
+     "keepOrder": true,
+     "explain": "Weil die Schienen hinten zusammenlaufen, denkt das Gehirn, Balken A ist weiter weg und darum größer.",
+     "pic": "[[tm-schienen]]",
+     "showText": true,
+     "after": "[[tm-schienen-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welches-stueck-ist-groesser",
+     "task": "Schau genau hin! Was meinst du?",
+     "prompt": "Welches Stück ist größer?",
+     "options": [
+      "Stück A (blau)",
+      "Stück B (rot)",
+      "Beide sind gleich groß."
+     ],
+     "answer": "Beide sind gleich groß.",
+     "keepOrder": true,
+     "explain": "Die kurze Kante von A liegt neben der langen Kante von B. Darum wirkt B größer.",
+     "pic": "[[tm-boegen]]",
+     "showText": true,
+     "after": "[[tm-boegen-gemessen]]"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wie-kannst-du-pruefen-ob-dic",
+     "task": "Was stimmt?",
+     "prompt": "Wie kannst du prüfen, ob dich ein Bild täuscht?",
+     "options": [
+      "mit dem Lineal nachmessen",
+      "die Augen zukneifen",
+      "schneller hinschauen"
+     ],
+     "answer": "mit dem Lineal nachmessen"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-was-kann-bei-einer-optischen",
+     "task": "Was stimmt?",
+     "prompt": "Was kann bei einer optischen Täuschung passieren?",
+     "options": [
+      "Gleich große Dinge wirken unterschiedlich groß.",
+      "Das Bild verschwindet.",
+      "Die Farben gehen kaputt."
+     ],
+     "answer": "Gleich große Dinge wirken unterschiedlich groß."
+    },
+    {
+     "kind": "sort",
+     "task": "Was passiert bei dieser Täuschung?",
+     "review": "Was passiert bei dieser Täuschung?",
+     "groups": [
+      "wirkt anders groß",
+      "wirkt krumm",
+      "wirkt anders hell"
+     ],
+     "items": [
+      {
+       "id": "h3-sinne-pfeil-linien",
+       "text": "Pfeil-Linien",
+       "group": "wirkt anders groß"
+      },
+      {
+       "id": "h3-sinne-kreise-mit-nachbarn",
+       "text": "Kreise mit Nachbarn",
+       "group": "wirkt anders groß"
+      },
+      {
+       "id": "h3-sinne-linien-vor-strahlen",
+       "text": "Linien vor Strahlen",
+       "group": "wirkt krumm"
+      },
+      {
+       "id": "h3-sinne-viereck-auf-kreisen",
+       "text": "Viereck auf Kreisen",
+       "group": "wirkt krumm"
+      },
+      {
+       "id": "h3-sinne-grau-auf-schwarz-und-weiss",
+       "text": "Grau auf Schwarz und Weiß",
+       "group": "wirkt anders hell"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "h3-sinne-heft-pfeile",
+     "task": "Zeichne zwei gleich lange Linien (je 6 cm) ins Heft. Male an die eine Pfeilspitzen nach außen, an die andere nach innen. Miss dann mit dem Lineal nach und schreib dazu, was du siehst. Mach ein Foto!"
+    }
+   ]
+  },
+  {
    "title": "Test",
    "icon": "⭐",
    "test": true,

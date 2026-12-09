@@ -1,0 +1,776 @@
+{
+ "id": "d3-ueber",
+ "type": "schule",
+ "title_de": "Texte überarbeiten",
+ "image": "🖍️",
+ "color": "#7a4fd6",
+ "texts": {
+  "laterne": {
+   "title": "Einladung zum Laternenfest (mit Fehlern)",
+   "lines": [
+    "Liebe Mia   ◀ Z",
+    "ich lade dich zu meinem Laternenfest ein.",
+    "Es ist am Freitag, den 13. November.",
+    "Wir treffen uns um 17 Uhr bei mir im Garten.",
+    "Dann basteln wir Laternen. Dann essen   ◀ W",
+    "wir Würstchen. Dann gehen wir durch die",
+    "Straßen. Meine Mama machen Punsch.   ◀ Gr",
+    "Bitte bring eine Taschenlampe mid.   ◀ R",
+    "Das wird voll krass.   ◀ A",
+    "Sag mir bis Montag, ob du kommst.",
+    "Ich freue mich auf dich!",
+    "Deine Lena"
+   ]
+  },
+  "kino": {
+   "title": "Einladung ins Kino",
+   "lines": [
+    "Lieber Paul,",
+    "ich lade dich zu meinem Geburtstag ein.",
+    "Wir gehen zusammen ins Kino.",
+    "Wir treffen uns am Samstag, den 5. Dezember,",
+    "um 14 Uhr vor dem Kino am Marktplatz.",
+    "Bring bitte ein bisschen Taschengeld",
+    "für Popcorn mit.",
+    "Dein Max"
+   ]
+  },
+  "garten": {
+   "title": "Einladung zum Gartenfest",
+   "lines": [
+    "Liebe Oma,",
+    "ich lade dich zu unserem Gartenfest ein.",
+    "Wir grillen und spielen Ball.",
+    "Bitte bring deinen leckeren Kuchen mit.",
+    "Sag mir bis Mittwoch Bescheid, ob du kommst.",
+    "Ich freue mich auf dich!",
+    "Deine Sophie"
+   ]
+  }
+ },
+ "lessons": [
+  {
+   "title": "Die Korrekturzeichen",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Was bedeutet das Korrekturzeichen?",
+     "review": "Was bedeutet dieses Korrekturzeichen?",
+     "pairs": [
+      {
+       "id": "d3-ueber-r",
+       "a": "R",
+       "b": "Rechtschreibung"
+      },
+      {
+       "id": "d3-ueber-gr",
+       "a": "Gr",
+       "b": "Grammatik"
+      },
+      {
+       "id": "d3-ueber-w",
+       "a": "W",
+       "b": "Wiederholung"
+      },
+      {
+       "id": "d3-ueber-a",
+       "a": "A",
+       "b": "Ausdruck"
+      },
+      {
+       "id": "d3-ueber-z",
+       "a": "Z",
+       "b": "Zeichensetzung"
+      },
+      {
+       "id": "d3-ueber-sb",
+       "a": "Sb",
+       "b": "Satzbau"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-r-was-sollst-d",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht R. Was sollst du tun?",
+     "options": [
+      "Das falsch geschriebene Wort finden, sonst im Wörterbuch nachschauen.",
+      "Den Satz umstellen.",
+      "Ein Komma setzen."
+     ],
+     "answer": "Das falsch geschriebene Wort finden, sonst im Wörterbuch nachschauen.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-gr-was-bedeute",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht Gr. Was bedeutet das?",
+     "options": [
+      "In dem Satz ist ein Grammatikfehler.",
+      "Das Wort ist zu groß geschrieben.",
+      "Der Text ist gut."
+     ],
+     "answer": "In dem Satz ist ein Grammatikfehler.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-w-was-sollst-d",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht W. Was sollst du tun?",
+     "options": [
+      "Andere Wörter einsetzen oder den Satz umstellen.",
+      "Das Wort im Wörterbuch suchen.",
+      "Einen Punkt setzen."
+     ],
+     "answer": "Andere Wörter einsetzen oder den Satz umstellen.",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "W heißt Wiederholung: Du benutzt kurz hintereinander immer wieder dieselben Wörter."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-a-was-bedeutet",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht A. Was bedeutet das?",
+     "options": [
+      "Die Wörter passen hier nicht gut.",
+      "Am Anfang fehlt ein Wort.",
+      "Der Satz ist zu kurz."
+     ],
+     "answer": "Die Wörter passen hier nicht gut.",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "A heißt Ausdruck: Überlege, welche Wörter besser passen oder beschreibe die Sache genauer."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-z-was-ist-fals",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht Z. Was ist falsch?",
+     "options": [
+      "Ein Punkt, Komma, Frage- oder Ausrufezeichen fehlt oder stimmt nicht.",
+      "Eine Zahl ist falsch.",
+      "Ein Wort ist falsch geschrieben."
+     ],
+     "answer": "Ein Punkt, Komma, Frage- oder Ausrufezeichen fehlt oder stimmt nicht.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-am-rand-steht-sb-was-sollst",
+     "task": "Was stimmt?",
+     "prompt": "Am Rand steht Sb. Was sollst du tun?",
+     "options": [
+      "Den Satz so schreiben, dass die Reihenfolge der Wörter stimmt.",
+      "Ein Komma setzen.",
+      "Das Wort großschreiben."
+     ],
+     "answer": "Den Satz so schreiben, dass die Reihenfolge der Wörter stimmt.",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Sb heißt Satzbau."
+    }
+   ],
+   "regel": "korrekturzeichen"
+  },
+  {
+   "title": "Welches Zeichen passt?",
+   "icon": "🔎",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-ueber-wir-spielen-im-garten-fusbal",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Wir spielen im Garten Fusball.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "R",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "„Fußball“ ist falsch geschrieben."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-ich-freue-mich-auf-dein-besu",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Ich freue mich auf dein Besuch.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Gr",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: „auf deinen Besuch“."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-dann-essen-wir-dann-spielen",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Dann essen wir. Dann spielen wir. Dann tanzen wir.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "W",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Dreimal „Dann“ hintereinander."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-die-party-wird-voll-krass-un",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Die Party wird voll krass und so.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "A",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Die Wörter passen nicht gut in eine Einladung. Besser: „Die Party wird sehr lustig.“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-kommst-du-zu-meiner-feier",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Kommst du zu meiner Feier",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Z",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Am Ende fehlt das Fragezeichen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-mitbringen-du-musst-eine-lat",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Mitbringen du musst eine Laterne.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Sb",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: „Du musst eine Laterne mitbringen.“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-liebe-mia-ich-lade-dich-ein",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Liebe Mia ich lade dich ein.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Z",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Nach der Anrede fehlt das Komma: „Liebe Mia,“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-mein-bruder-kommen-auch",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Mein Bruder kommen auch.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Gr",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: „Mein Bruder kommt auch.“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-bitte-bring-eine-taschenlamp",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Bitte bring eine Taschenlampe mid.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "R",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: „mit“ mit t."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-wir-machen-dann-sachen-mit-l",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Wir machen dann Sachen mit Laternen.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "A",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "„Sachen machen“ ist ungenau. Besser: „Wir basteln Laternen.“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-ich-habe-ein-hund-mein-hund",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Ich habe ein Hund. Mein Hund heißt Bello. Mein Hund ist frech.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "W",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Dreimal „Mein Hund“. Besser: „Er ist frech.“"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-um-15-uhr-wir-treffen-uns",
+     "task": "Welches Korrekturzeichen schreibt die Lehrerin an den Rand?",
+     "prompt": "Um 15 Uhr wir treffen uns.",
+     "options": [
+      "R",
+      "Gr",
+      "W",
+      "A",
+      "Z",
+      "Sb"
+     ],
+     "answer": "Sb",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: „Um 15 Uhr treffen wir uns.“"
+    }
+   ],
+   "regel": "korrekturzeichen"
+  },
+  {
+   "title": "Verbessere den Satz",
+   "icon": "✏️",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-ueber-wir-spielen-im-garten-fusbal-2",
+     "task": "Am Rand steht R. Wie ist es richtig?",
+     "prompt": "Wir spielen im Garten Fusball.",
+     "options": [
+      "Fußball",
+      "Fusbal",
+      "Fussbal"
+     ],
+     "answer": "Fußball",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-mein-bruder-kommen-auch-2",
+     "task": "Am Rand steht Gr. Wie ist es richtig?",
+     "prompt": "Mein Bruder kommen auch.",
+     "options": [
+      "Mein Bruder kommt auch.",
+      "Mein Bruder kommst auch.",
+      "Mein Bruder komme auch."
+     ],
+     "answer": "Mein Bruder kommt auch.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-kommst-du-zu-meiner-feier-2",
+     "task": "Am Rand steht Z. Wie ist es richtig?",
+     "prompt": "Kommst du zu meiner Feier",
+     "options": [
+      "Kommst du zu meiner Feier?",
+      "Kommst du zu meiner Feier.",
+      "Kommst du, zu meiner Feier"
+     ],
+     "answer": "Kommst du zu meiner Feier?",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-liebe-mia-ich-lade-dich-ein-2",
+     "task": "Am Rand steht Z. Wie ist es richtig?",
+     "prompt": "Liebe Mia ich lade dich ein.",
+     "options": [
+      "Liebe Mia, ich lade dich ein.",
+      "Liebe Mia. Ich lade dich ein.",
+      "Liebe, Mia ich lade dich ein."
+     ],
+     "answer": "Liebe Mia, ich lade dich ein.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-um-15-uhr-wir-treffen-uns-2",
+     "task": "Am Rand steht Sb. Wie ist es richtig?",
+     "prompt": "Um 15 Uhr wir treffen uns.",
+     "options": [
+      "Um 15 Uhr treffen wir uns.",
+      "Um 15 Uhr uns wir treffen.",
+      "Wir um 15 Uhr treffen uns."
+     ],
+     "answer": "Um 15 Uhr treffen wir uns.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-ich-habe-einen-hund-mein-hun",
+     "task": "Am Rand steht W. Was ist besser?",
+     "prompt": "Ich habe einen Hund. Mein Hund heißt Bello. Mein Hund ist frech.",
+     "options": [
+      "Ich habe einen Hund. Er heißt Bello und ist frech.",
+      "Ich habe einen Hund. Mein Hund heißt Bello. Mein Hund ist sehr frech.",
+      "Hund. Bello. Frech."
+     ],
+     "answer": "Ich habe einen Hund. Er heißt Bello und ist frech.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-dann-essen-wir-dann-spielen-2",
+     "task": "Am Rand steht W. Was ist besser?",
+     "prompt": "Dann essen wir. Dann spielen wir. Dann tanzen wir.",
+     "options": [
+      "Zuerst essen wir. Danach spielen wir und zum Schluss tanzen wir.",
+      "Dann essen wir. Dann spielen wir. Dann tanzen wir dann.",
+      "Essen, spielen, tanzen."
+     ],
+     "answer": "Zuerst essen wir. Danach spielen wir und zum Schluss tanzen wir.",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-die-party-wird-voll-krass-un-2",
+     "task": "Am Rand steht A. Was ist besser?",
+     "prompt": "Die Party wird voll krass und so.",
+     "options": [
+      "Die Party wird bestimmt sehr lustig.",
+      "Die Party wird voll krass.",
+      "Party krass."
+     ],
+     "answer": "Die Party wird bestimmt sehr lustig.",
+     "bigOptions": true,
+     "keepOrder": true
+    }
+   ],
+   "regel": "korrekturzeichen"
+  },
+  {
+   "title": "Lenas Einladung überarbeiten",
+   "icon": "📝",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "laterne",
+     "task": "Lena hat ihre Einladung geschrieben. Die Lehrerin hat Korrekturzeichen an den Rand geschrieben. Lies genau!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-fehlt",
+     "task": "Zeile 1: Am Rand steht Z.",
+     "prompt": "Was fehlt?",
+     "options": [
+      "ein Komma nach „Liebe Mia“",
+      "ein Fragezeichen",
+      "ein Punkt nach „Liebe“"
+     ],
+     "answer": "ein Komma nach „Liebe Mia“",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-welches-wort-kommt-zu-oft",
+     "task": "Zeile 5 und 6: Am Rand steht W.",
+     "prompt": "Welches Wort kommt zu oft?",
+     "options": [
+      "Dann",
+      "wir",
+      "Laternen"
+     ],
+     "answer": "Dann",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Besser: Zuerst …, danach …, zum Schluss …",
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-wie-ist-es-richtig",
+     "task": "Zeile 7: Am Rand steht Gr.",
+     "prompt": "Wie ist es richtig?",
+     "options": [
+      "Meine Mama macht Punsch.",
+      "Meine Mama machst Punsch.",
+      "Meine Mama machen Punschs."
+     ],
+     "answer": "Meine Mama macht Punsch.",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-welches-wort-ist-falsch-gesc",
+     "task": "Zeile 8: Am Rand steht R.",
+     "prompt": "Welches Wort ist falsch geschrieben?",
+     "options": [
+      "mid",
+      "Taschenlampe",
+      "bring"
+     ],
+     "answer": "mid",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: mit",
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-passt-besser",
+     "task": "Zeile 9: Am Rand steht A.",
+     "prompt": "Was passt besser?",
+     "options": [
+      "Das wird bestimmt ein schönes Fest.",
+      "Das wird voll krass und so.",
+      "Krass!"
+     ],
+     "answer": "Das wird bestimmt ein schönes Fest.",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-lena-schreibt-wir-treffen-un",
+     "task": "Überarbeitungstipps",
+     "prompt": "Lena schreibt: „Wir treffen uns um 17 Uhr.“ In welcher Zeitform ist das?",
+     "options": [
+      "Präsens (Gegenwart)",
+      "Präteritum (Vergangenheit)",
+      "Futur (Zukunft)"
+     ],
+     "answer": "Präsens (Gegenwart)",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Eine Einladung schreibst du im Präsens und in der Ich-Form.",
+     "text": "laterne"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-hat-lena-an-die-rueckmeldung",
+     "task": "Überarbeitungstipps",
+     "prompt": "Hat Lena an die Rückmeldung gedacht?",
+     "options": [
+      "Ja: „Sag mir bis Montag, ob du kommst.“",
+      "Nein, sie fehlt."
+     ],
+     "answer": "Ja: „Sag mir bis Montag, ob du kommst.“",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "laterne"
+    }
+   ]
+  },
+  {
+   "title": "Checkliste: Fehlt etwas?",
+   "icon": "✅",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "kino",
+     "task": "Lies Max’ Einladung. Prüfe mit der Checkliste: Hat er an alles gedacht?"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-fehlt-in-max-einladung",
+     "task": "Prüfe mit der Checkliste.",
+     "prompt": "Was fehlt in Max’ Einladung?",
+     "options": [
+      "die Rückmeldung (Bis wann soll Paul Bescheid sagen?)",
+      "die Anrede",
+      "die Uhrzeit"
+     ],
+     "answer": "die Rückmeldung (Bis wann soll Paul Bescheid sagen?)",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "kino"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-fehlt-noch",
+     "task": "Prüfe mit der Checkliste.",
+     "prompt": "Was fehlt noch?",
+     "options": [
+      "der Schlusssatz (z. B. „Ich freue mich auf dich!“)",
+      "der Ort",
+      "das Datum"
+     ],
+     "answer": "der Schlusssatz (z. B. „Ich freue mich auf dich!“)",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "kino"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-wird-benoetigt",
+     "task": "Prüfe mit der Checkliste.",
+     "prompt": "Was wird benötigt?",
+     "options": [
+      "Taschengeld für Popcorn",
+      "ein Kostüm",
+      "eine Laterne"
+     ],
+     "answer": "Taschengeld für Popcorn",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "kino"
+    },
+    {
+     "kind": "lesen",
+     "text": "garten",
+     "task": "Lies Sophies Einladung. Prüfe mit der Checkliste!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-fehlt-in-sophies-einladu",
+     "task": "Prüfe mit der Checkliste.",
+     "prompt": "Was fehlt in Sophies Einladung?",
+     "options": [
+      "Wann und wo das Fest ist",
+      "die Anrede",
+      "der Absender"
+     ],
+     "answer": "Wann und wo das Fest ist",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "garten"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-ueber-was-wird-gemacht",
+     "task": "Prüfe mit der Checkliste.",
+     "prompt": "Was wird gemacht?",
+     "options": [
+      "grillen und Ball spielen",
+      "ins Kino gehen",
+      "Laternen basteln"
+     ],
+     "answer": "grillen und Ball spielen",
+     "bigOptions": true,
+     "keepOrder": true,
+     "text": "garten"
+    },
+    {
+     "kind": "order",
+     "id": "d3-ueber-in-welcher-reihenfolge-stehe",
+     "task": "In welcher Reihenfolge stehen die Teile einer Einladung?",
+     "tiles": [
+      "Anrede",
+      "Wozu wird eingeladen?",
+      "Wann? Wo?",
+      "Was wird gemacht?",
+      "Was wird benötigt?",
+      "Rückmeldung",
+      "Schlusssatz",
+      "Absender (Gruß und Name)"
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-ueber-heft",
+     "task": "Überarbeite deine eigene Einladung mit der Checkliste. Hak alles ab, was du schon hast, und ergänze, was fehlt. Mach ein Foto!",
+     "show": [
+      "Anrede mit Komma",
+      "Wozu wird eingeladen?",
+      "Wann? Wo?",
+      "Was wird gemacht?",
+      "Was wird benötigt?",
+      "Rückmeldung",
+      "Schlusssatz",
+      "Absender",
+      "Präsens und Ich-Form",
+      "keine Wortwiederholungen"
+     ]
+    }
+   ],
+   "regel": "einladung-checkliste"
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

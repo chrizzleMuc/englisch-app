@@ -34,6 +34,7 @@
             "deutsch/k3-verlaengern.json",
             "deutsch/k3-doppelte-mitlaute.json",
             "deutsch/k3-lange-selbstlaute.json",
+            "deutsch/k3-dehnungs-h.json",
             "deutsch/k3-ableiten.json",
             "deutsch/k3-vorsilben.json",
             "deutsch/k3-unregelmaessige-verben.json",
@@ -88,7 +89,9 @@
           ],
           "units": [
             "deutsch/k3-einladung.json",
-            "deutsch/k3-einladung-stichpunkte.json"
+            "deutsch/k3-einladung-stichpunkte.json",
+            "deutsch/k3-ueberarbeiten.json",
+            "deutsch/k3-briefumschlag.json"
           ]
         }
       ]
