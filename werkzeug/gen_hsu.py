@@ -2032,6 +2032,90 @@ UNITS["hsu/k3-oktoberfest.json"] = unit(p, "Oktoberfest und Bavaria", "🎡", "#
 ])
 
 
+# =====================================================================
+# 3. KLASSE, RUNDE 4 (Schulheft 26.11./3.12.): Was Augen sehen + optische Täuschungen
+# =====================================================================
+p = "h3-sinne"
+
+
+def taeusch(prompt, zeich, options, answer, explain):
+    """Täuschung ansehen, schätzen, danach zeigt das Bild die Messlinien (Nachmessen)."""
+    t = bildfrage(p, "Schau genau hin! Was meinst du?", prompt, zeich, options, answer, explain, keep=True)
+    t["task"] = "Schau genau hin! Was meinst du?"
+    t["after"] = Z(zeich + "-gemessen")
+    return t
+
+
+wissen("hsu-auge-sehen", "👀", "Was können wir mit unseren Augen sehen?", [
+    "Mit den Augen erkennen wir **Farben**: rot, gelb, grün, blau …",
+    "Wir sehen **Formen**: rund, eckig, spitz.",
+    "Wir sehen **Bewegung**: Ein Ball rollt, ein Vogel fliegt.",
+    "Wir erkennen, was **groß** und was **klein** ist.",
+    "Wir sehen, ob es **hell** oder **dunkel** ist.",
+    "Wir schätzen, ob etwas **nah** oder **fern** ist. Dabei helfen uns unsere **zwei Augen**.",
+], ["Farben · Formen · Bewegung · groß – klein · hell – dunkel · nah – fern"], [f"{p}/Was Augen sehen"])
+wissen("hsu-optische-taeuschung", "🌀", "Optische Täuschungen", [
+    "Was wir sehen, hängt davon ab, wie unser **Gehirn** die Informationen verarbeitet, die das **Auge** liefert.",
+    "Dabei kann es passieren, dass unsere Sinne uns **in die Irre führen**. Das nennt man eine **optische Täuschung**.",
+    "Gleich große Dinge wirken **unterschiedlich groß**.",
+    "Gleiche Farben wirken **heller oder dunkler**.",
+    "Gerade Linien wirken **schief oder krumm**.",
+    "Manchmal sehen wir sogar Dinge, die **gar nicht da** sind.",
+], ["Trick: Miss mit dem **Lineal** nach! Das Lineal lässt sich nicht täuschen."],
+    [f"{p}/Optische Täuschungen", f"{p}/Täuschungen nachmessen"],
+    bilder=[("tm-pfeile", "gleich lang?"), ("tm-strahlen", "gerade?")])
+
+add_lessons("hsu/k3-sinne.json",
+    lesson("Was Augen sehen", "👀", [
+        ch(p, "Was erkennen die Augen hier?", "Die Ampel ist rot. Was erkennst du mit den Augen?", ["eine Farbe", "eine Bewegung", "nah und fern"], "eine Farbe"),
+        ch(p, "Was erkennen die Augen hier?", "Ein Ball rollt über die Straße. Was erkennst du?", ["eine Bewegung", "eine Farbe", "hell und dunkel"], "eine Bewegung"),
+        ch(p, "Was erkennen die Augen hier?", "Das Verkehrsschild ist ein Dreieck. Was erkennst du?", ["eine Form", "eine Bewegung", "nah und fern"], "eine Form"),
+        ch(p, "Was erkennen die Augen hier?", "Der Elefant ist viel größer als die Maus. Was erkennst du?", ["groß und klein", "hell und dunkel", "eine Farbe"], "groß und klein"),
+        ch(p, "Was erkennen die Augen hier?", "Abends geht die Sonne unter, es wird Nacht. Was erkennst du?", ["hell und dunkel", "eine Form", "groß und klein"], "hell und dunkel"),
+        ch(p, "Was erkennen die Augen hier?", "Das Auto ist noch weit weg, das Fahrrad ist schon ganz nah. Was erkennst du?", ["nah und fern", "eine Farbe", "eine Form"], "nah und fern"),
+        sort(p, "Was erkennen die Augen?", "Was erkennen die Augen hier?", ["Farben", "Formen", "Bewegung"], [
+            ("Regenbogen", "Farben"), ("Kreis und Viereck", "Formen"), ("Kinder tanzen", "Bewegung"),
+            ("rote Erdbeere", "Farben"), ("spitzes Dach", "Formen"), ("Vogel fliegt", "Bewegung"),
+        ]),
+        sort(p, "Was erkennen die Augen?", "Was erkennen die Augen hier?", ["groß – klein", "hell – dunkel", "nah – fern"], [
+            ("Riese und Zwerg", "groß – klein"), ("Tag und Nacht", "hell – dunkel"), ("der Berg in der Ferne", "nah – fern"),
+            ("Ameise und Hund", "groß – klein"), ("Taschenlampe im Keller", "hell – dunkel"), ("das Buch vor meiner Nase", "nah – fern"),
+        ]),
+        ch(p, "Was stimmt?", "Was hilft uns, Entfernungen zu schätzen (nah – fern)?", ["dass wir zwei Augen haben", "die Wimpern", "die Augenbraue"], "dass wir zwei Augen haben"),
+        wahr(p, "Im Dunkeln können wir Farben schlecht erkennen.", True, "Bei wenig Licht sehen wir fast nur noch Grau."),
+    ], mix=False),
+    lesson("Optische Täuschungen", "🌀", [
+        taeusch("Welche Linie ist länger?", "tm-pfeile", ["Linie A", "Linie B", "Beide sind gleich lang."], "Beide sind gleich lang.",
+                "Die Pfeilspitzen täuschen dein Gehirn. Mit dem Lineal sieht man: Beide Linien sind gleich lang."),
+        taeusch("Welcher orange Kreis ist größer?", "tm-kreise", ["Kreis A", "Kreis B", "Beide sind gleich groß."], "Beide sind gleich groß.",
+                "Neben großen Kreisen wirkt der orange Kreis klein, neben kleinen Kreisen groß."),
+        taeusch("Sind die roten Linien gerade?", "tm-strahlen", ["Ja, sie sind gerade.", "Nein, sie sind gebogen."], "Ja, sie sind gerade.",
+                "Die vielen Strahlen lassen die Linien gebogen aussehen. Leg ein Lineal an: Sie sind gerade."),
+        taeusch("Sind die Seiten des roten Vierecks krumm?", "tm-quadrat", ["Nein, sie sind gerade.", "Ja, sie sind krumm."], "Nein, sie sind gerade.",
+                "Die Kreise dahinter lassen die Seiten krumm wirken."),
+        taeusch("Wie viele Dreiecke sind wirklich gezeichnet?", "tm-dreieck", ["eins", "zwei", "drei"], "eins",
+                "Gezeichnet ist nur ein Dreieck mit schwarzem Rand. Das weiße Dreieck darüber denkt sich dein Gehirn dazu. Oft sehen wir mehr, als da ist."),
+        taeusch("Welches graue Feld ist heller?", "tm-grau", ["Feld A", "Feld B", "Beide sind gleich hell."], "Beide sind gleich hell.",
+                "Auf dunklem Grund wirkt Grau heller, auf hellem Grund dunkler."),
+        wahr(p, "Bei einer optischen Täuschung sind die Augen kaputt.", False, "Die Augen sind gesund. Das Gehirn deutet das Bild nur falsch."),
+        ch(p, "Was stimmt?", "Wer lässt sich bei einer optischen Täuschung in die Irre führen?", ["unser Gehirn", "das Lineal", "die Tränendrüse"], "unser Gehirn"),
+    ], mix=False),
+    lesson("Täuschungen nachmessen", "📏", [
+        taeusch("Welcher rote Balken ist länger?", "tm-schienen", ["Balken A (hinten)", "Balken B (vorne)", "Beide sind gleich lang."], "Beide sind gleich lang.",
+                "Weil die Schienen hinten zusammenlaufen, denkt das Gehirn, Balken A ist weiter weg und darum größer."),
+        taeusch("Welches Stück ist größer?", "tm-boegen", ["Stück A (blau)", "Stück B (rot)", "Beide sind gleich groß."], "Beide sind gleich groß.",
+                "Die kurze Kante von A liegt neben der langen Kante von B. Darum wirkt B größer."),
+        ch(p, "Was stimmt?", "Wie kannst du prüfen, ob dich ein Bild täuscht?", ["mit dem Lineal nachmessen", "die Augen zukneifen", "schneller hinschauen"], "mit dem Lineal nachmessen"),
+        ch(p, "Was stimmt?", "Was kann bei einer optischen Täuschung passieren?", ["Gleich große Dinge wirken unterschiedlich groß.", "Das Bild verschwindet.", "Die Farben gehen kaputt."], "Gleich große Dinge wirken unterschiedlich groß."),
+        sort(p, "Was passiert bei dieser Täuschung?", "Was passiert bei dieser Täuschung?", ["wirkt anders groß", "wirkt krumm", "wirkt anders hell"], [
+            ("Pfeil-Linien", "wirkt anders groß"), ("Kreise mit Nachbarn", "wirkt anders groß"), ("Linien vor Strahlen", "wirkt krumm"),
+            ("Viereck auf Kreisen", "wirkt krumm"), ("Grau auf Schwarz und Weiß", "wirkt anders hell"),
+        ]),
+        {"kind": "photo", "id": uid(f"{p}-heft-pfeile"), "task": "Zeichne zwei gleich lange Linien (je 6 cm) ins Heft. Male an die eine Pfeilspitzen nach außen, an die andere nach innen. Miss dann mit dem Lineal nach und schreib dazu, was du siehst. Mach ein Foto!"},
+    ], mix=False),
+)
+
+
 # ---------- Schreiben ----------
 os.makedirs(f"{OUT}/hsu", exist_ok=True)
 for path, u in UNITS.items():

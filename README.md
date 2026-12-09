@@ -48,6 +48,14 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 46
+- **Deutsch 3. Klasse nach Nathans Heft (Dezember)**, nichts auf Zeit:
+  - **Briefumschlag beschriften**: Absender, Briefmarke, Poststempel, Empfänger und die Teile der Adresse am gezeichneten Umschlag zuordnen, richtigen Umschlag erkennen, Adresse ordnen, Postleitzahl (DE 5, AT 4 Ziffern), Foto vom eigenen Umschlag.
+  - **Texte überarbeiten**: Korrekturzeichen R, Gr, W, A, Z, Sb (wie auf dem Schulblatt), Sätze verbessern, Lenas Einladung mit Randzeichen überarbeiten, Checkliste „Überarbeitungstipps“ (Was fehlt?).
+  - **Das stumme Dehnungs-h**: vor l, m, n, r; kein h nach qu, sch, sp, t; nicht jedes lange Wort hat ein h. Regelkarte nach dem Heft.
+- **HSU 3. Klasse, Auge**: „Was Augen sehen“ (Farben, Formen, Bewegung, groß – klein, hell – dunkel, nah – fern) und **optische Täuschungen** (8 eigene Zeichnungen). Nach der Antwort zeigt das Bild Messlinien oder ein Lineal (`after` bei `choice`).
+- Erzeuger: `werkzeug/gen_deutsch_texte2.py`, Zeichnungen `tm-*` und `umschlag*` in `werkzeug/gen_zeichnungen.py`.
+
 ## Version 45
 - **Deutsch 3. Klasse wie auf den Schulblättern** (nach Nathans Deutsch-Blättern, nichts auf Zeit):
   - **Lesen und verstehen**: 6 eigene Lesetexte (St. Martin, Wiesn, Eichhörnchen, Pilze, Herbstdrachen, neue Mitschülerin) mit Zeilennummern. Der Text bleibt bei den Fragen oben stehen (aufklappbar). Richtig/falsch + verbessern, Sätze nummerieren, Lückentext, Satzenden, W-Fragen, Wörter in Zeilen finden, ähnliche Bedeutung, Eigenschaften zuordnen, im Text unterstreichen, freie Antworten im ganzen Satz (Foto). Am Ende Punkte mit 3 Smileys.

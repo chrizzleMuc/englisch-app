@@ -285,6 +285,65 @@
    "trick": "Frag dich: Weiß mein Gast, **an welchem Tag**, **um wie viel Uhr** und **wohin** er kommen soll?"
   },
   {
+   "id": "briefumschlag",
+   "icon": "✉️",
+   "title": "So beschriftest du einen Briefumschlag",
+   "merke": [
+    "**Absender** (wer den Brief schickt): **oben links**, klein.",
+    "**Briefmarke**: **oben rechts**. Die Post macht den **Poststempel** darauf.",
+    "**Empfänger** (wer den Brief bekommt): **unten rechts**, groß und deutlich.",
+    "Reihenfolge der Adresse: **Vorname Nachname** – **Straße Hausnummer** – **Postleitzahl Ort** – **Land**."
+   ],
+   "beispiele": [
+    "Jonas Wagner",
+    "Rosenstraße 18",
+    "93047 Regensburg",
+    "Deutschland"
+   ],
+   "lektionen": [
+    "d3-brief/Was steht wo?",
+    "d3-brief/Die Adresse"
+   ],
+   "trick": "Eine Postleitzahl in Deutschland hat **5** Ziffern."
+  },
+  {
+   "id": "korrekturzeichen",
+   "icon": "🖍️",
+   "title": "Die Korrekturzeichen",
+   "merke": [
+    "**R** = Rechtschreibung: Ein Wort ist falsch geschrieben. Findest du den Fehler nicht, nimm das **Wörterbuch**.",
+    "**Gr** = Grammatik: Im Satz ist ein Grammatikfehler. Überprüfe deinen Satz.",
+    "**W** = Wiederholung: Du benutzt immer wieder dieselben Wörter. Setze andere Wörter ein oder stelle den Satz um.",
+    "**A** = Ausdruck: Die Wörter passen hier nicht gut. Finde bessere Wörter oder beschreibe genauer.",
+    "**Z** = Zeichensetzung: Punkt, Komma, Frage- oder Ausrufezeichen fehlt oder stimmt nicht.",
+    "**Sb** = Satzbau: Schreibe den Satz so, dass die Reihenfolge der Wörter stimmt."
+   ],
+   "beispiele": [],
+   "lektionen": [
+    "d3-ueber/Die Korrekturzeichen",
+    "d3-ueber/Welches Zeichen passt?",
+    "d3-ueber/Verbessere den Satz"
+   ]
+  },
+  {
+   "id": "einladung-checkliste",
+   "icon": "✅",
+   "title": "Überarbeitungstipps für die Einladung",
+   "merke": [
+    "Hast du an alles gedacht? **Anrede** – **Wozu** wird eingeladen? – **Wann** und **wo** ist die Feier? – **Was** wird gemacht? – Was wird **benötigt**? – **Rückmeldung** – **Schlusssatz** – **Absender**.",
+    "Schreibe alles in einer **sinnvollen Reihenfolge**. Gestalte den **Umschlag** richtig.",
+    "Benutze **treffende** Ausdrücke und vermeide **Wortwiederholungen**.",
+    "Schreibe im **Präsens** (Gegenwart) und in der **Ich-Form**."
+   ],
+   "beispiele": [
+    "Liebe Mia, … Sag mir bitte bis Montag Bescheid, ob du kommst. Ich freue mich auf dich! Deine Lena"
+   ],
+   "lektionen": [
+    "d3-ueber/Checkliste: Fehlt etwas?",
+    "d3-ueber/Lenas Einladung überarbeiten"
+   ]
+  },
+  {
    "id": "einladung-satzanfaenge",
    "icon": "🗣️",
    "title": "Satzanfänge für eine Einladung",
@@ -357,17 +416,23 @@
   {
    "id": "dehnungs-h",
    "icon": "🤫",
-   "title": "Das stumme h",
+   "title": "Das stumme Dehnungs-h",
    "merke": [
-    "Nach einem **langen** Selbstlaut steht manchmal ein **h**, das man nicht hört.",
-    "Es steht oft vor **l, m, n** oder **r**.",
-    "Diese Wörter muss man sich **merken**."
+    "Das Dehnungs-h kann nach einem **langen** Selbstlaut stehen. Wir können es **nicht hören**.",
+    "1. Das Dehnungs-h steht vor **l, m, n, r**: fü**hl**en, ne**hm**en, wo**hn**en, fa**hr**en.",
+    "2. Wörter, die mit **qu, sch, sp, t** beginnen, haben normalerweise **kein** Dehnungs-h: quälen, Schule, sparen, Tal.",
+    "3. **Nicht jedes** Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h: Blume, malen, Schule.",
+    "Wichtig: Viele Wörter mit Dehnungs-h müssen wir uns **merken**."
    ],
    "beispiele": [
-    "fa**hr**en, die Za**hl**, ne**hm**en, der So**hn**"
+    "fa**hr**en, die Za**hl**, ne**hm**en, der So**hn**",
+    "aber: das Tal, die Schule, sparen"
    ],
    "lektionen": [
-    "d3-lang/Mit h oder ohne"
+    "d3-lang/Mit h oder ohne",
+    "d3-dehn/Das stumme h vor l, m, n, r",
+    "d3-dehn/Kein h nach qu, sch, sp, t",
+    "d3-dehn/Nicht jedes lange Wort hat ein h"
    ]
   },
   {

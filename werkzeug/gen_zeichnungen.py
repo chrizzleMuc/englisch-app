@@ -875,6 +875,209 @@ def bavaria():
 bavaria()
 
 
+# ---------- Optische Täuschungen (HSU Auge, eigene Zeichnungen) ----------
+# Zu jeder Täuschung gibt es eine Fassung "-gemessen": Sie zeigt nach der Antwort, wie man nachmisst.
+ROT, MESS = "#e5484d", "#1f9d5c"
+TXT = 'font-family="Arial, Helvetica, sans-serif"'
+
+
+def lineal(x1, y1, x2, y2, w=14):
+    """Durchscheinendes Lineal entlang einer Strecke."""
+    a = math.degrees(math.atan2(y2 - y1, x2 - x1))
+    L = math.hypot(x2 - x1, y2 - y1)
+    b = f'<g transform="translate({f(x1)},{f(y1)}) rotate({f(a)})">'
+    b += f'<rect x="-6" y="{-w / 2 - 9}" width="{f(L + 12)}" height="{w}" rx="2" fill="#ffd84d" fill-opacity=".55" stroke="#c99a00" stroke-width="1"/>'
+    for k in range(int(L // 10) + 1):
+        h = 6 if k % 5 == 0 else 3
+        b += f'<line x1="{k * 10}" y1="{-w / 2 - 9}" x2="{k * 10}" y2="{-w / 2 - 9 + h}" stroke="#8a6a00" stroke-width="1"/>'
+    return b + "</g>"
+
+
+def senkrecht(x, y1, y2):
+    return f'<line x1="{f(x)}" y1="{f(y1)}" x2="{f(x)}" y2="{f(y2)}" stroke="{MESS}" stroke-width="2.5" stroke-dasharray="7 5"/>'
+
+
+def waagrecht(y, x1, x2):
+    return f'<line x1="{f(x1)}" y1="{f(y)}" x2="{f(x2)}" y2="{f(y)}" stroke="{MESS}" stroke-width="2.5" stroke-dasharray="7 5"/>'
+
+
+def schild(t, x=200, y=232):
+    return f'<text x="{x}" y="{y}" text-anchor="middle" font-size="18" font-weight="bold" fill="{MESS}" {TXT}>{t}</text>'
+
+
+def buchst(t, x, y):
+    return f'<text x="{x}" y="{y}" font-size="20" font-weight="bold" fill="#333" {TXT}>{t}</text>'
+
+
+def taeuschungen():
+    vb = "0 0 400 240"
+    W = 'fill="#fff"'
+    # 1) Pfeil-Linien (gleich lang, oben Spitzen nach außen offen, unten nach innen)
+    b = f'<rect width="400" height="240" {W}/>'
+    x1, x2 = 110, 290
+    for y, out in ((70, True), (165, False)):
+        b += f'<line x1="{x1}" y1="{y}" x2="{x2}" y2="{y}" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+        d = -30 if out else 30
+        for x, s in ((x1, 1), (x2, -1)):
+            dx = d * s
+            b += f'<path d="M{x + dx},{y - 28} L{x},{y} L{x + dx},{y + 28}" fill="none" stroke="#222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += buchst("A", 22, 77) + buchst("B", 22, 172)
+    svg("tm-pfeile", b, vb=vb)
+    svg("tm-pfeile-gemessen", b + senkrecht(x1, 30, 205) + senkrecht(x2, 30, 205) + schild("Beide Linien sind gleich lang!"), vb=vb)
+
+    # 2) Kreise (gleich groß, einmal von großen, einmal von kleinen Kreisen umgeben)
+    b = f'<rect width="400" height="240" {W}/>'
+    r0 = 22
+    for cx, R, rr, n in ((105, 62, 34, 6), (300, 38, 11, 8)):
+        for k in range(n):
+            a = math.radians(k * 360 / n)
+            b += f'<circle cx="{f(cx + R * math.cos(a))}" cy="{f(110 + R * math.sin(a))}" r="{rr}" fill="#9aa3b5"/>'
+        b += f'<circle cx="{cx}" cy="110" r="{r0}" fill="#f28c28"/>'
+    b += buchst("A", 20, 30) + buchst("B", 362, 30)
+    svg("tm-kreise", b, vb=vb)
+    svg("tm-kreise-gemessen", b + waagrecht(110 - r0, 20, 380) + waagrecht(110 + r0, 20, 380) + schild("Die orangen Kreise sind gleich groß!", y=225), vb=vb)
+
+    # 3) Schienen (zwei gleich lange Balken zwischen zusammenlaufenden Schienen)
+    b = f'<rect width="400" height="240" fill="#eef3e6"/>'
+    for k in range(9):
+        t = k / 8
+        y = 225 - t * 205
+        half = 150 - t * 120
+        b += f'<line x1="{f(200 - half - 6)}" y1="{f(y)}" x2="{f(200 + half + 6)}" y2="{f(y)}" stroke="#a07a50" stroke-width="{f(7 - t * 4)}"/>'
+    b += '<line x1="50" y1="225" x2="170" y2="15" stroke="#555" stroke-width="5"/><line x1="350" y1="225" x2="230" y2="15" stroke="#555" stroke-width="5"/>'
+    bx1, bx2 = 160, 240
+    for y in (55, 185):
+        b += f'<rect x="{bx1}" y="{y - 7}" width="{bx2 - bx1}" height="14" rx="3" fill="{ROT}"/>'
+    b += buchst("A", 120, 62) + buchst("B", 120, 192)
+    svg("tm-schienen", b, vb=vb)
+    svg("tm-schienen-gemessen", b + senkrecht(bx1, 30, 200) + senkrecht(bx2, 30, 200) + '<rect x="70" y="206" width="260" height="32" rx="8" fill="#fff" fill-opacity=".92"/>' + schild("Beide Balken sind gleich lang!", y=229), vb=vb)
+
+    # 4) Strahlen (zwei gerade Linien wirken gebogen)
+    b = f'<rect width="400" height="240" {W}/>'
+    for k in range(36):
+        a = math.radians(k * 5)
+        dx, dy = 320 * math.cos(a), 320 * math.sin(a)
+        b += f'<line x1="{f(200 - dx)}" y1="{f(120 - dy)}" x2="{f(200 + dx)}" y2="{f(120 + dy)}" stroke="#333" stroke-width="1.2"/>'
+    for y in (85, 155):
+        b += f'<line x1="10" y1="{y}" x2="390" y2="{y}" stroke="{ROT}" stroke-width="5"/>'
+    b = f'<g clip-path="url(#cl)">{b}</g>'
+    defs = '<clipPath id="cl"><rect width="400" height="240"/></clipPath>'
+    svg("tm-strahlen", b, defs, vb)
+    svg("tm-strahlen-gemessen", b + lineal(20, 85, 380, 85) + lineal(20, 155, 380, 155) + f'<rect x="80" y="104" width="240" height="32" rx="8" fill="#fff" fill-opacity=".9"/>' + schild("Beide Linien sind gerade!", y=127), defs, vb)
+
+    # 5) Quadrat auf Kreisen (die Seiten wirken krumm)
+    b = f'<rect width="400" height="240" {W}/>'
+    for r in range(8, 118, 9):
+        b += f'<circle cx="200" cy="120" r="{r}" fill="none" stroke="#333" stroke-width="1.6"/>'
+    s = 74
+    b += f'<rect x="{200 - s}" y="{120 - s}" width="{2 * s}" height="{2 * s}" fill="none" stroke="{ROT}" stroke-width="4"/>'
+    svg("tm-quadrat", b, vb=vb)
+    svg("tm-quadrat-gemessen", b + lineal(200 - s, 120 - s, 200 + s, 120 - s, 12) + lineal(200 + s, 120 - s, 200 + s, 120 + s, 12)
+        + f'<rect x="10" y="205" width="380" height="32" rx="8" fill="#fff" fill-opacity=".9"/>' + schild("Die Seiten sind ganz gerade!", y=228), vb=vb)
+
+    # 6) Dreiecke (nur EIN Dreieck ist gezeichnet, das weiße denkt sich das Gehirn dazu)
+    b = f'<rect width="400" height="240" {W}/>'
+    P = [(200, 208), (102, 38), (298, 38)]       # weißes Dreieck (gedacht), Spitze unten
+    Q = [(200, 22), (118, 168), (282, 168)]     # gezeichnetes Dreieck, Spitze oben
+    b += f'<path d="{poly(Q)}" fill="none" stroke="#222" stroke-width="4"/>'
+    for (x, y) in P:
+        cx, cy = 200, 95
+        a0 = math.degrees(math.atan2(cy - y, cx - x))
+        r = 26
+        p1 = (x + r * math.cos(math.radians(a0 - 30)), y + r * math.sin(math.radians(a0 - 30)))
+        p2 = (x + r * math.cos(math.radians(a0 + 30)), y + r * math.sin(math.radians(a0 + 30)))
+        b += f'<path d="M{f(x)},{f(y)} L{f(p1[0])},{f(p1[1])} A{r},{r} 0 1 0 {f(p2[0])},{f(p2[1])} Z" fill="#222"/>'
+    b += f'<path d="{poly(P)}" fill="#fff"/>'
+    svg("tm-dreieck", b, vb=vb)
+    svg("tm-dreieck-gemessen", b + f'<path d="{poly(P)}" fill="none" stroke="{MESS}" stroke-width="3" stroke-dasharray="7 6"/>', vb=vb)
+
+    # 7) Graue Felder (gleiches Grau auf dunklem und hellem Grund)
+    b = '<rect width="200" height="240" fill="#2b2b33"/><rect x="200" width="200" height="240" fill="#f2f2f2"/>'
+    for cx in (100, 300):
+        b += f'<rect x="{cx - 35}" y="85" width="70" height="70" fill="#8c8c8c"/>'
+    b += f'<text x="20" y="34" font-size="20" font-weight="bold" fill="#fff" {TXT}>A</text>' + buchst("B", 362, 34)
+    svg("tm-grau", b, vb=vb)
+    svg("tm-grau-gemessen", b + '<rect x="100" y="108" width="200" height="24" fill="#8c8c8c"/>'
+        + '<rect x="60" y="190" width="280" height="34" rx="8" fill="#fff"/>' + schild("Beide Felder sind gleich grau!", y=214), vb=vb)
+
+    # 8) Bögen (zwei gleich große Bogenstücke)
+    def bogen(cy, fill, extra=""):
+        cx, ri, ro, a1, a2 = 200, 150, 225, -122, -58
+        P1 = lambda r, a: (cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a)))
+        o1, o2, i2, i1 = P1(ro, a1), P1(ro, a2), P1(ri, a2), P1(ri, a1)
+        return (f'<path d="M{f(o1[0])},{f(o1[1])} A{ro},{ro} 0 0 1 {f(o2[0])},{f(o2[1])} L{f(i2[0])},{f(i2[1])} '
+                f'A{ri},{ri} 0 0 0 {f(i1[0])},{f(i1[1])} Z" fill="{fill}" {extra}/>')
+    b = f'<rect width="400" height="240" {W}/>' + bogen(240, "#3b6fd8") + bogen(330, "#e5484d") + buchst("A", 12, 50) + buchst("B", 12, 140)
+    svg("tm-boegen", b, vb=vb)
+    svg("tm-boegen-gemessen", b + bogen(330, "none", f'stroke="{MESS}" stroke-width="3.5" stroke-dasharray="8 5"')
+        + schild("Die Form von A passt genau auf B!", y=232), vb=vb)
+
+
+taeuschungen()
+
+
+# ---------- Briefumschlag (Deutsch 3. Klasse, Texte schreiben) ----------
+def briefmarke(x, y, w=46, h=56):
+    b = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#fff" stroke="#bbb" stroke-width="1"/>'
+    for k in range(0, w + 1, 6):
+        b += f'<circle cx="{x + k}" cy="{y}" r="2" fill="#f6efe1"/><circle cx="{x + k}" cy="{y + h}" r="2" fill="#f6efe1"/>'
+    for k in range(0, h + 1, 6):
+        b += f'<circle cx="{x}" cy="{y + k}" r="2" fill="#f6efe1"/><circle cx="{x + w}" cy="{y + k}" r="2" fill="#f6efe1"/>'
+    b += f'<rect x="{x + 5}" y="{y + 5}" width="{w - 10}" height="{h - 10}" fill="#bfe3f5"/>'
+    b += f'<circle cx="{x + w / 2}" cy="{y + h / 2 - 2}" r="9" fill="#f2b705"/>'
+    b += f'<path d="M{x + 5},{y + h - 5} L{x + 18},{y + h - 20} L{x + 28},{y + h - 12} L{x + w - 5},{y + h - 24} L{x + w - 5},{y + h - 5} Z" fill="#3f8a3a"/>'
+    b += f'<text x="{x + w - 7}" y="{y + 15}" text-anchor="end" font-size="9" font-weight="bold" fill="#333" {TXT}>95</text>'
+    return b
+
+
+def stempel(cx, cy):
+    b = f'<circle cx="{cx}" cy="{cy}" r="22" fill="none" stroke="#3a3a8a" stroke-width="2" opacity=".8"/>'
+    b += f'<text x="{cx}" y="{cy + 4}" text-anchor="middle" font-size="9" fill="#3a3a8a" opacity=".85" {TXT}>9.12.</text>'
+    for k in range(4):
+        y = cy - 12 + k * 8
+        b += f'<path d="M{cx + 18},{y} q8,-5 16,0 t16,0 t16,0" fill="none" stroke="#3a3a8a" stroke-width="2" opacity=".75"/>'
+    return b
+
+
+UMSCHLAG_TEXT = {
+    "absender": ["Lena Huber", "Ahornweg 4", "85540 Haar", "Deutschland"],
+    "empfaenger": ["Jonas Wagner", "Rosenstraße 18", "93047 Regensburg", "Deutschland"],
+}
+
+
+def umschlag():
+    b = '<rect x="30" y="12" width="340" height="236" rx="6" fill="#f6efe1" stroke="#c9b48a" stroke-width="2"/>'
+    for i, t in enumerate(UMSCHLAG_TEXT["absender"]):
+        b += f'<text x="54" y="{34 + i * 13}" font-size="11" fill="#333" {TXT}>{t}</text>'
+    b += briefmarke(306, 24) + stempel(286, 60)
+    for i, t in enumerate(UMSCHLAG_TEXT["empfaenger"]):
+        b += f'<text x="196" y="{158 + i * 20}" font-size="16" fill="#222" {TXT}>{t}</text>'
+    svg("umschlag", b, vb="0 0 400 260")
+
+
+umschlag()
+
+
+def umschlag_klein(name, abs_pos, marke_pos, emp_pos):
+    """Umschlag mit Strichen statt Schrift: Absender klein, Empfänger groß, Briefmarke."""
+    b = '<rect x="6" y="6" width="188" height="128" rx="5" fill="#f6efe1" stroke="#c9b48a" stroke-width="2"/>'
+    x, y = abs_pos
+    for k, l in enumerate((44, 36, 40)):
+        b += f'<line x1="{x}" y1="{y + k * 8}" x2="{x + l}" y2="{y + k * 8}" stroke="#666" stroke-width="3" stroke-linecap="round"/>'
+    x, y = emp_pos
+    for k, l in enumerate((70, 60, 66, 50)):
+        b += f'<line x1="{x}" y1="{y + k * 12}" x2="{x + l}" y2="{y + k * 12}" stroke="#222" stroke-width="5" stroke-linecap="round"/>'
+    x, y = marke_pos
+    b += f'<rect x="{x}" y="{y}" width="26" height="32" fill="#fff" stroke="#bbb"/><rect x="{x + 3}" y="{y + 3}" width="20" height="26" fill="#bfe3f5"/><circle cx="{x + 13}" cy="{y + 14}" r="5" fill="#f2b705"/>'
+    svg(name, b, vb="0 0 200 140")
+
+
+umschlag_klein("umschlag-richtig", (16, 20), (158, 14), (100, 84))
+umschlag_klein("umschlag-marke-falsch", (16, 20), (16, 96), (100, 84))
+umschlag_klein("umschlag-vertauscht", (130, 110), (158, 14), (16, 22))
+umschlag_klein("umschlag-marke-links", (130, 18), (14, 14), (100, 84))
+
+
 for name, s in ALL.items():
     with open(f"{OUT}/{name}.svg", "w", encoding="utf-8") as fh:
         fh.write(s)

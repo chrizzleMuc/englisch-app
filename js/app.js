@@ -9,7 +9,7 @@ import { pic, zeichImg } from "./pics.js";
 import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 45;
+const APP_VERSION = 46;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -1108,8 +1108,10 @@ STEPS.choice = (lesson, step) => {
       el.classList.add("right");
       chime("good");
       score(lesson, step, q.id, first);
-      if (q.explain) {
-        $("fb").innerHTML = `<span class="ok">${first ? pick(PRAISE) : "Genau."}</span><p class="explain">${esc(q.explain)}</p>`;
+      // Nachmessen (optische Täuschungen): nach der Antwort das Bild mit Messlinien zeigen
+      if (q.after && document.querySelector(".huge-pic")) document.querySelector(".huge-pic").innerHTML = pic(q.after);
+      if (q.explain || q.after) {
+        $("fb").innerHTML = `<span class="ok">${first ? pick(PRAISE) : "Genau."}</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}`;
         $("next").hidden = false;
       } else {
         $("fb").innerHTML = `<span class="ok">${pick(PRAISE)}</span>`;

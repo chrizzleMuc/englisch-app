@@ -108,6 +108,28 @@ regel("einladung", "💌", "So schreibst du eine Einladung", "Einladung", [
 ], ["Wir treffen uns **am Samstag, den 12. Mai,** **um 15 Uhr** **im Park**."],
     "Frag dich: Weiß mein Gast, **an welchem Tag**, **um wie viel Uhr** und **wohin** er kommen soll?",
     ["d3-einladung/Die 7 Bausteine", "d3-einladung/Anrede mit Komma", "d3-einladung/Wann? Wo? Datum + Uhrzeit + Ort", "d3-einladung/Fehler finden in der Einladung"])
+regel("briefumschlag", "✉️", "So beschriftest du einen Briefumschlag", "Briefumschlag", [
+    "**Absender** (wer den Brief schickt): **oben links**, klein.",
+    "**Briefmarke**: **oben rechts**. Die Post macht den **Poststempel** darauf.",
+    "**Empfänger** (wer den Brief bekommt): **unten rechts**, groß und deutlich.",
+    "Reihenfolge der Adresse: **Vorname Nachname** – **Straße Hausnummer** – **Postleitzahl Ort** – **Land**.",
+], ["Jonas Wagner", "Rosenstraße 18", "93047 Regensburg", "Deutschland"],
+    "Eine Postleitzahl in Deutschland hat **5** Ziffern.", ["d3-brief/Was steht wo?", "d3-brief/Die Adresse"])
+regel("korrekturzeichen", "🖍️", "Die Korrekturzeichen", "Korrekturzeichen", [
+    "**R** = Rechtschreibung: Ein Wort ist falsch geschrieben. Findest du den Fehler nicht, nimm das **Wörterbuch**.",
+    "**Gr** = Grammatik: Im Satz ist ein Grammatikfehler. Überprüfe deinen Satz.",
+    "**W** = Wiederholung: Du benutzt immer wieder dieselben Wörter. Setze andere Wörter ein oder stelle den Satz um.",
+    "**A** = Ausdruck: Die Wörter passen hier nicht gut. Finde bessere Wörter oder beschreibe genauer.",
+    "**Z** = Zeichensetzung: Punkt, Komma, Frage- oder Ausrufezeichen fehlt oder stimmt nicht.",
+    "**Sb** = Satzbau: Schreibe den Satz so, dass die Reihenfolge der Wörter stimmt.",
+], [], "", ["d3-ueber/Die Korrekturzeichen", "d3-ueber/Welches Zeichen passt?", "d3-ueber/Verbessere den Satz"])
+regel("einladung-checkliste", "✅", "Überarbeitungstipps für die Einladung", "Checkliste Einladung", [
+    "Hast du an alles gedacht? **Anrede** – **Wozu** wird eingeladen? – **Wann** und **wo** ist die Feier? – **Was** wird gemacht? – Was wird **benötigt**? – **Rückmeldung** – **Schlusssatz** – **Absender**.",
+    "Schreibe alles in einer **sinnvollen Reihenfolge**. Gestalte den **Umschlag** richtig.",
+    "Benutze **treffende** Ausdrücke und vermeide **Wortwiederholungen**.",
+    "Schreibe im **Präsens** (Gegenwart) und in der **Ich-Form**.",
+], ["Liebe Mia, … Sag mir bitte bis Montag Bescheid, ob du kommst. Ich freue mich auf dich! Deine Lena"],
+    "", ["d3-ueber/Checkliste: Fehlt etwas?", "d3-ueber/Lenas Einladung überarbeiten"])
 regel("einladung-satzanfaenge", "🗣️", "Satzanfänge für eine Einladung", "Satzanfänge", [
     "**Anfang:** Ich lade dich … / Bald ist es so weit, … / Hiermit lade ich dich … / Ich möchte dich … / Ich plane … / Endlich ist es wieder so weit, …",
     "**Ort und Zeit:** Die Feier findet … statt. / Wir treffen uns … / Komm bitte … / Um … geht es los. / Ab … Uhr erwarte ich dich. / Bitte komm pünktlich …",
@@ -136,12 +158,14 @@ regel("ie", "📏", "Langes i: meistens ie", "Langes i = ie", [
     "Ein paar Wörter musst du dir merken: Tiger, Kino, Igel, ihr, ihm.",
 ], ["die Wiese, das Tier, spielen"],
     "", ["d3-lang/i oder ie", "d3-merkwoerter"])
-regel("dehnungs-h", "🤫", "Das stumme h", "Dehnungs-h", [
-    "Nach einem **langen** Selbstlaut steht manchmal ein **h**, das man nicht hört.",
-    "Es steht oft vor **l, m, n** oder **r**.",
-    "Diese Wörter muss man sich **merken**.",
-], ["fa**hr**en, die Za**hl**, ne**hm**en, der So**hn**"],
-    "", ["d3-lang/Mit h oder ohne"])
+regel("dehnungs-h", "🤫", "Das stumme Dehnungs-h", "Dehnungs-h", [
+    "Das Dehnungs-h kann nach einem **langen** Selbstlaut stehen. Wir können es **nicht hören**.",
+    "1. Das Dehnungs-h steht vor **l, m, n, r**: fü**hl**en, ne**hm**en, wo**hn**en, fa**hr**en.",
+    "2. Wörter, die mit **qu, sch, sp, t** beginnen, haben normalerweise **kein** Dehnungs-h: quälen, Schule, sparen, Tal.",
+    "3. **Nicht jedes** Wort mit einem langen Selbstlaut bekommt ein Dehnungs-h: Blume, malen, Schule.",
+    "Wichtig: Viele Wörter mit Dehnungs-h müssen wir uns **merken**.",
+], ["fa**hr**en, die Za**hl**, ne**hm**en, der So**hn**", "aber: das Tal, die Schule, sparen"],
+    "", ["d3-lang/Mit h oder ohne", "d3-dehn/Das stumme h vor l, m, n, r", "d3-dehn/Kein h nach qu, sch, sp, t", "d3-dehn/Nicht jedes lange Wort hat ein h"])
 regel("ss-sz", "🐍", "ß oder ss?", "ß oder ss", [
     "Nach einem **langen** Selbstlaut oder au, ei, eu schreibt man **ß**: Fu**ß**, hei**ß**.",
     "Nach einem **kurzen** Selbstlaut schreibt man **ss**: Wa**ss**er, Ku**ss**.",
