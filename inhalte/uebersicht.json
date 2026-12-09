@@ -41,7 +41,9 @@
             "deutsch/k3-besondere-laute.json",
             "deutsch/k3-merkwoerter.json",
             "deutsch/k3-grossschreibung.json",
-            "deutsch/k3-fehler-finden.json"
+            "deutsch/k3-fehler-finden.json",
+            "deutsch/k3-silben-schule.json",
+            "deutsch/k3-fehlertext.json"
           ]
         },
         {
@@ -56,6 +58,9 @@
             "deutsch/k3-verben.json",
             "deutsch/k3-nomen-endungen.json",
             "deutsch/k3-adjektive.json",
+            "deutsch/k3-verben-formen.json",
+            "deutsch/k3-fachwoerter.json",
+            "deutsch/k3-wortarten-fallen.json",
             "deutsch/k3-regel-detektiv.json",
             "deutsch/k3-wdh-k2.json"
           ]
@@ -70,7 +75,9 @@
             "deutsch/k3-satzarten.json",
             "deutsch/k3-satzglieder.json",
             "deutsch/k3-woertliche-rede.json",
-            "deutsch/k3-blitzlesen.json"
+            "deutsch/k3-blitzlesen.json",
+            "deutsch/k3-lesen.json",
+            "deutsch/k3-lese-raetsel.json"
           ]
         },
         {
@@ -80,7 +87,8 @@
             "pirat"
           ],
           "units": [
-            "deutsch/k3-einladung.json"
+            "deutsch/k3-einladung.json",
+            "deutsch/k3-einladung-stichpunkte.json"
           ]
         }
       ]

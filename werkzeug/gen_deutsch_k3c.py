@@ -82,8 +82,9 @@ def build(p, task, tiles, answers, end=".", show=None, explain=None, hint=None):
 
 
 def flash(p, word, others, ms):
-    return {"kind": "flash", "id": uid(f"{p}-{slug(word)}"), "task": "Blitzlesen: Was stand da?",
-            "word": word, "ms": ms, "options": [word] + others, "answer": word}
+    # Seit Version 45 ohne Zeit (Wunsch Christin): Das Wort bleibt stehen, bis „Gelesen“ getippt wird (stay).
+    return {"kind": "flash", "id": uid(f"{p}-{slug(word)}"), "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da?",
+            "word": word, "stay": True, "options": [word] + others, "answer": word}
 
 
 def cap(s):

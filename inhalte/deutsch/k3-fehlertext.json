@@ -1,0 +1,394 @@
+{
+ "id": "d3-fehlertext",
+ "type": "schule",
+ "title_de": "Fehlertext: Verlängern und Groß/klein",
+ "image": "🔍",
+ "color": "#e07a2e",
+ "lessons": [
+  {
+   "title": "Fehlertext: Fehler finden",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-fe-mk-heute-ist-ein-schoener-tak-f",
+     "task": "Ein schöner Herbsttag: In diesem Text sind Fehler am Wortende. Tippe die falsch geschriebenen Wörter an!",
+     "text": "Heute ist ein schöner [Tak|Fehler]. Die Sonne scheint, und ein Drachen [fliekt|Fehler] hoch über dem [Felt|Fehler]. Er ist [bund|Fehler] und hat einen langen Schwanz. Der kühle [Wint|Fehler] [vertreipt|Fehler] die letzten Wolken. Ein [Kint|Fehler] trägt einen [Korp|Fehler] voller Äpfel nach Hause. Am Apfelbaum [hänkt|Fehler] noch eine rote Frucht. Oma [wiekt|Fehler] die Äpfel auf der Küchenwaage. Unser [Hunt|Fehler] Bello [liept|Fehler] das Laub. Er [jakt|Fehler] die Blätter über den [Wek|Fehler]. Am [Abent|Fehler] [fekt|Fehler] Papa das Laub zusammen.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Verlängern hilft: Tak → die Tage, also Tag.",
+     "regel": "verlaengern",
+     "hideLeft": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-anz-wie-viele-fehler-hast-du-im",
+     "task": "Zähle nach!",
+     "prompt": "Wie viele Fehler hast du im Text gefunden?",
+     "answer": "16",
+     "num": true
+    }
+   ],
+   "regel": "verlaengern"
+  },
+  {
+   "title": "Fehlertext: Richtig schreiben",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-heute-ist-ein-schoener-tak-t",
+     "task": "Verlängere und schreib das Wort richtig: Tak",
+     "prompt": "Heute ist ein schöner Tak.",
+     "answer": "Tag",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-die-sonne-scheint-und-ein-dr",
+     "task": "Verlängere und schreib das Wort richtig: fliekt",
+     "prompt": "Die Sonne scheint, und ein Drachen fliekt hoch über dem Felt.",
+     "answer": "fliegt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-die-sonne-scheint-und-ein-dr-2",
+     "task": "Verlängere und schreib das Wort richtig: Felt",
+     "prompt": "Die Sonne scheint, und ein Drachen fliekt hoch über dem Felt.",
+     "answer": "Feld",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-er-ist-bund-und-hat-einen-la",
+     "task": "Verlängere und schreib das Wort richtig: bund",
+     "prompt": "Er ist bund und hat einen langen Schwanz.",
+     "answer": "bunt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-der-kuehle-wint-vertreipt-di",
+     "task": "Verlängere und schreib das Wort richtig: Wint",
+     "prompt": "Der kühle Wint vertreipt die letzten Wolken.",
+     "answer": "Wind",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-der-kuehle-wint-vertreipt-di-2",
+     "task": "Verlängere und schreib das Wort richtig: vertreipt",
+     "prompt": "Der kühle Wint vertreipt die letzten Wolken.",
+     "answer": "vertreibt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-ein-kint-traegt-einen-korp-v",
+     "task": "Verlängere und schreib das Wort richtig: Kint",
+     "prompt": "Ein Kint trägt einen Korp voller Äpfel nach Hause.",
+     "answer": "Kind",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-ein-kint-traegt-einen-korp-v-2",
+     "task": "Verlängere und schreib das Wort richtig: Korp",
+     "prompt": "Ein Kint trägt einen Korp voller Äpfel nach Hause.",
+     "answer": "Korb",
+     "regel": "verlaengern"
+    }
+   ]
+  },
+  {
+   "title": "Fehlertext: Richtig schreiben 2",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-am-apfelbaum-haenkt-noch-ein",
+     "task": "Verlängere und schreib das Wort richtig: hänkt",
+     "prompt": "Am Apfelbaum hänkt noch eine rote Frucht.",
+     "answer": "hängt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-oma-wiekt-die-aepfel-auf-der",
+     "task": "Verlängere und schreib das Wort richtig: wiekt",
+     "prompt": "Oma wiekt die Äpfel auf der Küchenwaage.",
+     "answer": "wiegt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-unser-hunt-bello-liept-das-l",
+     "task": "Verlängere und schreib das Wort richtig: Hunt",
+     "prompt": "Unser Hunt Bello liept das Laub.",
+     "answer": "Hund",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-unser-hunt-bello-liept-das-l-2",
+     "task": "Verlängere und schreib das Wort richtig: liept",
+     "prompt": "Unser Hunt Bello liept das Laub.",
+     "answer": "liebt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-er-jakt-die-blaetter-ueber-d",
+     "task": "Verlängere und schreib das Wort richtig: jakt",
+     "prompt": "Er jakt die Blätter über den Wek.",
+     "answer": "jagt",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-er-jakt-die-blaetter-ueber-d-2",
+     "task": "Verlängere und schreib das Wort richtig: Wek",
+     "prompt": "Er jakt die Blätter über den Wek.",
+     "answer": "Weg",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-am-abent-fekt-papa-das-laub",
+     "task": "Verlängere und schreib das Wort richtig: Abent",
+     "prompt": "Am Abent fekt Papa das Laub zusammen.",
+     "answer": "Abend",
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ty-am-abent-fekt-papa-das-laub-2",
+     "task": "Verlängere und schreib das Wort richtig: fekt",
+     "prompt": "Am Abent fekt Papa das Laub zusammen.",
+     "answer": "fegt",
+     "regel": "verlaengern"
+    }
+   ]
+  },
+  {
+   "title": "Tabelle: Wort – Verlängerung – also",
+   "icon": "📋",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-fe-tab-tak-die-tage-tage-tag",
+     "task": "Fülle die Tabelle aus: Wie heißt das verlängerte Wort? Wie schreibt man es also?",
+     "head": [
+      "Wort",
+      "Verlängerung",
+      "also"
+     ],
+     "rows": [
+      [
+       "Tak",
+       "?die Tage|Tage",
+       "?Tag"
+      ],
+      [
+       "fliekt",
+       "?fliegen|wir fliegen",
+       "?fliegt"
+      ],
+      [
+       "Felt",
+       "?die Felder|Felder",
+       "?Feld"
+      ],
+      [
+       "bund",
+       "?bunte",
+       "?bunt"
+      ]
+     ],
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fe-tab-wint-die-winde-winde-wind",
+     "task": "Fülle die Tabelle aus: Wie heißt das verlängerte Wort? Wie schreibt man es also?",
+     "head": [
+      "Wort",
+      "Verlängerung",
+      "also"
+     ],
+     "rows": [
+      [
+       "Wint",
+       "?die Winde|Winde",
+       "?Wind"
+      ],
+      [
+       "vertreipt",
+       "?vertreiben|wir vertreiben",
+       "?vertreibt"
+      ],
+      [
+       "Kint",
+       "?die Kinder|Kinder",
+       "?Kind"
+      ],
+      [
+       "Korp",
+       "?die Körbe|Körbe",
+       "?Korb"
+      ]
+     ],
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fe-tab-haenkt-haengen-wir-haengen-h",
+     "task": "Fülle die Tabelle aus: Wie heißt das verlängerte Wort? Wie schreibt man es also?",
+     "head": [
+      "Wort",
+      "Verlängerung",
+      "also"
+     ],
+     "rows": [
+      [
+       "hänkt",
+       "?hängen|wir hängen",
+       "?hängt"
+      ],
+      [
+       "wiekt",
+       "?wiegen|wir wiegen",
+       "?wiegt"
+      ],
+      [
+       "Hunt",
+       "?die Hunde|Hunde",
+       "?Hund"
+      ],
+      [
+       "liept",
+       "?lieben|wir lieben",
+       "?liebt"
+      ]
+     ],
+     "regel": "verlaengern"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-fe-tab-jakt-jagen-wir-jagen-jagt",
+     "task": "Fülle die Tabelle aus: Wie heißt das verlängerte Wort? Wie schreibt man es also?",
+     "head": [
+      "Wort",
+      "Verlängerung",
+      "also"
+     ],
+     "rows": [
+      [
+       "jakt",
+       "?jagen|wir jagen",
+       "?jagt"
+      ],
+      [
+       "Wek",
+       "?die Wege|Wege",
+       "?Weg"
+      ],
+      [
+       "Abent",
+       "?die Abende|Abende",
+       "?Abend"
+      ],
+      [
+       "fekt",
+       "?fegen|wir fegen",
+       "?fegt"
+      ]
+     ],
+     "regel": "verlaengern"
+    }
+   ]
+  },
+  {
+   "title": "Groß oder klein? Verbessere die Fehler!",
+   "icon": "🔠",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-fe-gk-der-hund-bellt-fehler-laut-d",
+     "task": "Verbessere die Fehler! Tippe die Wörter an, die falsch geschrieben sind (groß statt klein oder klein statt groß).",
+     "text": "Der Hund [Bellt|Fehler] laut. Die [katze|Fehler] sitzt auf dem [Hohen|Fehler] Dach. Sie [Schaut|Fehler] auf die [straße|Fehler]. Dort fährt ein [Rotes|Fehler] [auto|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Groß: Nomen und Satzanfänge. Klein: Verben und Adjektive.",
+     "regel": "nomen-gross"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-fe-sa-am-satzanfang-morgen-geht-li",
+     "task": "Hier ist alles klein geschrieben. Schritt 1: Tippe alle Satzanfänge an!",
+     "text": "[am|Satzanfang] morgen geht lisa in die schule. [sie|Satzanfang] trägt ihre neue jacke. [in|Satzanfang] der pause spielt sie mit ihrer freundin ella. [die|Satzanfang] beiden lachen viel.",
+     "colors": [
+      {
+       "key": "Satzanfang",
+       "label": "Satzanfang",
+       "color": "#7a4fd6"
+      }
+     ],
+     "regel": "satzanfang"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-fe-no-am-morgen-nomen-geht-lisa-no",
+     "task": "Schritt 2: Tippe jetzt alle Nomen an! Sie müssen auch groß geschrieben werden.",
+     "text": "Am [morgen|Nomen] geht [lisa|Nomen] in die [schule|Nomen]. Sie trägt ihre neue [jacke|Nomen]. In der [pause|Nomen] spielt sie mit ihrer [freundin|Nomen] [ella|Nomen]. Die beiden lachen viel.",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "regel": "nomen-gross"
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ab-am-morgen-geht-lisa-in-die-s",
+     "task": "Schreib den Satz richtig ab.",
+     "prompt": "am morgen geht lisa in die schule.",
+     "answer": "Am Morgen geht Lisa in die Schule."
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ab-sie-traegt-ihre-neue-jacke-s",
+     "task": "Schreib den Satz richtig ab.",
+     "prompt": "sie trägt ihre neue jacke.",
+     "answer": "Sie trägt ihre neue Jacke."
+    },
+    {
+     "kind": "type",
+     "id": "d3-fe-ab-in-der-pause-spielt-sie-mit",
+     "task": "Schreib den Satz richtig ab.",
+     "prompt": "in der pause spielt sie mit ihrer freundin ella.",
+     "answer": "In der Pause spielt sie mit ihrer Freundin Ella."
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

@@ -8,7 +8,7 @@ export const content = { subjects: [], items: new Map(), units: new Map(), photo
 // Eine Schul-Einheit hat "type": "schule" und eine Liste "lessons" mit Aufgaben ("tasks").
 // Jede bewertbare Aufgabe kommt als Einzelfrage in die Lernkartei (content.items, kind "task").
 
-const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label", "felder", "mauer", "dreieck", "kontrolle", "mehrfach", "geheim", "sach", "suchsel"];
+const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label", "felder", "mauer", "dreieck", "kontrolle", "mehrfach", "geheim", "sach", "suchsel", "wtab", "kreuz", "lesen"];
 
 function sharedStart(a, b) {
   const wa = a.split(" ");
@@ -21,14 +21,14 @@ function singles(t) {
   if (t.kind === "pairs") {
     return t.pairs.map((p) => {
       const before = sharedStart(p.a, p.b);
-      return { kind: "type", id: p.id, task: t.review || "Was gehört dazu?", prompt: p.a, before, answer: before ? p.b.slice(before.length + 1) : p.b };
+      return { kind: "type", id: p.id, task: t.review || "Was gehört dazu?", prompt: p.a, before, answer: before ? p.b.slice(before.length + 1) : p.b, text: t.text, regel: t.regel };
     });
   }
   if (t.kind === "sort") {
     if (t.pics) return t.items.map((it) => ({ kind: "choice", id: it.id, task: t.review || t.task || "Wohin gehört das?", prompt: it.text, pic: it.pic, options: t.groups, answer: it.group, picText: true }));
-    return t.items.map((it) => ({ kind: "choice", id: it.id, task: t.review || "Wohin gehört das Wort?", prompt: it.text, options: t.groups, answer: it.group }));
+    return t.items.map((it) => ({ kind: "choice", id: it.id, task: t.review || "Wohin gehört das Wort?", prompt: it.text, options: t.groups, answer: it.group, text: t.text, regel: t.regel }));
   }
-  if (t.kind === "photo") return [];
+  if (t.kind === "photo" || t.kind === "lesen") return [];
   return [t];
 }
 
@@ -97,6 +97,18 @@ function checkSchool(unit, path) {
           if (got !== w.w) err(`${t.id}: Suchsel-Wort ${w.w} steht nicht im Gitter.`);
         }
       }
+      if (t.kind === "wtab") {
+        if (!(t.rows || []).length || !t.rows.flat().some((c) => String(c).startsWith("?"))) err(`${t.id}: Tabelle braucht rows mit Lücken (?).`);
+        t.prompt = t.prompt || t.task;
+        t.answer = (t.rows || []).map((r) => r.map((c) => String(c).replace(/^\?/, "").split("|")[0]).join(" – ")).join("; ");
+      }
+      if (t.kind === "kreuz") {
+        if (!(t.rows || []).length) err(`${t.id}: Rätsel braucht rows.`);
+        const sol = (t.rows || []).map((r) => [...r.answer][r.key] || "?").join("");
+        if (t.solution && sol.toUpperCase() !== t.solution.toUpperCase()) err(`${t.id}: Lösungswort passt nicht (${sol}).`);
+        t.prompt = t.prompt || "Rätsel mit Lösungswort";
+        t.answer = t.solution || sol;
+      }
       if (t.kind === "flash") {
         if (!t.word || !(t.options || []).includes(t.answer)) err(`${t.id}: Blitzlesen braucht word und die Antwort bei options.`);
         t.prompt = t.prompt || t.word;
@@ -130,6 +142,11 @@ function checkSchool(unit, path) {
         content.items.set(t.id, { id: t.id, kind: "task", unit: unit.id, q: t });
         continue;
       }
+      if (t.kind === "lesen") {
+        if (!(unit.texts || {})[t.text]) err(`Lesetext "${t.text}" fehlt bei texts.`);
+        continue;
+      }
+      if (unit.texts && t.text && t.kind !== "mark" && !unit.texts[t.text]) err(`${t.id}: Lesetext "${t.text}" fehlt.`);
       if (t.kind === "photo") {
         if (!t.id) err("Eine Foto-Aufgabe hat keine id.");
         content.photoTasks.set(t.id, { ...t, unit: unit.id });

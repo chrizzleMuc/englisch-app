@@ -1,0 +1,402 @@
+{
+ "id": "d3-verben-formen",
+ "type": "schule",
+ "title_de": "Verben: ich, du, er",
+ "image": "🏃",
+ "color": "#e5484d",
+ "lessons": [
+  {
+   "title": "Wortkasten: Lückensätze 1",
+   "icon": "🧰",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-ich-mich-auf-die-ferien-freu",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Ich ___ mich auf die Ferien. (freuen)",
+     "answer": "freue",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-papa-die-zeitung-aus-dem-bri",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Papa ___ die Zeitung aus dem Briefkasten. (holen)",
+     "answer": "holt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-ich-die-antwort-wissen-weiss",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Ich ___ die Antwort. (wissen)",
+     "answer": "weiß",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-das-lama-ins-gras-spucken-sp",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Das Lama ___ ins Gras. (spucken)",
+     "answer": "spuckt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-wir-heute-ins-kino-gehen-geh",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Wir ___ heute ins Kino. (gehen)",
+     "answer": "gehen",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-die-suppe-lecker-schmecken-s",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Die Suppe ___ lecker. (schmecken)",
+     "answer": "schmeckt",
+     "regel": "verben-personalformen"
+    }
+   ],
+   "regel": "verben-personalformen"
+  },
+  {
+   "title": "Wortkasten: Lückensätze 2",
+   "icon": "🧰",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-du-immer-alles-wissen-weisst",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Du ___ immer alles! (wissen)",
+     "answer": "weißt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-ihr-euch-ueber-das-geschenk",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Ihr ___ euch über das Geschenk. (freuen)",
+     "answer": "freut",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-ich-den-ball-holen-hole",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Ich ___ den Ball. (holen)",
+     "answer": "hole",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-mia-zu-fuss-zur-schule-gehen",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Mia ___ zu Fuß zur Schule. (gehen)",
+     "answer": "geht",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-die-aepfel-suess-schmecken-s",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Die Äpfel ___ süß. (schmecken)",
+     "answer": "schmecken",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ka-spuckst-du-die-kerne-aus-ja",
+     "task": "Wortkasten: holen, wissen, spucken, gehen, schmecken, freuen. Wähle das Verb und schreib es in der richtigen Form.",
+     "prompt": "Spuckst du die Kerne aus? Ja, ich ___ sie aus. (spucken)",
+     "answer": "spucke",
+     "regel": "verben-personalformen"
+    }
+   ]
+  },
+  {
+   "title": "Tabelle: Grundform, ich, er",
+   "icon": "📋",
+   "tasks": [
+    {
+     "kind": "wtab",
+     "id": "d3-vf-tab-treten-trete-tritt",
+     "task": "Fülle die Tabelle aus: Grundform – ich – er/sie/es",
+     "head": [
+      "Grundform",
+      "ich",
+      "er/sie/es"
+     ],
+     "rows": [
+      [
+       "treten",
+       "?trete",
+       "?tritt"
+      ],
+      [
+       "?geben",
+       "gebe",
+       "?gibt"
+      ],
+      [
+       "nehmen",
+       "?nehme",
+       "?nimmt"
+      ],
+      [
+       "?sprechen",
+       "?spreche",
+       "spricht"
+      ]
+     ],
+     "explain": "Bei manchen Verben ändert sich der Selbstlaut: ich gebe – er gibt, ich laufe – er läuft.",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-vf-tab-helfen-helfe-hilft",
+     "task": "Fülle die Tabelle aus: Grundform – ich – er/sie/es",
+     "head": [
+      "Grundform",
+      "ich",
+      "er/sie/es"
+     ],
+     "rows": [
+      [
+       "helfen",
+       "?helfe",
+       "?hilft"
+      ],
+      [
+       "?lesen",
+       "lese",
+       "?liest"
+      ],
+      [
+       "sehen",
+       "?sehe",
+       "?sieht"
+      ],
+      [
+       "?essen",
+       "?esse",
+       "isst"
+      ]
+     ],
+     "explain": "Bei manchen Verben ändert sich der Selbstlaut: ich gebe – er gibt, ich laufe – er läuft.",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "wtab",
+     "id": "d3-vf-tab-werfen-werfe-wirft",
+     "task": "Fülle die Tabelle aus: Grundform – ich – er/sie/es",
+     "head": [
+      "Grundform",
+      "ich",
+      "er/sie/es"
+     ],
+     "rows": [
+      [
+       "werfen",
+       "?werfe",
+       "?wirft"
+      ],
+      [
+       "?vergessen",
+       "vergesse",
+       "?vergisst"
+      ],
+      [
+       "laufen",
+       "?laufe",
+       "?läuft"
+      ],
+      [
+       "?schlafen",
+       "?schlafe",
+       "schläft"
+      ]
+     ],
+     "explain": "Bei manchen Verben ändert sich der Selbstlaut: ich gebe – er gibt, ich laufe – er läuft.",
+     "regel": "verben-personalformen"
+    }
+   ]
+  },
+  {
+   "title": "Verben mit Umlaut",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Bei er/sie/es kommt ein Umlaut.",
+     "review": "Wie heißt es mit er? (z. B. er gräbt)",
+     "pairs": [
+      {
+       "id": "d3-vf-uml-graben",
+       "a": "graben",
+       "b": "er gräbt"
+      },
+      {
+       "id": "d3-vf-uml-fangen",
+       "a": "fangen",
+       "b": "er fängt"
+      },
+      {
+       "id": "d3-vf-uml-lassen",
+       "a": "lassen",
+       "b": "er lässt"
+      },
+      {
+       "id": "d3-vf-uml-waschen",
+       "a": "waschen",
+       "b": "er wäscht"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen? Bei er/sie/es kommt ein Umlaut.",
+     "review": "Wie heißt es mit er? (z. B. er gräbt)",
+     "pairs": [
+      {
+       "id": "d3-vf-uml-halten",
+       "a": "halten",
+       "b": "er hält"
+      },
+      {
+       "id": "d3-vf-uml-fallen",
+       "a": "fallen",
+       "b": "er fällt"
+      },
+      {
+       "id": "d3-vf-uml-tragen",
+       "a": "tragen",
+       "b": "er trägt"
+      },
+      {
+       "id": "d3-vf-uml-fahren",
+       "a": "fahren",
+       "b": "er fährt"
+      }
+     ]
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-der-hund-ein-loch-im-garten",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Der Hund ___ ein Loch im Garten. (graben)",
+     "answer": "gräbt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-die-katze-eine-maus-fangen-f",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Die Katze ___ eine Maus. (fangen)",
+     "answer": "fängt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-oma-die-waesche-waschen-waes",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Oma ___ die Wäsche. (waschen)",
+     "answer": "wäscht",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-ben-die-tuer-auf-halten-hael",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Ben ___ die Tür auf. (halten)",
+     "answer": "hält",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-das-blatt-vom-baum-fallen-fa",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Das Blatt ___ vom Baum. (fallen)",
+     "answer": "fällt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-mama-mich-schlafen-lassen-la",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Mama ___ mich schlafen. (lassen)",
+     "answer": "lässt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-papa-die-schwere-kiste-trage",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Papa ___ die schwere Kiste. (tragen)",
+     "answer": "trägt",
+     "regel": "verben-personalformen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-vf-ul-der-bus-zur-schule-fahren-fa",
+     "task": "Setze das Verb richtig ein. Denk an den Umlaut!",
+     "prompt": "Der Bus ___ zur Schule. (fahren)",
+     "answer": "fährt",
+     "regel": "verben-personalformen"
+    }
+   ]
+  },
+  {
+   "title": "Verben im Text rot markieren",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-vf-mk-am-morgen-steht-verb-nathan",
+     "task": "Male alle Verben rot an!",
+     "text": "Am Morgen [steht|Verb] Nathan auf. Er [wäscht|Verb] sich und [zieht|Verb] sich an. Dann [isst|Verb] er ein Brot.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ]
+    },
+    {
+     "kind": "mark",
+     "id": "d3-vf-mk-die-kinder-laufen-verb-auf-d",
+     "task": "Male alle Verben rot an!",
+     "text": "Die Kinder [laufen|Verb] auf den Pausenhof. Lea [fängt|Verb] den Ball und [wirft|Verb] ihn zu Tim.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ]
+    },
+    {
+     "kind": "mark",
+     "id": "d3-vf-mk-im-herbst-fallen-verb-die-bl",
+     "task": "Male alle Verben rot an!",
+     "text": "Im Herbst [fallen|Verb] die Blätter. Der Wind [bläst|Verb] kräftig, und wir [sammeln|Verb] Kastanien.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

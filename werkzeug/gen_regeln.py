@@ -213,6 +213,48 @@ regel("laute", "🔊", "Vokale, Konsonanten, Umlaute, Doppellaute", "Laute", [
     "Alle anderen Buchstaben sind **Konsonanten** (Mitlaute): b, d, f, k, m …",
 ], [], "", ["d3-wdh-k2/Laute"])
 
+# ---------------- Deutsch 3. Klasse: wie auf den Schulblättern (Version 45) ----------------
+regel("lesetipps", "📖", "So liest du einen Text genau", "Lesetipps", [
+    "Lies den Text **in Ruhe** ganz durch. Es gibt **keine Zeit**, du darfst langsam lesen.",
+    "Lies die Frage genau. Dann **such die Stelle im Text**.",
+    "Die **Zeilennummern** helfen dir: Sie stehen bei jeder 5. Zeile.",
+    "Freie Antworten schreibst du **in einem ganzen Satz**.",
+], ["Frage: Wer saß im Schnee? → Antwort: **Ein Bettler saß im Schnee.**"], "",
+    ["d3-lesen/Sankt Martin: verstehen"])
+regel("silbenhaeuschen", "🏠", "Die drei Silbenhäuschen", "Silbenhäuschen", [
+    "**Sprich und klatsche** das Wort langsam.",
+    "**Häuschen A** (ma-len, Ta-fel): Die erste Silbe endet mit einem Selbstlaut. Er klingt **lang**.",
+    "**Häuschen B** (hal-ten, Tin-te): Zwischen den Selbstlauten stehen **zwei verschiedene Mitlaute**. Man trennt dazwischen.",
+    "**Häuschen C** (ren-nen, Num-mer): Es steht ein **doppelter Mitlaut**. Man trennt genau dazwischen, der Selbstlaut davor klingt **kurz**.",
+], ["A: **ma**-len", "B: hal-**t**en", "C: ren-**n**en"], "",
+    ["d3-silben-schule/Die drei Silbenhäuschen"])
+regel("verben-personalformen", "🏃", "Verben verändern sich", "Verben: ich, du, er", [
+    "Die **Grundform** endet auf **-en** oder **-n**: hol**en**, freu**en**.",
+    "Bei **ich** endet das Verb meist auf **-e**, bei **er/sie/es** auf **-t**: ich hol**e**, er hol**t**.",
+    "Manche Verben ändern den Selbstlaut: **e → i** (treten – er **tritt**), **a → ä** (graben – er **gräbt**).",
+], ["wissen – ich **weiß** – er **weiß**", "fangen – ich fange – er **fängt**"],
+    "Sprich laut: „ich …, du …, er …“. So hörst du die richtige Form.",
+    ["d3-verben-formen/Wortkasten: Lückensätze 1"])
+regel("fachwoerter", "🎓", "Fachwörter beim Steigern", "Grundstufe, Vergleichsstufen", [
+    "**Grundstufe**: groß",
+    "**1. Vergleichsstufe (Komparativ)**: größ**er**",
+    "**2. Vergleichsstufe (Superlativ)**: **am** größ**ten**",
+    "Ausnahmen: gut – **besser** – am **besten**, viel – **mehr** – am **meisten**, hoch – **höher** – am **höchsten**.",
+    "Nach s, ß, sch, t, z kommt **-esten**: am heiß**esten**, am frisch**esten**.",
+], ["alt – **ä**lter – am **ä**ltesten (mit Umlaut)"], "",
+    ["d3-fachwoerter/Grundstufe und Vergleichsstufen"])
+regel("wortarten-fallen", "🪤", "Wortarten-Fallen", "Wortarten-Fallen", [
+    "**sehr, viel, oft, gern, nicht, dort, auch, trotzdem** sind **keine** Verben, Nomen oder Adjektive. Sie bekommen **keine Farbe**.",
+    "**Verb-Probe**: Kann ich „ich …“ sagen und ändert sich das Wort? ich lauf**e**, er lauf**t**. Bei „sehr“ geht das nicht.",
+    "**Adjektiv-Probe**: Wie ist es? Der Ball ist **rot**. Auch **roter, blauen** sind Adjektive, sie haben nur eine Endung.",
+    "**steht** ist ein Verb: ich stehe, er steht.",
+], ["Der **Hund** (blau) **rennt** (rot) **sehr** (keine Farbe) **schnell** (grün)."], "",
+    ["d3-wortarten-fallen/Wortarten-Fallen"])
+for rid, refs in {"trennen": ["d3-silben-schule/Trenne die Silben durch Striche"], "verlaengern": ["d3-fehlertext/Fehlertext: Fehler finden"],
+                  "mehrzahl": ["d3-fachwoerter/Einzahl (Singular) und Mehrzahl (Plural)"], "artikel": ["d3-fachwoerter/Artikel (Begleiter)"],
+                  "einladung": ["d3-einladung-stichpunkte/Stichpunkte in 5 Farben"]}.items():
+    next(r for r in R if r["id"] == rid)["lektionen"] += refs
+
 # ---------------- Mathe 3. Klasse ----------------
 regel("zahlwoerter", "✍️", "Zahlen als Wort schreiben", "Zahlwörter", [
     "Zahlen bis 1000 schreibt man als **ein Wort**, ohne Lücke.",

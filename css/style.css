@@ -1036,3 +1036,43 @@ table.eval tr.fail td { color: #b3261e; }
 .pz-school .puzzle-card { max-width: 100%; }
 .pz-school .sb-text { max-width: min(520px, calc(100vw - 80px)); }
 .pz-school .sb-line { max-width: calc(100vw - 70px); }
+
+/* ---------- Version 45: Deutsch wie auf den Schulblättern ---------- */
+.lesetext { background: #fffaf0; border-radius: 18px; box-shadow: var(--shadow); margin: 0 0 12px; color: #2a1a4f; }
+.lesetext summary { cursor: pointer; font-weight: 800; padding: 10px 14px; list-style: none; }
+.lesetext summary::after { content: " ▾"; color: #8a74c9; }
+.lesetext:not([open]) summary::after { content: " ▸ aufklappen"; font-weight: 600; font-size: .85em; }
+.lt-lines { list-style: none; margin: 0; padding: 0 12px 12px 4px; max-height: 40vh; overflow: auto; font-size: clamp(14px, 3.6vw, 19px); line-height: 1.5; }
+.lt-lines li { display: grid; grid-template-columns: 2.1em 1fr; white-space: nowrap; }
+.lt-lines .ln { color: #8a74c9; font-size: .8em; text-align: right; padding-right: .6em; padding-top: .15em; font-weight: 700; }
+.smileys { display: flex; gap: 14px; justify-content: center; margin: 6px 0 2px; }
+.smileys span { display: flex; flex-direction: column; align-items: center; opacity: .3; padding: 6px 10px; border-radius: 16px; }
+.smileys span.on { opacity: 1; background: rgba(255, 210, 63, .35); outline: 3px solid #ffd23f; }
+.smileys b { font-size: 44px; line-height: 1; }
+.wt-wrap { overflow-x: auto; margin: 0 0 8px; }
+.wtab { border-collapse: collapse; margin: 0 auto; width: 100%; table-layout: fixed; background: #fff; border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); color: #2a1a4f; }
+.wtab th { background: #ede6ff; font-size: .85em; padding: 8px; }
+.wtab td { border-top: 1px solid #e4dcf7; padding: 5px 4px; overflow-wrap: anywhere; font-weight: 700; font-size: clamp(16px, 4vw, 20px); text-align: center; }
+.wtab td + td, .wtab th + th { border-left: 1px solid #e4dcf7; }
+.wt-in { width: 100%; min-width: 0; box-sizing: border-box; padding: 6px 4px; font-size: inherit; text-align: center; }
+.wt-in.right { background: var(--good-bg, #dff7e6); }
+.wt-in.wrong { background: var(--bad-bg); }
+.wt-in.shown, .kz-in.shown { background: #fff3b0; }
+.kz-grid { display: flex; flex-direction: column; gap: 3px; align-items: center; margin: 4px 0 10px; --b: clamp(24px, 6.4vw, 34px); }
+.kz-line { display: flex; gap: 3px; align-items: center; }
+.kz-line i { width: var(--b); }
+.kz-n { width: 1.6em; text-align: right; font-size: .8em; color: #fff; font-weight: 800; }
+.kz-box { width: var(--b); height: var(--b); background: #fff; border: 2px solid #cdbaf7; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; font-weight: 900; color: #2a1a4f; font-size: calc(var(--b) * .55); }
+.kz-box.key { background: #ffe680; border-color: #e0b400; }
+.kz-sol { display: flex; gap: 3px; align-items: center; justify-content: center; margin-bottom: 10px; color: #fff; --b: clamp(26px, 6.8vw, 36px); }
+.kz-sol small { margin-right: 6px; font-weight: 800; }
+.kz-clues { margin: 0 0 10px; padding: 14px 14px 14px 2.2em; color: #2a1a4f; background: #fffaf0; border-radius: 18px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 8px; }
+.kz-clues li { font-weight: 700; }
+.kz-clues span { display: block; margin-bottom: 3px; }
+.kz-in { width: 100%; max-width: 320px; text-transform: uppercase; }
+.kz-in.right { background: var(--good-bg, #dff7e6); }
+.kz-in.wrong { background: var(--bad-bg); }
+.lesetext.lt-full .lt-lines { max-height: 64vh; }
+.mark-cloud { justify-content: center; gap: 10px 14px; border-radius: 40px; padding: 22px; }
+.mark-cloud .mword:nth-child(3n) { font-size: 1.25em; transform: rotate(-4deg); }
+.mark-cloud .mword:nth-child(4n+1) { transform: rotate(3deg); }

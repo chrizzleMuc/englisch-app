@@ -1,0 +1,2305 @@
+{
+ "id": "d3-lesen",
+ "type": "schule",
+ "title_de": "Lesen und verstehen",
+ "image": "📖",
+ "color": "#0f9d76",
+ "texts": {
+  "martin": {
+   "title": "Sankt Martin",
+   "lines": [
+    "Martin lebte vor über 1600 Jahren. Er",
+    "war ein römischer Soldat und ritt auf",
+    "einem Pferd durch das Land.",
+    "An einem eiskalten Winterabend kam er",
+    "an das Stadttor von Amiens. Dort saß",
+    "ein armer Bettler im Schnee. Er hatte",
+    "nur Lumpen an und zitterte vor Kälte.",
+    "Viele Menschen gingen an ihm vorbei,",
+    "aber niemand half ihm.",
+    "Martin hielt sein Pferd an. Er hatte",
+    "kein Geld und kein Essen dabei, nur",
+    "seinen warmen roten Mantel. Da nahm er",
+    "sein Schwert und teilte den Mantel in",
+    "zwei Hälften. Eine Hälfte schenkte er",
+    "dem Bettler. Manche Leute lachten",
+    "Martin aus, weil er nur noch einen",
+    "halben Mantel trug.",
+    "Später sollte Martin Bischof werden.",
+    "Er wollte das aber nicht und",
+    "versteckte sich in einem Gänsestall.",
+    "Doch die Gänse schnatterten so laut,",
+    "dass sie ihn verrieten. So wurde",
+    "Martin Bischof in der Stadt Tours.",
+    "Sein ganzes Leben lang half er armen",
+    "und kranken Menschen.",
+    "Heute denken wir am 11. November an",
+    "Martin. Die Kinder ziehen mit ihren",
+    "Laternen durch die Straßen und singen",
+    "Martinslieder. Oft reitet ein Mann als",
+    "Martin auf einem Pferd voraus."
+   ]
+  },
+  "wiesn": {
+   "title": "Lena auf der Wiesn",
+   "lines": [
+    "Am Samstag fährt Lena mit ihrem Opa",
+    "Sepp auf das Oktoberfest. Die Münchner",
+    "sagen dazu einfach „die Wiesn“. Lena",
+    "trägt ihr neues Dirndl und Opa seine",
+    "Lederhose.",
+    "Das Fest findet auf der Theresienwiese",
+    "statt. Opa erzählt: „Das erste Fest",
+    "gab es im Jahr 1810. Damals heiratete",
+    "Kronprinz Ludwig seine Therese. Darum",
+    "heißt die Wiese nach ihr.“",
+    "Am Eingang staunt Lena. Überall",
+    "leuchten bunte Lichter, und es riecht",
+    "nach gebrannten Mandeln. Zuerst fahren",
+    "die beiden mit dem Riesenrad. Von ganz",
+    "oben sieht Lena die großen Bierzelte",
+    "und die riesige Statue der Bavaria.",
+    "„Die ist über 18 Meter hoch“, sagt",
+    "Opa. „Man kann sogar in ihren Kopf",
+    "hinaufsteigen.“",
+    "Danach will Lena unbedingt Achterbahn",
+    "fahren. Opa schüttelt den Kopf: „Da",
+    "schaue ich lieber zu.“ Lena fährt",
+    "mutig allein und winkt ihm von oben",
+    "zu. Ihr Herz klopft ganz schnell.",
+    "Zum Schluss kauft Opa ihr ein",
+    "Lebkuchenherz. Darauf steht „Für mein",
+    "Schatzerl“. Müde, aber glücklich",
+    "fahren die beiden mit der U-Bahn nach",
+    "Hause. Lena hängt das Herz über ihr",
+    "Bett."
+   ]
+  },
+  "flocke": {
+   "title": "Flocke sorgt vor",
+   "lines": [
+    "Im Herbst hat das Eichhörnchen Flocke",
+    "viel zu tun. Den ganzen Tag huscht es",
+    "durch den Wald und sammelt Nüsse,",
+    "Eicheln und Bucheckern. Mit seinen",
+    "scharfen Zähnen knackt es die Schalen.",
+    "Doch die meisten Nüsse frisst Flocke",
+    "nicht sofort. Es vergräbt sie in der",
+    "Erde oder versteckt sie in",
+    "Baumlöchern. So hat es im Winter genug",
+    "Futter.",
+    "Flocke hat einen buschigen Schwanz.",
+    "Beim Springen von Ast zu Ast hält es",
+    "damit das Gleichgewicht. Nachts",
+    "wickelt sich Flocke darin ein wie in",
+    "eine Decke. Das Eichhörnchen schläft",
+    "in einem runden Nest aus Zweigen und",
+    "Moos. Dieses Nest heißt Kobel.",
+    "Auch andere Tiere bereiten sich auf",
+    "den Winter vor. Der Igel frisst sich",
+    "ein dickes Fettpolster an. Dann",
+    "kriecht er unter einen Laubhaufen und",
+    "hält Winterschlaf bis zum Frühling.",
+    "Das Eichhörnchen hält keinen",
+    "Winterschlaf, sondern Winterruhe. An",
+    "warmen Wintertagen wacht es auf und",
+    "sucht seine Vorräte.",
+    "Manche Verstecke findet Flocke aber",
+    "nie wieder. Aus den vergessenen Nüssen",
+    "wachsen im Frühling kleine Bäume. So",
+    "pflanzt das Eichhörnchen einen neuen",
+    "Wald, ohne es zu wissen."
+   ]
+  },
+  "pilze": {
+   "title": "Mit Papa im Pilzwald",
+   "lines": [
+    "An einem nebligen Sonntagmorgen gehen",
+    "Tim und seine Schwester Mia mit Papa",
+    "in den Wald. Sie wollen Pilze sammeln.",
+    "Jeder hat einen Korb und ein kleines",
+    "Messer dabei.",
+    "Papa kennt sich gut mit Pilzen aus. Er",
+    "sagt: „Wir nehmen nur Pilze mit, die",
+    "wir ganz sicher kennen. Manche Pilze",
+    "sind giftig!“",
+    "Unter einer großen Fichte entdeckt Mia",
+    "drei braune Steinpilze. Vorsichtig",
+    "schneidet sie die Stiele ab. Tim",
+    "findet einen roten Pilz mit weißen",
+    "Punkten. „Der ist aber schön!“, ruft",
+    "er. „Fass ihn nicht an“, sagt Papa.",
+    "„Das ist ein Fliegenpilz. Er ist",
+    "giftig.“ Tim lässt ihn stehen.",
+    "Nach zwei Stunden sind die Körbe halb",
+    "voll. Sie haben acht Steinpilze und",
+    "viele Pfifferlinge gefunden. Zu Hause",
+    "zeigen sie die Pilze noch einer",
+    "Nachbarin. Sie ist Pilzberaterin und",
+    "sagt: „Alles essbar.“",
+    "Am Abend brät Papa die Pilze mit",
+    "Zwiebeln in der Pfanne. Dazu gibt es",
+    "Semmelknödel. Mia isst zwei Portionen.",
+    "Tim ist ganz stolz: „Nächstes Mal",
+    "finde ich die meisten Pilze!“"
+   ]
+  },
+  "drachen": {
+   "title": "Der Herbstdrachen",
+   "lines": [
+    "Endlich ist es windig! Jonas und seine",
+    "Freundin Aylin haben in den",
+    "Herbstferien einen Drachen gebastelt.",
+    "Er ist gelb und rot und hat einen",
+    "langen Schwanz aus Schleifen. Am",
+    "Nachmittag laufen die beiden auf das",
+    "Stoppelfeld hinter dem Dorf.",
+    "Der Wind bläst kräftig. Aylin hält den",
+    "Drachen hoch, und Jonas rennt mit der",
+    "Schnur los. Doch der Drachen stürzt",
+    "sofort wieder ab. „Du musst mehr",
+    "Schnur geben“, ruft Aylin. Beim",
+    "zweiten Mal lässt Jonas die Schnur",
+    "langsam laufen. Da steigt der Drachen",
+    "höher und höher. Er tanzt am Himmel",
+    "wie ein bunter Vogel.",
+    "Plötzlich kommt ein starker Windstoß.",
+    "Die Schnur reißt Jonas fast aus der",
+    "Hand. Aylin hilft ihm, und gemeinsam",
+    "halten sie den Drachen fest. Nach",
+    "einer Stunde sind ihre Hände kalt und",
+    "ihre Nasen rot.",
+    "Auf dem Heimweg sammeln die beiden",
+    "bunte Blätter und glänzende Kastanien.",
+    "Zu Hause gibt es heißen Kakao. Aylin",
+    "malt den Drachen in ihr Tagebuch.",
+    "Jonas legt die Kastanien auf die",
+    "Fensterbank. „Morgen lassen wir ihn",
+    "wieder steigen“, sagt er."
+   ]
+  },
+  "sofia": {
+   "title": "Die neue Mitschülerin",
+   "lines": [
+    "Am Montag steht ein fremdes Mädchen",
+    "neben Frau Huber an der Tafel. Es hat",
+    "lange schwarze Haare und schaut",
+    "schüchtern auf den Boden. „Das ist",
+    "Sofia“, sagt Frau Huber. „Sie kommt",
+    "aus Italien und ist neu in unserer",
+    "Klasse 3b.“",
+    "Sofia spricht noch nicht gut Deutsch.",
+    "Sie darf sich neben Ben setzen. Ben",
+    "ist sonst eher laut und frech. Aber",
+    "heute ist er sehr freundlich. Er leiht",
+    "Sofia seinen Radiergummi und zeigt ihr",
+    "den Werkraum.",
+    "In der Pause steht Sofia allein am",
+    "Zaun. Da kommt Emma mit einem",
+    "Springseil. „Willst du mitspielen?“,",
+    "fragt sie. Sofia nickt und lächelt zum",
+    "ersten Mal. Sie springt schneller als",
+    "alle anderen. Die Kinder klatschen.",
+    "Im Musikunterricht singt Sofia ein",
+    "Lied auf Italienisch vor. Die Klasse",
+    "hört ganz still zu. Danach bringt",
+    "Sofia allen ein italienisches Wort",
+    "bei: „Ciao“ heißt „Hallo“ und auch",
+    "„Tschüss“.",
+    "Nach einer Woche hat Sofia schon viele",
+    "Freunde. Am Freitag sagt sie zu Ben:",
+    "„Grazie!“ Das heißt „Danke“. Ben wird",
+    "ein bisschen rot."
+   ]
+  }
+ },
+ "punkte": true,
+ "lessons": [
+  {
+   "title": "Sankt Martin: verstehen",
+   "icon": "🏮",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "martin",
+     "task": "Lies den Text „Sankt Martin“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-rf-martin-war-ein-roemischer-so",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Martin war ein römischer Soldat.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-rf-der-bettler-sass-im-warmen-g",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Der Bettler saß im warmen Gras.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-fix-der-bettler-sass-im-schnee",
+     "task": "Verbessere den falschen Satz „Der Bettler saß im warmen Gras.“. Schreib das richtige Wort.",
+     "prompt": "Der Bettler saß im ___.",
+     "answer": "Schnee",
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-rf-martin-schenkte-dem-bettler",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Martin schenkte dem Bettler Geld.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-fix-martin-schenkte-dem-bettler",
+     "task": "Verbessere den falschen Satz „Martin schenkte dem Bettler Geld.“. Schreib das richtige Wort.",
+     "prompt": "Martin schenkte dem Bettler eine Hälfte von seinem ___.",
+     "answer": "Mantel",
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-rf-die-gaense-verrieten-martin",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Die Gänse verrieten Martin.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-rf-wir-denken-am-11-dezember-an",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Wir denken am 11. Dezember an Martin.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-fix-wir-denken-am-11-an-martin-n",
+     "task": "Verbessere den falschen Satz „Wir denken am 11. Dezember an Martin.“. Schreib das richtige Wort.",
+     "prompt": "Wir denken am 11. ___ an Martin.",
+     "answer": "November",
+     "text": "martin"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-martin-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Martin reitet durch das Land.",
+      "Am Stadttor sitzt ein frierender Bettler.",
+      "Martin teilt seinen Mantel mit dem Schwert.",
+      "Manche Leute lachen Martin aus.",
+      "Martin versteckt sich im Gänsestall.",
+      "Martin wird Bischof in Tours."
+     ],
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-lu-martin-lebte-vor-ueber-jahre",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Martin lebte vor über ___ Jahren.",
+     "answer": "1600",
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-lu-martin-kam-an-das-stadttor-v",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Martin kam an das Stadttor von ___.",
+     "answer": "Amiens",
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-lu-martin-wurde-bischof-in-der",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Martin wurde Bischof in der Stadt ___.",
+     "answer": "Tours",
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-ende-martin-teilte-seinen-mantel",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Martin teilte seinen Mantel, …",
+     "options": [
+      "… weil der Bettler fror.",
+      "… weil der Mantel zu groß war.",
+      "… weil er ein neues Schwert ausprobieren wollte."
+     ],
+     "answer": "… weil der Bettler fror.",
+     "bigOptions": true,
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-w-womit-teilte-martin-den-mant",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Womit teilte Martin den Mantel?",
+     "options": [
+      "mit seinem Schwert",
+      "mit einer Schere",
+      "mit den Händen"
+     ],
+     "answer": "mit seinem Schwert",
+     "bigOptions": true,
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-w-wo-versteckte-sich-martin",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wo versteckte sich Martin?",
+     "options": [
+      "in einem Gänsestall",
+      "in einer Kirche",
+      "im Wald"
+     ],
+     "answer": "in einem Gänsestall",
+     "bigOptions": true,
+     "text": "martin"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-martin-w-warum-lachten-manche-leute-m",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Warum lachten manche Leute Martin aus?",
+     "options": [
+      "Er trug nur noch einen halben Mantel.",
+      "Er fiel vom Pferd.",
+      "Er sang so laut."
+     ],
+     "answer": "Er trug nur noch einen halben Mantel.",
+     "bigOptions": true,
+     "text": "martin"
+    }
+   ]
+  },
+  {
+   "title": "Sankt Martin: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-martin-zeile-bettler-steht-in-zeile-6",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es zum ersten Mal?",
+     "prompt": "„Bettler“ steht in Zeile …",
+     "answer": "6",
+     "num": true,
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-zeile-schwert-steht-in-zeile-13",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Schwert“ steht in Zeile …",
+     "answer": "13",
+     "num": true,
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-zeile-gaensestall-steht-in-zeile-2",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Gänsestall“ steht in Zeile …",
+     "answer": "20",
+     "num": true,
+     "text": "martin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-martin-zeile-laternen-steht-in-zeile-28",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Laternen“ steht in Zeile …",
+     "answer": "28",
+     "num": true,
+     "text": "martin"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-martin-ae-zitterte",
+       "a": "zitterte",
+       "b": "bibberte"
+      },
+      {
+       "id": "d3-le-martin-ae-niemand",
+       "a": "niemand",
+       "b": "kein Mensch"
+      },
+      {
+       "id": "d3-le-martin-ae-lumpen",
+       "a": "Lumpen",
+       "b": "alte, kaputte Kleider"
+      },
+      {
+       "id": "d3-le-martin-ae-verrieten-ihn",
+       "a": "verrieten ihn",
+       "b": "zeigten, wo er war"
+      }
+     ],
+     "text": "martin"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Martin",
+      "der Bettler"
+     ],
+     "items": [
+      {
+       "id": "d3-le-martin-pers-mutig",
+       "text": "mutig",
+       "group": "Martin"
+      },
+      {
+       "id": "d3-le-martin-pers-hilfsbereit",
+       "text": "hilfsbereit",
+       "group": "Martin"
+      },
+      {
+       "id": "d3-le-martin-pers-grosszuegig",
+       "text": "großzügig",
+       "group": "Martin"
+      },
+      {
+       "id": "d3-le-martin-pers-arm",
+       "text": "arm",
+       "group": "der Bettler"
+      },
+      {
+       "id": "d3-le-martin-pers-frierend",
+       "text": "frierend",
+       "group": "der Bettler"
+      },
+      {
+       "id": "d3-le-martin-pers-hungrig",
+       "text": "hungrig",
+       "group": "der Bettler"
+      }
+     ],
+     "text": "martin"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-martin-mk-heute-denken-wir-am-11-novem",
+     "task": "Unterstreiche alle Nomen im Text blau!",
+     "text": "Heute denken wir am 11. November an [Martin|Nomen]. Die [Kinder|Nomen] ziehen mit ihren [Laternen|Nomen] durch die [Straßen|Nomen] und singen [Martinslieder|Nomen]. Oft reitet ein [Mann|Nomen] als [Martin|Nomen] auf einem [Pferd|Nomen] voraus.",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-martin-frei-warum-feiern-wir-heu",
+     "task": "Warum feiern wir heute noch Sankt Martin? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Wir feiern Sankt Martin, weil er armen Menschen geholfen hat."
+     ],
+     "text": "martin"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-martin-frei-was-haettest-du-an-ma",
+     "task": "Was hättest du an Martins Stelle getan? Schreib einen ganzen Satz.",
+     "solution": [
+      "Ich hätte dem Bettler auch geholfen."
+     ],
+     "text": "martin"
+    }
+   ]
+  },
+  {
+   "title": "Lena auf der Wiesn: verstehen",
+   "icon": "🎡",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "wiesn",
+     "task": "Lies den Text „Lena auf der Wiesn“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-rf-lena-faehrt-mit-ihrer-oma-au",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Lena fährt mit ihrer Oma auf die Wiesn.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-fix-lena-faehrt-mit-ihrem-auf-di",
+     "task": "Verbessere den falschen Satz „Lena fährt mit ihrer Oma auf die Wiesn.“. Schreib das richtige Wort.",
+     "prompt": "Lena fährt mit ihrem ___ auf die Wiesn.",
+     "answer": "Opa",
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-rf-das-erste-fest-gab-es-im-jah",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Das erste Fest gab es im Jahr 1810.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-rf-opa-faehrt-mit-lena-achterba",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Opa fährt mit Lena Achterbahn.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-fix-opa-schaut-lieber-zu",
+     "task": "Verbessere den falschen Satz „Opa fährt mit Lena Achterbahn.“. Schreib das richtige Wort.",
+     "prompt": "Opa schaut lieber ___.",
+     "answer": "zu",
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-rf-die-bavaria-ist-ueber-18-met",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Die Bavaria ist über 18 Meter hoch.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-rf-die-beiden-fahren-mit-dem-bu",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Die beiden fahren mit dem Bus nach Hause.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-fix-die-beiden-fahren-mit-der-na",
+     "task": "Verbessere den falschen Satz „Die beiden fahren mit dem Bus nach Hause.“. Schreib das richtige Wort.",
+     "prompt": "Die beiden fahren mit der ___ nach Hause.",
+     "answer": "U-Bahn",
+     "text": "wiesn"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-wiesn-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Lena zieht ihr Dirndl an.",
+      "Opa erzählt, woher die Theresienwiese ihren Namen hat.",
+      "Die beiden fahren Riesenrad.",
+      "Lena fährt allein Achterbahn.",
+      "Opa kauft ein Lebkuchenherz.",
+      "Lena hängt das Herz über ihr Bett."
+     ],
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-lu-lenas-opa-heisst-sepp",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Lenas Opa heißt ___.",
+     "answer": "Sepp",
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-lu-der-kronprinz-hiess-ludwig",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Der Kronprinz hieß ___.",
+     "answer": "Ludwig",
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-lu-die-statue-ist-ueber-meter-h",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Die Statue ist über ___ Meter hoch.",
+     "answer": "18",
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-ende-die-theresienwiese-heisst-so",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Die Theresienwiese heißt so, …",
+     "options": [
+      "… weil Kronprinz Ludwig eine Therese heiratete.",
+      "… weil dort viele Theresen wohnen.",
+      "… weil Lenas Oma Therese heißt."
+     ],
+     "answer": "… weil Kronprinz Ludwig eine Therese heiratete.",
+     "bigOptions": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-w-womit-fahren-die-beiden-zuer",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Womit fahren die beiden zuerst?",
+     "options": [
+      "mit dem Riesenrad",
+      "mit der Achterbahn",
+      "mit dem Karussell"
+     ],
+     "answer": "mit dem Riesenrad",
+     "bigOptions": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-w-was-steht-auf-dem-lebkuchenh",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Was steht auf dem Lebkuchenherz?",
+     "options": [
+      "Für mein Schatzerl",
+      "Ich hab dich lieb",
+      "Grüße von der Wiesn"
+     ],
+     "answer": "Für mein Schatzerl",
+     "bigOptions": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-wiesn-w-wie-fuehlt-sich-lena-in-der",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wie fühlt sich Lena in der Achterbahn?",
+     "options": [
+      "Ihr Herz klopft ganz schnell.",
+      "Ihr ist langweilig.",
+      "Sie schläft ein."
+     ],
+     "answer": "Ihr Herz klopft ganz schnell.",
+     "bigOptions": true,
+     "text": "wiesn"
+    }
+   ]
+  },
+  {
+   "title": "Lena auf der Wiesn: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-zeile-theresienwiese-steht-in-zeil",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Theresienwiese“ steht in Zeile …",
+     "answer": "6",
+     "num": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-zeile-riesenrad-steht-in-zeile-14",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Riesenrad“ steht in Zeile …",
+     "answer": "14",
+     "num": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-zeile-achterbahn-steht-in-zeile-20",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Achterbahn“ steht in Zeile …",
+     "answer": "20",
+     "num": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-wiesn-zeile-lebkuchenherz-steht-in-zeile",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Lebkuchenherz“ steht in Zeile …",
+     "answer": "26",
+     "num": true,
+     "text": "wiesn"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-wiesn-ae-staunt",
+       "a": "staunt",
+       "b": "wundert sich"
+      },
+      {
+       "id": "d3-le-wiesn-ae-unbedingt",
+       "a": "unbedingt",
+       "b": "auf jeden Fall"
+      },
+      {
+       "id": "d3-le-wiesn-ae-riesige",
+       "a": "riesige",
+       "b": "sehr große"
+      },
+      {
+       "id": "d3-le-wiesn-ae-mutig",
+       "a": "mutig",
+       "b": "tapfer"
+      }
+     ],
+     "text": "wiesn"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Lena",
+      "Opa Sepp"
+     ],
+     "items": [
+      {
+       "id": "d3-le-wiesn-pers-mutig",
+       "text": "mutig",
+       "group": "Lena"
+      },
+      {
+       "id": "d3-le-wiesn-pers-neugierig",
+       "text": "neugierig",
+       "group": "Lena"
+      },
+      {
+       "id": "d3-le-wiesn-pers-aufgeregt",
+       "text": "aufgeregt",
+       "group": "Lena"
+      },
+      {
+       "id": "d3-le-wiesn-pers-vorsichtig",
+       "text": "vorsichtig",
+       "group": "Opa Sepp"
+      },
+      {
+       "id": "d3-le-wiesn-pers-grosszuegig",
+       "text": "großzügig",
+       "group": "Opa Sepp"
+      },
+      {
+       "id": "d3-le-wiesn-pers-erzaehlfreudig",
+       "text": "erzählfreudig",
+       "group": "Opa Sepp"
+      }
+     ],
+     "text": "wiesn"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-wiesn-mk-am-eingang-staunt-lena-ueber",
+     "task": "Unterstreiche alle Adjektive im Text grün!",
+     "text": "Am Eingang staunt Lena. Überall leuchten [bunte|Adjektiv] Lichter, und es riecht nach [gebrannten|Adjektiv] Mandeln. Zuerst fahren die beiden mit dem Riesenrad. Von ganz oben sieht Lena die [großen|Adjektiv] Bierzelte und die [riesige|Adjektiv] Statue der Bavaria. „Die ist über 18 Meter [hoch|Adjektiv], sagt Opa. „Man kann sogar in ihren Kopf hinaufsteigen.“",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-wiesn-frei-was-wuerdest-du-auf-d",
+     "task": "Was würdest du auf der Wiesn als Erstes machen? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Ich würde zuerst mit dem Riesenrad fahren."
+     ],
+     "text": "wiesn"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-wiesn-frei-warum-kauft-opa-lena",
+     "task": "Warum kauft Opa Lena wohl ein Lebkuchenherz? Schreib einen ganzen Satz.",
+     "solution": [
+      "Opa kauft Lena ein Herz, weil er sie lieb hat."
+     ],
+     "text": "wiesn"
+    }
+   ]
+  },
+  {
+   "title": "Flocke sorgt vor: verstehen",
+   "icon": "🐿️",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "flocke",
+     "task": "Lies den Text „Flocke sorgt vor“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-rf-flocke-sammelt-nuesse-eichel",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Flocke sammelt Nüsse, Eicheln und Bucheckern.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-rf-flocke-frisst-alle-nuesse-so",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Flocke frisst alle Nüsse sofort auf.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-fix-flocke-die-meisten-nuesse-in",
+     "task": "Verbessere den falschen Satz „Flocke frisst alle Nüsse sofort auf.“. Schreib das richtige Wort.",
+     "prompt": "Flocke ___ die meisten Nüsse in der Erde.",
+     "answer": "vergräbt",
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-rf-das-nest-des-eichhoernchens",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Das Nest des Eichhörnchens heißt Kobel.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-rf-das-eichhoernchen-haelt-wint",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Das Eichhörnchen hält Winterschlaf.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-fix-das-eichhoernchen-haelt-wint",
+     "task": "Verbessere den falschen Satz „Das Eichhörnchen hält Winterschlaf.“. Schreib das richtige Wort.",
+     "prompt": "Das Eichhörnchen hält ___.",
+     "answer": "Winterruhe",
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-rf-der-igel-schlaeft-unter-eine",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Der Igel schläft unter einem Laubhaufen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-flocke-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Flocke sammelt Nüsse im Wald.",
+      "Flocke knackt die Schalen.",
+      "Flocke vergräbt Nüsse in der Erde.",
+      "Es wird Winter.",
+      "An einem warmen Tag sucht Flocke seine Vorräte.",
+      "Im Frühling wachsen kleine Bäume."
+     ],
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-lu-das-eichhoernchen-heisst-flo",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Das Eichhörnchen heißt ___.",
+     "answer": "Flocke",
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-lu-das-nest-heisst-kobel",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Das Nest heißt ___.",
+     "answer": "Kobel",
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-lu-der-igel-haelt-winterschlaf",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Der Igel hält Winterschlaf bis zum ___.",
+     "answer": "Frühling",
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-ende-mit-dem-buschigen-schwanz",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Mit dem buschigen Schwanz …",
+     "options": [
+      "… hält Flocke beim Springen das Gleichgewicht.",
+      "… fegt Flocke das Nest.",
+      "… gräbt Flocke Löcher."
+     ],
+     "answer": "… hält Flocke beim Springen das Gleichgewicht.",
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-w-woraus-baut-das-eichhoernche",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Woraus baut das Eichhörnchen sein Nest?",
+     "options": [
+      "aus Zweigen und Moos",
+      "aus Steinen",
+      "aus Papier"
+     ],
+     "answer": "aus Zweigen und Moos",
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-w-was-macht-der-igel-vor-dem-w",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Was macht der Igel vor dem Winterschlaf?",
+     "options": [
+      "Er frisst sich ein Fettpolster an.",
+      "Er sammelt Nüsse.",
+      "Er baut einen Kobel."
+     ],
+     "answer": "Er frisst sich ein Fettpolster an.",
+     "bigOptions": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-flocke-w-warum-wachsen-im-fruehling-k",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Warum wachsen im Frühling kleine Bäume?",
+     "options": [
+      "Flocke hat manche Nüsse nicht wiedergefunden.",
+      "Der Igel hat sie gepflanzt.",
+      "Der Wind hat sie gebracht."
+     ],
+     "answer": "Flocke hat manche Nüsse nicht wiedergefunden.",
+     "bigOptions": true,
+     "text": "flocke"
+    }
+   ]
+  },
+  {
+   "title": "Flocke sorgt vor: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-zeile-bucheckern-steht-in-zeile-4",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Bucheckern“ steht in Zeile …",
+     "answer": "4",
+     "num": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-zeile-kobel-steht-in-zeile-17",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Kobel“ steht in Zeile …",
+     "answer": "17",
+     "num": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-zeile-fettpolster-steht-in-zeile-2",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Fettpolster“ steht in Zeile …",
+     "answer": "20",
+     "num": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-flocke-zeile-fruehling-steht-in-zeile-22",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es zum ersten Mal?",
+     "prompt": "„Frühling“ steht in Zeile …",
+     "answer": "22",
+     "num": true,
+     "text": "flocke"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-flocke-ae-huscht",
+       "a": "huscht",
+       "b": "flitzt"
+      },
+      {
+       "id": "d3-le-flocke-ae-sofort",
+       "a": "sofort",
+       "b": "gleich"
+      },
+      {
+       "id": "d3-le-flocke-ae-futter",
+       "a": "Futter",
+       "b": "Essen für Tiere"
+      },
+      {
+       "id": "d3-le-flocke-ae-vorraete",
+       "a": "Vorräte",
+       "b": "gesammeltes Futter"
+      }
+     ],
+     "text": "flocke"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Eichhörnchen",
+      "Igel"
+     ],
+     "items": [
+      {
+       "id": "d3-le-flocke-pers-haelt-winterruhe",
+       "text": "hält Winterruhe",
+       "group": "Eichhörnchen"
+      },
+      {
+       "id": "d3-le-flocke-pers-schlaeft-im-kobel",
+       "text": "schläft im Kobel",
+       "group": "Eichhörnchen"
+      },
+      {
+       "id": "d3-le-flocke-pers-knackt-nuesse",
+       "text": "knackt Nüsse",
+       "group": "Eichhörnchen"
+      },
+      {
+       "id": "d3-le-flocke-pers-haelt-winterschlaf",
+       "text": "hält Winterschlaf",
+       "group": "Igel"
+      },
+      {
+       "id": "d3-le-flocke-pers-frisst-sich-fett-an",
+       "text": "frisst sich Fett an",
+       "group": "Igel"
+      },
+      {
+       "id": "d3-le-flocke-pers-liegt-unter-laub",
+       "text": "liegt unter Laub",
+       "group": "Igel"
+      }
+     ],
+     "text": "flocke"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-flocke-mk-im-herbst-hat-das-eichhoernc",
+     "task": "Unterstreiche blau, was Flocke sammelt!",
+     "text": "Im Herbst hat das Eichhörnchen Flocke viel zu tun. Den ganzen Tag huscht es durch den Wald und sammelt [Nüsse|Nomen], [Eicheln|Nomen] und [Bucheckern|Nomen]. Mit seinen scharfen Zähnen knackt es die Schalen.",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-flocke-frei-warum-vergraebt-flock",
+     "task": "Warum vergräbt Flocke die Nüsse? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Flocke vergräbt die Nüsse, damit es im Winter Futter hat."
+     ],
+     "text": "flocke"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-flocke-frei-was-ist-der-untersch",
+     "task": "Was ist der Unterschied zwischen Winterschlaf und Winterruhe? Schreib einen ganzen Satz.",
+     "solution": [
+      "Bei der Winterruhe wacht das Tier an warmen Tagen auf, beim Winterschlaf schläft es durch."
+     ],
+     "text": "flocke"
+    }
+   ]
+  },
+  {
+   "title": "Mit Papa im Pilzwald: verstehen",
+   "icon": "🍄",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "pilze",
+     "task": "Lies den Text „Mit Papa im Pilzwald“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-rf-tim-und-mia-gehen-mit-mama-i",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Tim und Mia gehen mit Mama in den Wald.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-fix-tim-und-mia-gehen-mit-in-den",
+     "task": "Verbessere den falschen Satz „Tim und Mia gehen mit Mama in den Wald.“. Schreib das richtige Wort.",
+     "prompt": "Tim und Mia gehen mit ___ in den Wald.",
+     "answer": "Papa",
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-rf-jeder-hat-einen-korb-und-ein",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Jeder hat einen Korb und ein Messer dabei.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-rf-tim-findet-die-steinpilze",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Tim findet die Steinpilze.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-fix-findet-die-steinpilze-mia",
+     "task": "Verbessere den falschen Satz „Tim findet die Steinpilze.“. Schreib das richtige Wort.",
+     "prompt": "___ findet die Steinpilze.",
+     "answer": "Mia",
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-rf-der-fliegenpilz-ist-giftig",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Der Fliegenpilz ist giftig.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-rf-zum-abendessen-gibt-es-karto",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Zum Abendessen gibt es Kartoffeln.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-fix-zum-abendessen-gibt-es-semme",
+     "task": "Verbessere den falschen Satz „Zum Abendessen gibt es Kartoffeln.“. Schreib das richtige Wort.",
+     "prompt": "Zum Abendessen gibt es ___.",
+     "answer": "Semmelknödel",
+     "text": "pilze"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-pilze-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Die drei gehen in den Wald.",
+      "Papa erklärt, dass manche Pilze giftig sind.",
+      "Mia findet Steinpilze unter einer Fichte.",
+      "Tim entdeckt einen Fliegenpilz.",
+      "Die Nachbarin schaut die Pilze an.",
+      "Papa brät die Pilze in der Pfanne."
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-lu-mia-entdeckt-braune-steinpil",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Mia entdeckt ___ braune Steinpilze.",
+     "answer": "drei",
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-lu-nach-stunden-sind-die-koerbe",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Nach ___ Stunden sind die Körbe halb voll.",
+     "answer": "zwei",
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-lu-insgesamt-finden-sie-steinpi",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Insgesamt finden sie ___ Steinpilze.",
+     "answer": "acht",
+     "also": [
+      "8"
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-lu-mia-isst-portionen-zwei",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Mia isst ___ Portionen.",
+     "answer": "zwei",
+     "also": [
+      "2"
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-ende-tim-laesst-den-fliegenpilz-s",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Tim lässt den Fliegenpilz stehen, …",
+     "options": [
+      "… weil er giftig ist.",
+      "… weil er zu klein ist.",
+      "… weil der Korb schon voll ist."
+     ],
+     "answer": "… weil er giftig ist.",
+     "bigOptions": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-w-wann-gehen-sie-in-den-wald",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wann gehen sie in den Wald?",
+     "options": [
+      "an einem Sonntagmorgen",
+      "an einem Montagabend",
+      "in der Nacht"
+     ],
+     "answer": "an einem Sonntagmorgen",
+     "bigOptions": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-w-wer-schaut-die-pilze-zu-haus",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wer schaut die Pilze zu Hause noch einmal an?",
+     "options": [
+      "eine Nachbarin",
+      "der Opa",
+      "eine Lehrerin"
+     ],
+     "answer": "eine Nachbarin",
+     "bigOptions": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-pilze-w-wie-sieht-ein-fliegenpilz-au",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wie sieht ein Fliegenpilz aus?",
+     "options": [
+      "rot mit weißen Punkten",
+      "braun mit dickem Stiel",
+      "gelb wie ein Trichter"
+     ],
+     "answer": "rot mit weißen Punkten",
+     "bigOptions": true,
+     "text": "pilze"
+    }
+   ]
+  },
+  {
+   "title": "Mit Papa im Pilzwald: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-zeile-fichte-steht-in-zeile-10",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Fichte“ steht in Zeile …",
+     "answer": "10",
+     "num": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-zeile-fliegenpilz-steht-in-zeile-1",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Fliegenpilz“ steht in Zeile …",
+     "answer": "16",
+     "num": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-zeile-pfifferlinge-steht-in-zeile",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Pfifferlinge“ steht in Zeile …",
+     "answer": "20",
+     "num": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-pilze-zeile-zwiebeln-steht-in-zeile-25",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Zwiebeln“ steht in Zeile …",
+     "answer": "25",
+     "num": true,
+     "text": "pilze"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-pilze-ae-entdeckt",
+       "a": "entdeckt",
+       "b": "findet"
+      },
+      {
+       "id": "d3-le-pilze-ae-vorsichtig",
+       "a": "vorsichtig",
+       "b": "ganz behutsam"
+      },
+      {
+       "id": "d3-le-pilze-ae-essbar",
+       "a": "essbar",
+       "b": "man kann es essen"
+      },
+      {
+       "id": "d3-le-pilze-ae-stolz",
+       "a": "stolz",
+       "b": "zufrieden mit sich"
+      }
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Tim",
+      "Mia",
+      "Papa"
+     ],
+     "items": [
+      {
+       "id": "d3-le-pilze-pers-neugierig",
+       "text": "neugierig",
+       "group": "Tim"
+      },
+      {
+       "id": "d3-le-pilze-pers-stolz",
+       "text": "stolz",
+       "group": "Tim"
+      },
+      {
+       "id": "d3-le-pilze-pers-aufmerksam",
+       "text": "aufmerksam",
+       "group": "Mia"
+      },
+      {
+       "id": "d3-le-pilze-pers-hungrig",
+       "text": "hungrig",
+       "group": "Mia"
+      },
+      {
+       "id": "d3-le-pilze-pers-erfahren",
+       "text": "erfahren",
+       "group": "Papa"
+      },
+      {
+       "id": "d3-le-pilze-pers-vorsichtig",
+       "text": "vorsichtig",
+       "group": "Papa"
+      }
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-pilze-mk-nach-zwei-zahlwort-stunden-s",
+     "task": "Unterstreiche alle Zahlwörter im Text!",
+     "text": "Nach [zwei|Zahlwort] Stunden sind die Körbe halb voll. Sie haben [acht|Zahlwort] Steinpilze und viele Pfifferlinge gefunden. Zu Hause zeigen sie die Pilze noch einer Nachbarin. Sie ist Pilzberaterin und sagt: „Alles essbar.“",
+     "colors": [
+      {
+       "key": "Zahlwort",
+       "label": "Zahlwort",
+       "color": "#7a4fd6"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-pilze-frei-warum-darf-man-nur-p",
+     "task": "Warum darf man nur Pilze sammeln, die man sicher kennt? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Man darf nur Pilze sammeln, die man kennt, weil manche Pilze giftig sind."
+     ],
+     "text": "pilze"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-pilze-frei-was-ist-dein-lieblin",
+     "task": "Was ist dein Lieblingsessen? Schreib einen ganzen Satz.",
+     "solution": [
+      "Mein Lieblingsessen ist …"
+     ],
+     "text": "pilze"
+    }
+   ]
+  },
+  {
+   "title": "Der Herbstdrachen: verstehen",
+   "icon": "🪁",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "drachen",
+     "task": "Lies den Text „Der Herbstdrachen“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-rf-jonas-und-aylin-haben-den-dr",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Jonas und Aylin haben den Drachen gekauft.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-fix-jonas-und-aylin-haben-den-dr",
+     "task": "Verbessere den falschen Satz „Jonas und Aylin haben den Drachen gekauft.“. Schreib das richtige Wort.",
+     "prompt": "Jonas und Aylin haben den Drachen ___.",
+     "answer": "gebastelt",
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-rf-der-drachen-ist-gelb-und-rot",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Der Drachen ist gelb und rot.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-rf-beim-ersten-mal-steigt-der-d",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Beim ersten Mal steigt der Drachen sofort hoch.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-fix-beim-ersten-mal-der-drachen",
+     "task": "Verbessere den falschen Satz „Beim ersten Mal steigt der Drachen sofort hoch.“. Schreib das richtige Wort.",
+     "prompt": "Beim ersten Mal ___ der Drachen sofort ab.",
+     "answer": "stürzt",
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-rf-aylin-hilft-jonas-beim-festh",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Aylin hilft Jonas beim Festhalten.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-rf-zu-hause-gibt-es-kalte-limon",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Zu Hause gibt es kalte Limonade.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-fix-zu-hause-gibt-es-heissen-kak",
+     "task": "Verbessere den falschen Satz „Zu Hause gibt es kalte Limonade.“. Schreib das richtige Wort.",
+     "prompt": "Zu Hause gibt es heißen ___.",
+     "answer": "Kakao",
+     "text": "drachen"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-drachen-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Die Kinder basteln einen Drachen.",
+      "Sie laufen auf das Stoppelfeld.",
+      "Der Drachen stürzt ab.",
+      "Der Drachen steigt höher und höher.",
+      "Ein Windstoß reißt fast an der Schnur.",
+      "Die beiden sammeln Kastanien."
+     ],
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-lu-jonas-freundin-heisst-aylin",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Jonas' Freundin heißt ___.",
+     "answer": "Aylin",
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-lu-nach-einer-sind-ihre-haende",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Nach einer ___ sind ihre Hände kalt.",
+     "answer": "Stunde",
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-lu-der-drachen-hat-einen-schwan",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Der Drachen hat einen Schwanz aus ___.",
+     "answer": "Schleifen",
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-ende-beim-zweiten-mal-steigt-der",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Beim zweiten Mal steigt der Drachen, …",
+     "options": [
+      "… weil Jonas die Schnur langsam laufen lässt.",
+      "… weil Aylin ihn wirft.",
+      "… weil es aufhört zu regnen."
+     ],
+     "answer": "… weil Jonas die Schnur langsam laufen lässt.",
+     "bigOptions": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-w-wo-lassen-die-kinder-den-dra",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wo lassen die Kinder den Drachen steigen?",
+     "options": [
+      "auf dem Stoppelfeld",
+      "im Schulhof",
+      "am See"
+     ],
+     "answer": "auf dem Stoppelfeld",
+     "bigOptions": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-w-womit-wird-der-drachen-vergl",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Womit wird der Drachen verglichen?",
+     "options": [
+      "mit einem bunten Vogel",
+      "mit einem Flugzeug",
+      "mit einer Wolke"
+     ],
+     "answer": "mit einem bunten Vogel",
+     "bigOptions": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-drachen-w-was-macht-aylin-zu-hause",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Was macht Aylin zu Hause?",
+     "options": [
+      "Sie malt den Drachen in ihr Tagebuch.",
+      "Sie bastelt einen zweiten Drachen.",
+      "Sie geht schlafen."
+     ],
+     "answer": "Sie malt den Drachen in ihr Tagebuch.",
+     "bigOptions": true,
+     "text": "drachen"
+    }
+   ]
+  },
+  {
+   "title": "Der Herbstdrachen: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-zeile-stoppelfeld-steht-in-zeile-7",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Stoppelfeld“ steht in Zeile …",
+     "answer": "7",
+     "num": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-zeile-vogel-steht-in-zeile-16",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Vogel“ steht in Zeile …",
+     "answer": "16",
+     "num": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-zeile-windstoss-steht-in-zeile-17",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Windstoß“ steht in Zeile …",
+     "answer": "17",
+     "num": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-drachen-zeile-fensterbank-steht-in-zeile-2",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Fensterbank“ steht in Zeile …",
+     "answer": "28",
+     "num": true,
+     "text": "drachen"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-drachen-ae-kraeftig",
+       "a": "kräftig",
+       "b": "stark"
+      },
+      {
+       "id": "d3-le-drachen-ae-ploetzlich",
+       "a": "plötzlich",
+       "b": "auf einmal"
+      },
+      {
+       "id": "d3-le-drachen-ae-gemeinsam",
+       "a": "gemeinsam",
+       "b": "zusammen"
+      },
+      {
+       "id": "d3-le-drachen-ae-glaenzende",
+       "a": "glänzende",
+       "b": "schimmernde"
+      }
+     ],
+     "text": "drachen"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Jonas",
+      "Aylin"
+     ],
+     "items": [
+      {
+       "id": "d3-le-drachen-pers-rennt-mit-der-schnur-los",
+       "text": "rennt mit der Schnur los",
+       "group": "Jonas"
+      },
+      {
+       "id": "d3-le-drachen-pers-legt-kastanien-ans-fenster",
+       "text": "legt Kastanien ans Fenster",
+       "group": "Jonas"
+      },
+      {
+       "id": "d3-le-drachen-pers-will-morgen-wieder-los",
+       "text": "will morgen wieder los",
+       "group": "Jonas"
+      },
+      {
+       "id": "d3-le-drachen-pers-haelt-den-drachen-hoch",
+       "text": "hält den Drachen hoch",
+       "group": "Aylin"
+      },
+      {
+       "id": "d3-le-drachen-pers-gibt-einen-guten-tipp",
+       "text": "gibt einen guten Tipp",
+       "group": "Aylin"
+      },
+      {
+       "id": "d3-le-drachen-pers-malt-ins-tagebuch",
+       "text": "malt ins Tagebuch",
+       "group": "Aylin"
+      }
+     ],
+     "text": "drachen"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-drachen-mk-der-wind-blaest-verb-kraefti",
+     "task": "Unterstreiche alle Verben im Text rot!",
+     "text": "Der Wind [bläst|Verb] kräftig. Aylin [hält|Verb] den Drachen hoch, und Jonas [rennt|Verb] mit der Schnur los. Doch der Drachen [stürzt|Verb] sofort wieder ab. „Du musst mehr Schnur geben“, [ruft|Verb] Aylin. Beim zweiten Mal [lässt|Verb] Jonas die Schnur langsam laufen. Da [steigt|Verb] der Drachen höher und höher. Er [tanzt|Verb] am Himmel wie ein bunter Vogel.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-drachen-frei-was-macht-ihr-im-her",
+     "task": "Was macht ihr im Herbst gerne draußen? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Im Herbst sammle ich gerne Kastanien."
+     ],
+     "text": "drachen"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-drachen-frei-wie-hat-aylin-jonas",
+     "task": "Wie hat Aylin Jonas geholfen? Schreib einen ganzen Satz.",
+     "solution": [
+      "Aylin hat Jonas geholfen, den Drachen festzuhalten."
+     ],
+     "text": "drachen"
+    }
+   ]
+  },
+  {
+   "title": "Die neue Mitschülerin: verstehen",
+   "icon": "🏫",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "sofia",
+     "task": "Lies den Text „Die neue Mitschülerin“ genau. Lass dir Zeit!"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-rf-sofia-kommt-aus-spanien",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Sofia kommt aus Spanien.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-fix-sofia-kommt-aus-italien",
+     "task": "Verbessere den falschen Satz „Sofia kommt aus Spanien.“. Schreib das richtige Wort.",
+     "prompt": "Sofia kommt aus ___.",
+     "answer": "Italien",
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-rf-sofia-sitzt-neben-ben",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Sofia sitzt neben Ben.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-rf-ben-ist-heute-frech-zu-sofia",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Ben ist heute frech zu Sofia.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-fix-ben-ist-heute-sehr-freundlic",
+     "task": "Verbessere den falschen Satz „Ben ist heute frech zu Sofia.“. Schreib das richtige Wort.",
+     "prompt": "Ben ist heute sehr ___.",
+     "answer": "freundlich",
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-rf-emma-fragt-sofia-ob-sie-mits",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "Emma fragt Sofia, ob sie mitspielen will.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "bigOptions": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-rf-ciao-heisst-danke",
+     "task": "Richtig oder falsch? Kreuze an.",
+     "prompt": "„Ciao“ heißt „Danke“.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schau im Text nach, was wirklich passiert.",
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-fix-ciao-heisst-hallo-und-tschue",
+     "task": "Verbessere den falschen Satz „„Ciao“ heißt „Danke“.“. Schreib das richtige Wort.",
+     "prompt": "„Ciao“ heißt „Hallo“ und „___“.",
+     "answer": "Tschüss",
+     "text": "sofia"
+    },
+    {
+     "kind": "order",
+     "id": "d3-le-sofia-order",
+     "task": "Nummeriere die Sätze von 1 bis 6: Was passiert zuerst?",
+     "tiles": [
+      "Frau Huber stellt Sofia vor.",
+      "Sofia setzt sich neben Ben.",
+      "Ben leiht ihr seinen Radiergummi.",
+      "Emma kommt mit einem Springseil.",
+      "Sofia singt ein Lied auf Italienisch.",
+      "Sofia sagt „Grazie“ zu Ben."
+     ],
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-lu-die-lehrerin-heisst-frau-hub",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Die Lehrerin heißt Frau ___.",
+     "answer": "Huber",
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-lu-sofia-ist-neu-in-der-klasse",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Sofia ist neu in der Klasse ___.",
+     "answer": "3b",
+     "also": [
+      "3 b",
+      "3B"
+     ],
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-lu-mit-dem-springseil-kommt-emm",
+     "task": "Lückentext: Schreib das fehlende Wort oder die Zahl.",
+     "prompt": "Mit dem Springseil kommt ___.",
+     "answer": "Emma",
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-ende-sofia-laechelt-zum-ersten-ma",
+     "task": "Kreuze das Richtige an: Wie geht der Satz weiter?",
+     "prompt": "Sofia lächelt zum ersten Mal, …",
+     "options": [
+      "… weil Emma sie zum Spielen einlädt.",
+      "… weil die Pause vorbei ist.",
+      "… weil Ben einen Witz erzählt."
+     ],
+     "answer": "… weil Emma sie zum Spielen einlädt.",
+     "bigOptions": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-w-was-leiht-ben-sofia",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Was leiht Ben Sofia?",
+     "options": [
+      "seinen Radiergummi",
+      "sein Lineal",
+      "seinen Füller"
+     ],
+     "answer": "seinen Radiergummi",
+     "bigOptions": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-w-wo-steht-sofia-in-der-pause",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wo steht Sofia in der Pause?",
+     "options": [
+      "allein am Zaun",
+      "bei Frau Huber",
+      "im Werkraum"
+     ],
+     "answer": "allein am Zaun",
+     "bigOptions": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-le-sofia-w-was-heisst-grazie",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Was heißt „Grazie“?",
+     "options": [
+      "Danke",
+      "Hallo",
+      "Bitte"
+     ],
+     "answer": "Danke",
+     "bigOptions": true,
+     "text": "sofia"
+    }
+   ]
+  },
+  {
+   "title": "Die neue Mitschülerin: Wörter im Text",
+   "icon": "🔎",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-zeile-tafel-steht-in-zeile-2",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Tafel“ steht in Zeile …",
+     "answer": "2",
+     "num": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-zeile-radiergummi-steht-in-zeile-1",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Radiergummi“ steht in Zeile …",
+     "answer": "12",
+     "num": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-zeile-springseil-steht-in-zeile-16",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Springseil“ steht in Zeile …",
+     "answer": "16",
+     "num": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "type",
+     "id": "d3-le-sofia-zeile-musikunterricht-steht-in-zei",
+     "task": "Finde das Wort im Text. In welcher Zeile steht es?",
+     "prompt": "„Musikunterricht“ steht in Zeile …",
+     "answer": "20",
+     "num": true,
+     "text": "sofia"
+    },
+    {
+     "kind": "pairs",
+     "task": "Wörter mit ähnlicher Bedeutung: Was passt zusammen?",
+     "review": "Was bedeutet das Wort aus dem Text ungefähr?",
+     "pairs": [
+      {
+       "id": "d3-le-sofia-ae-schuechtern",
+       "a": "schüchtern",
+       "b": "scheu"
+      },
+      {
+       "id": "d3-le-sofia-ae-fremdes",
+       "a": "fremdes",
+       "b": "unbekanntes"
+      },
+      {
+       "id": "d3-le-sofia-ae-still",
+       "a": "still",
+       "b": "leise"
+      },
+      {
+       "id": "d3-le-sofia-ae-laechelt",
+       "a": "lächelt",
+       "b": "schmunzelt"
+      }
+     ],
+     "text": "sofia"
+    },
+    {
+     "kind": "sort",
+     "task": "Wer ist so? Ordne zu.",
+     "review": "Zu wem passt das?",
+     "groups": [
+      "Sofia",
+      "Ben"
+     ],
+     "items": [
+      {
+       "id": "d3-le-sofia-pers-schuechtern",
+       "text": "schüchtern",
+       "group": "Sofia"
+      },
+      {
+       "id": "d3-le-sofia-pers-sportlich",
+       "text": "sportlich",
+       "group": "Sofia"
+      },
+      {
+       "id": "d3-le-sofia-pers-musikalisch",
+       "text": "musikalisch",
+       "group": "Sofia"
+      },
+      {
+       "id": "d3-le-sofia-pers-sonst-laut",
+       "text": "sonst laut",
+       "group": "Ben"
+      },
+      {
+       "id": "d3-le-sofia-pers-sonst-frech",
+       "text": "sonst frech",
+       "group": "Ben"
+      },
+      {
+       "id": "d3-le-sofia-pers-heute-hilfsbereit",
+       "text": "heute hilfsbereit",
+       "group": "Ben"
+      }
+     ],
+     "text": "sofia"
+    },
+    {
+     "kind": "mark",
+     "id": "d3-le-sofia-mk-in-der-pause-steht-sofia-nom",
+     "task": "Unterstreiche alle Namen und Personen im Text blau!",
+     "text": "In der Pause steht [Sofia|Nomen] allein am Zaun. Da kommt [Emma|Nomen] mit einem Springseil. „Willst du mitspielen?“, fragt sie. [Sofia|Nomen] nickt und lächelt zum ersten Mal. Sie springt schneller als alle anderen. Die [Kinder|Nomen] klatschen.",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-sofia-frei-wie-kannst-du-einem",
+     "task": "Wie kannst du einem neuen Kind in deiner Klasse helfen? Antworte in einem ganzen Satz.",
+     "solution": [
+      "Ich kann dem neuen Kind die Schule zeigen."
+     ],
+     "text": "sofia"
+    },
+    {
+     "kind": "photo",
+     "id": "d3-le-sofia-frei-wie-fuehlt-sich-sofia",
+     "task": "Wie fühlt sich Sofia am ersten Tag? Schreib einen ganzen Satz.",
+     "solution": [
+      "Sofia ist am ersten Tag schüchtern und ein bisschen allein."
+     ],
+     "text": "sofia"
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

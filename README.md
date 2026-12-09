@@ -48,6 +48,15 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 45
+- **Deutsch 3. Klasse wie auf den Schulblättern** (nach Nathans Deutsch-Blättern, nichts auf Zeit):
+  - **Lesen und verstehen**: 6 eigene Lesetexte (St. Martin, Wiesn, Eichhörnchen, Pilze, Herbstdrachen, neue Mitschülerin) mit Zeilennummern. Der Text bleibt bei den Fragen oben stehen (aufklappbar). Richtig/falsch + verbessern, Sätze nummerieren, Lückentext, Satzenden, W-Fragen, Wörter in Zeilen finden, ähnliche Bedeutung, Eigenschaften zuordnen, im Text unterstreichen, freie Antworten im ganzen Satz (Foto). Am Ende Punkte mit 3 Smileys.
+  - **Rätsel zu den Lesetexten** (freiwillig, nicht in Tests und Proben): Kreuzworträtsel mit Lösungswort, Silbenrätsel, Geheimcode.
+  - **Silbenhäuschen** A/B/C und **Silben trennen** (auch einsilbige Wörter), **Verben** ich/du/er mit Wortkasten, Tabelle und Umlaut, **Fachwörter** (Grundstufe, Vergleichsstufen, Singular/Plural, bestimmter/unbestimmter Artikel), **Fehlertext** „Ein schöner Herbsttag“ (Verlängern) und Groß/klein, **Wortarten-Fallen** (sehr, viel, oft …) und **Regelfragen**, **Einladung: Stichpunkte** in 5 Farben.
+  - **Blitzlesen ohne Zeit**: Das Wort bleibt stehen, bis „Gelesen“ getippt wird (`stay: true`).
+- Neue Aufgabenarten `lesen` (Text zuerst lesen), `wtab` (Worttabelle mit Lücken `?wort|andere`), `kreuz` (Lösungswort-Rätsel). Einheiten können `texts` (Lesetexte), `punkte` (Smileys am Ende) und `frei` (nicht in Proben) haben. Aufgaben mit `text` zeigen den Lesetext. Textmarker: `why` (Erklärung bei Fehlern), `gehoert`, `hideLeft`, `cloud`.
+- Erzeuger: `werkzeug/gen_deutsch_schule.py`, Regelkarten in `werkzeug/gen_regeln.py`.
+
 ## Version 43
 - **Mathe 3. Klasse wie auf den Arbeitsblättern der Schule** (nichts auf Zeit): neue Einheiten Teilen mit Rest (mit Bild, Probe, Hinweis wenn der Rest zu groß ist, Teilen-Häuser), Zahlen bis 1000 mit Bildern (Stellentafel, Geheimschrift lesen und schreiben, Entbündeln), Sachaufgaben Frage–Rechnung–Antwort (auch zwei Schritte), Halbschriftlich bis 100, Einmaleins knobeln (Rechendreiecke, Mal-Tabellen, Rechenzeichen, Vergleichen, „Welche Zahlen passen?“, Kernaufgaben, magische Päckchen, Punkt vor Strich, Lösungswort, „Eine Zahl bleibt übrig“), Zahlenmauern und Muster.
 - Neue Aufgabenarten `felder` (Lücken `[5]`, Tabelle `table`, Teilen-Haus `haus`, Rest-Hinweis `teiler`), `mauer`, `dreieck`, `kontrolle`, `mehrfach`, `geheim`, `sach`. Neue Bilder `geheim:3:4:5`, `pack:38:7`, `hze:8,0,11`.

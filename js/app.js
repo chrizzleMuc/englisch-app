@@ -9,7 +9,7 @@ import { pic, zeichImg } from "./pics.js";
 import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
 
-const APP_VERSION = 44;
+const APP_VERSION = 45;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -312,11 +312,24 @@ function lessonFrame(lesson, inner) {
         <div class="progress"><span style="width:${pct}%"></span></div>
       </header>
       ${lesson.exam ? `<p class="review-tag">📝 Probe · Aufgabe ${lesson.pos + 1} von ${lesson.steps.length}</p>` : step?.mixin ? `<p class="review-tag">🔁 Weißt du das noch? (2. Klasse)</p>` : step?.review ? `<p class="review-tag">🔁 Wiederholung</p>` : step?.retry ? `<p class="review-tag">🔁 Nochmal, weil es vorhin nicht geklappt hat</p>` : ""}
+      ${textPanel(lesson, step)}
       ${inner}
     </div>`;
 }
 
+// Lesetext mit Zeilennummern (alle 5 Zeilen), bleibt bei den Fragen sichtbar und lässt sich zuklappen.
+// Einheit: texts: { id: { title, lines: [...] } }, Aufgabe: text: "id"
+function textPanel(lesson, step) {
+  const tid = step?.q?.text || step?.t?.text;
+  const tx = tid && unitById(step.unit || lesson.u.id)?.texts?.[tid];
+  if (!tx) return "";
+  const open = (lesson.textOpen ?? true) ? "open" : "";
+  return `<details class="lesetext" ${open} ontoggle="window.__ltOpen && window.__ltOpen(this.open)"><summary>📖 ${esc(tx.title)}</summary>
+    <ol class="lt-lines">${tx.lines.map((l, i) => `<li><span class="ln">${(i + 1) % 5 === 0 ? i + 1 : ""}</span><span>${esc(l)}</span></li>`).join("")}</ol></details>`;
+}
+
 function lessonRender(lesson, inner) {
+  window.__ltOpen = (o) => (lesson.textOpen = o);
   const token = render(lessonFrame(lesson, inner));
   $("quit").onclick = () => {
     if (lesson.exam && !confirm("Probe wirklich abbrechen? Sie wird nicht gewertet.")) return;
@@ -753,7 +766,7 @@ function buildSchoolLesson(u, n) {
   const l = u.lessons[n];
   if (l.test) return shuffle(u.singles.filter((q) => !PUZZLE_KINDS.includes(q.kind))).slice(0, l.count || 12).map((q) => ({ ...singleStep(q), unit: u.id }));
   if (l.pick) return shuffle(u.singles.filter((q) => q.id.startsWith(l.pick))).slice(0, l.count || 10).map((q) => ({ ...singleStep(q), unit: u.id }));
-  let steps = l.tasks.map((t) => (["pairs", "sort", "photo", "paint"].includes(t.kind) ? { kind: t.kind, t } : singleStep(t)));
+  let steps = l.tasks.map((t) => (["pairs", "sort", "photo", "paint", "lesen"].includes(t.kind) ? { kind: t.kind, t } : singleStep(t)));
   if (l.mix) steps = shuffle(steps);
   return steps.map((s) => ({ unit: u.id, ...s }));
 }
@@ -947,8 +960,8 @@ STEPS.mark = (lesson, step) => {
   const token = lessonRender(lesson, `
     ${taskHead(q.task || "Tipp eine Farbe an, dann die passenden Wörter.")}
     <div class="paint-pal">${q.colors.map((c) => `<button class="pcolor ${cur === c.key ? "sel" : ""}" data-k="${c.key}" style="--pc:${c.color}"><span>${esc(c.label)}</span></button>`).join("")}</div>
-    <div class="mark-text">${q.tokens.map((x, i) => `<button class="mword" data-i="${i}">${esc(x.w)}</button>`).join(" ")}</div>
-    <p class="hint" id="left">Noch ${need} ${need === 1 ? "Wort" : "Wörter"} zu finden</p>
+    <div class="mark-text ${q.cloud ? "mark-cloud" : ""}">${q.tokens.map((x, i) => `<button class="mword" data-i="${i}">${esc(x.w)}</button>`).join(" ")}</div>
+    <p class="hint" id="left">${q.hideLeft ? "Gefunden: 0" : `Noch ${need} ${need === 1 ? "Wort" : "Wörter"} zu finden`}</p>
     <div class="feedback" id="fb"></div>
     <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
   wireVoice(token, () => sayDe(q.say || q.task || "Male die Wörter an!"), q.task || "mark");
@@ -970,7 +983,7 @@ STEPS.mark = (lesson, step) => {
       chime("pop");
       $("fb").innerHTML = "";
       found++;
-      $("left").textContent = found < need ? `Noch ${need - found} ${need - found === 1 ? "Wort" : "Wörter"} zu finden` : "";
+      $("left").textContent = q.hideLeft ? `Gefunden: ${found}` : found < need ? `Noch ${need - found} ${need - found === 1 ? "Wort" : "Wörter"} zu finden` : "";
       if (found === need) {
         score(lesson, step, q.id, first);
         chime("win");
@@ -982,8 +995,11 @@ STEPS.mark = (lesson, step) => {
       miss(lesson, step, q.id, `${tk.word} (${tk.k ? byKey[tk.k].label : "keins davon"} statt ${byKey[cur].label})`);
       el.classList.add("wrong");
       setTimeout(() => el.classList.remove("wrong"), 500);
-      const what = tk.k ? `„${tk.word}“ ist ein ${byKey[tk.k].label}.` : `„${tk.word}“ ist kein ${byKey[cur].label}.`;
-      $("fb").innerHTML = `<span class="try">${esc(what)}</span>${ruleLink(q)}`;
+      const what = q.gehoert
+        ? (tk.k ? `„${tk.word}“ gehört zu „${byKey[tk.k].label}“.` : `„${tk.word}“ gehört nicht zu „${byKey[cur].label}“.`)
+        : tk.k ? `„${tk.word}“ ist ein ${byKey[tk.k].label}.` : `„${tk.word}“ ist kein ${byKey[cur].label}.`;
+      const why = (q.why || {})[tk.word.toLowerCase()] || (q.why || {})[tk.word];
+      $("fb").innerHTML = `<span class="try">${esc(what)}</span>${why ? `<p class="explain">${esc(why)}</p>` : ""}${ruleLink(q)}`;
     }
   });
 };
@@ -1370,6 +1386,179 @@ STEPS.order = (lesson, step) => {
   $("next").onclick = () => advance(lesson);
 };
 
+// ---------- Lesetext zuerst in Ruhe lesen (ohne Wertung, ohne Zeit) ----------
+// { kind: "lesen", text: "<id>" } – der Text steht danach bei allen Fragen oben (aufklappbar).
+STEPS.lesen = (lesson, step) => {
+  lesson.textOpen = true;
+  const token = lessonRender(lesson, `
+    ${taskHead(step.t.task || "Lies den Text genau. Lass dir Zeit!")}
+    <p class="hint">Der Text bleibt bei den Fragen oben stehen. Du kannst ihn zuklappen und wieder aufklappen.</p>
+    <button class="go-btn" id="next">✓ Gelesen</button>`);
+  app.querySelector(".lesetext")?.classList.add("lt-full");
+  wireVoice(token, () => sayDe(step.t.task || "Lies den Text genau."), "lesen");
+  $("next").onclick = () => advance(lesson);
+};
+
+// ---------- Übung: Worttabelle mit Lücken (z. B. Grundform – ich – er, Steigerung) ----------
+// { kind: "wtab", head: ["Grundform", "ich", "er/sie/es"], rows: [["treten", "?trete", "?tritt"]] }
+// "?" = Lücke zum Eintippen, "?a|b" = beide Schreibweisen gelten (die erste wird gezeigt).
+// Erst „Prüfen“: rote Felder verbessern, beim zweiten Prüfen stehen die Lösungen gelb da. Zählt als eine Aufgabe.
+const wtabSol = (c) => String(c).slice(1).split("|");
+STEPS.wtab = (lesson, step) => {
+  const q = step.q;
+  let round = 0;
+  let warned = false;
+  const gaps = [];
+  const cell = (c) => {
+    if (!String(c).startsWith("?")) return `<td>${esc(c)}</td>`;
+    const k = gaps.push(wtabSol(c)) - 1;
+    return `<td><input class="input wt-in" data-k="${k}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"></td>`;
+  };
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Fülle die Tabelle aus.")}
+    ${q.prompt && q.showPrompt ? promptCard(q.prompt) : ""}
+    <div class="wt-wrap"><table class="wtab">
+      ${q.head ? `<thead><tr>${q.head.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead>` : ""}
+      <tbody>${q.rows.map((r) => `<tr>${r.map(cell).join("")}</tr>`).join("")}</tbody>
+    </table></div>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check">Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Fülle die Tabelle aus."), q.task || "wtab");
+  const ins = [...app.querySelectorAll(".wt-in")];
+  ins.forEach((el, i) => el.addEventListener("keydown", (e) => {
+    if (e.key !== "Enter") return;
+    const nx = ins.slice(i + 1).find((x) => !x.disabled);
+    nx ? nx.focus() : $("check").click();
+  }));
+  setTimeout(() => alive(token) && ins[0]?.focus(), 300);
+  const ok = (el) => gaps[+el.dataset.k].some((a) => norm(a) === norm(el.value));
+  $("check").onclick = async () => {
+    const open = ins.filter((el) => !el.disabled);
+    const empty = open.filter((el) => !norm(el.value)).length;
+    if (empty && !warned) {
+      warned = true;
+      $("fb").innerHTML = `<span class="try">${empty === 1 ? "Ein Feld ist" : `${empty} Felder sind`} noch leer. Drück nochmal auf Prüfen, wenn du trotzdem prüfen willst.</span>`;
+      return;
+    }
+    const bad = open.filter((el) => !ok(el));
+    const typed = ins.map((el) => el.value || "_").join(", ");
+    if (lesson.exam) {
+      ins.forEach((el) => (el.disabled = true));
+      $("check").hidden = true;
+      return examAnswer(lesson, step, q.id, !bad.length, typed, token);
+    }
+    open.forEach((el) => {
+      el.classList.remove("wrong");
+      if (ok(el)) {
+        el.disabled = true;
+        el.classList.add("right");
+      } else el.classList.add("wrong");
+    });
+    if (round === 0) {
+      if (bad.length) miss(lesson, step, q.id, typed);
+      score(lesson, step, q.id, !bad.length);
+    }
+    if (!bad.length) {
+      chime("win");
+      $("check").hidden = true;
+      $("fb").innerHTML = `<span class="ok">${round === 0 ? pick(PRAISE) + " Alles richtig!" : "Jetzt stimmt alles. Super verbessert!"}</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}`;
+      if (q.explain) return ($("next").hidden = false);
+      await wait(1300);
+      if (alive(token)) advance(lesson);
+      return;
+    }
+    if (round === 0) {
+      round = 1;
+      chime("bad");
+      bad[0].focus();
+      $("fb").innerHTML = `<span class="try">${bad.length === 1 ? "Ein Feld stimmt" : `${bad.length} Felder stimmen`} noch nicht. Verbessere die roten und drück nochmal auf Prüfen.</span>${ruleLink(q)}`;
+      $("check").textContent = "Nochmal prüfen ✓";
+      return;
+    }
+    bad.forEach((el) => {
+      el.value = gaps[+el.dataset.k][0];
+      el.disabled = true;
+      el.classList.remove("wrong");
+      el.classList.add("shown");
+    });
+    $("check").hidden = true;
+    $("fb").innerHTML = `<span class="try">Schau dir die gelben Wörter an, so ist es richtig.</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}${ruleLink(q)}`;
+    $("next").hidden = false;
+  };
+  $("next").onclick = () => advance(lesson);
+};
+
+// ---------- Rätsel: Lösungswort (Kreuzworträtsel, freiwillig, nicht in Tests) ----------
+// { kind: "kreuz", rows: [{ clue: "Wer teilte seinen Mantel?", answer: "MARTIN", key: 1 }], solution: "ALL" }
+// key = welcher Buchstabe (ab 0) zum Lösungswort gehört. Die Kästchen werden so verschoben, dass die Lösung senkrecht steht.
+STEPS.kreuz = (lesson, step) => {
+  const q = step.q;
+  const maxK = Math.max(...q.rows.map((r) => r.key));
+  const width = Math.max(...q.rows.map((r) => maxK - r.key + r.answer.length));
+  let round = 0;
+  const token = lessonRender(lesson, `
+    ${taskHead(q.task || "Löse das Rätsel! Die gelben Kästchen ergeben das Lösungswort.")}
+    <div class="kz-grid" style="--w:${width}">${q.rows.map((r, i) => `<div class="kz-line"><span class="kz-n">${i + 1}</span>${"<i></i>".repeat(maxK - r.key)}${[...r.answer].map((_, j) => `<b class="kz-box ${j === r.key ? "key" : ""}" data-r="${i}" data-j="${j}"></b>`).join("")}${"<i></i>".repeat(width - (maxK - r.key) - r.answer.length)}</div>`).join("")}</div>
+    <div class="kz-sol"><small>Lösungswort:</small> ${q.rows.map((_, i) => `<b class="kz-box key" data-s="${i}"></b>`).join("")}</div>
+    <ol class="kz-clues">${q.rows.map((r, i) => `<li><span>${esc(r.clue)}</span><input class="input kz-in" data-r="${i}" maxlength="${r.answer.length + 2}" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="${r.answer.length} Buchstaben"></li>`).join("")}</ol>
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check">Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(q.task || "Löse das Rätsel!"), "kreuz");
+  const up = (v) => norm(v).toUpperCase().replace(/ß/g, "ẞ");
+  const ans = (r) => up(r.answer);
+  const ins = [...app.querySelectorAll(".kz-in")];
+  const fill = (el) => {
+    const i = +el.dataset.r;
+    const v = [...up(el.value).replace(/\s/g, "")];
+    app.querySelectorAll(`.kz-box[data-r="${i}"]`).forEach((b) => (b.textContent = v[+b.dataset.j] || ""));
+    app.querySelector(`.kz-box[data-s="${i}"]`).textContent = v[q.rows[i].key] || "";
+  };
+  ins.forEach((el, i) => {
+    el.addEventListener("input", () => fill(el));
+    el.addEventListener("keydown", (e) => e.key === "Enter" && (ins.slice(i + 1).find((x) => !x.disabled) || $("check")).focus());
+  });
+  $("check").onclick = async () => {
+    const open = ins.filter((el) => !el.disabled);
+    const bad = open.filter((el) => up(el.value).replace(/\s/g, "") !== ans(q.rows[+el.dataset.r]));
+    open.forEach((el) => {
+      const good = !bad.includes(el);
+      el.classList.toggle("wrong", !good);
+      if (good) {
+        el.disabled = true;
+        el.classList.add("right");
+      }
+    });
+    if (round === 0) score(lesson, step, q.id, !bad.length);
+    if (!bad.length) {
+      chime("win");
+      $("check").hidden = true;
+      $("fb").innerHTML = `<span class="ok">${pick(PRAISE)} Das Lösungswort ist <b>${esc(q.solution)}</b>!</span>`;
+      $("next").hidden = false;
+      return;
+    }
+    if (round === 0) {
+      round = 1;
+      chime("bad");
+      $("fb").innerHTML = `<span class="try">${bad.length === 1 ? "Ein Wort stimmt" : `${bad.length} Wörter stimmen`} noch nicht. Schau nochmal in den Text!</span>`;
+      $("check").textContent = "Nochmal prüfen ✓";
+      return;
+    }
+    bad.forEach((el) => {
+      el.value = q.rows[+el.dataset.r].answer;
+      fill(el);
+      el.disabled = true;
+      el.classList.remove("wrong");
+      el.classList.add("shown");
+    });
+    $("check").hidden = true;
+    $("fb").innerHTML = `<span class="try">Die gelben Wörter sind die Lösung. Das Lösungswort ist <b>${esc(q.solution)}</b>.</span>`;
+    $("next").hidden = false;
+  };
+  $("next").onclick = () => advance(lesson);
+};
+
 // ---------- Übung: Blitzlesen (Wort kurz zeigen, dann aus ähnlichen Wörtern auswählen) ----------
 // Aufgabe: { kind: "flash", word: "Haus", ms: 900, options: ["Haus", "Maus", "Hals"], answer: "Haus" }
 STEPS.flash = (lesson, step) => {
@@ -1391,7 +1580,11 @@ STEPS.flash = (lesson, step) => {
     $("again").hidden = true;
     $("opts").hidden = true;
     $("fc").innerHTML = `<span class="prompt-text flash-word">${esc(q.word)}</span>`;
-    await wait(q.ms || 1000);
+    // Ohne Zeit (stay): Das Wort bleibt stehen, bis das Kind „Gelesen“ tippt (Wunsch Christin: nichts auf Zeit)
+    if (q.stay) {
+      $("fc").insertAdjacentHTML("beforeend", `<button class="go-btn flash-go" id="read">✓ Gelesen</button>`);
+      await new Promise((res) => ($("read").onclick = res));
+    } else await wait(q.ms || 1000);
     if (!alive(token)) return;
     $("fc").innerHTML = `<span class="flash-gone">⚡</span>`;
     $("opts").hidden = false;
@@ -1720,7 +1913,7 @@ STEPS.column = (lesson, step) => {
 // Erst „Prüfen“ zeigt, was stimmt (grün) und was nicht (rot). Rote Kästchen darf es einmal verbessern,
 // danach stehen die richtigen Zahlen gelb da. Gewertet wird jedes Kästchen beim ersten Prüfen.
 // Falsche Rechnungen kommen einzeln in die Lernkartei (ID "rr:7·?=56") und am Ende der Lektion nochmal.
-const PUZZLE_KINDS = ["gitter", "schlange", "suchsel"];
+const PUZZLE_KINDS = ["gitter", "schlange", "suchsel", "kreuz"];
 const opShow = (o) => (o === "-" ? "−" : o);
 const calc = (o, a, b) => ({ "+": a + b, "-": a - b, "·": a * b, ":": a / b })[o];
 
@@ -2693,6 +2886,7 @@ function finishSchoolLesson(lesson) {
         ? (gained ? `<div class="gems">${"💎".repeat(Math.min(gained, 7))}</div><p class="gem-text">+${gained} Diamanten</p>` : `<div class="result-stars"><span class="star on">★</span></div><p class="sub">Diamanten hast du hier schon alle.</p>`)
         : `${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : ""}<p class="fail-text">Du hattest ${pct} %. Zum Weiterkommen brauchst du ${mark} %.<br>Übe die Lektion noch einmal, dann klappt es!</p>`}
       ${lesson.total ? `<p class="score">${lesson.right} von ${lesson.total} gleich richtig</p>` : ""}
+      ${u.punkte && lesson.total ? smileys(pct, lesson.right, lesson.total) : ""}
       ${lesson.selfRead ? `<p class="self-read">📖 ${lesson.selfRead} ${lesson.selfRead === 1 ? "Aufgabe" : "Aufgaben"} ganz allein gelesen. Toll!</p>` : ""}
       <p class="sub">🔥 ${streak.count} ${streak.count === 1 ? "Tag" : "Tage"} in Folge</p>
       ${missed.length ? `<p class="sub">${passed ? (lesson.isTest ? "Das üben wir noch:" : "Das kommt in den nächsten Tagen nochmal dran:") : "Darauf achtest du beim nächsten Mal:"}</p>
@@ -2707,6 +2901,13 @@ function finishSchoolLesson(lesson) {
   showRewards(pid);
   if ($("again")) $("again").onclick = () => startLesson(u.id, lesson.n, lesson.missed);
   $("next").onclick = () => showUnit(u.id);
+}
+
+// Gesamtpunktzahl wie auf dem Schulblatt: drei Smileys, einer ist angemalt
+function smileys(pct, right, total) {
+  const k = pct >= 90 ? 0 : pct >= 60 ? 1 : 2;
+  return `<div class="smileys">${[["😀", "super"], ["🙂", "gut"], ["😐", "übe noch"]].map(([e, t], i) => `<span class="${i === k ? "on" : ""}"><b>${e}</b><small>${t}</small></span>`).join("")}</div>
+    <p class="sub">Punkte: ${right} von ${total}</p>`;
 }
 
 // ---------- Belohnung erreicht: Feuerwerk und Text ----------
@@ -2744,10 +2945,10 @@ function unitComplete(pid, u) {
   return lessonsOf(u).every((_, n) => store.lessonDone(pid, u.id, n));
 }
 function probeUnits(pid, st) {
-  return st.units.filter((u) => isSchool(u) && (isTestUser() || unitComplete(pid, u)));
+  return st.units.filter((u) => isSchool(u) && !u.frei && (isTestUser() || unitComplete(pid, u)));
 }
 function probeReady(pid, st) {
-  const need = Math.min(PROBE_MIN_UNITS, st.units.filter(isSchool).length);
+  const need = Math.min(PROBE_MIN_UNITS, st.units.filter((u) => isSchool(u) && !u.frei).length);
   return need > 0 && probeUnits(pid, st).length >= need;
 }
 
