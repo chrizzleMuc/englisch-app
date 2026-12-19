@@ -48,6 +48,12 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 47
+- **HSU 3. Klasse nach Nathans Schulheft (Einträge 11–13, 10.–18.12.)**: neues Thema „Blinde Menschen und Blindenschrift“ (Blinde Menschen, Hilfsmittel, Lesetext „Leon kann nicht sehen“ mit 🔊, Helfen aber richtig, Die Blindenschrift, Blindenschrift schreiben, Test). In „Auge und Ohr“ neu: „Augen schützen“ und „Lernwörter für die Probe“.
+- Neue Aufgabenart `braille` (`word`, `mode`: `write` = Punkte antippen wie „Kreise ausmalen“, `read` = Wort aufschreiben; Blindenalphabet aufklappbar). Alphabet in `js/content.js` (`BRAILLE`).
+- Lesetexte im Sachunterricht haben jetzt einen 🔊-Knopf für den ganzen Text.
+- Erzeuger: `werkzeug/gen_hsu.py` (Runde 5).
+
 ## Version 46
 - **Deutsch 3. Klasse nach Nathans Heft (Dezember)**, nichts auf Zeit:
   - **Briefumschlag beschriften**: Absender, Briefmarke, Poststempel, Empfänger und die Teile der Adresse am gezeichneten Umschlag zuordnen, richtigen Umschlag erkennen, Adresse ordnen, Postleitzahl (DE 5, AT 4 Ziffern), Foto vom eigenen Umschlag.

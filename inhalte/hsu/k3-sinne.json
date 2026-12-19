@@ -1357,6 +1357,252 @@
    ]
   },
   {
+   "title": "Augen schützen",
+   "icon": "🕶️",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-sinne-wie-kann-ich-meine-augen-sch",
+     "task": "Wie kann ich meine Augen schützen? Setze die richtigen Wörter ein!",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "answer": "Nachttischlampe"
+      },
+      {
+       "answer": "3"
+      },
+      {
+       "answer": "Sonnenbrille"
+      },
+      {
+       "answer": "gerade"
+      },
+      {
+       "answer": "Spitze"
+      },
+      {
+       "answer": "Putzmitteln"
+      }
+     ],
+     "text": [
+      "Zum Lesen im Bett schalten wir die __ an.",
+      "Wir halten __ Meter Abstand vom Fernseher.",
+      "Im Gebirge setzen wir eine __ auf.",
+      "Beim Schreiben sitzen wir __.",
+      "__ Gegenstände halten wir vom Auge weg.",
+      "Wir sind vorsichtig im Umgang mit Wasch- und __."
+     ],
+     "extra": [
+      "Taschenlampe",
+      "krumm"
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Ist das gut für die Augen?",
+     "review": "Ist das gut für die Augen?",
+     "groups": [
+      "gut für die Augen",
+      "schlecht für die Augen"
+     ],
+     "items": [
+      {
+       "id": "h3-sinne-im-bett-mit-der-taschenlampe",
+       "text": "im Bett mit der Taschenlampe unter der Decke lesen",
+       "group": "schlecht für die Augen"
+      },
+      {
+       "id": "h3-sinne-zum-lesen-die-nachttischlamp",
+       "text": "zum Lesen die Nachttischlampe anmachen",
+       "group": "gut für die Augen"
+      },
+      {
+       "id": "h3-sinne-ganz-nah-vor-dem-fernseher-s",
+       "text": "ganz nah vor dem Fernseher sitzen",
+       "group": "schlecht für die Augen"
+      },
+      {
+       "id": "h3-sinne-3-meter-abstand-vom-fernsehe",
+       "text": "3 Meter Abstand vom Fernseher halten",
+       "group": "gut für die Augen"
+      },
+      {
+       "id": "h3-sinne-im-gebirge-eine-sonnenbrille",
+       "text": "im Gebirge eine Sonnenbrille tragen",
+       "group": "gut für die Augen"
+      },
+      {
+       "id": "h3-sinne-beim-schreiben-mit-der-nase",
+       "text": "beim Schreiben mit der Nase fast auf dem Heft liegen",
+       "group": "schlecht für die Augen"
+      },
+      {
+       "id": "h3-sinne-mit-der-schere-vor-dem-gesic",
+       "text": "mit der Schere vor dem Gesicht herumfuchteln",
+       "group": "schlecht für die Augen"
+      },
+      {
+       "id": "h3-sinne-putzmittel-nicht-anfassen-un",
+       "text": "Putzmittel nicht anfassen und nicht damit spielen",
+       "group": "gut für die Augen"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wie-viel-abstand-halten-wir",
+     "task": "Was stimmt?",
+     "prompt": "Wie viel Abstand halten wir vom Fernseher?",
+     "options": [
+      "3 Meter",
+      "30 Zentimeter",
+      "1 Meter"
+     ],
+     "answer": "3 Meter",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-warum-setzen-wir-im-gebirge",
+     "task": "Was stimmt?",
+     "prompt": "Warum setzen wir im Gebirge eine Sonnenbrille auf?",
+     "options": [
+      "Die Sonne ist dort besonders hell und blendet.",
+      "Weil es dort kalt ist.",
+      "Damit uns niemand erkennt."
+     ],
+     "answer": "Die Sonne ist dort besonders hell und blendet."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wie-halten-wir-eine-schere",
+     "task": "Was stimmt?",
+     "prompt": "Wie halten wir eine Schere?",
+     "options": [
+      "mit der Spitze vom Auge weg",
+      "mit der Spitze zum Gesicht",
+      "hoch über dem Kopf"
+     ],
+     "answer": "mit der Spitze vom Auge weg"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-wasch-und-putzmittel-koennen",
+     "task": "Richtig oder falsch?",
+     "prompt": "Wasch- und Putzmittel können den Augen schaden.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Spritzt etwas ins Auge, sofort mit viel klarem Wasser ausspülen und einem Erwachsenen Bescheid sagen."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-im-dunkeln-unter-der-bettdec",
+     "task": "Richtig oder falsch?",
+     "prompt": "Im Dunkeln unter der Bettdecke lesen ist gut für die Augen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Dafür ist es zu dunkel. Schalte lieber die Nachttischlampe an."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-beim-schreiben-sollen-wir-ge",
+     "task": "Richtig oder falsch?",
+     "prompt": "Beim Schreiben sollen wir gerade sitzen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    }
+   ]
+  },
+  {
+   "title": "Lernwörter für die Probe",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "h3-sinne-ueber-dem-auge-waechst-die",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Über dem Auge wächst die …",
+     "answer": "Augenbraue"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-es-schliesst-sich-bei-gefahr",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Es schließt sich bei Gefahr: das …",
+     "answer": "Augenlid"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-sie-halten-staub-ab-die",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Sie halten Staub ab: die …",
+     "answer": "Wimpern"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-sie-haelt-das-auge-feucht-di",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Sie hält das Auge feucht: die …",
+     "answer": "Tränendrüse"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-die-weisse-kugel-heisst",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Die weiße Kugel heißt …",
+     "answer": "Augapfel"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-das-schwarze-loch-in-der-mit",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Das schwarze Loch in der Mitte heißt …",
+     "answer": "Pupille"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-der-farbige-ring-gibt-dem-au",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Der farbige Ring gibt dem Auge die Farbe. Er heißt …",
+     "answer": "Regenbogenhaut"
+    },
+    {
+     "kind": "type",
+     "id": "h3-sinne-er-hat-die-blindenschrift-er",
+     "task": "Schreib das Lernwort richtig.",
+     "prompt": "Er hat die Blindenschrift erfunden: …",
+     "answer": "Louis Braille"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-sinne-welcher-teil-des-auges-besti",
+     "task": "Was stimmt?",
+     "prompt": "Welcher Teil des Auges bestimmt die Augenfarbe?",
+     "options": [
+      "die Regenbogenhaut",
+      "die Pupille",
+      "das Augenlid"
+     ],
+     "answer": "die Regenbogenhaut"
+    }
+   ],
+   "mix": true
+  },
+  {
    "title": "Test",
    "icon": "⭐",
    "test": true,

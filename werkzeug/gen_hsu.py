@@ -2116,6 +2116,197 @@ add_lessons("hsu/k3-sinne.json",
 )
 
 
+# =====================================================================
+# 3. KLASSE, RUNDE 5 (Schulheft 10.–18.12.): Augen schützen, blinde Menschen, Blindenschrift, Probe-Lernwörter
+# =====================================================================
+p = "h3-sinne"
+wissen("hsu-augen-schuetzen", "🕶️", "Wie kann ich meine Augen schützen?", [
+    "Zum Lesen im Bett schalten wir die **Nachttischlampe** an.",
+    "Wir halten **3 Meter Abstand** vom Fernseher.",
+    "Im Gebirge setzen wir eine **Sonnenbrille** auf.",
+    "Beim Schreiben **sitzen wir gerade**.",
+    "**Spitze Gegenstände** halten wir vom Auge weg.",
+    "Wir sind **vorsichtig** im Umgang mit **Wasch- und Putzmitteln**.",
+], [], [f"{p}/Augen schützen"])
+
+add_lessons("hsu/k3-sinne.json",
+    lesson("Augen schützen", "🕶️", [
+        lueckentext(p, "Wie kann ich meine Augen schützen? Setze die richtigen Wörter ein!", [
+            "Zum Lesen im Bett schalten wir die __ an.",
+            "Wir halten __ Meter Abstand vom Fernseher.",
+            "Im Gebirge setzen wir eine __ auf.",
+            "Beim Schreiben sitzen wir __.",
+            "__ Gegenstände halten wir vom Auge weg.",
+            "Wir sind vorsichtig im Umgang mit Wasch- und __.",
+        ], ["Nachttischlampe", "3", "Sonnenbrille", "gerade", "Spitze", "Putzmitteln"], extra=["Taschenlampe", "krumm"]),
+        sort(p, "Ist das gut für die Augen?", "Ist das gut für die Augen?", ["gut für die Augen", "schlecht für die Augen"], [
+            ("im Bett mit der Taschenlampe unter der Decke lesen", "schlecht für die Augen"), ("zum Lesen die Nachttischlampe anmachen", "gut für die Augen"),
+            ("ganz nah vor dem Fernseher sitzen", "schlecht für die Augen"), ("3 Meter Abstand vom Fernseher halten", "gut für die Augen"),
+            ("im Gebirge eine Sonnenbrille tragen", "gut für die Augen"), ("beim Schreiben mit der Nase fast auf dem Heft liegen", "schlecht für die Augen"),
+            ("mit der Schere vor dem Gesicht herumfuchteln", "schlecht für die Augen"), ("Putzmittel nicht anfassen und nicht damit spielen", "gut für die Augen"),
+        ]),
+        ch(p, "Was stimmt?", "Wie viel Abstand halten wir vom Fernseher?", ["3 Meter", "30 Zentimeter", "1 Meter"], "3 Meter", keep=True),
+        ch(p, "Was stimmt?", "Warum setzen wir im Gebirge eine Sonnenbrille auf?", ["Die Sonne ist dort besonders hell und blendet.", "Weil es dort kalt ist.", "Damit uns niemand erkennt."], "Die Sonne ist dort besonders hell und blendet."),
+        ch(p, "Was stimmt?", "Wie halten wir eine Schere?", ["mit der Spitze vom Auge weg", "mit der Spitze zum Gesicht", "hoch über dem Kopf"], "mit der Spitze vom Auge weg"),
+        wahr(p, "Wasch- und Putzmittel können den Augen schaden.", True, "Spritzt etwas ins Auge, sofort mit viel klarem Wasser ausspülen und einem Erwachsenen Bescheid sagen."),
+        wahr(p, "Im Dunkeln unter der Bettdecke lesen ist gut für die Augen.", False, "Dafür ist es zu dunkel. Schalte lieber die Nachttischlampe an."),
+        wahr(p, "Beim Schreiben sollen wir gerade sitzen.", True),
+    ], mix=False),
+)
+
+# ---------- Blinde Menschen und Blindenschrift (eigene Einheit) ----------
+p = "h3-blind"
+LEON = {"title": "Leon kann nicht sehen", "paras": [
+    "Leon ist neun Jahre alt. Als er vier Jahre alt war, ist er blind geworden. Eine Krankheit hat seine Augennerven zerstört.",
+    "Am Anfang war Leon sehr traurig. Früher hat er abends im Bett die Sterne gezählt. Das ging plötzlich nicht mehr.",
+    "Heute fährt Leon im Sommer mit seinem Rad auf dem Hof. Er braucht dafür Stützräder. Am Anfang ist er oft gegen die Regentonne gefahren. Jetzt weiß er, wo sie steht.",
+    "Leon sagt: Ich sehe mit den Ohren. Sein Gehörsinn ersetzt seine Augen. Er hört die Geräusche um sich herum ganz genau. So weiß er immer, wo im Zimmer sein Hund ist.",
+    "Mit einem Trainer übt Leon, mit dem Blindenstock zu gehen. In drei Jahren will er allein mit dem Zug fahren.",
+    "Im Straßenverkehr muss Leon sich besonders gut konzentrieren. Dort ist es laut, und er muss sich ganz auf sein Gehör verlassen.",
+    "Einkaufen im Supermarkt ist schwer, weil fast nichts in Blindenschrift beschriftet ist. Beim Bezahlen klappt es besser: Die Münzen erkennt er an der Größe, die Scheine an den Prägungen.",
+    "Beim Mensch-ärgere-dich-nicht kann Leon seine Spielfiguren ertasten. Er muss sich alle Spielzüge merken, auch die der anderen.",
+]}
+TEXTS = {"leon": {"title": LEON["title"], "lines": [l for para in LEON["paras"] for l in __import__("textwrap").wrap(para, 38)]}}
+X = {"text": "leon"}
+
+
+def tx(t):
+    t.update(X)
+    return t
+
+
+def braille(word, mode="write", task=None, explain=None):
+    t = {"kind": "braille", "id": uid(f"{p}-br-{mode}-{slug(word)}"), "word": word, "mode": mode}
+    if task: t["task"] = task
+    if explain: t["explain"] = explain
+    return t
+
+
+wissen("hsu-blind", "🦯", "Wie finden sich blinde Menschen zurecht?", [
+    "Blinden Menschen fehlt ein wichtiger Sinn, der **Sehsinn**.",
+    "Die **übrigen Sinne** helfen Blinden, sich in der Welt zurechtzufinden: **hören**, **tasten**, **riechen** und **schmecken**.",
+    "Diese **Hilfsmittel** helfen: **Blindenhund**, **Blindenstock**, **Blindenbinde**, **Sprachcomputer**, **Schreibmaschine** für Blindenschrift, **Tandem** und die **Blindenschrift**.",
+    "Die **Blindenbinde** ist gelb mit **drei schwarzen Punkten**. So sehen andere: Dieser Mensch ist blind.",
+], [], [f"{p}/Blinde Menschen", f"{p}/Hilfsmittel"])
+wissen("hsu-helfen", "🤝", "Helfen, aber richtig", [
+    "**Frage** einen blinden Menschen immer erst, ob du ihm helfen kannst.",
+    "**Sage immer, wer du bist**, wenn du mit blinden Menschen sprichst. Keine Rätselspiele!",
+    "Führe Blinde, wenn sie es wollen, **am Arm** durch den Raum. Achte auf **Hindernisse**.",
+    "Beschreibe **genau**. „Da“ und „dort“ ist für Nicht-Sehende sehr undeutlich.",
+    "Lass blinde Menschen alles **anfassen**, worüber ihr sprecht.",
+    "Es ist **unhöflich**, in Gegenwart blinder Menschen zu **flüstern**.",
+    "Du darfst ruhig sagen: „**Schau mal!**“ oder „Willst du dir das ansehen?“",
+], [], [f"{p}/Helfen, aber richtig"])
+wissen("hsu-blindenschrift", "✋", "Die Blindenschrift", [
+    "Der Franzose **Louis Braille** hat die Blindenschrift im Jahr **1825** erfunden. Er war selbst blind.",
+    "Ihre Grundform besteht aus **sechs Punkten**: zwei Reihen mit je drei Punkten.",
+    "Die Punkte sind ins Papier **gedrückt**. Blinde lesen sie mit den **Fingerspitzen**.",
+    "Für jeden Buchstaben sind andere Punkte erhaben.",
+], ["Punkte 1 – 2 – 3 links von oben nach unten, 4 – 5 – 6 rechts"], [f"{p}/Die Blindenschrift", f"{p}/Blindenschrift schreiben"])
+
+UNITS["hsu/k3-blind.json"] = unit(p, "Blinde Menschen und Blindenschrift", "🦯", "#5b4bb7", [
+    lesson("Blinde Menschen", "🦯", [
+        lueckentext(p, "Wie finden sich blinde Menschen zurecht? Setze ein!", [
+            "Blinden Menschen fehlt ein wichtiger Sinn, der __.",
+            "Die übrigen __ helfen Blinden, sich in der Welt __.",
+        ], ["Sehsinn", "Sinne", "zurechtzufinden"], extra=["Hörsinn", "Augen"]),
+        ch(p, "Was stimmt?", "Welcher Sinn fehlt blinden Menschen?", ["der Sehsinn", "der Hörsinn", "der Tastsinn"], "der Sehsinn"),
+        ch(p, "Was stimmt?", "Was hilft Blinden, sich zurechtzufinden?", ["die übrigen Sinne", "eine Brille", "ein Fernglas"], "die übrigen Sinne"),
+        sort(p, "Mit welchem Sinn merkt ein blinder Mensch das?", "Mit welchem Sinn merkt er das?", ["hören", "tasten", "riechen"], [
+            ("Ein Auto kommt näher.", "hören"), ("Die Blindenschrift im Buch", "tasten"), ("Frisches Brot beim Bäcker", "riechen"),
+            ("Der Hund bellt in der Küche.", "hören"), ("Die Münze ist groß oder klein.", "tasten"), ("Jemand kocht Kaffee.", "riechen"),
+        ]),
+        wahr(p, "Blinde Menschen hören oft besonders genau hin.", True, "Weil sie nicht sehen können, achten sie ganz genau auf Geräusche."),
+    ], mix=False),
+    lesson("Hilfsmittel", "🦮", [
+        bild(p, "Tipp auf den Blindenhund!", ["🦮", "🐶", "🐱"], "🦮", explain="Der Blindenhund trägt ein Führgeschirr und führt seinen Menschen um Hindernisse herum."),
+        bild(p, "Tipp auf den Blindenstock!", ["🦯", "🪜", "✏️"], "🦯", explain="Mit dem weißen Blindenstock ertastet man den Weg vor sich."),
+        pairs(p, "Welches Hilfsmittel hilft wobei?", "Wobei hilft dieses Hilfsmittel?", [
+            ("Blindenhund", "führt um Hindernisse herum"), ("Blindenstock", "ertastet den Weg"),
+            ("Blindenbinde", "zeigt anderen: Ich bin blind"), ("Sprachcomputer", "sagt, was er anzeigt"),
+        ]),
+        pairs(p, "Welches Hilfsmittel hilft wobei?", "Wobei hilft dieses Hilfsmittel?", [
+            ("Schreibmaschine", "schreibt Blindenschrift"), ("Tandem", "Fahrrad für zwei: vorne lenkt ein Sehender"),
+            ("Blindenschrift", "lesen mit den Fingern"), ("sprechendes Thermometer", "sagt die Temperatur an"),
+        ]),
+        ch(p, "Was stimmt?", "Wie sieht die Blindenbinde aus?", ["gelb mit drei schwarzen Punkten", "rot mit einem weißen Kreuz", "blau mit Sternen"], "gelb mit drei schwarzen Punkten"),
+        ch(p, "Was stimmt?", "Wo findet man oft Blindenschrift?", ["auf Medikamenten-Packungen", "auf Bananen", "am Himmel"], "auf Medikamenten-Packungen"),
+        sort(p, "Ist das ein Hilfsmittel für blinde Menschen?", "Hilfsmittel für blinde Menschen?", ["Hilfsmittel für Blinde", "kein Hilfsmittel für Blinde"], [
+            ("Blindenhund", "Hilfsmittel für Blinde"), ("Tandem", "Hilfsmittel für Blinde"), ("Blindenbinde", "Hilfsmittel für Blinde"),
+            ("Fernglas", "kein Hilfsmittel für Blinde"), ("Bilderbuch ohne Text", "kein Hilfsmittel für Blinde"), ("Sprachcomputer", "Hilfsmittel für Blinde"),
+        ]),
+    ], mix=False),
+    lesson("Leon kann nicht sehen", "📖", [
+        {"kind": "lesen", "text": "leon", "task": "Lies den Text „Leon kann nicht sehen“ genau. Lass dir Zeit! Mit 🔊 kannst du ihn dir vorlesen lassen."},
+        tx(ch(p, "Beantworte die Frage zum Text.", "Wie alt war Leon, als er blind wurde?", ["vier Jahre", "neun Jahre", "ein Jahr"], "vier Jahre", keep=True)),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Warum ist Leon blind geworden?", ["Eine Krankheit hat seine Augennerven zerstört.", "Er hatte einen Unfall mit dem Rad.", "Er hat zu viel ferngesehen."], "Eine Krankheit hat seine Augennerven zerstört.")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Welcher Sinn ersetzt Leons Augen?", ["der Gehörsinn", "der Geschmackssinn", "der Geruchssinn"], "der Gehörsinn")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Woran erkennt Leon die Münzen?", ["an der Größe", "an der Farbe", "am Geruch"], "an der Größe")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Woran erkennt Leon die Geldscheine?", ["an den Prägungen", "an der Farbe", "am Bild"], "an den Prägungen")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Warum ist Einkaufen im Supermarkt schwierig?", ["Fast nichts ist in Blindenschrift beschriftet.", "Der Supermarkt ist zu laut.", "Leon darf nicht hinein."], "Fast nichts ist in Blindenschrift beschriftet.")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Wo muss Leon sich am meisten konzentrieren?", ["im Straßenverkehr", "beim Spielen", "im Bett"], "im Straßenverkehr")),
+        tx(wahr(p, "Leon braucht zum Radfahren Stützräder.", True)),
+        tx(wahr(p, "Leon kann beim Mensch-ärgere-dich-nicht die Figuren nicht erkennen.", False, "Die Spielfiguren sind so geformt, dass Leon sie ertasten kann.")),
+        tx(ch(p, "Beantworte die Frage zum Text.", "Mit wem übt Leon den Umgang mit dem Blindenstock?", ["mit einem Trainer", "mit seinem Hund", "allein"], "mit einem Trainer")),
+    ], mix=False),
+    lesson("Helfen, aber richtig", "🤝", [
+        sort(p, "Hilft das einem blinden Menschen?", "Ist das richtig geholfen?", ["richtig geholfen", "so lieber nicht"], [
+            ("Ich frage zuerst, ob ich helfen kann.", "richtig geholfen"), ("Ich sage, wer ich bin.", "richtig geholfen"),
+            ("Ich lasse ihn raten, wer ich bin.", "so lieber nicht"), ("Ich führe ihn am Arm und achte auf Hindernisse.", "richtig geholfen"),
+            ("Ich flüstere mit meiner Freundin über ihn.", "so lieber nicht"), ("Ich sage: Das Glas steht da drüben.", "so lieber nicht"),
+            ("Ich sage: Das Glas steht rechts neben deiner Hand.", "richtig geholfen"), ("Ich ziehe ihn einfach über die Straße.", "so lieber nicht"),
+        ]),
+        ch(p, "Was ist richtig?", "Du willst einem blinden Menschen helfen. Was machst du zuerst?", ["Ich frage, ob ich helfen kann.", "Ich nehme ihn einfach an die Hand.", "Ich rufe laut: Achtung!"], "Ich frage, ob ich helfen kann."),
+        ch(p, "Was ist richtig?", "Warum sind „da“ und „dort“ schlecht?", ["Ein blinder Mensch sieht nicht, wohin ich zeige.", "Das sind unhöfliche Wörter.", "Blinde hören diese Wörter nicht."], "Ein blinder Mensch sieht nicht, wohin ich zeige."),
+        wahr(p, "Es ist unhöflich, in Gegenwart blinder Menschen zu flüstern.", True),
+        wahr(p, "Zu einem blinden Menschen darf man nie „Schau mal!“ sagen.", False, "Doch, das darfst du ruhig sagen. Blinde Menschen „schauen“ mit den Händen."),
+        wahr(p, "Blinde Menschen dürfen Dinge anfassen, über die wir gerade sprechen.", True),
+        ch(p, "Was ist richtig?", "Du sprichst mit einem blinden Menschen. Was sagst du zuerst?", ["wer ich bin", "Rate mal, wer ich bin!", "gar nichts"], "wer ich bin"),
+    ], mix=False),
+    lesson("Die Blindenschrift", "✋", [
+        lueckentext(p, "Die Blindenschrift: Setze die richtigen Wörter ein!", [
+            "Der Franzose __ hat die Blindenschrift im Jahr __ erfunden.",
+            "Ihre Grundform besteht aus __ Punkten.",
+            "Blinde lesen die Punkte mit den __.",
+        ], ["Louis Braille", "1825", "sechs", "Fingerspitzen"], extra=["1925", "vier", "Augen"]),
+        ty(p, "Schreib die Antwort.", "Wie heißt der Erfinder der Blindenschrift?", "Louis Braille", also=["Braille"]),
+        ch(p, "Was stimmt?", "Aus welchem Land kam Louis Braille?", ["aus Frankreich", "aus Deutschland", "aus England"], "aus Frankreich"),
+        ch(p, "Was stimmt?", "Wann wurde die Blindenschrift erfunden?", ["1825", "1925", "2025"], "1825", keep=True),
+        ch(p, "Was stimmt?", "Aus wie vielen Punkten besteht die Grundform?", ["sechs", "vier", "zehn"], "sechs"),
+        braille("A", "read", "Welcher Buchstabe ist das? Schreib ihn auf."),
+        braille("L", "read", "Welcher Buchstabe ist das? Schreib ihn auf."),
+        braille("AUGE", "read"),
+        braille("HUND", "read"),
+    ], mix=False),
+    lesson("Blindenschrift schreiben", "⚫", [
+        braille("BLIND", task="Schreibe das Wort „Blind“ in Blindenschrift. Tippe die richtigen Punkte an."),
+        braille("NATHAN", task="Schreibe den Namen NATHAN in Blindenschrift. Tippe die richtigen Punkte an."),
+        braille("AUGE"),
+        braille("KATZE", task="Schreibe das Tier KATZE in Blindenschrift. Tippe die richtigen Punkte an."),
+        braille("PUPILLE"),
+        braille("BRAILLE", explain="So schreibt man den Namen des Erfinders in seiner eigenen Schrift."),
+    ], mix=False),
+    test(12),
+])
+UNITS["hsu/k3-blind.json"]["texts"] = TEXTS
+
+# ---------- Lernwörter für die HSU-Probe (richtig schreiben) ----------
+p = "h3-sinne"
+add_lessons("hsu/k3-sinne.json",
+    lesson("Lernwörter für die Probe", "✍️", [
+        ty(p, "Schreib das Lernwort richtig.", "Über dem Auge wächst die …", "Augenbraue"),
+        ty(p, "Schreib das Lernwort richtig.", "Es schließt sich bei Gefahr: das …", "Augenlid"),
+        ty(p, "Schreib das Lernwort richtig.", "Sie halten Staub ab: die …", "Wimpern"),
+        ty(p, "Schreib das Lernwort richtig.", "Sie hält das Auge feucht: die …", "Tränendrüse"),
+        ty(p, "Schreib das Lernwort richtig.", "Die weiße Kugel heißt …", "Augapfel"),
+        ty(p, "Schreib das Lernwort richtig.", "Das schwarze Loch in der Mitte heißt …", "Pupille"),
+        ty(p, "Schreib das Lernwort richtig.", "Der farbige Ring gibt dem Auge die Farbe. Er heißt …", "Regenbogenhaut"),
+        ty(p, "Schreib das Lernwort richtig.", "Er hat die Blindenschrift erfunden: …", "Louis Braille"),
+        ch(p, "Was stimmt?", "Welcher Teil des Auges bestimmt die Augenfarbe?", ["die Regenbogenhaut", "die Pupille", "das Augenlid"], "die Regenbogenhaut"),
+    ], mix=True),
+)
+
+
 # ---------- Schreiben ----------
 os.makedirs(f"{OUT}/hsu", exist_ok=True)
 for path, u in UNITS.items():
