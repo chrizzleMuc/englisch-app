@@ -1,0 +1,1841 @@
+{
+ "id": "d3-probe-wdh",
+ "type": "schule",
+ "title_de": "Probe-Training: Wir wiederholen fleißig",
+ "image": "📝",
+ "color": "#c0392b",
+ "lessons": [
+  {
+   "title": "Das stumme h",
+   "icon": "🤫",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-pw-za-n",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Za_n",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Zahn."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fa-ne",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Fa_ne",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Fahne."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-stu-l",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Stu_l",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Stuhl."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-wo-nung",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Wo_nung",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Wohnung."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-za-l",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Za_l",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Zahl."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-so-n",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "So_n",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Sohn."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fa-ren",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "fa_ren",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: fahren."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fue-len",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "fü_len",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: fühlen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ne-men",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "ne_men",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: nehmen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-wo-nen",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "wo_nen",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: wohnen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-zae-len",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "zä_len",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: zählen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fue-ren",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "fü_ren",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: führen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-se-r",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "se_r",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: sehr."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ke-ren",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "ke_ren",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: kehren."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-rue-ren",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "rü_ren",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: rühren."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-me-r",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "me_r",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: mehr."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-le-rer",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Le_rer",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Lehrer."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-wae-len",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "wä_len",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: wählen."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-schu-le",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Schu_le",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Schule. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-spa-ss",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Spa_ß",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Spaß. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-to-r",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "To_r",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Tor. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-qua-l",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Qua_l",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Qual. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-quae-len",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "quä_len",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: quälen. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-spa-ren",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "spa_ren",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: sparen. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ta-l",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Ta_l",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Tal. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-blu-me",
+     "task": "Setze ein h ein, wenn es nötig ist.",
+     "prompt": "Blu_me",
+     "options": [
+      "h",
+      "kein h"
+     ],
+     "answer": "kein h",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Richtig: Blume. Nach qu, sch, sp, t steht kein h, und nicht jedes lange Wort hat ein h."
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Das stumme h in Sätzen",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-pw-ich-fue-le-mich-heute-richti",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Ich fü_le mich heute richtig gut. → fü_le",
+     "answer": "fühle"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-papa-fae-rt-uns-zur-schu-le",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Papa fä_rt uns zur Schu_le. → Schu_le",
+     "answer": "Schule"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-wir-ne-men-heute-den-bus-ne",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Wir ne_men heute den Bus. → ne_men",
+     "answer": "nehmen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-der-ball-fliegt-genau-ins-to",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Der Ball fliegt genau ins To_r. → To_r",
+     "answer": "Tor"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-ich-spa-re-fuer-ein-neues-fa",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Ich spa_re für ein neues Fahrrad. → spa_re",
+     "answer": "spare"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-mein-za-n-wackelt-za-n-zahn",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Mein Za_n wackelt. → Za_n",
+     "answer": "Zahn"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-lena-quae-lt-sich-mit-der-au",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Lena quä_lt sich mit der Aufgabe. → quä_lt",
+     "answer": "quält"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-die-le-rerin-lobt-die-klasse",
+     "task": "Schreib das Wort richtig (mit oder ohne h).",
+     "prompt": "Die Le_rerin lobt die Klasse. → Le_rerin",
+     "answer": "Lehrerin"
+    }
+   ],
+   "regel": "dehnungs-h"
+  },
+  {
+   "title": "Auslautverhärtung",
+   "icon": "📏",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-hun",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Hun_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Hunde → der Hund"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-freun",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Freun_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Freunde → der Freund"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-wal",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Wal_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Wälder → der Wald"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-fel",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "das Fel_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Felder → das Feld"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-zel",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "das Zel_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "t",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Zelte → das Zelt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-mon",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Mon_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Monde → der Mond"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-hef",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "das Hef_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "t",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Hefte → das Heft"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-ber",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Ber_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Berge → der Berg"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-zwer",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Zwer_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Zwerge → der Zwerg"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-koeni",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Köni_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Könige → der König"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-wer",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "das Wer_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "k",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Werke → das Werk"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-krie",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Krie_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Kriege → der Krieg"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-ta",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Ta_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Tage → der Tag"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-kor",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Kor_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Körbe → der Korb"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-sie",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "das Sie_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Siebe → das Sieb"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-urlau",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "der Urlau_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "die Urlaube → der Urlaub"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-glau-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er glau_t",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "glauben → er glaubt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-hu-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er hu_t",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "p",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "hupen → er hupt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-schrei-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er schrei_t",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "schreiben → er schreibt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-pie-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er pie_t",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "p",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "piepen → er piept"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-schwei-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er schwei_t",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "schweigen → er schweigt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-trin-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er trin_t",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "k",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "trinken → er trinkt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-er-fe-t",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "er fe_t",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "fegen → er fegt"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-lie",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "lie_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "lieber → lieb"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-gel",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "gel_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "gelber → gelb"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-hal",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "hal_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "halbe → halb"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-blin",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "blin_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "blinder → blind"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-gesun",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "gesun_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "gesunder → gesund"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kran",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "kran_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "k",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "kranker → krank"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-klu",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "klu_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "kluger → klug"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-richti",
+     "task": "Welcher Buchstabe fehlt? Verlängere das Wort!",
+     "prompt": "richti_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "richtiger → richtig"
+    }
+   ],
+   "regel": "verlaengern"
+  },
+  {
+   "title": "Auslautverhärtung in Sätzen",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-pw-am-sonnta-fahren-wir-mit-dem",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Am Sonnta_ fahren wir mit dem Rad. → Sonnta_",
+     "answer": "Sonntag"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-wir-gehen-im-wal-spazieren-w",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Wir gehen im Wal_ spazieren. → Wal_",
+     "answer": "Wald"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-der-hun-liegt-im-kor-kor-kor",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Der Hun_ liegt im Kor_. → Kor_",
+     "answer": "Korb"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-der-koeni-trinkt-tee-koeni-k",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Der Köni_ trinkt Tee. → Köni_",
+     "answer": "König"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-jeman-sagt-der-krieg-ist-vor",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Jeman_ sagt, der Krieg ist vorbei. → Jeman_",
+     "answer": "Jemand"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-im-urlau-spielen-wir-am-stra",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Im Urlau_ spielen wir am Strand. → Urlau_",
+     "answer": "Urlaub"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-die-blume-ist-gel-gel-gelb",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Die Blume ist gel_. → gel_",
+     "answer": "gelb"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-mein-freun-heisst-maxi-freun",
+     "task": "Verlängere und schreib das Wort richtig.",
+     "prompt": "Mein Freun_ heißt Maxi. → Freun_",
+     "answer": "Freund"
+    }
+   ],
+   "regel": "verlaengern"
+  },
+  {
+   "title": "Adjektive steigern: Tabelle",
+   "icon": "📊",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-pw-duenn-hoeherstufe-duenner",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "dünn → Höherstufe",
+     "answer": "dünner"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-klein-hoechststufe-am-kleins",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "klein → Höchststufe",
+     "answer": "am kleinsten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-groesser-grundstufe-gross",
+     "task": "Ergänze die Grundstufe.",
+     "prompt": "größer → Grundstufe",
+     "answer": "groß"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-weich-hoeherstufe-weicher",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "weich → Höherstufe",
+     "answer": "weicher"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-schneller-grundstufe-schnell",
+     "task": "Ergänze die Grundstufe.",
+     "prompt": "schneller → Grundstufe",
+     "answer": "schnell"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-heiss-hoechststufe-am-heisse",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "heiß → Höchststufe",
+     "answer": "am heißesten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-gesund-hoeherstufe-gesuender",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "gesund → Höherstufe",
+     "answer": "gesünder",
+     "also": [
+      "gesunder"
+     ]
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-suess-hoechststufe-am-suesse",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "süß → Höchststufe",
+     "answer": "am süßesten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-kalt-hoeherstufe-kaelter",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "kalt → Höherstufe",
+     "answer": "kälter"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-gut-hoeherstufe-besser",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "gut → Höherstufe",
+     "answer": "besser"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-gut-hoechststufe-am-besten",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "gut → Höchststufe",
+     "answer": "am besten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-stark-hoeherstufe-staerker",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "stark → Höherstufe",
+     "answer": "stärker"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-hoch-hoeherstufe-hoeher",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "hoch → Höherstufe",
+     "answer": "höher"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-hoch-hoechststufe-am-hoechst",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "hoch → Höchststufe",
+     "answer": "am höchsten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-klug-hoeherstufe-klueger",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "klug → Höherstufe",
+     "answer": "klüger"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-kraenker-grundstufe-krank",
+     "task": "Ergänze die Grundstufe.",
+     "prompt": "kränker → Grundstufe",
+     "answer": "krank"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-viel-hoeherstufe-mehr",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "viel → Höherstufe",
+     "answer": "mehr"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-viel-hoechststufe-am-meisten",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "viel → Höchststufe",
+     "answer": "am meisten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-schwarz-hoeherstufe-schwaerz",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "schwarz → Höherstufe",
+     "answer": "schwärzer"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-teuer-hoeherstufe-teurer",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "teuer → Höherstufe",
+     "answer": "teurer"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-kurz-hoechststufe-am-kuerzes",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "kurz → Höchststufe",
+     "answer": "am kürzesten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-alt-hoeherstufe-aelter",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "alt → Höherstufe",
+     "answer": "älter"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-warm-hoechststufe-am-waermst",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "warm → Höchststufe",
+     "answer": "am wärmsten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-nah-hoeherstufe-naeher",
+     "task": "Ergänze die Höherstufe.",
+     "prompt": "nah → Höherstufe",
+     "answer": "näher"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-nah-hoechststufe-am-naechste",
+     "task": "Ergänze die Höchststufe.",
+     "prompt": "nah → Höchststufe",
+     "answer": "am nächsten"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-am-besten-grundstufe-gut",
+     "task": "Wie heißt die Grundstufe?",
+     "prompt": "am besten → Grundstufe",
+     "answer": "gut"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-mehr-grundstufe-viel",
+     "task": "Wie heißt die Grundstufe?",
+     "prompt": "mehr → Grundstufe",
+     "answer": "viel"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-am-groessten-grundstufe-gros",
+     "task": "Wie heißt die Grundstufe?",
+     "prompt": "am größten → Grundstufe",
+     "answer": "groß"
+    }
+   ],
+   "regel": "steigern"
+  },
+  {
+   "title": "Adjektive steigern: Lückentext",
+   "icon": "📖",
+   "mix": true,
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-pw-max-ist-als-nathan",
+     "task": "Setze „groß“ in der richtigen Form ein.",
+     "prompt": "Max ist ___ als Nathan.",
+     "options": [
+      "groß",
+      "größer",
+      "am größten"
+     ],
+     "answer": "größer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-nathan-laeuft-als-max",
+     "task": "Setze „schnell“ in der richtigen Form ein.",
+     "prompt": "Nathan läuft ___ als Max.",
+     "options": [
+      "schnell",
+      "schneller",
+      "am schnellsten"
+     ],
+     "answer": "schneller",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-beim-hochsprung-springt-lea",
+     "task": "Setze „hoch“ in der richtigen Form ein.",
+     "prompt": "Beim Hochsprung springt Lea ___ von allen.",
+     "options": [
+      "hoch",
+      "höher",
+      "am höchsten"
+     ],
+     "answer": "am höchsten",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-die-3b-ist-die-klasse-der-sc",
+     "task": "Setze „stark“ in der richtigen Form ein.",
+     "prompt": "Die 3b ist die ___ Klasse der Schule.",
+     "options": [
+      "stärker",
+      "stärkste",
+      "am stärksten"
+     ],
+     "answer": "stärkste",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-mittags-ist-es-als-am-morgen",
+     "task": "Setze „warm“ in der richtigen Form ein.",
+     "prompt": "Mittags ist es ___ als am Morgen.",
+     "options": [
+      "warm",
+      "wärmer",
+      "am wärmsten"
+     ],
+     "answer": "wärmer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-elefant-ist-als-das-nash",
+     "task": "Setze „schwer“ in der richtigen Form ein.",
+     "prompt": "Der Elefant ist ___ als das Nashorn.",
+     "options": [
+      "schwer",
+      "schwerer",
+      "am schwersten"
+     ],
+     "answer": "schwerer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-die-giraffe-ist-das-tier-im",
+     "task": "Setze „groß“ in der richtigen Form ein.",
+     "prompt": "Die Giraffe ist das ___ Tier im Zoo.",
+     "options": [
+      "groß",
+      "größer",
+      "größte",
+      "am größten"
+     ],
+     "answer": "größte",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ein-kolibri-ist-als-dein-dau",
+     "task": "Setze „klein“ in der richtigen Form ein.",
+     "prompt": "Ein Kolibri ist ___ als dein Daumen.",
+     "options": [
+      "klein",
+      "kleiner",
+      "am kleinsten"
+     ],
+     "answer": "kleiner",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ben-kann-tauchen-als-lea",
+     "task": "Setze „gut“ in der richtigen Form ein.",
+     "prompt": "Ben kann ___ tauchen als Lea.",
+     "options": [
+      "gut",
+      "besser",
+      "am besten"
+     ],
+     "answer": "besser",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-ben-isst-pommes-als-lea",
+     "task": "Setze „viel“ in der richtigen Form ein.",
+     "prompt": "Ben isst ___ Pommes als Lea.",
+     "options": [
+      "mehr",
+      "viel",
+      "am meisten"
+     ],
+     "answer": "mehr",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-wasser-im-sportbecken-is",
+     "task": "Setze „kalt“ in der richtigen Form ein.",
+     "prompt": "Das Wasser im Sportbecken ist ___ als im Babybecken.",
+     "options": [
+      "kalt",
+      "kälter",
+      "am kältesten"
+     ],
+     "answer": "kälter",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-das-war-der-tag-der-ferien",
+     "task": "Setze „schön“ in der richtigen Form ein.",
+     "prompt": "Das war der ___ Tag der Ferien!",
+     "options": [
+      "schöner",
+      "schönste",
+      "am schönsten"
+     ],
+     "answer": "schönste",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-der-hausmeister-ist-der-helf",
+     "task": "Setze „alt“ in der richtigen Form ein.",
+     "prompt": "Der Hausmeister ist der ___ Helfer beim Fest.",
+     "options": [
+      "älter",
+      "älteste",
+      "am ältesten"
+     ],
+     "answer": "älteste",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-im-winter-sind-die-tage-als",
+     "task": "Setze „kurz“ in der richtigen Form ein.",
+     "prompt": "Im Winter sind die Tage ___ als im Sommer.",
+     "options": [
+      "kurz",
+      "kürzer",
+      "am kürzesten"
+     ],
+     "answer": "kürzer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-toms-kakao-ist-als-idas",
+     "task": "Setze „heiß“ in der richtigen Form ein.",
+     "prompt": "Toms Kakao ist ___ als Idas.",
+     "options": [
+      "heiß",
+      "heißer",
+      "am heißesten"
+     ],
+     "answer": "heißer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-lea-findet-die-rutsche-von-a",
+     "task": "Setze „lustig“ in der richtigen Form ein.",
+     "prompt": "Lea findet die Rutsche ___ von allen.",
+     "options": [
+      "lustig",
+      "lustiger",
+      "am lustigsten"
+     ],
+     "answer": "am lustigsten",
+     "bigOptions": true
+    }
+   ],
+   "regel": "steigern"
+  },
+  {
+   "title": "Wortstamm und Wortfamilie",
+   "icon": "🌳",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-pw-spielplatz-spielen-spiegel-m",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Spielplatz – spielen – Spiegel – Mitspieler",
+     "options": [
+      "Spielplatz",
+      "spielen",
+      "Spiegel",
+      "Mitspieler"
+     ],
+     "answer": "Spiegel",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Spiegel sieht nur ähnlich aus. Die anderen haben den Wortstamm spiel."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-spielplatz-spielen-mitspiele",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Spielplatz – spielen – Mitspieler",
+     "answer": "spiel",
+     "also": [
+      "Spiel"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-maler-malen-malbuch-mauer",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Maler – malen – Malbuch – Mauer",
+     "options": [
+      "Maler",
+      "malen",
+      "Malbuch",
+      "Mauer"
+     ],
+     "answer": "Mauer",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Mauer sieht nur ähnlich aus. Die anderen haben den Wortstamm mal."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-maler-malen-malbuch-mal",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Maler – malen – Malbuch",
+     "answer": "mal",
+     "also": [
+      "Mal"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-wohnung-wohnen-woche-bewohne",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Wohnung – wohnen – Woche – Bewohner",
+     "options": [
+      "Wohnung",
+      "wohnen",
+      "Woche",
+      "Bewohner"
+     ],
+     "answer": "Woche",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Woche sieht nur ähnlich aus. Die anderen haben den Wortstamm wohn."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-wohnung-wohnen-bewohner-wohn",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Wohnung – wohnen – Bewohner",
+     "answer": "wohn",
+     "also": [
+      "Wohn"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fahrer-fahren-farbe-abfahrt",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Fahrer – fahren – Farbe – Abfahrt",
+     "options": [
+      "Fahrer",
+      "fahren",
+      "Farbe",
+      "Abfahrt"
+     ],
+     "answer": "Farbe",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Farbe sieht nur ähnlich aus. Die anderen haben den Wortstamm fahr."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-fahrer-fahren-abfahrt-fahr",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Fahrer – fahren – Abfahrt",
+     "answer": "fahr",
+     "also": [
+      "Fahr"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-rufen-anruf-ruecken-zuruf",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "rufen – Anruf – Rücken – Zuruf",
+     "options": [
+      "rufen",
+      "Anruf",
+      "Rücken",
+      "Zuruf"
+     ],
+     "answer": "Rücken",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Rücken sieht nur ähnlich aus. Die anderen haben den Wortstamm ruf."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-rufen-anruf-zuruf-ruf",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "rufen – Anruf – Zuruf",
+     "answer": "ruf",
+     "also": [
+      "Ruf"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-steigen-bergsteiger-steine-e",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "steigen – Bergsteiger – Steine – einsteigen",
+     "options": [
+      "steigen",
+      "Bergsteiger",
+      "Steine",
+      "einsteigen"
+     ],
+     "answer": "Steine",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Steine sieht nur ähnlich aus. Die anderen haben den Wortstamm steig."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-steigen-bergsteiger-einsteig",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "steigen – Bergsteiger – einsteigen",
+     "answer": "steig",
+     "also": [
+      "Steig"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-schieben-schiebetuer-schiene",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "schieben – Schiebetür – Schiene – verschieben",
+     "options": [
+      "schieben",
+      "Schiebetür",
+      "Schiene",
+      "verschieben"
+     ],
+     "answer": "Schiene",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Schiene sieht nur ähnlich aus. Die anderen haben den Wortstamm schieb."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-schieben-schiebetuer-verschi",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "schieben – Schiebetür – verschieben",
+     "answer": "schieb",
+     "also": [
+      "Schieb"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-freundin-freundlich-freude-f",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Freundin – freundlich – Freude – Freundschaft",
+     "options": [
+      "Freundin",
+      "freundlich",
+      "Freude",
+      "Freundschaft"
+     ],
+     "answer": "Freude",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Freude sieht nur ähnlich aus. Die anderen haben den Wortstamm freund."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-freundin-freundlich-freundsc",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Freundin – freundlich – Freundschaft",
+     "answer": "freund",
+     "also": [
+      "Freund"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-lehrer-lehrerin-lehren-leer",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "Lehrer – Lehrerin – lehren – leer",
+     "options": [
+      "Lehrer",
+      "Lehrerin",
+      "lehren",
+      "leer"
+     ],
+     "answer": "leer",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "leer sieht nur ähnlich aus. Die anderen haben den Wortstamm lehr."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-lehrer-lehrerin-lehren-lehr",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "Lehrer – Lehrerin – lehren",
+     "answer": "lehr",
+     "also": [
+      "Lehr"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-fuehlen-gefuehl-gefuehlvoll",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "fühlen – Gefühl – gefühlvoll – Füller",
+     "options": [
+      "fühlen",
+      "Gefühl",
+      "gefühlvoll",
+      "Füller"
+     ],
+     "answer": "Füller",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Füller sieht nur ähnlich aus. Die anderen haben den Wortstamm fühl."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-fuehlen-gefuehl-gefuehlvoll-2",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "fühlen – Gefühl – gefühlvoll",
+     "answer": "fühl",
+     "also": [
+      "Fühl"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-schreiben-schreibtisch-schre",
+     "task": "Welches Wort gehört NICHT zur Wortfamilie?",
+     "prompt": "schreiben – Schreibtisch – Schrei – Schreibheft",
+     "options": [
+      "schreiben",
+      "Schreibtisch",
+      "Schrei",
+      "Schreibheft"
+     ],
+     "answer": "Schrei",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Schrei sieht nur ähnlich aus. Die anderen haben den Wortstamm schreib."
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-schreiben-schreibtisch-schre-2",
+     "task": "Schreib den gemeinsamen Wortstamm.",
+     "prompt": "schreiben – Schreibtisch – Schreibheft",
+     "answer": "schreib",
+     "also": [
+      "Schreib"
+     ]
+    }
+   ],
+   "regel": "wortfamilie"
+  },
+  {
+   "title": "Krönchenaufgabe 👑",
+   "icon": "👑",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Der Hunt felt sich im Walt wohl.",
+      "Der Hund fült sich im Walt wol.",
+      "Der Hund fühlt sich im Wald wohl."
+     ],
+     "answer": "Der Hund fühlt sich im Wald wohl.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-2",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Das Kind fährt mit dem Bus an den Strand.",
+      "Das Kind fährt mit dem Bus an den Strant.",
+      "Das Kint färt mit dem Bus an den Strant."
+     ],
+     "answer": "Das Kind fährt mit dem Bus an den Strand.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-3",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Mein Freunt wont am Rant der Stadt.",
+      "Mein Freund wohnt am Rand der Stadt.",
+      "Mein Freund wont am Rand der Stadt."
+     ],
+     "answer": "Mein Freund wohnt am Rand der Stadt.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-4",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Der Zug kommt um zehn Uhr an.",
+      "Der Zuk kommt um zen Ur an.",
+      "Der Zug kommt um zen Uhr an."
+     ],
+     "answer": "Der Zug kommt um zehn Uhr an.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-5",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Der Könik hept das Gelt vom Boden auf.",
+      "Der König hebt das Geld vom Boden auf.",
+      "Der König hept das Geld vom Boden auf."
+     ],
+     "answer": "Der König hebt das Geld vom Boden auf.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-6",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Im Urlaub fahren wir mit dem Zug ans Meer.",
+      "Im Urlaub faren wir mit dem Zug ans Meer.",
+      "Im Urlaup faren wir mit dem Zuk ans Meer."
+     ],
+     "answer": "Im Urlaub fahren wir mit dem Zug ans Meer.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-7",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Jemant zält die Bilder auf dem Stul.",
+      "Jemand zählt die Bilder auf dem Stul.",
+      "Jemand zählt die Bilder auf dem Stuhl."
+     ],
+     "answer": "Jemand zählt die Bilder auf dem Stuhl.",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-pw-kroenchenaufgabe-8",
+     "task": "Welcher Satz ist richtig geschrieben?",
+     "prompt": "Krönchenaufgabe",
+     "options": [
+      "Der Lehrer führt die Klasse in den Kunstraum.",
+      "Der Lehrer fürt die Klasse in den Kunstraum.",
+      "Der Lerer fürt die Klasse in den Kunstraum."
+     ],
+     "answer": "Der Lehrer führt die Klasse in den Kunstraum.",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-der-hunt-liegt-im-korb-hund",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Der Hunt liegt im Korb.",
+     "answer": "Hund"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-wir-faren-mit-dem-bus-fahren",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Wir faren mit dem Bus.",
+     "answer": "fahren"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-mein-freunt-hat-einen-hund-f",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Mein Freunt hat einen Hund.",
+     "answer": "Freund"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-wir-zaelen-die-stuehle-zaehl",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Wir zälen die Stühle.",
+     "answer": "zählen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-der-zwerk-wohnt-im-wald-zwer",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Der Zwerk wohnt im Wald.",
+     "answer": "Zwerg"
+    },
+    {
+     "kind": "type",
+     "id": "d3-pw-die-lererin-lobt-uns-lehreri",
+     "task": "Ein Wort ist falsch. Schreib es richtig.",
+     "prompt": "Die Lererin lobt uns.",
+     "answer": "Lehrerin"
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "📒",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d3-pw-foto1",
+     "task": "Schreib die richtigen Sätze aus der Krönchenaufgabe schön ins Heft. Mach ein Foto!",
+     "show": [
+      "Der Hund fühlt sich im Wald wohl.",
+      "Das Kind fährt mit dem Bus an den Strand.",
+      "Mein Freund wohnt am Rand der Stadt.",
+      "Der Zug kommt um zehn Uhr an."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test (ohne Zeit)",
+   "icon": "🏆",
+   "test": true,
+   "count": 20
+  }
+ ]
+}
