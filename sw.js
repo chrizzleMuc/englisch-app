@@ -1,5 +1,5 @@
 // Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-46";
+const VERSION = "learnino-47";
 const FILES = [
   "./",
   "index.html",
@@ -33,6 +33,17 @@ const FILES = [
   "img/malen/wald-map.png",
   "img/malen/pferd-wortarten.png",
   "img/malen/pferd-wortarten-map.png",
+  "img/emoji/1f9ae.webp",
+  "img/emoji/1f9af.webp",
+  "img/emoji/1f4fa.webp",
+  "img/emoji/1f9f4.webp",
+  "img/emoji/1f6d2.webp",
+  "img/emoji/1fa99.webp",
+  "img/emoji/1f321.webp",
+  "img/emoji/2328.webp",
+  "img/emoji/1f5e3.webp",
+  "img/emoji/1f526.webp",
+  "img/emoji/26f0.webp",
   "img/emoji/1f91d.webp",
   "img/emoji/26aa.webp",
   "img/emoji/1f319.webp",
@@ -504,6 +515,7 @@ const FILES = [
   "inhalte/hsu/k3-fahrrad.json",
   "inhalte/hsu/k3-karte.json",
   "inhalte/hsu/k3-sinne.json",
+  "inhalte/hsu/k3-blind.json",
   "inhalte/hsu/k3-strom.json",
   "img/zeichnungen/gift-oleander.svg",
   "img/zeichnungen/gift-herkulesstaude.svg",

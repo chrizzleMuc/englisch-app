@@ -918,6 +918,75 @@
      "gerade?"
     ]
    ]
+  },
+  {
+   "id": "hsu-augen-schuetzen",
+   "icon": "🕶️",
+   "title": "Wie kann ich meine Augen schützen?",
+   "merke": [
+    "Zum Lesen im Bett schalten wir die **Nachttischlampe** an.",
+    "Wir halten **3 Meter Abstand** vom Fernseher.",
+    "Im Gebirge setzen wir eine **Sonnenbrille** auf.",
+    "Beim Schreiben **sitzen wir gerade**.",
+    "**Spitze Gegenstände** halten wir vom Auge weg.",
+    "Wir sind **vorsichtig** im Umgang mit **Wasch- und Putzmitteln**."
+   ],
+   "beispiele": [],
+   "lektionen": [
+    "h3-sinne/Augen schützen"
+   ]
+  },
+  {
+   "id": "hsu-blind",
+   "icon": "🦯",
+   "title": "Wie finden sich blinde Menschen zurecht?",
+   "merke": [
+    "Blinden Menschen fehlt ein wichtiger Sinn, der **Sehsinn**.",
+    "Die **übrigen Sinne** helfen Blinden, sich in der Welt zurechtzufinden: **hören**, **tasten**, **riechen** und **schmecken**.",
+    "Diese **Hilfsmittel** helfen: **Blindenhund**, **Blindenstock**, **Blindenbinde**, **Sprachcomputer**, **Schreibmaschine** für Blindenschrift, **Tandem** und die **Blindenschrift**.",
+    "Die **Blindenbinde** ist gelb mit **drei schwarzen Punkten**. So sehen andere: Dieser Mensch ist blind."
+   ],
+   "beispiele": [],
+   "lektionen": [
+    "h3-blind/Blinde Menschen",
+    "h3-blind/Hilfsmittel"
+   ]
+  },
+  {
+   "id": "hsu-helfen",
+   "icon": "🤝",
+   "title": "Helfen, aber richtig",
+   "merke": [
+    "**Frage** einen blinden Menschen immer erst, ob du ihm helfen kannst.",
+    "**Sage immer, wer du bist**, wenn du mit blinden Menschen sprichst. Keine Rätselspiele!",
+    "Führe Blinde, wenn sie es wollen, **am Arm** durch den Raum. Achte auf **Hindernisse**.",
+    "Beschreibe **genau**. „Da“ und „dort“ ist für Nicht-Sehende sehr undeutlich.",
+    "Lass blinde Menschen alles **anfassen**, worüber ihr sprecht.",
+    "Es ist **unhöflich**, in Gegenwart blinder Menschen zu **flüstern**.",
+    "Du darfst ruhig sagen: „**Schau mal!**“ oder „Willst du dir das ansehen?“"
+   ],
+   "beispiele": [],
+   "lektionen": [
+    "h3-blind/Helfen, aber richtig"
+   ]
+  },
+  {
+   "id": "hsu-blindenschrift",
+   "icon": "✋",
+   "title": "Die Blindenschrift",
+   "merke": [
+    "Der Franzose **Louis Braille** hat die Blindenschrift im Jahr **1825** erfunden. Er war selbst blind.",
+    "Ihre Grundform besteht aus **sechs Punkten**: zwei Reihen mit je drei Punkten.",
+    "Die Punkte sind ins Papier **gedrückt**. Blinde lesen sie mit den **Fingerspitzen**.",
+    "Für jeden Buchstaben sind andere Punkte erhaben."
+   ],
+   "beispiele": [
+    "Punkte 1 – 2 – 3 links von oben nach unten, 4 – 5 – 6 rechts"
+   ],
+   "lektionen": [
+    "h3-blind/Die Blindenschrift",
+    "h3-blind/Blindenschrift schreiben"
+   ]
   }
  ]
 }

@@ -2,7 +2,7 @@ import { PROFILES, TEST_PROFILE, PRAISE, PRAISE_EN, LESSONS, SPEAKERS } from "./
 import { sayParts, sayEn, sayDe, chime, voiceInfo, setGerman } from "./speech.js";
 import { play, promptAnd, stopAudio } from "./audio.js";
 import { canRecord, record, playUrl } from "./recorder.js";
-import { content, loadContent, puzzleItem } from "./content.js";
+import { content, loadContent, puzzleItem, BRAILLE } from "./content.js";
 import * as store from "./store.js";
 import * as photos from "./photos.js";
 import { pic, zeichImg } from "./pics.js";
@@ -324,7 +324,8 @@ function textPanel(lesson, step) {
   const tx = tid && unitById(step.unit || lesson.u.id)?.texts?.[tid];
   if (!tx) return "";
   const open = (lesson.textOpen ?? true) ? "open" : "";
-  return `<details class="lesetext" ${open} ontoggle="window.__ltOpen && window.__ltOpen(this.open)"><summary>📖 ${esc(tx.title)}</summary>
+  const say = readAloud ? `<button class="say-btn say-lt" type="button" data-text="${esc(tx.lines.join(" "))}" aria-label="Text vorlesen">🔊</button>` : "";
+  return `<details class="lesetext" ${open} ontoggle="window.__ltOpen && window.__ltOpen(this.open)"><summary>📖 ${esc(tx.title)} ${say}</summary>
     <ol class="lt-lines">${tx.lines.map((l, i) => `<li><span class="ln">${(i + 1) % 5 === 0 ? i + 1 : ""}</span><span>${esc(l)}</span></li>`).join("")}</ol></details>`;
 }
 
@@ -1486,6 +1487,77 @@ STEPS.wtab = (lesson, step) => {
     });
     $("check").hidden = true;
     $("fb").innerHTML = `<span class="try">Schau dir die gelben Wörter an, so ist es richtig.</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}${ruleLink(q)}`;
+    $("next").hidden = false;
+  };
+  $("next").onclick = () => advance(lesson);
+};
+
+// ---------- Blindenschrift (Braille) schreiben oder lesen (HSU Kl. 3, Schulheft 18.12.) ----------
+// { kind: "braille", word: "AUGE", mode: "write" | "read", help: true }
+// write: Unter jedem Buchstaben sechs Punkte, das Kind tippt die richtigen an (wie „Kreise ausmalen“ im Arbeitsblatt).
+// read: Die Punkte stehen da, das Kind schreibt das Wort. help: Blindenalphabet aufklappbar als Hilfe.
+const brDots = (ch) => BRAILLE[ch] || BRAILLE[ch.toUpperCase()] || "";
+const brCell = (ch, k, tap) => `<div class="br-cell" data-k="${k}">${[1, 2, 3, 4, 5, 6].map((d) =>
+  tap ? `<button type="button" class="br-dot" data-d="${d}" aria-label="Punkt ${d}"></button>` : `<span class="br-dot ${brDots(ch).includes(d) ? "on" : ""}"></span>`).join("")}</div>`;
+const brAlphabet = () => `<details class="br-help"><summary>✋ Blindenalphabet als Hilfe</summary><div class="br-abc">${Object.keys(BRAILLE).map((c) =>
+  `<div class="br-abc-i">${brCell(c, -1, false)}<b>${c}</b></div>`).join("")}</div></details>`;
+STEPS.braille = (lesson, step) => {
+  const q = step.q;
+  const write = q.mode !== "read";
+  const chars = [...q.word].filter((c) => c !== " ").map((c) => (BRAILLE[c] ? c : c.toUpperCase()));
+  let round = 0;
+  const task = q.task || (write ? `Schreibe „${q.word}“ in Blindenschrift. Tippe die richtigen Punkte an.` : "Welches Wort steht hier in Blindenschrift?");
+  const token = lessonRender(lesson, `
+    ${taskHead(task)}
+    <div class="br-word">${chars.map((c, k) => `<div class="br-col">${write ? `<b class="br-let">${c}</b>` : ""}${brCell(c, k, write)}</div>`).join("")}</div>
+    ${write ? "" : `<input class="input" id="brIn" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" placeholder="Antwort">`}
+    ${q.help === false ? "" : brAlphabet()}
+    <div class="feedback" id="fb"></div>
+    <button class="go-btn" id="check">Prüfen ✓</button>
+    <button class="go-btn" id="next" hidden>Weiter ➜</button>`);
+  wireVoice(token, () => sayDe(task), task);
+  const cells = [...app.querySelectorAll(".br-word .br-cell")];
+  if (write) app.querySelectorAll(".br-word .br-dot").forEach((b) => (b.onclick = () => !b.closest(".br-cell").classList.contains("done") && b.classList.toggle("on")));
+  const got = (cell) => [...cell.querySelectorAll(".br-dot.on")].map((b) => b.dataset.d).join("");
+  const okCell = (cell) => got(cell) === brDots(chars[+cell.dataset.k]);
+  const typed = () => norm($("brIn").value).replace(/\s+/g, "").toUpperCase();
+  const okRead = () => typed() === norm(q.word).replace(/\s+/g, "").toUpperCase();
+  $("check").onclick = async () => {
+    const bad = write ? cells.filter((c) => !okCell(c)) : (okRead() ? [] : [1]);
+    const picked = write ? cells.map(got).join(" ") : $("brIn").value;
+    if (lesson.exam) {
+      $("check").hidden = true;
+      return examAnswer(lesson, step, q.id, !bad.length, picked, token);
+    }
+    if (round === 0) {
+      if (bad.length) miss(lesson, step, q.id, picked);
+      score(lesson, step, q.id, !bad.length);
+    }
+    if (write) cells.forEach((c) => { c.classList.toggle("wrong", !okCell(c)); if (okCell(c)) c.classList.add("done", "right"); });
+    if (!bad.length) {
+      chime("win");
+      $("check").hidden = true;
+      $("fb").innerHTML = `<span class="ok">${round === 0 ? pick(PRAISE) + " Alles richtig!" : "Jetzt stimmt alles. Super verbessert!"}</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}`;
+      if (q.explain) return ($("next").hidden = false);
+      await wait(1300);
+      if (alive(token)) advance(lesson);
+      return;
+    }
+    if (round === 0) {
+      round = 1;
+      chime("bad");
+      $("fb").innerHTML = `<span class="try">${write ? (bad.length === 1 ? "Ein Buchstabe stimmt" : `${bad.length} Buchstaben stimmen`) + " noch nicht. Schau im Blindenalphabet nach und verbessere die roten." : "Das stimmt noch nicht. Schau im Blindenalphabet nach und versuch es nochmal."}</span>`;
+      $("check").textContent = "Nochmal prüfen ✓";
+      return;
+    }
+    if (write) cells.filter((c) => !okCell(c)).forEach((c) => {
+      c.querySelectorAll(".br-dot").forEach((b) => b.classList.toggle("on", brDots(chars[+c.dataset.k]).includes(b.dataset.d)));
+      c.classList.remove("wrong");
+      c.classList.add("done", "shown");
+    });
+    else app.querySelector(".br-word").insertAdjacentHTML("afterend", `<p class="br-sol">${chars.map((c) => `<b>${c}</b>`).join("")}</p>`);
+    $("check").hidden = true;
+    $("fb").innerHTML = `<span class="try">${write ? "Schau dir die gelben Buchstaben an, so ist es richtig." : `Hier steht „${esc(q.word)}“.`}</span>${q.explain ? `<p class="explain">${esc(q.explain)}</p>` : ""}`;
     $("next").hidden = false;
   };
   $("next").onclick = () => advance(lesson);

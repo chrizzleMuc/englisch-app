@@ -8,7 +8,12 @@ export const content = { subjects: [], items: new Map(), units: new Map(), photo
 // Eine Schul-Einheit hat "type": "schule" und eine Liste "lessons" mit Aufgaben ("tasks").
 // Jede bewertbare Aufgabe kommt als Einzelfrage in die Lernkartei (content.items, kind "task").
 
-const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label", "felder", "mauer", "dreieck", "kontrolle", "mehrfach", "geheim", "sach", "suchsel", "wtab", "kreuz", "lesen"];
+// Blindenschrift (Braille): Punkte 1-2-3 links von oben nach unten, 4-5-6 rechts
+export const BRAILLE = { A: "1", B: "12", C: "14", D: "145", E: "15", F: "124", G: "1245", H: "125", I: "24", J: "245",
+  K: "13", L: "123", M: "134", N: "1345", O: "135", P: "1234", Q: "12345", R: "1235", S: "234", T: "2345",
+  U: "136", V: "1236", W: "2456", X: "1346", Y: "13456", Z: "1356", "ß": "2346" };
+
+const KINDS = ["pairs", "type", "choice", "sort", "syllables", "photo", "paint", "column", "chain", "build", "flash", "mark", "gitter", "schlange", "order", "label", "felder", "mauer", "dreieck", "kontrolle", "mehrfach", "geheim", "sach", "suchsel", "wtab", "kreuz", "lesen", "braille"];
 
 function sharedStart(a, b) {
   const wa = a.split(" ");
@@ -102,6 +107,12 @@ function checkSchool(unit, path) {
         t.prompt = t.prompt || t.task;
         t.answer = (t.rows || []).map((r) => r.map((c) => String(c).replace(/^\?/, "").split("|")[0]).join(" – ")).join("; ");
       }
+      if (t.kind === "braille") {
+        const bad = [...String(t.word || "")].filter((c) => c !== " " && !BRAILLE[c] && !BRAILLE[c.toUpperCase()]);
+        if (!t.word || bad.length) err(`${t.id}: Blindenschrift-Wort fehlt oder hat unbekannte Zeichen (${bad.join("")}).`);
+        t.prompt = t.prompt || (t.mode === "read" ? "Blindenschrift lesen" : `${t.word} in Blindenschrift`);
+        t.answer = t.word;
+      }
       if (t.kind === "kreuz") {
         if (!(t.rows || []).length) err(`${t.id}: Rätsel braucht rows.`);
         const sol = (t.rows || []).map((r) => [...r.answer][r.key] || "?").join("");
@@ -146,7 +157,7 @@ function checkSchool(unit, path) {
         if (!(unit.texts || {})[t.text]) err(`Lesetext "${t.text}" fehlt bei texts.`);
         continue;
       }
-      if (unit.texts && t.text && t.kind !== "mark" && !unit.texts[t.text]) err(`${t.id}: Lesetext "${t.text}" fehlt.`);
+      if (unit.texts && typeof t.text === "string" && t.kind !== "mark" && !unit.texts[t.text]) err(`${t.id}: Lesetext "${t.text}" fehlt.`);
       if (t.kind === "photo") {
         if (!t.id) err("Eine Foto-Aufgabe hat keine id.");
         content.photoTasks.set(t.id, { ...t, unit: unit.id });

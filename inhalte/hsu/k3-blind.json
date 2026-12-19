@@ -1,0 +1,750 @@
+{
+ "id": "h3-blind",
+ "type": "schule",
+ "title_de": "Blinde Menschen und Blindenschrift",
+ "image": "🦯",
+ "color": "#5b4bb7",
+ "lessons": [
+  {
+   "title": "Blinde Menschen",
+   "icon": "🦯",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-blind-wie-finden-sich-blinde-mensc",
+     "task": "Wie finden sich blinde Menschen zurecht? Setze ein!",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "answer": "Sehsinn"
+      },
+      {
+       "answer": "Sinne"
+      },
+      {
+       "answer": "zurechtzufinden"
+      }
+     ],
+     "text": [
+      "Blinden Menschen fehlt ein wichtiger Sinn, der __.",
+      "Die übrigen __ helfen Blinden, sich in der Welt __."
+     ],
+     "extra": [
+      "Hörsinn",
+      "Augen"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-welcher-sinn-fehlt-blinden-m",
+     "task": "Was stimmt?",
+     "prompt": "Welcher Sinn fehlt blinden Menschen?",
+     "options": [
+      "der Sehsinn",
+      "der Hörsinn",
+      "der Tastsinn"
+     ],
+     "answer": "der Sehsinn"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-was-hilft-blinden-sich-zurec",
+     "task": "Was stimmt?",
+     "prompt": "Was hilft Blinden, sich zurechtzufinden?",
+     "options": [
+      "die übrigen Sinne",
+      "eine Brille",
+      "ein Fernglas"
+     ],
+     "answer": "die übrigen Sinne"
+    },
+    {
+     "kind": "sort",
+     "task": "Mit welchem Sinn merkt ein blinder Mensch das?",
+     "review": "Mit welchem Sinn merkt er das?",
+     "groups": [
+      "hören",
+      "tasten",
+      "riechen"
+     ],
+     "items": [
+      {
+       "id": "h3-blind-ein-auto-kommt-naeher",
+       "text": "Ein Auto kommt näher.",
+       "group": "hören"
+      },
+      {
+       "id": "h3-blind-die-blindenschrift-im-buch",
+       "text": "Die Blindenschrift im Buch",
+       "group": "tasten"
+      },
+      {
+       "id": "h3-blind-frisches-brot-beim-baecker",
+       "text": "Frisches Brot beim Bäcker",
+       "group": "riechen"
+      },
+      {
+       "id": "h3-blind-der-hund-bellt-in-der-kueche",
+       "text": "Der Hund bellt in der Küche.",
+       "group": "hören"
+      },
+      {
+       "id": "h3-blind-die-muenze-ist-gross-oder-kl",
+       "text": "Die Münze ist groß oder klein.",
+       "group": "tasten"
+      },
+      {
+       "id": "h3-blind-jemand-kocht-kaffee",
+       "text": "Jemand kocht Kaffee.",
+       "group": "riechen"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-blinde-menschen-hoeren-oft-b",
+     "task": "Richtig oder falsch?",
+     "prompt": "Blinde Menschen hören oft besonders genau hin.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "explain": "Weil sie nicht sehen können, achten sie ganz genau auf Geräusche."
+    }
+   ]
+  },
+  {
+   "title": "Hilfsmittel",
+   "icon": "🦮",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h3-blind-tipp-auf-den-blindenhund",
+     "task": "Tipp auf den Blindenhund!",
+     "prompt": "Tipp auf den Blindenhund!",
+     "options": [
+      "🦮",
+      "🐶",
+      "🐱"
+     ],
+     "answer": "🦮",
+     "picOptions": true,
+     "explain": "Der Blindenhund trägt ein Führgeschirr und führt seinen Menschen um Hindernisse herum."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-tipp-auf-den-blindenstock",
+     "task": "Tipp auf den Blindenstock!",
+     "prompt": "Tipp auf den Blindenstock!",
+     "options": [
+      "🦯",
+      "🪜",
+      "✏️"
+     ],
+     "answer": "🦯",
+     "picOptions": true,
+     "explain": "Mit dem weißen Blindenstock ertastet man den Weg vor sich."
+    },
+    {
+     "kind": "pairs",
+     "task": "Welches Hilfsmittel hilft wobei?",
+     "review": "Wobei hilft dieses Hilfsmittel?",
+     "pairs": [
+      {
+       "id": "h3-blind-blindenhund",
+       "a": "Blindenhund",
+       "b": "führt um Hindernisse herum"
+      },
+      {
+       "id": "h3-blind-blindenstock",
+       "a": "Blindenstock",
+       "b": "ertastet den Weg"
+      },
+      {
+       "id": "h3-blind-blindenbinde",
+       "a": "Blindenbinde",
+       "b": "zeigt anderen: Ich bin blind"
+      },
+      {
+       "id": "h3-blind-sprachcomputer",
+       "a": "Sprachcomputer",
+       "b": "sagt, was er anzeigt"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Welches Hilfsmittel hilft wobei?",
+     "review": "Wobei hilft dieses Hilfsmittel?",
+     "pairs": [
+      {
+       "id": "h3-blind-schreibmaschine",
+       "a": "Schreibmaschine",
+       "b": "schreibt Blindenschrift"
+      },
+      {
+       "id": "h3-blind-tandem",
+       "a": "Tandem",
+       "b": "Fahrrad für zwei: vorne lenkt ein Sehender"
+      },
+      {
+       "id": "h3-blind-blindenschrift",
+       "a": "Blindenschrift",
+       "b": "lesen mit den Fingern"
+      },
+      {
+       "id": "h3-blind-sprechendes-thermometer",
+       "a": "sprechendes Thermometer",
+       "b": "sagt die Temperatur an"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-wie-sieht-die-blindenbinde-a",
+     "task": "Was stimmt?",
+     "prompt": "Wie sieht die Blindenbinde aus?",
+     "options": [
+      "gelb mit drei schwarzen Punkten",
+      "rot mit einem weißen Kreuz",
+      "blau mit Sternen"
+     ],
+     "answer": "gelb mit drei schwarzen Punkten"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-wo-findet-man-oft-blindensch",
+     "task": "Was stimmt?",
+     "prompt": "Wo findet man oft Blindenschrift?",
+     "options": [
+      "auf Medikamenten-Packungen",
+      "auf Bananen",
+      "am Himmel"
+     ],
+     "answer": "auf Medikamenten-Packungen"
+    },
+    {
+     "kind": "sort",
+     "task": "Ist das ein Hilfsmittel für blinde Menschen?",
+     "review": "Hilfsmittel für blinde Menschen?",
+     "groups": [
+      "Hilfsmittel für Blinde",
+      "kein Hilfsmittel für Blinde"
+     ],
+     "items": [
+      {
+       "id": "h3-blind-blindenhund-2",
+       "text": "Blindenhund",
+       "group": "Hilfsmittel für Blinde"
+      },
+      {
+       "id": "h3-blind-tandem-2",
+       "text": "Tandem",
+       "group": "Hilfsmittel für Blinde"
+      },
+      {
+       "id": "h3-blind-blindenbinde-2",
+       "text": "Blindenbinde",
+       "group": "Hilfsmittel für Blinde"
+      },
+      {
+       "id": "h3-blind-fernglas",
+       "text": "Fernglas",
+       "group": "kein Hilfsmittel für Blinde"
+      },
+      {
+       "id": "h3-blind-bilderbuch-ohne-text",
+       "text": "Bilderbuch ohne Text",
+       "group": "kein Hilfsmittel für Blinde"
+      },
+      {
+       "id": "h3-blind-sprachcomputer-2",
+       "text": "Sprachcomputer",
+       "group": "Hilfsmittel für Blinde"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Leon kann nicht sehen",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "lesen",
+     "text": "leon",
+     "task": "Lies den Text „Leon kann nicht sehen“ genau. Lass dir Zeit! Mit 🔊 kannst du ihn dir vorlesen lassen."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-wie-alt-war-leon-als-er-blin",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wie alt war Leon, als er blind wurde?",
+     "options": [
+      "vier Jahre",
+      "neun Jahre",
+      "ein Jahr"
+     ],
+     "answer": "vier Jahre",
+     "keepOrder": true,
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-warum-ist-leon-blind-geworde",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Warum ist Leon blind geworden?",
+     "options": [
+      "Eine Krankheit hat seine Augennerven zerstört.",
+      "Er hatte einen Unfall mit dem Rad.",
+      "Er hat zu viel ferngesehen."
+     ],
+     "answer": "Eine Krankheit hat seine Augennerven zerstört.",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-welcher-sinn-ersetzt-leons-a",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Welcher Sinn ersetzt Leons Augen?",
+     "options": [
+      "der Gehörsinn",
+      "der Geschmackssinn",
+      "der Geruchssinn"
+     ],
+     "answer": "der Gehörsinn",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-woran-erkennt-leon-die-muenz",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Woran erkennt Leon die Münzen?",
+     "options": [
+      "an der Größe",
+      "an der Farbe",
+      "am Geruch"
+     ],
+     "answer": "an der Größe",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-woran-erkennt-leon-die-gelds",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Woran erkennt Leon die Geldscheine?",
+     "options": [
+      "an den Prägungen",
+      "an der Farbe",
+      "am Bild"
+     ],
+     "answer": "an den Prägungen",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-warum-ist-einkaufen-im-super",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Warum ist Einkaufen im Supermarkt schwierig?",
+     "options": [
+      "Fast nichts ist in Blindenschrift beschriftet.",
+      "Der Supermarkt ist zu laut.",
+      "Leon darf nicht hinein."
+     ],
+     "answer": "Fast nichts ist in Blindenschrift beschriftet.",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-wo-muss-leon-sich-am-meisten",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Wo muss Leon sich am meisten konzentrieren?",
+     "options": [
+      "im Straßenverkehr",
+      "beim Spielen",
+      "im Bett"
+     ],
+     "answer": "im Straßenverkehr",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-leon-braucht-zum-radfahren-s",
+     "task": "Richtig oder falsch?",
+     "prompt": "Leon braucht zum Radfahren Stützräder.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true,
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-leon-kann-beim-mensch-aerger",
+     "task": "Richtig oder falsch?",
+     "prompt": "Leon kann beim Mensch-ärgere-dich-nicht die Figuren nicht erkennen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Die Spielfiguren sind so geformt, dass Leon sie ertasten kann.",
+     "text": "leon"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-mit-wem-uebt-leon-den-umgang",
+     "task": "Beantworte die Frage zum Text.",
+     "prompt": "Mit wem übt Leon den Umgang mit dem Blindenstock?",
+     "options": [
+      "mit einem Trainer",
+      "mit seinem Hund",
+      "allein"
+     ],
+     "answer": "mit einem Trainer",
+     "text": "leon"
+    }
+   ]
+  },
+  {
+   "title": "Helfen, aber richtig",
+   "icon": "🤝",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Hilft das einem blinden Menschen?",
+     "review": "Ist das richtig geholfen?",
+     "groups": [
+      "richtig geholfen",
+      "so lieber nicht"
+     ],
+     "items": [
+      {
+       "id": "h3-blind-ich-frage-zuerst-ob-ich-helf",
+       "text": "Ich frage zuerst, ob ich helfen kann.",
+       "group": "richtig geholfen"
+      },
+      {
+       "id": "h3-blind-ich-sage-wer-ich-bin",
+       "text": "Ich sage, wer ich bin.",
+       "group": "richtig geholfen"
+      },
+      {
+       "id": "h3-blind-ich-lasse-ihn-raten-wer-ich",
+       "text": "Ich lasse ihn raten, wer ich bin.",
+       "group": "so lieber nicht"
+      },
+      {
+       "id": "h3-blind-ich-fuehre-ihn-am-arm-und-ac",
+       "text": "Ich führe ihn am Arm und achte auf Hindernisse.",
+       "group": "richtig geholfen"
+      },
+      {
+       "id": "h3-blind-ich-fluestere-mit-meiner-fre",
+       "text": "Ich flüstere mit meiner Freundin über ihn.",
+       "group": "so lieber nicht"
+      },
+      {
+       "id": "h3-blind-ich-sage-das-glas-steht-da-d",
+       "text": "Ich sage: Das Glas steht da drüben.",
+       "group": "so lieber nicht"
+      },
+      {
+       "id": "h3-blind-ich-sage-das-glas-steht-rech",
+       "text": "Ich sage: Das Glas steht rechts neben deiner Hand.",
+       "group": "richtig geholfen"
+      },
+      {
+       "id": "h3-blind-ich-ziehe-ihn-einfach-ueber",
+       "text": "Ich ziehe ihn einfach über die Straße.",
+       "group": "so lieber nicht"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-du-willst-einem-blinden-mens",
+     "task": "Was ist richtig?",
+     "prompt": "Du willst einem blinden Menschen helfen. Was machst du zuerst?",
+     "options": [
+      "Ich frage, ob ich helfen kann.",
+      "Ich nehme ihn einfach an die Hand.",
+      "Ich rufe laut: Achtung!"
+     ],
+     "answer": "Ich frage, ob ich helfen kann."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-warum-sind-da-und-dort-schle",
+     "task": "Was ist richtig?",
+     "prompt": "Warum sind „da“ und „dort“ schlecht?",
+     "options": [
+      "Ein blinder Mensch sieht nicht, wohin ich zeige.",
+      "Das sind unhöfliche Wörter.",
+      "Blinde hören diese Wörter nicht."
+     ],
+     "answer": "Ein blinder Mensch sieht nicht, wohin ich zeige."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-es-ist-unhoeflich-in-gegenwa",
+     "task": "Richtig oder falsch?",
+     "prompt": "Es ist unhöflich, in Gegenwart blinder Menschen zu flüstern.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-zu-einem-blinden-menschen-da",
+     "task": "Richtig oder falsch?",
+     "prompt": "Zu einem blinden Menschen darf man nie „Schau mal!“ sagen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "falsch",
+     "keepOrder": true,
+     "explain": "Doch, das darfst du ruhig sagen. Blinde Menschen „schauen“ mit den Händen."
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-blinde-menschen-duerfen-ding",
+     "task": "Richtig oder falsch?",
+     "prompt": "Blinde Menschen dürfen Dinge anfassen, über die wir gerade sprechen.",
+     "options": [
+      "richtig",
+      "falsch"
+     ],
+     "answer": "richtig",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-du-sprichst-mit-einem-blinde",
+     "task": "Was ist richtig?",
+     "prompt": "Du sprichst mit einem blinden Menschen. Was sagst du zuerst?",
+     "options": [
+      "wer ich bin",
+      "Rate mal, wer ich bin!",
+      "gar nichts"
+     ],
+     "answer": "wer ich bin"
+    }
+   ]
+  },
+  {
+   "title": "Die Blindenschrift",
+   "icon": "✋",
+   "tasks": [
+    {
+     "kind": "label",
+     "id": "h3-blind-die-blindenschrift-setze-die",
+     "task": "Die Blindenschrift: Setze die richtigen Wörter ein!",
+     "w": 400,
+     "h": 300,
+     "spots": [
+      {
+       "answer": "Louis Braille"
+      },
+      {
+       "answer": "1825"
+      },
+      {
+       "answer": "sechs"
+      },
+      {
+       "answer": "Fingerspitzen"
+      }
+     ],
+     "text": [
+      "Der Franzose __ hat die Blindenschrift im Jahr __ erfunden.",
+      "Ihre Grundform besteht aus __ Punkten.",
+      "Blinde lesen die Punkte mit den __."
+     ],
+     "extra": [
+      "1925",
+      "vier",
+      "Augen"
+     ]
+    },
+    {
+     "kind": "type",
+     "id": "h3-blind-wie-heisst-der-erfinder-der",
+     "task": "Schreib die Antwort.",
+     "prompt": "Wie heißt der Erfinder der Blindenschrift?",
+     "answer": "Louis Braille",
+     "also": [
+      "Braille"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-aus-welchem-land-kam-louis-b",
+     "task": "Was stimmt?",
+     "prompt": "Aus welchem Land kam Louis Braille?",
+     "options": [
+      "aus Frankreich",
+      "aus Deutschland",
+      "aus England"
+     ],
+     "answer": "aus Frankreich"
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-wann-wurde-die-blindenschrif",
+     "task": "Was stimmt?",
+     "prompt": "Wann wurde die Blindenschrift erfunden?",
+     "options": [
+      "1825",
+      "1925",
+      "2025"
+     ],
+     "answer": "1825",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h3-blind-aus-wie-vielen-punkten-beste",
+     "task": "Was stimmt?",
+     "prompt": "Aus wie vielen Punkten besteht die Grundform?",
+     "options": [
+      "sechs",
+      "vier",
+      "zehn"
+     ],
+     "answer": "sechs"
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-read-a",
+     "word": "A",
+     "mode": "read",
+     "task": "Welcher Buchstabe ist das? Schreib ihn auf."
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-read-l",
+     "word": "L",
+     "mode": "read",
+     "task": "Welcher Buchstabe ist das? Schreib ihn auf."
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-read-auge",
+     "word": "AUGE",
+     "mode": "read"
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-read-hund",
+     "word": "HUND",
+     "mode": "read"
+    }
+   ]
+  },
+  {
+   "title": "Blindenschrift schreiben",
+   "icon": "⚫",
+   "tasks": [
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-blind",
+     "word": "BLIND",
+     "mode": "write",
+     "task": "Schreibe das Wort „Blind“ in Blindenschrift. Tippe die richtigen Punkte an."
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-nathan",
+     "word": "NATHAN",
+     "mode": "write",
+     "task": "Schreibe den Namen NATHAN in Blindenschrift. Tippe die richtigen Punkte an."
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-auge",
+     "word": "AUGE",
+     "mode": "write"
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-katze",
+     "word": "KATZE",
+     "mode": "write",
+     "task": "Schreibe das Tier KATZE in Blindenschrift. Tippe die richtigen Punkte an."
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-pupille",
+     "word": "PUPILLE",
+     "mode": "write"
+    },
+    {
+     "kind": "braille",
+     "id": "h3-blind-br-write-braille",
+     "word": "BRAILLE",
+     "mode": "write",
+     "explain": "So schreibt man den Namen des Erfinders in seiner eigenen Schrift."
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ],
+ "texts": {
+  "leon": {
+   "title": "Leon kann nicht sehen",
+   "lines": [
+    "Leon ist neun Jahre alt. Als er vier",
+    "Jahre alt war, ist er blind geworden.",
+    "Eine Krankheit hat seine Augennerven",
+    "zerstört.",
+    "Am Anfang war Leon sehr traurig.",
+    "Früher hat er abends im Bett die",
+    "Sterne gezählt. Das ging plötzlich",
+    "nicht mehr.",
+    "Heute fährt Leon im Sommer mit seinem",
+    "Rad auf dem Hof. Er braucht dafür",
+    "Stützräder. Am Anfang ist er oft gegen",
+    "die Regentonne gefahren. Jetzt weiß",
+    "er, wo sie steht.",
+    "Leon sagt: Ich sehe mit den Ohren.",
+    "Sein Gehörsinn ersetzt seine Augen. Er",
+    "hört die Geräusche um sich herum ganz",
+    "genau. So weiß er immer, wo im Zimmer",
+    "sein Hund ist.",
+    "Mit einem Trainer übt Leon, mit dem",
+    "Blindenstock zu gehen. In drei Jahren",
+    "will er allein mit dem Zug fahren.",
+    "Im Straßenverkehr muss Leon sich",
+    "besonders gut konzentrieren. Dort ist",
+    "es laut, und er muss sich ganz auf",
+    "sein Gehör verlassen.",
+    "Einkaufen im Supermarkt ist schwer,",
+    "weil fast nichts in Blindenschrift",
+    "beschriftet ist. Beim Bezahlen klappt",
+    "es besser: Die Münzen erkennt er an",
+    "der Größe, die Scheine an den",
+    "Prägungen.",
+    "Beim Mensch-ärgere-dich-nicht kann",
+    "Leon seine Spielfiguren ertasten. Er",
+    "muss sich alle Spielzüge merken, auch",
+    "die der anderen."
+   ]
+  }
+ }
+}
