@@ -30,6 +30,8 @@
           ],
           "units": [
             "deutsch/k3-lernwoerter1.json",
+            "deutsch/k3-lernwoerter2.json",
+            "deutsch/k3-probe-wiederholen.json",
             "deutsch/k3-nomen.json",
             "deutsch/k3-verlaengern.json",
             "deutsch/k3-doppelte-mitlaute.json",

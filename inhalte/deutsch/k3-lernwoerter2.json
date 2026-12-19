@@ -1,0 +1,864 @@
+{
+ "id": "d3-lernwoerter2",
+ "type": "schule",
+ "title_de": "Lernwörter 2",
+ "image": "📗",
+ "color": "#2e8b57",
+ "lessons": [
+  {
+   "title": "Richtig geschrieben?",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "zählen",
+      "zälen",
+      "zählenn"
+     ],
+     "answer": "zählen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-2",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "fühllen",
+      "fülen",
+      "fühlen"
+     ],
+     "answer": "fühlen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-3",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "faren",
+      "fahren",
+      "fahrn"
+     ],
+     "answer": "fahren",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-4",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "der Stuhl",
+      "der Stul",
+      "der Stuhll"
+     ],
+     "answer": "der Stuhl",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-5",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "füren",
+      "führn",
+      "führen"
+     ],
+     "answer": "führen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-6",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "ser",
+      "sehr",
+      "seer"
+     ],
+     "answer": "sehr",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-7",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "der Zaan",
+      "der Zahn",
+      "der Zan"
+     ],
+     "answer": "der Zahn",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-8",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort",
+     "options": [
+      "nemen",
+      "nehmmen",
+      "nehmen"
+     ],
+     "answer": "nehmen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    }
+   ]
+  },
+  {
+   "title": "Richtig geschrieben? 2",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-9",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "keeren",
+      "kehren",
+      "keren"
+     ],
+     "answer": "kehren",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-10",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "rüren",
+      "rührren",
+      "rühren"
+     ],
+     "answer": "rühren",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-11",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "mehrr",
+      "mehr",
+      "mer"
+     ],
+     "answer": "mehr",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-12",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "die Zaal",
+      "die Zal",
+      "die Zahl"
+     ],
+     "answer": "die Zahl",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-13",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "der Lerer",
+      "der Lehrer",
+      "der Lehrerr"
+     ],
+     "answer": "der Lehrer",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-14",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "die Lererin",
+      "die Lehrerinn",
+      "die Lehrerin"
+     ],
+     "answer": "die Lehrerin",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-15",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "wohnen",
+      "wonen",
+      "woonen"
+     ],
+     "answer": "wohnen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-lernwort-16",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "Lernwort ",
+     "options": [
+      "wählen",
+      "wählenn",
+      "wälen"
+     ],
+     "answer": "wählen",
+     "bigOptions": true,
+     "explain": "Lernwörter 2 haben alle ein Dehnungs-h vor l, m, n oder r."
+    }
+   ]
+  },
+  {
+   "title": "Silben trennen",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-zaehlen",
+     "word": "zählen",
+     "answer": "zäh-len"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-fuehlen",
+     "word": "fühlen",
+     "answer": "füh-len"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-fahren",
+     "word": "fahren",
+     "answer": "fah-ren"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-fuehren",
+     "word": "führen",
+     "answer": "füh-ren"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-nehmen",
+     "word": "nehmen",
+     "answer": "neh-men"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-kehren",
+     "word": "kehren",
+     "answer": "keh-ren"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-ruehren",
+     "word": "rühren",
+     "answer": "rüh-ren"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-lehrer",
+     "word": "Lehrer",
+     "answer": "Leh-rer"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-lehrerin",
+     "word": "Lehrerin",
+     "answer": "Leh-re-rin"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-wohnen",
+     "word": "wohnen",
+     "answer": "woh-nen"
+    },
+    {
+     "kind": "syllables",
+     "id": "d3-lw2-sy-waehlen",
+     "word": "wählen",
+     "answer": "wäh-len"
+    }
+   ]
+  },
+  {
+   "title": "Mehrzahl",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-lw2-der-stuhl-stuehle",
+     "task": "Schreib die Mehrzahl.",
+     "prompt": "der Stuhl",
+     "answer": "Stühle",
+     "before": "die"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-der-zahn-zaehne",
+     "task": "Schreib die Mehrzahl.",
+     "prompt": "der Zahn",
+     "answer": "Zähne",
+     "before": "die"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-die-zahl-zahlen",
+     "task": "Schreib die Mehrzahl.",
+     "prompt": "die Zahl",
+     "answer": "Zahlen",
+     "before": "die"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-der-lehrer-lehrer",
+     "task": "Schreib die Mehrzahl.",
+     "prompt": "der Lehrer",
+     "answer": "Lehrer",
+     "before": "die"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-die-lehrerin-lehrerinnen",
+     "task": "Schreib die Mehrzahl.",
+     "prompt": "die Lehrerin",
+     "answer": "Lehrerinnen",
+     "before": "die"
+    }
+   ]
+  },
+  {
+   "title": "Verben beugen",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-lw2-ich-nehmen-nehme",
+     "task": "Beuge das Verb „nehmen“. Achte auf das h!",
+     "prompt": "ich ___ (nehmen)",
+     "answer": "nehme",
+     "before": "ich"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-du-nehmen-nimmst",
+     "task": "Beuge das Verb „nehmen“. Achte auf das h!",
+     "prompt": "du ___ (nehmen)",
+     "answer": "nimmst",
+     "before": "du"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-sie-es-nehmen-nimmt",
+     "task": "Beuge das Verb „nehmen“. Achte auf das h!",
+     "prompt": "er/sie/es ___ (nehmen)",
+     "answer": "nimmt",
+     "before": "er"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ihr-nehmen-nehmt",
+     "task": "Beuge das Verb „nehmen“. Achte auf das h!",
+     "prompt": "ihr ___ (nehmen)",
+     "answer": "nehmt",
+     "before": "ihr"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-du-fahren-faehrst",
+     "task": "Beuge das Verb „fahren“. Achte auf das h!",
+     "prompt": "du ___ (fahren)",
+     "answer": "fährst",
+     "before": "du"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-sie-es-fahren-faehrt",
+     "task": "Beuge das Verb „fahren“. Achte auf das h!",
+     "prompt": "er/sie/es ___ (fahren)",
+     "answer": "fährt",
+     "before": "er"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ihr-fahren-fahrt",
+     "task": "Beuge das Verb „fahren“. Achte auf das h!",
+     "prompt": "ihr ___ (fahren)",
+     "answer": "fahrt",
+     "before": "ihr"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-du-zaehlen-zaehlst",
+     "task": "Beuge das Verb „zählen“. Achte auf das h!",
+     "prompt": "du ___ (zählen)",
+     "answer": "zählst",
+     "before": "du"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-sie-es-fuehlen-fuehlt",
+     "task": "Beuge das Verb „fühlen“. Achte auf das h!",
+     "prompt": "er/sie/es ___ (fühlen)",
+     "answer": "fühlt",
+     "before": "er"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-du-fuehren-fuehrst",
+     "task": "Beuge das Verb „führen“. Achte auf das h!",
+     "prompt": "du ___ (führen)",
+     "answer": "führst",
+     "before": "du"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-sie-es-kehren-kehrt",
+     "task": "Beuge das Verb „kehren“. Achte auf das h!",
+     "prompt": "er/sie/es ___ (kehren)",
+     "answer": "kehrt",
+     "before": "er"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ihr-ruehren-ruehrt",
+     "task": "Beuge das Verb „rühren“. Achte auf das h!",
+     "prompt": "ihr ___ (rühren)",
+     "answer": "rührt",
+     "before": "ihr"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-du-wohnen-wohnst",
+     "task": "Beuge das Verb „wohnen“. Achte auf das h!",
+     "prompt": "du ___ (wohnen)",
+     "answer": "wohnst",
+     "before": "du"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-sie-es-waehlen-waehlt",
+     "task": "Beuge das Verb „wählen“. Achte auf das h!",
+     "prompt": "er/sie/es ___ (wählen)",
+     "answer": "wählt",
+     "before": "er"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ihr-waehlen-waehlt",
+     "task": "Beuge das Verb „wählen“. Achte auf das h!",
+     "prompt": "ihr ___ (wählen)",
+     "answer": "wählt",
+     "before": "ihr"
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-du-nehmen",
+     "task": "Was ist richtig?",
+     "prompt": "du ___ (nehmen)",
+     "options": [
+      "nimmst",
+      "nehmst",
+      "nihmst"
+     ],
+     "answer": "nimmst",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "Bei nehmen ist es besonders: du nimmst, er nimmt. Da fällt das h weg und es kommt mm."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-er-nehmen",
+     "task": "Was ist richtig?",
+     "prompt": "er ___ (nehmen)",
+     "options": [
+      "nimmt",
+      "nehmt",
+      "nimt"
+     ],
+     "answer": "nimmt",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "er nimmt mit mm und ohne h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-ihr-nehmen",
+     "task": "Was ist richtig?",
+     "prompt": "ihr ___ (nehmen)",
+     "options": [
+      "nehmt",
+      "nimmt",
+      "nemt"
+     ],
+     "answer": "nehmt",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "ihr nehmt: hier bleibt das h."
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-du-fahren",
+     "task": "Was ist richtig?",
+     "prompt": "du ___ (fahren)",
+     "options": [
+      "fährst",
+      "fahrst",
+      "färst"
+     ],
+     "answer": "fährst",
+     "bigOptions": true,
+     "keepOrder": true,
+     "explain": "fahren → du fährst, er fährt: aus a wird ä, das h bleibt."
+    }
+   ],
+   "regel": "verben-personalformen"
+  },
+  {
+   "title": "Wortarten",
+   "icon": "🗂️",
+   "tasks": [
+    {
+     "kind": "sort",
+     "task": "Ordne die Lernwörter nach Wortarten.",
+     "review": "Welche Wortart ist das?",
+     "groups": [
+      "Nomen",
+      "Verben",
+      "andere Wörter"
+     ],
+     "items": [
+      {
+       "id": "d3-lw2-stuhl",
+       "text": "Stuhl",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-lw2-zaehlen",
+       "text": "zählen",
+       "group": "Verben"
+      },
+      {
+       "id": "d3-lw2-sehr",
+       "text": "sehr",
+       "group": "andere Wörter"
+      },
+      {
+       "id": "d3-lw2-zahn",
+       "text": "Zahn",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-lw2-fuehren",
+       "text": "führen",
+       "group": "Verben"
+      },
+      {
+       "id": "d3-lw2-mehr",
+       "text": "mehr",
+       "group": "andere Wörter"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "task": "Ordne die Lernwörter nach Wortarten.",
+     "review": "Welche Wortart ist das?",
+     "groups": [
+      "Nomen",
+      "Verben"
+     ],
+     "items": [
+      {
+       "id": "d3-lw2-lehrerin",
+       "text": "Lehrerin",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-lw2-kehren",
+       "text": "kehren",
+       "group": "Verben"
+      },
+      {
+       "id": "d3-lw2-zahl",
+       "text": "Zahl",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-lw2-waehlen",
+       "text": "wählen",
+       "group": "Verben"
+      },
+      {
+       "id": "d3-lw2-lehrer",
+       "text": "Lehrer",
+       "group": "Nomen"
+      },
+      {
+       "id": "d3-lw2-ruehren",
+       "text": "rühren",
+       "group": "Verben"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ABC",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d3-lw2-wohnen-fahren-ruehren",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "wohnen · fahren · rühren",
+     "options": [
+      "wohnen",
+      "fahren",
+      "rühren"
+     ],
+     "answer": "fahren",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-zahn-sehr-kehren",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "Zahn · sehr · kehren",
+     "options": [
+      "Zahn",
+      "sehr",
+      "kehren"
+     ],
+     "answer": "kehren",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-mehr-lehrer-nehmen",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "mehr · Lehrer · nehmen",
+     "options": [
+      "mehr",
+      "Lehrer",
+      "nehmen"
+     ],
+     "answer": "Lehrer",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-fuehlen-fuehren-fahren",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "fühlen · führen · fahren",
+     "options": [
+      "fühlen",
+      "führen",
+      "fahren"
+     ],
+     "answer": "fahren",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-zahl-zahn-zaehlen",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "Zahl · Zahn · zählen",
+     "options": [
+      "Zahl",
+      "Zahn",
+      "zählen"
+     ],
+     "answer": "Zahl",
+     "bigOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "d3-lw2-waehlen-wohnen-stuhl",
+     "task": "Welches Wort kommt im ABC zuerst?",
+     "prompt": "wählen · wohnen · Stuhl",
+     "options": [
+      "wählen",
+      "wohnen",
+      "Stuhl"
+     ],
+     "answer": "Stuhl",
+     "bigOptions": true,
+     "keepOrder": true
+    }
+   ]
+  },
+  {
+   "title": "Lückentext: Ein besonderes Schulprojekt",
+   "icon": "🎨",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "d3-lw2-der-fuehrt-die-klasse-in-den",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Der ___ führt die Klasse in den Kunstraum.",
+     "answer": "Lehrer"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-der-lehrer-die-klasse-in-den",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Der Lehrer ___ die Klasse in den Kunstraum.",
+     "answer": "führt"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-erzaehlt-kurz-vom-und-dav",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Er erzählt kurz vom ___ und davon, wie wichtig Frieden ist.",
+     "answer": "Krieg"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-schreibt-die-schoensten-geda",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "___ schreibt die schönsten Gedanken auf ein großes Blatt.",
+     "answer": "Jemand"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-jemand-die-schoensten-gedank",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Jemand ___ die schönsten Gedanken auf ein großes Blatt.",
+     "answer": "schreibt"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-er-dass-alle-menschen-in-fri",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Er ___, dass alle Menschen in Frieden leben sollen.",
+     "answer": "sagt"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-die-kinder-bunte-farben-aus",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Die Kinder ___ bunte Farben aus.",
+     "answer": "wählen"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-sie-die-farben-in-kleinen-be",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Sie ___ die Farben in kleinen Bechern zusammen.",
+     "answer": "rühren"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ein-junge-versucht-ein-bild",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Ein Junge versucht, ___ ein Bild zu malen.",
+     "answer": "blind"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-danach-die-klasse-wie-viele",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Danach ___ die Klasse, wie viele Bilder entstanden sind.",
+     "answer": "zählt"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-jeder-stellt-sein-kunstwerk",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Jeder stellt sein Kunstwerk auf einen ___.",
+     "answer": "Stuhl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-alle-moechten-noch-ueber-den",
+     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
+     "prompt": "Alle möchten noch ___ über den Frieden lernen.",
+     "answer": "mehr"
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d3-lw2-foto1",
+     "task": "Schreib jedes Lernwort in deiner schönsten Schrift und markiere die schwierigen Stellen mit Buntstift. Mach ein Foto!",
+     "show": [
+      "zählen",
+      "fühlen",
+      "fahren",
+      "der Stuhl",
+      "führen",
+      "sehr",
+      "der Zahn",
+      "nehmen",
+      "kehren",
+      "rühren",
+      "mehr",
+      "die Zahl",
+      "der Lehrer",
+      "die Lehrerin",
+      "wohnen",
+      "wählen"
+     ]
+    },
+    {
+     "kind": "photo",
+     "id": "d3-lw2-foto2",
+     "task": "Beuge drei Verben aus den Lernwörtern mit ich, du, er/sie/es, wir, ihr, sie. Nimm auch nehmen! Mach ein Foto!",
+     "show": [
+      "ich nehme, du nimmst, er nimmt …",
+      "ich zähle, du zählst …",
+      "ich fahre, du fährst …"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 14
+  }
+ ]
+}
