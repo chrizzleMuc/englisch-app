@@ -93,94 +93,8 @@
      "prompt": "1 + 1 =",
      "answer": "2",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-0",
-     "task": "Rechne.",
-     "prompt": "1 + 1 =",
-     "answer": "2",
-     "num": true,
-     "vis": "feld:1+1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-1",
-     "task": "Rechne.",
-     "prompt": "1 + 3 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-2",
-     "task": "Rechne.",
-     "prompt": "2 + 1 =",
-     "answer": "3",
-     "num": true,
-     "vis": "feld:2+1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-4",
-     "task": "Rechne.",
-     "prompt": "2 + 3 =",
-     "answer": "5",
-     "num": true,
-     "vis": "feld:2+3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-7",
-     "task": "Rechne.",
-     "prompt": "0 + 2 =",
-     "answer": "2",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-10",
-     "task": "Rechne.",
-     "prompt": "4 + 1 =",
-     "answer": "5",
-     "num": true,
-     "vis": "feld:4+1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-15",
-     "task": "Rechne.",
-     "prompt": "0 + 3 =",
-     "answer": "3",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-26",
-     "task": "Rechne.",
-     "prompt": "3 + 2 =",
-     "answer": "5",
-     "num": true,
-     "vis": "feld:3+2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-31",
-     "task": "Rechne.",
-     "prompt": "2 + 2 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-5-33",
-     "task": "Rechne.",
-     "prompt": "3 + 1 =",
-     "answer": "4",
-     "num": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Plus bis 10",
@@ -287,111 +201,8 @@
      "prompt": "2 + 5 =",
      "answer": "7",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-0",
-     "task": "Rechne.",
-     "prompt": "1 + 6 =",
-     "answer": "7",
-     "num": true,
-     "vis": "feld:1+6"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-1",
-     "task": "Rechne.",
-     "prompt": "6 + 3 =",
-     "answer": "9",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-2",
-     "task": "Rechne.",
-     "prompt": "6 + 2 =",
-     "answer": "8",
-     "num": true,
-     "vis": "feld:6+2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-3",
-     "task": "Rechne.",
-     "prompt": "4 + 3 =",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-4",
-     "task": "Rechne.",
-     "prompt": "7 + 1 =",
-     "answer": "8",
-     "num": true,
-     "vis": "feld:7+1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-5",
-     "task": "Rechne.",
-     "prompt": "5 + 2 =",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-6",
-     "task": "Rechne.",
-     "prompt": "3 + 6 =",
-     "answer": "9",
-     "num": true,
-     "vis": "feld:3+6"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-7",
-     "task": "Rechne.",
-     "prompt": "0 + 6 =",
-     "answer": "6",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-8",
-     "task": "Rechne.",
-     "prompt": "2 + 5 =",
-     "answer": "7",
-     "num": true,
-     "vis": "feld:2+5"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-10",
-     "task": "Rechne.",
-     "prompt": "7 + 2 =",
-     "answer": "9",
-     "num": true,
-     "vis": "feld:7+2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-11",
-     "task": "Rechne.",
-     "prompt": "3 + 5 =",
-     "answer": "8",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-plus-bis-10-13",
-     "task": "Rechne.",
-     "prompt": "4 + 2 =",
-     "answer": "6",
-     "num": true
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "Minus bis 5",
@@ -476,97 +287,8 @@
      "prompt": "4 − 3 =",
      "answer": "1",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-0",
-     "task": "Rechne minus.",
-     "prompt": "3 − 3 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-2",
-     "task": "Rechne minus.",
-     "prompt": "3 − 1 =",
-     "answer": "2",
-     "num": true,
-     "vis": "feld:3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-4",
-     "task": "Rechne minus.",
-     "prompt": "2 − 2 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-6",
-     "task": "Rechne minus.",
-     "prompt": "4 − 4 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:4"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-8",
-     "task": "Rechne minus.",
-     "prompt": "5 − 5 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:5"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-11",
-     "task": "Rechne minus.",
-     "prompt": "4 − 4 =",
-     "answer": "0",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-14",
-     "task": "Rechne minus.",
-     "prompt": "2 − 1 =",
-     "answer": "1",
-     "num": true,
-     "vis": "feld:2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-15",
-     "task": "Rechne minus.",
-     "prompt": "3 − 3 =",
-     "answer": "0",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-20",
-     "task": "Rechne minus.",
-     "prompt": "4 − 2 =",
-     "answer": "2",
-     "num": true,
-     "vis": "feld:4"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-5-26",
-     "task": "Rechne minus.",
-     "prompt": "4 − 3 =",
-     "answer": "1",
-     "num": true,
-     "vis": "feld:4"
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Minus bis 10",
@@ -667,112 +389,8 @@
      "prompt": "9 − 8 =",
      "answer": "1",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-0",
-     "task": "Rechne minus.",
-     "prompt": "10 − 10 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:10"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-1",
-     "task": "Rechne minus.",
-     "prompt": "8 − 1 =",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-2",
-     "task": "Rechne minus.",
-     "prompt": "10 − 7 =",
-     "answer": "3",
-     "num": true,
-     "vis": "feld:10"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-4",
-     "task": "Rechne minus.",
-     "prompt": "6 − 6 =",
-     "answer": "0",
-     "num": true,
-     "vis": "feld:6"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-5",
-     "task": "Rechne minus.",
-     "prompt": "6 − 1 =",
-     "answer": "5",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-6",
-     "task": "Rechne minus.",
-     "prompt": "10 − 6 =",
-     "answer": "4",
-     "num": true,
-     "vis": "feld:10"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-7",
-     "task": "Rechne minus.",
-     "prompt": "6 − 6 =",
-     "answer": "0",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-8",
-     "task": "Rechne minus.",
-     "prompt": "6 − 1 =",
-     "answer": "5",
-     "num": true,
-     "vis": "feld:6"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-10",
-     "task": "Rechne minus.",
-     "prompt": "9 − 5 =",
-     "answer": "4",
-     "num": true,
-     "vis": "feld:9"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-11",
-     "task": "Rechne minus.",
-     "prompt": "9 − 2 =",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-13",
-     "task": "Rechne minus.",
-     "prompt": "8 − 4 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-minus-bis-10-14",
-     "task": "Rechne minus.",
-     "prompt": "6 − 3 =",
-     "answer": "3",
-     "num": true,
-     "vis": "feld:6"
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "Ergänzen",
@@ -857,89 +475,8 @@
      "prompt": "3 + ☐ = 8",
      "answer": "5",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-0",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "4 + ☐ = 7",
-     "answer": "3",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-1",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "7 − ☐ = 2",
-     "answer": "5",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-2",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "3 + ☐ = 6",
-     "answer": "3",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-4",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "6 + ☐ = 7",
-     "answer": "1",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-5",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "9 − ☐ = 5",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-9",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "5 − ☐ = 2",
-     "answer": "3",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-11",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "10 − ☐ = 1",
-     "answer": "9",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-12",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "1 + ☐ = 9",
-     "answer": "8",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-13",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "7 − ☐ = 6",
-     "answer": "1",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-ergaenzen-14",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "1 + ☐ = 6",
-     "answer": "5",
-     "num": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Tausch- und Nachbaraufgaben",
@@ -1044,110 +581,9 @@
      "prompt": "4 + 4 = 8\n5 + 4 =",
      "answer": "9",
      "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-0",
-     "task": "Welche Aufgabe ist die Tauschaufgabe?",
-     "options": [
-      "2 + 3",
-      "3 + 3",
-      "4 + 2"
-     ],
-     "answer": "2 + 3",
-     "prompt": "3 + 2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-1",
-     "task": "Nachbaraufgabe: Rechne geschickt.",
-     "prompt": "3 + 3 = 6\n3 + 4 =",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-2",
-     "task": "Welche Aufgabe ist die Tauschaufgabe?",
-     "options": [
-      "3 + 6",
-      "6 + 4",
-      "7 + 3"
-     ],
-     "answer": "3 + 6",
-     "prompt": "6 + 3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-3",
-     "task": "Nachbaraufgabe: Rechne geschickt.",
-     "prompt": "2 + 3 = 5\n2 + 4 =",
-     "answer": "6",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-4",
-     "task": "Welche Aufgabe ist die Tauschaufgabe?",
-     "options": [
-      "2 + 4",
-      "4 + 3",
-      "5 + 2"
-     ],
-     "answer": "2 + 4",
-     "prompt": "4 + 2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-5",
-     "task": "Nachbaraufgabe: Rechne geschickt.",
-     "prompt": "1 + 4 = 5\n1 + 5 =",
-     "answer": "6",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-6",
-     "task": "Welche Aufgabe ist die Tauschaufgabe?",
-     "options": [
-      "3 + 5",
-      "5 + 4",
-      "6 + 3"
-     ],
-     "answer": "3 + 5",
-     "prompt": "5 + 3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-7",
-     "task": "Nachbaraufgabe: Rechne geschickt.",
-     "prompt": "3 + 4 = 7\n3 + 5 =",
-     "answer": "8",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-8",
-     "task": "Welche Aufgabe ist die Tauschaufgabe?",
-     "options": [
-      "1 + 5",
-      "5 + 2",
-      "6 + 1"
-     ],
-     "answer": "1 + 5",
-     "prompt": "5 + 1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-9",
-     "task": "Nachbaraufgabe: Rechne geschickt.",
-     "prompt": "5 + 3 = 8\n5 + 4 =",
-     "answer": "9",
-     "num": true
     }
    ],
-   "mix": true,
-   "draw": 10
+   "mix": true
   },
   {
    "title": "Umkehraufgaben",
@@ -1216,73 +652,8 @@
      "prompt": "3 + 6 = 9\n9 − 6 =",
      "answer": "3",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-0",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "1 + 4 = 5\n5 − 1 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-1",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "5 − 4 = 1\n1 + 4 =",
-     "answer": "5",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-2",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "6 + 3 = 9\n9 − 6 =",
-     "answer": "3",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-3",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "8 − 2 = 6\n6 + 2 =",
-     "answer": "8",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-4",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "6 + 2 = 8\n8 − 6 =",
-     "answer": "2",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-5",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "4 − 2 = 2\n2 + 2 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-7",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "4 − 1 = 3\n3 + 1 =",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-umkehraufgaben-8",
-     "task": "Umkehraufgabe: Rechne zurück.",
-     "prompt": "1 + 1 = 2\n2 − 1 =",
-     "answer": "1",
-     "num": true
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Plus und minus gemischt",
@@ -1383,24 +754,1296 @@
      "answer": "9",
      "num": true,
      "vis": "mauer:?;4,5;2,2,3"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  },
+  {
+   "title": "Plus bis 5 · Extra",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-3",
+     "task": "Rechne.",
+     "prompt": "1 + 3 =",
+     "answer": "4",
+     "num": true
     },
     {
      "kind": "type",
-     "id": "m1x-rechnen10-zahlenmauern-0",
-     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
-     "prompt": "",
+     "id": "m1x-rechnen10-plus-bis-5-4",
+     "task": "Rechne.",
+     "prompt": "2 + 3 =",
+     "answer": "5",
+     "num": true,
+     "vis": "feld:2+3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-7",
+     "task": "Rechne.",
+     "prompt": "0 + 2 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-8",
+     "task": "Rechne.",
+     "prompt": "3 + 2 =",
+     "answer": "5",
+     "num": true,
+     "vis": "feld:3+2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-9",
+     "task": "Rechne.",
+     "prompt": "1 + 2 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-11",
+     "task": "Rechne.",
+     "prompt": "0 + 4 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-12",
+     "task": "Rechne.",
+     "prompt": "1 + 1 =",
+     "answer": "2",
+     "num": true,
+     "vis": "feld:1+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-20",
+     "task": "Rechne.",
+     "prompt": "2 + 1 =",
+     "answer": "3",
+     "num": true,
+     "vis": "feld:2+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-22",
+     "task": "Rechne.",
+     "prompt": "4 + 1 =",
+     "answer": "5",
+     "num": true,
+     "vis": "feld:4+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-39",
+     "task": "Rechne.",
+     "prompt": "2 + 2 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-47",
+     "task": "Rechne.",
+     "prompt": "0 + 3 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-67",
+     "task": "Rechne.",
+     "prompt": "3 + 1 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-5-73",
+     "task": "Rechne.",
+     "prompt": "1 + 4 =",
+     "answer": "5",
+     "num": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Plus bis 10 · Extra",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-1",
+     "task": "Rechne.",
+     "prompt": "2 + 4 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-2",
+     "task": "Rechne.",
+     "prompt": "2 + 4 =",
      "answer": "6",
      "num": true,
-     "vis": "mauer:?;3,3"
+     "vis": "feld:2+4"
     },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-3",
+     "task": "Rechne.",
+     "prompt": "7 + 3 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-4",
+     "task": "Rechne.",
+     "prompt": "2 + 5 =",
+     "answer": "7",
+     "num": true,
+     "vis": "feld:2+5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-5",
+     "task": "Rechne.",
+     "prompt": "2 + 6 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-6",
+     "task": "Rechne.",
+     "prompt": "4 + 6 =",
+     "answer": "10",
+     "num": true,
+     "vis": "feld:4+6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-8",
+     "task": "Rechne.",
+     "prompt": "5 + 1 =",
+     "answer": "6",
+     "num": true,
+     "vis": "feld:5+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-9",
+     "task": "Rechne.",
+     "prompt": "3 + 3 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-11",
+     "task": "Rechne.",
+     "prompt": "0 + 10 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-12",
+     "task": "Rechne.",
+     "prompt": "6 + 4 =",
+     "answer": "10",
+     "num": true,
+     "vis": "feld:6+4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-13",
+     "task": "Rechne.",
+     "prompt": "5 + 2 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-14",
+     "task": "Rechne.",
+     "prompt": "9 + 1 =",
+     "answer": "10",
+     "num": true,
+     "vis": "feld:9+1"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Plus bis 10 · Extra 2",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-18",
+     "task": "Rechne.",
+     "prompt": "7 + 2 =",
+     "answer": "9",
+     "num": true,
+     "vis": "feld:7+2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-20",
+     "task": "Rechne.",
+     "prompt": "8 + 1 =",
+     "answer": "9",
+     "num": true,
+     "vis": "feld:8+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-21",
+     "task": "Rechne.",
+     "prompt": "6 + 1 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-23",
+     "task": "Rechne.",
+     "prompt": "1 + 5 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-26",
+     "task": "Rechne.",
+     "prompt": "4 + 2 =",
+     "answer": "6",
+     "num": true,
+     "vis": "feld:4+2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-29",
+     "task": "Rechne.",
+     "prompt": "5 + 4 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-30",
+     "task": "Rechne.",
+     "prompt": "4 + 4 =",
+     "answer": "8",
+     "num": true,
+     "vis": "feld:4+4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-31",
+     "task": "Rechne.",
+     "prompt": "8 + 2 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-33",
+     "task": "Rechne.",
+     "prompt": "5 + 3 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-36",
+     "task": "Rechne.",
+     "prompt": "1 + 8 =",
+     "answer": "9",
+     "num": true,
+     "vis": "feld:1+8"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-37",
+     "task": "Rechne.",
+     "prompt": "1 + 8 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-plus-bis-10-42",
+     "task": "Rechne.",
+     "prompt": "4 + 5 =",
+     "answer": "9",
+     "num": true,
+     "vis": "feld:4+5"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Minus bis 5 · Extra",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-0",
+     "task": "Rechne minus.",
+     "prompt": "3 − 1 =",
+     "answer": "2",
+     "num": true,
+     "vis": "feld:3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-1",
+     "task": "Rechne minus.",
+     "prompt": "3 − 3 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-2",
+     "task": "Rechne minus.",
+     "prompt": "5 − 4 =",
+     "answer": "1",
+     "num": true,
+     "vis": "feld:5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-3",
+     "task": "Rechne minus.",
+     "prompt": "4 − 4 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-4",
+     "task": "Rechne minus.",
+     "prompt": "3 − 3 =",
+     "answer": "0",
+     "num": true,
+     "vis": "feld:3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-5",
+     "task": "Rechne minus.",
+     "prompt": "5 − 5 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-6",
+     "task": "Rechne minus.",
+     "prompt": "5 − 3 =",
+     "answer": "2",
+     "num": true,
+     "vis": "feld:5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-8",
+     "task": "Rechne minus.",
+     "prompt": "2 − 1 =",
+     "answer": "1",
+     "num": true,
+     "vis": "feld:2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-10",
+     "task": "Rechne minus.",
+     "prompt": "5 − 2 =",
+     "answer": "3",
+     "num": true,
+     "vis": "feld:5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-11",
+     "task": "Rechne minus.",
+     "prompt": "5 − 0 =",
+     "answer": "5",
+     "num": true
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Minus bis 5 · Extra 2",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-12",
+     "task": "Rechne minus.",
+     "prompt": "5 − 5 =",
+     "answer": "0",
+     "num": true,
+     "vis": "feld:5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-13",
+     "task": "Rechne minus.",
+     "prompt": "2 − 2 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-14",
+     "task": "Rechne minus.",
+     "prompt": "4 − 2 =",
+     "answer": "2",
+     "num": true,
+     "vis": "feld:4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-22",
+     "task": "Rechne minus.",
+     "prompt": "4 − 3 =",
+     "answer": "1",
+     "num": true,
+     "vis": "feld:4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-24",
+     "task": "Rechne minus.",
+     "prompt": "4 − 4 =",
+     "answer": "0",
+     "num": true,
+     "vis": "feld:4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-32",
+     "task": "Rechne minus.",
+     "prompt": "3 − 2 =",
+     "answer": "1",
+     "num": true,
+     "vis": "feld:3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-34",
+     "task": "Rechne minus.",
+     "prompt": "2 − 2 =",
+     "answer": "0",
+     "num": true,
+     "vis": "feld:2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-39",
+     "task": "Rechne minus.",
+     "prompt": "3 − 0 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-51",
+     "task": "Rechne minus.",
+     "prompt": "2 − 0 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-5-62",
+     "task": "Rechne minus.",
+     "prompt": "5 − 1 =",
+     "answer": "4",
+     "num": true,
+     "vis": "feld:5"
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Minus bis 10 · Extra",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-0",
+     "task": "Rechne minus.",
+     "prompt": "10 − 4 =",
+     "answer": "6",
+     "num": true,
+     "vis": "feld:10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-1",
+     "task": "Rechne minus.",
+     "prompt": "10 − 5 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-2",
+     "task": "Rechne minus.",
+     "prompt": "9 − 2 =",
+     "answer": "7",
+     "num": true,
+     "vis": "feld:9"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-3",
+     "task": "Rechne minus.",
+     "prompt": "7 − 0 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-4",
+     "task": "Rechne minus.",
+     "prompt": "6 − 5 =",
+     "answer": "1",
+     "num": true,
+     "vis": "feld:6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-6",
+     "task": "Rechne minus.",
+     "prompt": "10 − 6 =",
+     "answer": "4",
+     "num": true,
+     "vis": "feld:10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-7",
+     "task": "Rechne minus.",
+     "prompt": "6 − 1 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-8",
+     "task": "Rechne minus.",
+     "prompt": "10 − 3 =",
+     "answer": "7",
+     "num": true,
+     "vis": "feld:10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-9",
+     "task": "Rechne minus.",
+     "prompt": "7 − 7 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-10",
+     "task": "Rechne minus.",
+     "prompt": "8 − 1 =",
+     "answer": "7",
+     "num": true,
+     "vis": "feld:8"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-11",
+     "task": "Rechne minus.",
+     "prompt": "6 − 4 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-12",
+     "task": "Rechne minus.",
+     "prompt": "8 − 3 =",
+     "answer": "5",
+     "num": true,
+     "vis": "feld:8"
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Minus bis 10 · Extra 2",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-13",
+     "task": "Rechne minus.",
+     "prompt": "8 − 4 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-14",
+     "task": "Rechne minus.",
+     "prompt": "6 − 3 =",
+     "answer": "3",
+     "num": true,
+     "vis": "feld:6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-15",
+     "task": "Rechne minus.",
+     "prompt": "8 − 0 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-16",
+     "task": "Rechne minus.",
+     "prompt": "7 − 3 =",
+     "answer": "4",
+     "num": true,
+     "vis": "feld:7"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-17",
+     "task": "Rechne minus.",
+     "prompt": "8 − 3 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-18",
+     "task": "Rechne minus.",
+     "prompt": "6 − 4 =",
+     "answer": "2",
+     "num": true,
+     "vis": "feld:6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-20",
+     "task": "Rechne minus.",
+     "prompt": "7 − 1 =",
+     "answer": "6",
+     "num": true,
+     "vis": "feld:7"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-23",
+     "task": "Rechne minus.",
+     "prompt": "9 − 9 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-24",
+     "task": "Rechne minus.",
+     "prompt": "9 − 6 =",
+     "answer": "3",
+     "num": true,
+     "vis": "feld:9"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-28",
+     "task": "Rechne minus.",
+     "prompt": "8 − 5 =",
+     "answer": "3",
+     "num": true,
+     "vis": "feld:8"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-30",
+     "task": "Rechne minus.",
+     "prompt": "8 − 8 =",
+     "answer": "0",
+     "num": true,
+     "vis": "feld:8"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-minus-bis-10-33",
+     "task": "Rechne minus.",
+     "prompt": "8 − 7 =",
+     "answer": "1",
+     "num": true
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Ergänzen · Extra",
+   "icon": "❓",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-0",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "5 + ☐ = 6",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "6 − ☐ = 5",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "1 + ☐ = 8",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "5 − ☐ = 4",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "2 + ☐ = 4",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "10 − ☐ = 8",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "1 + ☐ = 9",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "10 − ☐ = 9",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "3 + ☐ = 4",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 − ☐ = 2",
+     "answer": "7",
+     "num": true
+    }
+   ],
+   "extra": 4
+  },
+  {
+   "title": "Ergänzen · Extra 2",
+   "icon": "❓",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "4 + ☐ = 9",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-11",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "5 − ☐ = 2",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "1 + ☐ = 4",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-13",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 − ☐ = 6",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 − ☐ = 1",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-17",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "5 − ☐ = 3",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-19",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "4 − ☐ = 2",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-20",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "3 + ☐ = 5",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-23",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "4 − ☐ = 1",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-ergaenzen-25",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "6 − ☐ = 1",
+     "answer": "5",
+     "num": true
+    }
+   ],
+   "extra": 4
+  },
+  {
+   "title": "Tausch- und Nachbaraufgaben · Extra",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-0",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "4 + 5",
+      "5 + 5",
+      "6 + 4"
+     ],
+     "answer": "4 + 5",
+     "prompt": "5 + 4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-1",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "2 + 3 = 5\n2 + 4 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-2",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "2 + 4",
+      "4 + 3",
+      "5 + 2"
+     ],
+     "answer": "2 + 4",
+     "prompt": "4 + 2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-3",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "3 + 3 = 6\n3 + 4 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-4",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "3 + 6",
+      "6 + 4",
+      "7 + 3"
+     ],
+     "answer": "3 + 6",
+     "prompt": "6 + 3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-5",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "1 + 2 = 3\n1 + 3 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-6",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "2 + 5",
+      "5 + 3",
+      "6 + 2"
+     ],
+     "answer": "2 + 5",
+     "prompt": "5 + 2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-7",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "5 + 4 = 9\n5 + 5 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-8",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "4 + 2",
+      "2 + 5",
+      "3 + 4"
+     ],
+     "answer": "4 + 2",
+     "prompt": "2 + 4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-9",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "6 + 2 = 8\n6 + 3 =",
+     "answer": "9",
+     "num": true
+    }
+   ],
+   "extra": 5,
+   "mix": true
+  },
+  {
+   "title": "Tausch- und Nachbaraufgaben · Extra 2",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-11",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "4 + 4 = 8\n4 + 5 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-13",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "1 + 3 = 4\n1 + 4 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-14",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "1 + 2",
+      "2 + 2",
+      "3 + 1"
+     ],
+     "answer": "1 + 2",
+     "prompt": "2 + 1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-17",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "4 + 1 = 5\n4 + 2 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-18",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "4 + 3",
+      "3 + 5",
+      "4 + 4"
+     ],
+     "answer": "4 + 3",
+     "prompt": "3 + 4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-19",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "4 + 3 = 7\n4 + 4 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-20",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "1 + 5",
+      "5 + 2",
+      "6 + 1"
+     ],
+     "answer": "1 + 5",
+     "prompt": "5 + 1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-23",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "6 + 4 = 10\n6 + 5 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-24",
+     "task": "Welche Aufgabe ist die Tauschaufgabe?",
+     "options": [
+      "3 + 1",
+      "1 + 4",
+      "2 + 3"
+     ],
+     "answer": "3 + 1",
+     "prompt": "1 + 3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-tausch-und-nachbaraufgaben-25",
+     "task": "Nachbaraufgabe: Rechne geschickt.",
+     "prompt": "3 + 2 = 5\n3 + 3 =",
+     "answer": "6",
+     "num": true
+    }
+   ],
+   "extra": 5,
+   "mix": true
+  },
+  {
+   "title": "Umkehraufgaben · Extra",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-0",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "6 + 4 = 10\n10 − 6 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-1",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "8 − 3 = 5\n5 + 3 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-3",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "8 − 2 = 6\n6 + 2 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-4",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "3 + 1 = 4\n4 − 3 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-5",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "6 − 3 = 3\n3 + 3 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-6",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "4 + 1 = 5\n5 − 4 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-8",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "1 + 4 = 5\n5 − 1 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-9",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "2 − 1 = 1\n1 + 1 =",
+     "answer": "2",
+     "num": true
+    }
+   ],
+   "extra": 6
+  },
+  {
+   "title": "Umkehraufgaben · Extra 2",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-10",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "3 + 4 = 7\n7 − 3 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-11",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "5 − 3 = 2\n2 + 3 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-12",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "1 + 1 = 2\n2 − 1 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-13",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "7 − 2 = 5\n5 + 2 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-15",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "6 − 2 = 4\n4 + 2 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-16",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "2 + 2 = 4\n4 − 2 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-20",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "5 + 3 = 8\n8 − 5 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-umkehraufgaben-21",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "9 − 4 = 5\n5 + 4 =",
+     "answer": "9",
+     "num": true
+    }
+   ],
+   "extra": 6
+  },
+  {
+   "title": "Zahlenmauern · Extra",
+   "icon": "🧱",
+   "tasks": [
     {
      "kind": "type",
      "id": "m1x-rechnen10-zahlenmauern-1",
      "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
      "prompt": "",
-     "answer": "7",
+     "answer": "3",
      "num": true,
-     "vis": "mauer:?;2,5;0,2,3"
+     "vis": "mauer:?;2,1;1,1,0"
     },
     {
      "kind": "type",
@@ -1413,52 +2056,25 @@
     },
     {
      "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-3",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "8",
+     "num": true,
+     "vis": "mauer:?;4,4;2,2,2"
+    },
+    {
+     "kind": "type",
      "id": "m1x-rechnen10-zahlenmauern-4",
      "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
      "prompt": "",
      "answer": "6",
      "num": true,
-     "vis": "mauer:?;1,5"
+     "vis": "mauer:?;5,1"
     },
     {
      "kind": "type",
      "id": "m1x-rechnen10-zahlenmauern-5",
-     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
-     "prompt": "",
-     "answer": "3",
-     "num": true,
-     "vis": "mauer:?;2,1;1,1,0"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-zahlenmauern-7",
-     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
-     "prompt": "",
-     "answer": "7",
-     "num": true,
-     "vis": "mauer:?;5,2;3,2,0"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-zahlenmauern-8",
-     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
-     "prompt": "",
-     "answer": "3",
-     "num": true,
-     "vis": "mauer:?;1,2"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-zahlenmauern-10",
-     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
-     "prompt": "",
-     "answer": "9",
-     "num": true,
-     "vis": "mauer:?;4,5"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-rechnen10-zahlenmauern-11",
      "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
      "prompt": "",
      "answer": "7",
@@ -1467,21 +2083,148 @@
     },
     {
      "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-6",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "mauer:?;3,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-7",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "5",
+     "num": true,
+     "vis": "mauer:?;3,2;1,2,0"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-8",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "7",
+     "num": true,
+     "vis": "mauer:?;4,3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-11",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "7",
+     "num": true,
+     "vis": "mauer:?;3,4;1,2,2"
+    },
+    {
+     "kind": "type",
      "id": "m1x-rechnen10-zahlenmauern-12",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "mauer:?;3,3"
+    }
+   ],
+   "extra": 8
+  },
+  {
+   "title": "Zahlenmauern · Extra 2",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-14",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "3",
+     "num": true,
+     "vis": "mauer:?;2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-19",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "8",
+     "num": true,
+     "vis": "mauer:?;5,3;3,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-21",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "mauer:?;2,2;0,2,0"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-23",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "mauer:?;2,4;0,2,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-25",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "mauer:?;2,2;1,1,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-26",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "mauer:?;1,5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-27",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "mauer:?;3,3;1,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-29",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "7",
+     "num": true,
+     "vis": "mauer:?;5,2;3,2,0"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-30",
      "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
      "prompt": "",
      "answer": "5",
      "num": true,
-     "vis": "mauer:?;4,1"
+     "vis": "mauer:?;1,4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen10-zahlenmauern-31",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "5",
+     "num": true,
+     "vis": "mauer:?;1,4;0,1,3"
     }
    ],
-   "draw": 10
-  },
-  {
-   "title": "Test",
-   "icon": "⭐",
-   "test": true,
-   "count": 12
+   "extra": 8
   }
  ]
 }

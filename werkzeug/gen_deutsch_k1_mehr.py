@@ -1,9 +1,11 @@
 # Mehr Übungen für Deutsch 1. Klasse (2026-12-27).
 # Hängt an die vorhandenen Lektionen in inhalte/deutsch/k1-*.json noch einmal so viele neue
-# Beispiele an (IDs beginnen mit "k1x-") und setzt "draw": Die App zieht dann jedes Mal die
-# alte Anzahl Aufgaben aus dem größeren Vorrat. Mehrfach ausführbar (alte k1x-Aufgaben werden ersetzt).
+# Beispiele an (IDs beginnen mit "k1x-"), als eigene Extra-Lektionen hinten in der Einheit
+# (siehe werkzeug/k1_extra.py). Mehrfach ausführbar (alte k1x-Aufgaben werden ersetzt).
 # Eigene Wörter und Sätze, nichts aus Büchern kopiert.
 import json, random, re, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from k1_extra import make_extra_lessons
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else "inhalte/deutsch"
 R = random.Random(2712)
@@ -269,6 +271,7 @@ EXTRA = {
 for fn in sorted({k[0] for k in EXTRA}):
     path = os.path.join(BASE, fn)
     u = json.load(open(path, encoding="utf-8"))
+    u["lessons"] = [l for l in u["lessons"] if "extra" not in l]
     for l in u["lessons"]:
         ts = [t for t in l.get("tasks", []) if not t["id"].startswith(P)]
         ex = EXTRA.get((fn, l["title"]))
@@ -281,7 +284,7 @@ for fn in sorted({k[0] for k in EXTRA}):
             assert all(o for o in t["options"]) and t["answer"] in t["options"], t
             old.add((t.get("prompt"), t.get("answer"))); ids.add(t["id"]); add.append(t)
         l["tasks"] = ts + add[:len(ts)]
-        l["draw"] = len(ts)
         print(fn, l["title"], len(ts), "+", len(add[:len(ts)]))
+    make_extra_lessons(u, lambda t: t["id"].startswith(P))
     with open(path, "w", encoding="utf-8") as f:
         json.dump(u, f, ensure_ascii=False, indent=1)

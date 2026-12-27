@@ -134,135 +134,8 @@
      ],
      "answer": "🍅",
      "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-esel",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Esel",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🫏",
-      "🌷",
-      "🏮"
-     ],
-     "answer": "🫏",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-mama",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Mama",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "👩",
-      "🪡",
-      "🐷"
-     ],
-     "answer": "👩",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-tasse",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Tasse",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🐟",
-      "☕",
-      "🏫"
-     ],
-     "answer": "☕",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-arm",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Arm",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🦋",
-      "🐝",
-      "💪"
-     ],
-     "answer": "💪",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-melone",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Melone",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🍉",
-      "🌈",
-      "🥤"
-     ],
-     "answer": "🍉",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-lupe",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Lupe",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🐶",
-      "💪",
-      "🔍"
-     ],
-     "answer": "🔍",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-rakete",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Rakete",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🚀",
-      "🐝",
-      "🍞"
-     ],
-     "answer": "🚀",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-ohr",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Ohr",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🕯️",
-      "⛄",
-      "👂"
-     ],
-     "answer": "👂",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-tiger",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Tiger",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🐝",
-      "🐯",
-      "🔍"
-     ],
-     "answer": "🐯",
-     "picOptions": true
     }
-   ],
-   "draw": 9
+   ]
   },
   {
    "title": "Lesen 2",
@@ -379,121 +252,8 @@
      ],
      "answer": "🐜",
      "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-salz",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Salz",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "💪",
-      "🦵",
-      "🧂"
-     ],
-     "answer": "🧂",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-erde",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Erde",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🌍",
-      "🏮",
-      "🌷"
-     ],
-     "answer": "🌍",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-roboter",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Roboter",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "📷",
-      "🍞",
-      "🤖"
-     ],
-     "answer": "🤖",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-telefon",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Telefon",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🐶",
-      "🐿️",
-      "☎️"
-     ],
-     "answer": "☎️",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-tulpe",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Tulpe",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🌷",
-      "🍐",
-      "🐮"
-     ],
-     "answer": "🌷",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-laterne",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Laterne",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🏮",
-      "🎂",
-      "🐝"
-     ],
-     "answer": "🏮",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-mantel",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Mantel",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🪁",
-      "🧥",
-      "🍉"
-     ],
-     "answer": "🧥",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-le-lolli",
-     "task": "Lies das Wort. Welches Bild passt?",
-     "prompt": "Lolli",
-     "say": "Lies das Wort. Welches Bild passt?",
-     "options": [
-      "🥁",
-      "🍭",
-      "👂"
-     ],
-     "answer": "🍭",
-     "picOptions": true
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "ist oder sind",
@@ -649,159 +409,8 @@
      "answer": "sind",
      "bigOptions": true,
      "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-0",
-     "task": "ist oder sind?",
-     "prompt": "Der Esel ___ im Stall.",
-     "say": "Der Esel … im Stall. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "ist",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-1",
-     "task": "ist oder sind?",
-     "prompt": "Die Tomaten ___ rot.",
-     "say": "Die Tomaten … rot. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "sind",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-2",
-     "task": "ist oder sind?",
-     "prompt": "Mama ___ im Auto.",
-     "say": "Mama … im Auto. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "ist",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-3",
-     "task": "ist oder sind?",
-     "prompt": "Tim und Mia ___ am Meer.",
-     "say": "Tim und Mia … am Meer. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "sind",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-4",
-     "task": "ist oder sind?",
-     "prompt": "Der Teller ___ leer.",
-     "say": "Der Teller … leer. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "ist",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-5",
-     "task": "ist oder sind?",
-     "prompt": "Die Tiger ___ im Zoo.",
-     "say": "Die Tiger … im Zoo. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "sind",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-6",
-     "task": "ist oder sind?",
-     "prompt": "Oma ___ müde.",
-     "say": "Oma … müde. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "ist",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-7",
-     "task": "ist oder sind?",
-     "prompt": "Die Rosen ___ im Garten.",
-     "say": "Die Rosen … im Garten. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "sind",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-8",
-     "task": "ist oder sind?",
-     "prompt": "Lea ___ am Tor.",
-     "say": "Lea … am Tor. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "ist",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-is-9",
-     "task": "ist oder sind?",
-     "prompt": "Die Melonen ___ reif.",
-     "say": "Die Melonen … reif. Ist oder sind?",
-     "options": [
-      "ist",
-      "sind"
-     ],
-     "keepOrder": true,
-     "answer": "sind",
-     "bigOptions": true,
-     "explain": "Einer: ist. Mehrere: sind."
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Silben lesen 1",
@@ -918,121 +527,8 @@
      ],
      "answer": "🌹",
      "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-esel",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "E · sel",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🦉",
-      "🫏",
-      "🍄"
-     ],
-     "answer": "🫏",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-mama",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Ma · ma",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "👩",
-      "🛷",
-      "🧹"
-     ],
-     "answer": "👩",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-tasse",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Tas · se",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🐟",
-      "☕",
-      "🧹"
-     ],
-     "answer": "☕",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-melone",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Me · lo · ne",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🍉",
-      "🍇",
-      "🍐"
-     ],
-     "answer": "🍉",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-tulpe",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Tul · pe",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🌷",
-      "🦔",
-      "🍪"
-     ],
-     "answer": "🌷",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-laterne",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "La · ter · ne",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🐱",
-      "🍫",
-      "🏮"
-     ],
-     "answer": "🏮",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-mantel",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Man · tel",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🎂",
-      "🧥",
-      "🎒"
-     ],
-     "answer": "🧥",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-lolli",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Lol · li",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🥤",
-      "🛷",
-      "🍭"
-     ],
-     "answer": "🍭",
-     "picOptions": true
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Silben lesen 2",
@@ -1163,135 +659,8 @@
      ],
      "answer": "🔍",
      "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-banane",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Ba · na · ne",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🐝",
-      "🍓",
-      "🍌"
-     ],
-     "answer": "🍌",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-regenbogen",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Re · gen · bo · gen",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🥣",
-      "🌈",
-      "🚜"
-     ],
-     "answer": "🌈",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-trompete",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Trom · pe · te",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🛷",
-      "🎺",
-      "🕯️"
-     ],
-     "answer": "🎺",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-kaese",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Kä · se",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "📷",
-      "🧀",
-      "🛏️"
-     ],
-     "answer": "🧀",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-kamera",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Ka · me · ra",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "📻",
-      "🦋",
-      "📷"
-     ],
-     "answer": "📷",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-kuerbis",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Kür · bis",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🎃",
-      "👄",
-      "👩"
-     ],
-     "answer": "🎃",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-schokolade",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Scho · ko · la · de",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🍫",
-      "🧹",
-      "🐿️"
-     ],
-     "answer": "🍫",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-brezel",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Bre · zel",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "📷",
-      "🥨",
-      "🧥"
-     ],
-     "answer": "🥨",
-     "picOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-sl-radio",
-     "task": "Lies Silbe für Silbe. Welches Bild passt?",
-     "prompt": "Ra · di · o",
-     "say": "Lies Silbe für Silbe. Welches Bild passt?",
-     "options": [
-      "🧹",
-      "☎️",
-      "📻"
-     ],
-     "answer": "📻",
-     "picOptions": true
     }
-   ],
-   "draw": 9
+   ]
   },
   {
    "title": "Welcher Satz passt?",
@@ -1478,7 +847,700 @@
       "Das Eis ist lecker."
      ],
      "answer": "Die Maus ist klein."
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "k1-le-foto",
+     "task": "Schreib diese Wörter in dein Heft: Oma, Mama, Lama, Mimi, Momo.",
+     "say": "Schreib diese Wörter in dein Heft: Oma, Mama, Lama, Mimi und Momo.",
+     "show": [
+      "Oma",
+      "Mama",
+      "Lama",
+      "Mimi",
+      "Momo"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  },
+  {
+   "title": "Lesen 1 · Extra",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-le-esel",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Esel",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🫏",
+      "🌷",
+      "🏮"
+     ],
+     "answer": "🫏",
+     "picOptions": true
     },
+    {
+     "kind": "choice",
+     "id": "k1x-le-mama",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Mama",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "👩",
+      "🪡",
+      "🐷"
+     ],
+     "answer": "👩",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-tasse",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Tasse",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐟",
+      "☕",
+      "🏫"
+     ],
+     "answer": "☕",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-arm",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Arm",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🦋",
+      "🐝",
+      "💪"
+     ],
+     "answer": "💪",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-melone",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Melone",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🍉",
+      "🌈",
+      "🥤"
+     ],
+     "answer": "🍉",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-lupe",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Lupe",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐶",
+      "💪",
+      "🔍"
+     ],
+     "answer": "🔍",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-rakete",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Rakete",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🚀",
+      "🐝",
+      "🍞"
+     ],
+     "answer": "🚀",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-ohr",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Ohr",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🕯️",
+      "⛄",
+      "👂"
+     ],
+     "answer": "👂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-tiger",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Tiger",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐝",
+      "🐯",
+      "🔍"
+     ],
+     "answer": "🐯",
+     "picOptions": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Lesen 2 · Extra",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-le-salz",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Salz",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "💪",
+      "🦵",
+      "🧂"
+     ],
+     "answer": "🧂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-erde",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Erde",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🌍",
+      "🏮",
+      "🌷"
+     ],
+     "answer": "🌍",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-roboter",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Roboter",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "📷",
+      "🍞",
+      "🤖"
+     ],
+     "answer": "🤖",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-telefon",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Telefon",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐶",
+      "🐿️",
+      "☎️"
+     ],
+     "answer": "☎️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-tulpe",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Tulpe",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🌷",
+      "🍐",
+      "🐮"
+     ],
+     "answer": "🌷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-laterne",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Laterne",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🏮",
+      "🎂",
+      "🐝"
+     ],
+     "answer": "🏮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-mantel",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Mantel",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🪁",
+      "🧥",
+      "🍉"
+     ],
+     "answer": "🧥",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-le-lolli",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Lolli",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🥁",
+      "🍭",
+      "👂"
+     ],
+     "answer": "🍭",
+     "picOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "ist oder sind · Extra",
+   "icon": "👥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-is-0",
+     "task": "ist oder sind?",
+     "prompt": "Der Esel ___ im Stall.",
+     "say": "Der Esel … im Stall. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "ist",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-1",
+     "task": "ist oder sind?",
+     "prompt": "Die Tomaten ___ rot.",
+     "say": "Die Tomaten … rot. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "sind",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-2",
+     "task": "ist oder sind?",
+     "prompt": "Mama ___ im Auto.",
+     "say": "Mama … im Auto. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "ist",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-3",
+     "task": "ist oder sind?",
+     "prompt": "Tim und Mia ___ am Meer.",
+     "say": "Tim und Mia … am Meer. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "sind",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-4",
+     "task": "ist oder sind?",
+     "prompt": "Der Teller ___ leer.",
+     "say": "Der Teller … leer. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "ist",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-5",
+     "task": "ist oder sind?",
+     "prompt": "Die Tiger ___ im Zoo.",
+     "say": "Die Tiger … im Zoo. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "sind",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-6",
+     "task": "ist oder sind?",
+     "prompt": "Oma ___ müde.",
+     "say": "Oma … müde. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "ist",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-7",
+     "task": "ist oder sind?",
+     "prompt": "Die Rosen ___ im Garten.",
+     "say": "Die Rosen … im Garten. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "sind",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-8",
+     "task": "ist oder sind?",
+     "prompt": "Lea ___ am Tor.",
+     "say": "Lea … am Tor. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "ist",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-is-9",
+     "task": "ist oder sind?",
+     "prompt": "Die Melonen ___ reif.",
+     "say": "Die Melonen … reif. Ist oder sind?",
+     "options": [
+      "ist",
+      "sind"
+     ],
+     "keepOrder": true,
+     "answer": "sind",
+     "bigOptions": true,
+     "explain": "Einer: ist. Mehrere: sind."
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Silben lesen 1 · Extra",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-sl-esel",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "E · sel",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🦉",
+      "🫏",
+      "🍄"
+     ],
+     "answer": "🫏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-mama",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Ma · ma",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "👩",
+      "🛷",
+      "🧹"
+     ],
+     "answer": "👩",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-tasse",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Tas · se",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🐟",
+      "☕",
+      "🧹"
+     ],
+     "answer": "☕",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-melone",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Me · lo · ne",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🍉",
+      "🍇",
+      "🍐"
+     ],
+     "answer": "🍉",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-tulpe",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Tul · pe",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🌷",
+      "🦔",
+      "🍪"
+     ],
+     "answer": "🌷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-laterne",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "La · ter · ne",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🐱",
+      "🍫",
+      "🏮"
+     ],
+     "answer": "🏮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-mantel",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Man · tel",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🎂",
+      "🧥",
+      "🎒"
+     ],
+     "answer": "🧥",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-lolli",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Lol · li",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🥤",
+      "🛷",
+      "🍭"
+     ],
+     "answer": "🍭",
+     "picOptions": true
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Silben lesen 2 · Extra",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-sl-banane",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Ba · na · ne",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🐝",
+      "🍓",
+      "🍌"
+     ],
+     "answer": "🍌",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-regenbogen",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Re · gen · bo · gen",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🥣",
+      "🌈",
+      "🚜"
+     ],
+     "answer": "🌈",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-trompete",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Trom · pe · te",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🛷",
+      "🎺",
+      "🕯️"
+     ],
+     "answer": "🎺",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-kaese",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Kä · se",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "📷",
+      "🧀",
+      "🛏️"
+     ],
+     "answer": "🧀",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-kamera",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Ka · me · ra",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "📻",
+      "🦋",
+      "📷"
+     ],
+     "answer": "📷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-kuerbis",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Kür · bis",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🎃",
+      "👄",
+      "👩"
+     ],
+     "answer": "🎃",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-schokolade",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Scho · ko · la · de",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🍫",
+      "🧹",
+      "🐿️"
+     ],
+     "answer": "🍫",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-brezel",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Bre · zel",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "📷",
+      "🥨",
+      "🧥"
+     ],
+     "answer": "🥨",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-sl-radio",
+     "task": "Lies Silbe für Silbe. Welches Bild passt?",
+     "prompt": "Ra · di · o",
+     "say": "Lies Silbe für Silbe. Welches Bild passt?",
+     "options": [
+      "🧹",
+      "☎️",
+      "📻"
+     ],
+     "answer": "📻",
+     "picOptions": true
+    }
+   ],
+   "extra": 4
+  },
+  {
+   "title": "Welcher Satz passt? · Extra",
+   "icon": "🖼️",
+   "tasks": [
     {
      "kind": "choice",
      "id": "k1x-sz-0",
@@ -1662,32 +1724,7 @@
      "answer": "Der Lolli ist süß."
     }
    ],
-   "draw": 13
-  },
-  {
-   "title": "Ins Heft",
-   "icon": "✍️",
-   "tasks": [
-    {
-     "kind": "photo",
-     "id": "k1-le-foto",
-     "task": "Schreib diese Wörter in dein Heft: Oma, Mama, Lama, Mimi, Momo.",
-     "say": "Schreib diese Wörter in dein Heft: Oma, Mama, Lama, Mimi und Momo.",
-     "show": [
-      "Oma",
-      "Mama",
-      "Lama",
-      "Mimi",
-      "Momo"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Test",
-   "icon": "🏆",
-   "test": true,
-   "count": 12
+   "extra": 5
   }
  ]
 }

@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 56;
+const APP_VERSION = 57;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -113,7 +113,30 @@ function subjectsFor(pid) {
 }
 
 const isSchool = (u) => u.type === "schule";
-const unitIds = (u) => (isSchool(u) ? u.singles.map((q) => q.id) : u.words.map((w) => w.id));
+const unitIds = (u) => (isSchool(u) ? u.coreIds || u.singles.map((q) => q.id) : u.words.map((w) => w.id));
+// Extra-Lektionen ("extra": Nummer der Ausgangslektion) stehen in der Datei hinten (damit alte
+// Lektionsnummern und der Fortschritt bleiben), im Pfad und auf der Kachel aber direkt hinter ihrer Lektion.
+const isExtra = (l) => l && l.extra !== undefined;
+function pathOrder(u) {
+  const ls = lessonsOf(u);
+  const out = [];
+  ls.forEach((l, i) => {
+    if (isExtra(l)) return;
+    out.push(i);
+    ls.forEach((x, j) => { if (isExtra(x) && x.extra === i) out.push(j); });
+  });
+  return out;
+}
+function lessonOpen(pid, u, i) {
+  if (isTestUser() || i === 0) return true;
+  const l = lessonsOf(u)[i];
+  if (isExtra(l)) return store.lessonDone(pid, u.id, l.extra);
+  return store.lessonDone(pid, u.id, i - 1);
+}
+const hasNewExtras = (pid, u) => {
+  const ls = lessonsOf(u);
+  return ls.some(isExtra) && !ls.some((l, n) => isExtra(l) && store.lessonDone(pid, u.id, n));
+};
 const lessonsOf = (u) => (isSchool(u) ? u.lessons : LESSONS);
 
 function unitMastered(pid, unit) {
@@ -146,12 +169,12 @@ function showHome(subjectId = current.subject) {
         <h3 class="stage-title">${esc(st.title)}</h3>
         <div class="topics">
           ${st.units.map((u) => {
-            const nl = lessonsOf(u).length;
-            const done = lessonsOf(u).filter((_, n) => store.lessonDone(p.id, u.id, n)).length;
+            const order = isSchool(u) ? pathOrder(u) : lessonsOf(u).map((_, n) => n);
             return `<button class="topic" data-id="${u.id}" style="--c:${u.color}">
               ${unitMastered(p.id, u) ? `<span class="badge">🏆</span>` : ""}
+              ${isSchool(u) && hasNewExtras(p.id, u) ? `<span class="new-badge">Neu</span>` : ""}
               <span class="tname">${esc(u.title_de)}</span>
-              <span class="dots small-dots">${Array.from({ length: nl }, (_, n) => `<span class="dot ${n < done ? "on" : ""}"></span>`).join("")}</span>
+              <span class="dots small-dots">${order.map((n) => `<span class="dot ${store.lessonDone(p.id, u.id, n) ? "on" : ""}"></span>`).join("")}</span>
             </button>`;
           }).join("")}
         </div>
@@ -198,8 +221,10 @@ function showUnit(unitId) {
   const sub = content.subjects.find((x) => x.id === u.subject);
   const lessons = lessonsOf(u);
   // Nächste Lektion erst, wenn die vorherige geschafft ist (Schulfächer: mit Bestehensgrenze)
-  const isOpen = (i) => isTestUser() || i === 0 || store.lessonDone(pid, u.id, i - 1);
-  const cur = lessons.findIndex((_, i) => isOpen(i) && !store.lessonDone(pid, u.id, i));
+  const isOpen = (i) => (isSchool(u) ? lessonOpen(pid, u, i) : isTestUser() || i === 0 || store.lessonDone(pid, u.id, i - 1));
+  const order = isSchool(u) ? pathOrder(u) : lessons.map((_, i) => i);
+  const cur = order.find((i) => isOpen(i) && !store.lessonDone(pid, u.id, i)) ?? -1;
+  const lastCore = Math.max(...order.filter((i) => !isExtra(lessons[i])));
   // Pfad schlängelt sich wie eine Treppe nach links und rechts
   const sway = [0, -70, -105, -70, 0, 70, 105, 70];
   render(`
@@ -214,16 +239,17 @@ function showUnit(unitId) {
         <b>${esc(u.title_de)}</b>
       </div>
       <div class="path">
-        ${lessons.map((l, i) => {
+        ${order.map((i, k) => {
+          const l = lessons[i];
           const open = isOpen(i);
           const done = store.lessonDone(pid, u.id, i);
-          const last = i === lessons.length - 1;
+          const last = i === lastCore;
           const state = !open ? "locked" : i === cur ? "cur" : done ? "done" : "open";
           const sym = !open ? "🔒" : done ? "✓" : last ? "🏆" : "★";
-          return `<div class="step" style="--x:${sway[i % sway.length]}px">
+          return `<div class="step${isExtra(l) ? " extra-step" : ""}" style="--x:${sway[k % sway.length]}px">
             ${state === "cur" ? `<span class="go-bubble">${done ? "NOCHMAL" : i === 0 ? "LOS GEHT'S" : "WEITER"}</span>` : ""}
             <button class="node ${state}" data-i="${i}" ${open ? "" : "disabled"} aria-label="${esc(l.title)}">
-              <span class="node-pics">${sym}</span>
+              <span class="node-pics">${isExtra(l) && open && !done ? "💪" : sym}</span>
             </button>
             <span class="node-label">${esc(l.title)}</span>
           </div>`;
@@ -3041,7 +3067,7 @@ function showRewards(pid) {
 const PROBE_SIZE = 20;
 const PROBE_MIN_UNITS = 2;
 function unitComplete(pid, u) {
-  return lessonsOf(u).every((_, n) => store.lessonDone(pid, u.id, n));
+  return lessonsOf(u).every((l, n) => isExtra(l) || store.lessonDone(pid, u.id, n));
 }
 function probeUnits(pid, st) {
   return st.units.filter((u) => isSchool(u) && !u.frei && (isTestUser() || unitComplete(pid, u)));

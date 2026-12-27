@@ -388,8 +388,8 @@ units.append(("k1-zehnerzahlen.json", unit("m1-zehnerzahlen", "Extra: Zehnerzahl
 
 
 # ---------------- Mehr üben (2026-12-27) ----------------
-# Jede Übungslektion bekommt noch einmal so viele neue Beispiele dazu. In der App zieht
-# die Lektion dann jedes Mal "draw" Aufgaben aus dem Vorrat (alte Anzahl), also immer andere.
+# Jede Übungslektion bekommt bis zu zweimal so viele neue Beispiele dazu, als eigene
+# Extra-Lektionen hinten in der Einheit (siehe werkzeug/k1_extra.py).
 X = random.Random(2712)
 
 def xopts(ans, lo, hi, k=3):
@@ -660,12 +660,14 @@ for fn, u in units:
         key = lambda t: (t.get("task"), t.get("prompt"), t.get("vis"), t.get("answer"))
         seen = {key(t) for t in ts}
         ex = []
-        for t in more(fn, l["title"], len(ts) * 4):  # Vorrat, doppelte Aufgaben fallen weg
-            if key(t) not in seen and len(ex) < len(ts):
+        for t in more(fn, l["title"], len(ts) * 8):  # doppelte Aufgaben fallen weg
+            if key(t) not in seen and len(ex) < 2 * len(ts):
                 seen.add(key(t)); ex.append(t)
         if not ex: continue  # nichts Neues möglich (z. B. nur drei Geldscheine)
         l["tasks"] = ts + ex
-        l["draw"] = len(ts)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from k1_extra import make_extra_lessons
+    make_extra_lessons(u, lambda t: t["id"].startswith("m1x-"))
 
 os.makedirs(OUT, exist_ok=True)
 for fn, u in units:

@@ -1176,3 +1176,9 @@ html:has(body.zz-theme), body.zz-theme {
 /* Längere Lesetexte (Deutsch 2. Klasse): gut lesbar, linksbündig */
 .long-card .prompt-text { font-size: clamp(20px, 4.6vw, 28px); line-height: 1.5; text-align: left; font-weight: 600; }
 .rw-del { color: var(--bad); text-decoration: none; font-weight: 800; }
+
+/* Extra-Übungen 1. Klasse: "Neu" auf der Kachel, etwas kleinere Kreise im Pfad */
+.small-dots { flex-wrap: wrap; row-gap: 5px; max-width: 100%; }
+.new-badge { position: absolute; top: -9px; right: 10px; box-shadow: 0 2px 0 rgba(0,0,0,.15); background: var(--gold, #ffc93c); color: #3a2a00; font-size: 13px; font-weight: 800; padding: 3px 9px; border-radius: 999px; letter-spacing: .3px; }
+.topic .badge + .new-badge { right: 44px; }
+.extra-step .node { transform: scale(.82); }
