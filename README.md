@@ -51,6 +51,7 @@ Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pi
 ## Version 51
 
 - Zockzeit-Konto: Kommt ein neuer Stand von einem anderen Gerät (Online-Speicherung), wird der offene Kontostand sofort neu angezeigt.
+- Online-Speicherung: „Kein Internet“ erscheint nur noch, wenn das Gerät wirklich offline ist. Sonst steht der echte Grund da (z. B. Online-Speicher nicht erreichbar).
 
 ## Version 50
 
