@@ -51,6 +51,7 @@ Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pi
 ## Version 50
 
 - Diamanten auch für Wiederholungen: Jede richtig gelöste fällige Aufgabe aus der Lernkartei gibt 1 💎, höchstens 10 am Tag. So können Kinder weiter Diamanten verdienen, wenn alle Lektionen geschafft sind.
+- Neu beim Buchen: **+ Anton**. Eltern zählen die Lernzeit aus dem Anton-Verlauf zusammen und tragen sie ein; die App rechnet nach Kurs um (Voreinstellung 2 Anton-Minuten = 1 Minute Zockzeit, je Kind im Elternbereich einstellbar).
 - Oben im Profil stehen nur noch die Diamanten, die man ins Zockzeit-Konto tauschen kann (nicht mehr die Gesamtzahl).
 
 ## Version 49

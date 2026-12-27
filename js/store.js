@@ -249,6 +249,10 @@ export function zz(pid) {
 export function zzRate(pid) {
   return zz(pid).rate || ZZ_RATE_DEFAULT[pid] || { dia: 30, min: 15 };
 }
+export function zzAnton(pid) {
+  const v = Number(zz(pid).anton);
+  return v > 0 ? v : 0.5; // Voreinstellung: 2 Anton-Minuten = 1 Minute Zockzeit
+}
 export function zzInterest(pid) {
   const v = zz(pid).interest;
   return v === undefined ? 50 : Number(v);
