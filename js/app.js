@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 51;
+const APP_VERSION = 52;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -3360,7 +3360,7 @@ function gradesHtml() {
 // Alles, was ein Kind betrifft, in einem Kasten
 function childHtml(p) {
   const pr = store.profile(p.id);
-  return `<details class="psec child-sec" data-key="kid-${p.id}"><summary><h3>${p.id === "entdecker" ? "👧" : "👦"} ${esc(pname(p))} <span class="small">${pr.name ? `· ${p.title} ` : ""}· ⭐ ${store.totalStars(p.id)} · 💎 ${store.diamonds(p.id)}</span></h3></summary>
+  return `<details class="psec child-sec" data-key="kid-${p.id}"><summary><h3>${p.id === "entdecker" ? "👧" : "👦"} ${esc(pname(p))} <span class="small">${pr.name ? `· ${p.title} ` : ""}· ⭐ ${store.totalStars(p.id)} · 💎 ${store.zzDiamonds(p.id)} zum Tauschen</span></h3></summary>
     ${evalChild(p)}
     ${troubleChild(p)}
     ${rewardsChild(p)}
