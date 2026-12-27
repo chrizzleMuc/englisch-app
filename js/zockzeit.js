@@ -556,6 +556,7 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
   let who = new Set(pre.length ? pre : ctx.profiles.map((p) => p.id));
   let mode = startMode;
   let amount = 30;
+  let minEdited = false;
   const last = ctx.profiles.flatMap((p) => store.zz(p.id).book.filter((b) => !b.undone && !b.pending && (b.kind === "spiel" || b.kind === "gift" || b.kind === "anton")).map((b) => ({ ...b, pid: p.id }))).sort((a, b) => b.at - a.at)[0];
   page(`
     <div class="screen zz">
@@ -569,6 +570,7 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
         <p class="small" id="antoninfo" hidden></p>
         <div class="zz-chips" id="amt">${[5, 10, 15, 30, 45, 60].map((v) => `<button class="zz-chip" data-v="${v}">${v}</button>`).join("")}</div>
         <input class="input" id="own" inputmode="numeric" maxlength="4" placeholder="oder eigene Zahl">
+        <div class="zz-line" id="antonmin" hidden><span>Gutschreiben:</span><input class="input zz-num" id="amin" inputmode="numeric" maxlength="3"><span class="small">Min. (zum Auf- oder Abrunden änderbar)</span></div>
         <input class="input" id="why" maxlength="60" autocomplete="off">
         <p class="small pin-msg" id="msg"></p>
       </section>
@@ -587,19 +589,27 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
     const info = ctx.$("antoninfo");
     info.hidden = !isA;
     ctx.$("amt").hidden = isA;
+    ctx.$("antonmin").hidden = !isA;
+    if (isA && who.size > 1) who = new Set([[...who][0]]);
+    if (isA && !minEdited) ctx.$("amin").value = who.size ? antonMin([...who][0], amount) : "";
+    app.querySelectorAll("#who .zz-chip").forEach((c) => c.classList.toggle("on", who.has(c.dataset.p)));
     if (isA) info.textContent = [...who].map((p) => `${kidName(p)}: ${store.zzAnton(p)} ✓ = 1 Min. Zockzeit · heute schon ${antonToday(p)} ✓ eingetragen`).join(" · ");
     ctx.$("ok").textContent = isA
-      ? `Anton ${amount} ✓ → +${[...who].map((p) => antonMin(p, amount)).join(" / ")} Min. für ${n} buchen`
+      ? `Anton ${amount} ✓ → +${parseInt(ctx.$("amin").value, 10) || 0} Min. für ${kidName([...who][0] || "")} buchen`
       : `${mode === "gift" ? "+" : "−"}${amount} Min. für ${n} buchen`;
   };
   draw();
   ctx.on(".zz-tabs .zz-chip", "click", (e) => {
     mode = e.currentTarget.dataset.m;
+    minEdited = false;
     draw();
   });
   ctx.on("#who .zz-chip", "click", (e) => {
     const p = e.currentTarget.dataset.p;
-    who.has(p) ? who.delete(p) : who.add(p);
+    if (mode === "anton") {
+      who = new Set([p]);
+      minEdited = false;
+    } else who.has(p) ? who.delete(p) : who.add(p);
     draw();
   });
   ctx.on("#amt .zz-chip", "click", (e) => {
@@ -610,6 +620,11 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
   ctx.$("own").addEventListener("input", () => {
     const v = parseInt(ctx.$("own").value, 10);
     if (v > 0) amount = v;
+    minEdited = false;
+    draw();
+  });
+  ctx.$("amin").addEventListener("input", () => {
+    minEdited = true;
     draw();
   });
   ctx.$("back").onclick = back;
@@ -626,10 +641,12 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
         return `${kidName(p)} hat ${signed(st.balance)} Min. ` + (st.deal ? `Mit dem offenen Deal gehen höchstens noch ${max} Min.` : max ? `Ohne Vorschuss gehen höchstens ${max} Min.` : "Erst einen Vorschuss-Deal machen.");
       }).join(" "));
     }
-    for (const p of who) store.zzAdd(p, mode === "anton" ? { kind: "anton", n: amount, min: antonMin(p, amount), text: why || undefined } : { kind: mode, min: mode === "gift" ? amount : -amount, text: why || undefined });
+    const am = parseInt(ctx.$("amin").value, 10);
+    if (mode === "anton" && !(am >= 0 && am <= 300)) return (ctx.$("msg").textContent = "Bitte die Minuten als Zahl eingeben.");
+    for (const p of who) store.zzAdd(p, mode === "anton" ? { kind: "anton", n: amount, min: am, text: why || undefined } : { kind: mode, min: mode === "gift" ? amount : -amount, text: why || undefined });
     store.save();
     ctx.chime("pop");
-    showBook([...who], back, mode === "anton" ? `✅ Gebucht: Anton ${amount} ✓ für ${[...who].map(kidName).join(" und ")}.` : `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
+    showBook([...who], back, mode === "anton" ? `✅ Gebucht: Anton ${amount} ✓ = +${am} Min. für ${[...who].map(kidName).join(" und ")}.` : `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
   };
   if (ctx.$("undo")) ctx.$("undo").onclick = () => {
     if (!confirm("Letzte Buchung rückgängig machen?")) return;
