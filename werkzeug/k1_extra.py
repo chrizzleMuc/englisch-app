@@ -5,8 +5,9 @@
 # Sterne und Diamanten) gleich bleiben. Die App zeigt sie im Pfad direkt hinter ihrer Lektion.
 
 
-def make_extra_lessons(u, is_extra):
-    """u: Einheit; is_extra(task) -> True für neue Beispiele. Ändert u["lessons"]."""
+def make_extra_lessons(u, is_extra, one=False):
+    """u: Einheit; is_extra(task) -> True für neue Beispiele. Ändert u["lessons"].
+    one=True: alle neuen Aufgaben einer Lektion in einen Extra-Kreis (Sachthemen)."""
     core = [l for l in u["lessons"] if "extra" not in l]
     extras = []
     for i, l in enumerate(core):
@@ -17,11 +18,11 @@ def make_extra_lessons(u, is_extra):
         new = [t for t in ts if is_extra(t)]
         l["tasks"] = old
         if not new: continue
-        size = len(old)
+        size = len(new) if one else len(old)
         chunks = [new[k:k + size] for k in range(0, len(new), size)]
         if len(chunks) > 1 and len(chunks[-1]) < max(3, size // 2):
             rest = chunks.pop(); chunks[-1] += rest  # kleiner Rest kommt zur vorigen Extra-Lektion
-        chunks = [c for c in chunks if len(c) >= 4]  # zu wenig Neues: keine eigene Lektion
+        if not one: chunks = [c for c in chunks if len(c) >= 4]  # zu wenig Neues: keine eigene Lektion
         for k, c in enumerate(chunks):
             x = {"title": l["title"] + (" · Extra" if k == 0 else f" · Extra {k + 1}"), "icon": l.get("icon", "★"), "tasks": c, "extra": i}
             if l.get("mix"): x["mix"] = True

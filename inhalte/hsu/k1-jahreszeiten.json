@@ -425,6 +425,362 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Die vier Jahreszeiten · Extra",
+   "icon": "🌷",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Wann ist das? Tipp auf die richtige Jahreszeit!",
+     "groups": [
+      "🌷 Frühling",
+      "☀️ Sommer",
+      "🍂 Herbst",
+      "⛄ Winter"
+     ],
+     "items": [
+      {
+       "id": "h1x-jahr-drachen-steigen-lassen",
+       "pic": "🪁",
+       "text": "Drachen steigen lassen",
+       "group": "🍂 Herbst"
+      },
+      {
+       "id": "h1x-jahr-schwimmen-im-see",
+       "pic": "🏊",
+       "text": "Schwimmen im See",
+       "group": "☀️ Sommer"
+      },
+      {
+       "id": "h1x-jahr-schlittenfahren",
+       "pic": "🛷",
+       "text": "Schlittenfahren",
+       "group": "⛄ Winter"
+      },
+      {
+       "id": "h1x-jahr-blumen-bluehen",
+       "pic": "🌼",
+       "text": "Blumen blühen",
+       "group": "🌷 Frühling"
+      },
+      {
+       "id": "h1x-jahr-laub-faellt",
+       "pic": "🍂",
+       "text": "Laub fällt",
+       "group": "🍂 Herbst"
+      },
+      {
+       "id": "h1x-jahr-schneeflocke",
+       "pic": "❄️",
+       "text": "Schneeflocke",
+       "group": "⛄ Winter"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-wann-bauen-wir-einen-schneemann",
+     "task": "Wann bauen wir einen Schneemann?",
+     "prompt": "Wann bauen wir einen Schneemann?",
+     "options": [
+      "🌷",
+      "☀️",
+      "⛄"
+     ],
+     "answer": "⛄",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-wann-fallen-die-blaetter",
+     "task": "Wann fallen die Blätter?",
+     "prompt": "Wann fallen die Blätter?",
+     "options": [
+      "🌷",
+      "☀️",
+      "🍂"
+     ],
+     "answer": "🍂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-im-sommer-ist-es-meistens-heiss",
+     "task": "Stimmt das? Im Sommer ist es meistens heiß.",
+     "prompt": "Im Sommer ist es meistens heiß.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "☀️"
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Was kommt danach? · Extra",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "order",
+     "pics": true,
+     "id": "h1x-jahr-leg-die-jahreszeiten-der-reihe-nac",
+     "task": "Leg die Jahreszeiten der Reihe nach. Fang mit dem Sommer an!",
+     "tiles": [
+      "☀️",
+      "🍂",
+      "⛄",
+      "🌷"
+     ]
+    },
+    {
+     "kind": "order",
+     "pics": true,
+     "id": "h1x-jahr-leg-die-jahreszeiten-der-reihe-nac-2",
+     "task": "Leg die Jahreszeiten der Reihe nach. Fang mit dem Winter an!",
+     "tiles": [
+      "⛄",
+      "🌷",
+      "☀️",
+      "🍂"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-kommt-vor-dem-sommer",
+     "task": "Was kommt vor dem Sommer?",
+     "prompt": "Was kommt vor dem Sommer?",
+     "options": [
+      "🍂",
+      "⛄",
+      "🌷"
+     ],
+     "answer": "🌷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-kommt-vor-dem-winter",
+     "task": "Was kommt vor dem Winter?",
+     "prompt": "Was kommt vor dem Winter?",
+     "options": [
+      "🍂",
+      "🌷",
+      "☀️"
+     ],
+     "answer": "🍂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-ein-jahr-hat-vier-jahreszeiten",
+     "task": "Stimmt das? Ein Jahr hat vier Jahreszeiten.",
+     "prompt": "Ein Jahr hat vier Jahreszeiten.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "📅"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Das Wetter · Extra",
+   "icon": "🌦️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-tipp-auf-die-sonne",
+     "task": "Tipp auf die Sonne!",
+     "prompt": "Tipp auf die Sonne!",
+     "options": [
+      "🌧️",
+      "☀️",
+      "❄️"
+     ],
+     "answer": "☀️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-tipp-auf-die-wolke",
+     "task": "Tipp auf die Wolke!",
+     "prompt": "Tipp auf die Wolke!",
+     "options": [
+      "🌩️",
+      "☀️",
+      "☁️"
+     ],
+     "answer": "☁️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-es-ist-kalt-und-windig-was-ziehst-",
+     "task": "Es ist kalt und windig. Was ziehst du an?",
+     "prompt": "Es ist kalt und windig. Was ziehst du an?",
+     "options": [
+      "🧣",
+      "🩳",
+      "🩴"
+     ],
+     "answer": "🧣",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-die-sonne-scheint-sehr-hell-was-se",
+     "task": "Die Sonne scheint sehr hell. Was setzt du auf?",
+     "prompt": "Die Sonne scheint sehr hell. Was setzt du auf?",
+     "options": [
+      "🕶️",
+      "🧣",
+      "🧤"
+     ],
+     "answer": "🕶️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-es-gewittert-wo-bist-du-sicher",
+     "task": "Es gewittert. Wo bist du sicher?",
+     "prompt": "Es gewittert. Wo bist du sicher?",
+     "options": [
+      "🏊",
+      "🌳",
+      "🏠"
+     ],
+     "answer": "🏠",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-nach-dem-regen-sieht-man-manchmal-",
+     "task": "Stimmt das? Nach dem Regen sieht man manchmal einen Regenbogen.",
+     "prompt": "Nach dem Regen sieht man manchmal einen Regenbogen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌈"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-schnee-ist-warm",
+     "task": "Stimmt das? Schnee ist warm.",
+     "prompt": "Schnee ist warm.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "❄️"
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Feste im Jahr · Extra",
+   "icon": "🎄",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-gehoert-zu-ostern",
+     "task": "Was gehört zu Ostern?",
+     "prompt": "Was gehört zu Ostern?",
+     "options": [
+      "🥚",
+      "🎄",
+      "🏮"
+     ],
+     "answer": "🥚",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-gehoert-zu-weihnachten",
+     "task": "Was gehört zu Weihnachten?",
+     "prompt": "Was gehört zu Weihnachten?",
+     "options": [
+      "🐣",
+      "🎁",
+      "🎭"
+     ],
+     "answer": "🎁",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-gehoert-zu-sankt-martin",
+     "task": "Was gehört zu Sankt Martin?",
+     "prompt": "Was gehört zu Sankt Martin?",
+     "options": [
+      "🎂",
+      "🏮",
+      "🐰"
+     ],
+     "answer": "🏮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-was-gehoert-zu-halloween",
+     "task": "Was gehört zu Halloween?",
+     "prompt": "Was gehört zu Halloween?",
+     "options": [
+      "🎄",
+      "🎃",
+      "🐣"
+     ],
+     "answer": "🎃",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-am-geburtstag-gibt-es-oft-einen-ku",
+     "task": "Stimmt das? Am Geburtstag gibt es oft einen Kuchen.",
+     "prompt": "Am Geburtstag gibt es oft einen Kuchen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🎂"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-jahr-weihnachten-ist-im-sommer",
+     "task": "Stimmt das? Weihnachten ist im Sommer.",
+     "prompt": "Weihnachten ist im Sommer.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🎄"
+    }
+   ],
+   "extra": 3,
+   "mix": true
   }
  ]
 }
