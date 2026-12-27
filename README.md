@@ -48,13 +48,17 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
-## Version 52
+## Version 53
 
 - Schnellerer Start: Alle Lektionen werden gleichzeitig geladen statt nacheinander.
 - Die Startseite erscheint sofort, der Online-Abgleich läuft im Hintergrund. Nur beim allerersten Start auf einem Gerät wartet sie kurz darauf (sonst stimmen die Diamanten im Zockzeit-Konto nicht).
 - Updates laden nur noch geänderte Dateien statt aller rund 640. Beim normalen Öffnen wird nichts mehr nachgeladen.
 - Kommt ein Update mitten in einer Lektion, startet die App erst beim nächsten Wechsel zur Profilauswahl neu.
 - Herunterwischen lädt die App nicht mehr versehentlich neu.
+
+## Version 52
+
+- Elternbereich zeigt beim Kind die eintauschbaren Diamanten statt der Gesamtzahl.
 
 ## Version 51
 
