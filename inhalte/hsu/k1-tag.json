@@ -260,6 +260,290 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Morgens, mittags, abends · Extra",
+   "icon": "🌅",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Wann machst du das? Morgens, mittags oder abends?",
+     "groups": [
+      "🌅 morgens",
+      "☀️ mittags",
+      "🌙 abends"
+     ],
+     "items": [
+      {
+       "id": "h1x-tag-aufstehen",
+       "pic": "⏰",
+       "text": "aufstehen",
+       "group": "🌅 morgens"
+      },
+      {
+       "id": "h1x-tag-zaehne-putzen-und-anziehen",
+       "pic": "🪥",
+       "text": "Zähne putzen und anziehen",
+       "group": "🌅 morgens"
+      },
+      {
+       "id": "h1x-tag-mittagessen",
+       "pic": "🍽️",
+       "text": "Mittagessen",
+       "group": "☀️ mittags"
+      },
+      {
+       "id": "h1x-tag-schlafanzug-anziehen",
+       "pic": "🛏️",
+       "text": "Schlafanzug anziehen",
+       "group": "🌙 abends"
+      },
+      {
+       "id": "h1x-tag-mond-scheint",
+       "pic": "🌙",
+       "text": "Mond scheint",
+       "group": "🌙 abends"
+      },
+      {
+       "id": "h1x-tag-schulbus-fahren",
+       "pic": "🚌",
+       "text": "Schulbus fahren",
+       "group": "🌅 morgens"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-abends-wird-es-dunkel",
+     "task": "Stimmt das? Abends wird es dunkel.",
+     "prompt": "Abends wird es dunkel.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌙"
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Was kommt zuerst? · Extra",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "order",
+     "pics": true,
+     "id": "h1x-tag-am-abend-leg-die-bilder-der-reihe-",
+     "task": "Am Abend: Leg die Bilder der Reihe nach!",
+     "tiles": [
+      "🍽️",
+      "🪥",
+      "🛏️"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-was-machst-du-bevor-du-zur-schule-",
+     "task": "Was machst du, bevor du zur Schule gehst?",
+     "prompt": "Was machst du, bevor du zur Schule gehst?",
+     "options": [
+      "🛏️",
+      "🎒",
+      "🌙"
+     ],
+     "answer": "🎒",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-was-machst-du-gleich-nach-dem-aufs",
+     "task": "Was machst du gleich nach dem Aufstehen?",
+     "prompt": "Was machst du gleich nach dem Aufstehen?",
+     "options": [
+      "🪥",
+      "🛏️",
+      "🌙"
+     ],
+     "answer": "🪥",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-was-kommt-nach-dem-morgen",
+     "task": "Was kommt nach dem Morgen?",
+     "prompt": "Was kommt nach dem Morgen?",
+     "options": [
+      "☀️",
+      "🌙",
+      "🌅"
+     ],
+     "answer": "☀️",
+     "picOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Die Woche · Extra",
+   "icon": "📅",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-tag-wie-viele-tage-hat-das-wochenende",
+     "task": "Wie viele Tage hat das Wochenende?",
+     "prompt": "Wie viele Tage hat das Wochenende?",
+     "options": [
+      "7️⃣",
+      "2️⃣",
+      "5️⃣"
+     ],
+     "answer": "2️⃣",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-an-wie-vielen-tagen-ist-schule",
+     "task": "An wie vielen Tagen ist Schule?",
+     "prompt": "An wie vielen Tagen ist Schule?",
+     "options": [
+      "5️⃣",
+      "2️⃣",
+      "7️⃣"
+     ],
+     "answer": "5️⃣",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-nach-dem-montag-kommt-der-dienstag",
+     "task": "Stimmt das? Nach dem Montag kommt der Dienstag.",
+     "prompt": "Nach dem Montag kommt der Dienstag.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "📅"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-der-sonntag-ist-ein-schultag",
+     "task": "Stimmt das? Der Sonntag ist ein Schultag.",
+     "prompt": "Der Sonntag ist ein Schultag.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🏫"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-samstag-und-sonntag-sind-das-woche",
+     "task": "Stimmt das? Samstag und Sonntag sind das Wochenende.",
+     "prompt": "Samstag und Sonntag sind das Wochenende.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🎉"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-nach-der-nacht-kommt-der-morgen",
+     "task": "Stimmt das? Nach der Nacht kommt der Morgen.",
+     "prompt": "Nach der Nacht kommt der Morgen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌅"
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Früher und heute · Extra",
+   "icon": "👵",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "War das früher oder ist das heute?",
+     "groups": [
+      "👵 früher",
+      "🧒 heute"
+     ],
+     "items": [
+      {
+       "id": "h1x-tag-brief-mit-der-feder-schreiben",
+       "pic": "🖋️",
+       "text": "Brief mit der Feder schreiben",
+       "group": "👵 früher"
+      },
+      {
+       "id": "h1x-tag-tablet",
+       "pic": "📱",
+       "text": "Tablet",
+       "group": "🧒 heute"
+      },
+      {
+       "id": "h1x-tag-kutsche-mit-pferd",
+       "pic": "🐴",
+       "text": "Kutsche mit Pferd",
+       "group": "👵 früher"
+      },
+      {
+       "id": "h1x-tag-bus",
+       "pic": "🚌",
+       "text": "Bus",
+       "group": "🧒 heute"
+      },
+      {
+       "id": "h1x-tag-wasser-vom-brunnen-holen",
+       "pic": "🪣",
+       "text": "Wasser vom Brunnen holen",
+       "group": "👵 früher"
+      },
+      {
+       "id": "h1x-tag-wasser-aus-der-dusche",
+       "pic": "🚿",
+       "text": "Wasser aus der Dusche",
+       "group": "🧒 heute"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tag-frueher-gab-es-noch-keine-handys",
+     "task": "Stimmt das? Früher gab es noch keine Handys.",
+     "prompt": "Früher gab es noch keine Handys.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "📱"
+    }
+   ],
+   "extra": 3
   }
  ]
 }

@@ -387,6 +387,380 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Wo lebt das Tier? · Extra",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Wo lebt das Tier? Tipp auf das richtige Bild!",
+     "groups": [
+      "🏠 Zuhause",
+      "🚜 Bauernhof",
+      "🌲 Wald"
+     ],
+     "items": [
+      {
+       "id": "h1x-tiere-kaninchen",
+       "pic": "🐰",
+       "text": "Kaninchen",
+       "group": "🏠 Zuhause"
+      },
+      {
+       "id": "h1x-tiere-pferd",
+       "pic": "🐴",
+       "text": "Pferd",
+       "group": "🚜 Bauernhof"
+      },
+      {
+       "id": "h1x-tiere-igel",
+       "pic": "🦔",
+       "text": "Igel",
+       "group": "🌲 Wald"
+      },
+      {
+       "id": "h1x-tiere-wellensittich",
+       "pic": "🐦",
+       "text": "Wellensittich",
+       "group": "🏠 Zuhause"
+      },
+      {
+       "id": "h1x-tiere-ente",
+       "pic": "🦆",
+       "text": "Ente",
+       "group": "🚜 Bauernhof"
+      },
+      {
+       "id": "h1x-tiere-wolf",
+       "pic": "🐺",
+       "text": "Wolf",
+       "group": "🌲 Wald"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-welches-tier-lebt-im-wald",
+     "task": "Welches Tier lebt im Wald?",
+     "prompt": "Welches Tier lebt im Wald?",
+     "options": [
+      "🦊",
+      "🐄",
+      "🐹"
+     ],
+     "answer": "🦊",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-welches-tier-lebt-auf-dem-bauernho",
+     "task": "Welches Tier lebt auf dem Bauernhof?",
+     "prompt": "Welches Tier lebt auf dem Bauernhof?",
+     "options": [
+      "🐷",
+      "🦉",
+      "🦌"
+     ],
+     "answer": "🐷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-der-fisch-lebt-im-wasser",
+     "task": "Stimmt das? Der Fisch lebt im Wasser.",
+     "prompt": "Der Fisch lebt im Wasser.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐟"
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Was gibt uns das Tier? · Extra",
+   "icon": "🥛",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-legt-das-huhn",
+     "task": "Was legt das Huhn?",
+     "prompt": "Was legt das Huhn?",
+     "options": [
+      "🥚",
+      "🧶",
+      "🥛"
+     ],
+     "answer": "🥚",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-macht-die-biene-fuer-uns",
+     "task": "Was macht die Biene für uns?",
+     "prompt": "Was macht die Biene für uns?",
+     "options": [
+      "🧀",
+      "🍯",
+      "🥚"
+     ],
+     "answer": "🍯",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-woraus-macht-man-kaese",
+     "task": "Woraus macht man Käse?",
+     "prompt": "Woraus macht man Käse?",
+     "options": [
+      "🍯",
+      "🥛",
+      "🥚"
+     ],
+     "answer": "🥛",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-bekommen-wir-vom-schaf",
+     "task": "Was bekommen wir vom Schaf?",
+     "prompt": "Was bekommen wir vom Schaf?",
+     "options": [
+      "🥛",
+      "🧶",
+      "🍯"
+     ],
+     "answer": "🧶",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-das-fohlen-ist-das-kind-vom-pferd",
+     "task": "Stimmt das? Das Fohlen ist das Kind vom Pferd.",
+     "prompt": "Das Fohlen ist das Kind vom Pferd.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐴"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-das-ferkel-ist-das-kind-vom-huhn",
+     "task": "Stimmt das? Das Ferkel ist das Kind vom Huhn.",
+     "prompt": "Das Ferkel ist das Kind vom Huhn.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐔"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-das-lamm-ist-das-kind-vom-schaf",
+     "task": "Stimmt das? Das Lamm ist das Kind vom Schaf.",
+     "prompt": "Das Lamm ist das Kind vom Schaf.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐑"
+    }
+   ],
+   "extra": 1,
+   "mix": true
+  },
+  {
+   "title": "Was frisst das Tier? · Extra",
+   "icon": "🥕",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-frisst-die-katze-gern",
+     "task": "Was frisst die Katze gern?",
+     "prompt": "Was frisst die Katze gern?",
+     "options": [
+      "🍫",
+      "🍭",
+      "🐟"
+     ],
+     "answer": "🐟",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-frisst-das-pferd-gern",
+     "task": "Was frisst das Pferd gern?",
+     "prompt": "Was frisst das Pferd gern?",
+     "options": [
+      "🥕",
+      "🍕",
+      "🍖"
+     ],
+     "answer": "🥕",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-frisst-der-igel-gern",
+     "task": "Was frisst der Igel gern?",
+     "prompt": "Was frisst der Igel gern?",
+     "options": [
+      "🐛",
+      "🍕",
+      "🍫"
+     ],
+     "answer": "🐛",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-knabbert-der-hamster-gern",
+     "task": "Was knabbert der Hamster gern?",
+     "prompt": "Was knabbert der Hamster gern?",
+     "options": [
+      "🌰",
+      "🍬",
+      "🍟"
+     ],
+     "answer": "🌰",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-hunde-duerfen-viel-schokolade-fres",
+     "task": "Stimmt das? Hunde dürfen viel Schokolade fressen.",
+     "prompt": "Hunde dürfen viel Schokolade fressen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍫"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-die-kuh-frisst-gras-und-heu",
+     "task": "Stimmt das? Die Kuh frisst Gras und Heu.",
+     "prompt": "Die Kuh frisst Gras und Heu.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐄"
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Tiere im Winter · Extra",
+   "icon": "🦔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-wer-sammelt-im-herbst-nuesse",
+     "task": "Wer sammelt im Herbst Nüsse?",
+     "prompt": "Wer sammelt im Herbst Nüsse?",
+     "options": [
+      "🐿️",
+      "🐄",
+      "🐟"
+     ],
+     "answer": "🐿️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-wer-schlaeft-im-winter-in-einem-la",
+     "task": "Wer schläft im Winter in einem Laubhaufen?",
+     "prompt": "Wer schläft im Winter in einem Laubhaufen?",
+     "options": [
+      "🦔",
+      "🐔",
+      "🐶"
+     ],
+     "answer": "🦔",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-was-kannst-du-im-winter-den-voegel",
+     "task": "Was kannst du im Winter den Vögeln geben?",
+     "prompt": "Was kannst du im Winter den Vögeln geben?",
+     "options": [
+      "🍬",
+      "🍕",
+      "🌰"
+     ],
+     "answer": "🌰",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-der-baer-haelt-im-winter-winterruh",
+     "task": "Stimmt das? Der Bär hält im Winter Winterruhe in seiner Höhle.",
+     "prompt": "Der Bär hält im Winter Winterruhe in seiner Höhle.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐻"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-im-winter-finden-tiere-draussen-vi",
+     "task": "Stimmt das? Im Winter finden Tiere draußen viel Futter.",
+     "prompt": "Im Winter finden Tiere draußen viel Futter.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "❄️"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-tiere-manche-voegel-fliegen-im-herbst-in",
+     "task": "Stimmt das? Manche Vögel fliegen im Herbst in den Süden.",
+     "prompt": "Manche Vögel fliegen im Herbst in den Süden.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🐦"
+    }
+   ],
+   "extra": 3,
+   "mix": true
   }
  ]
 }

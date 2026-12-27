@@ -376,6 +376,375 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Wie fühlt sich das Kind? · Extra",
+   "icon": "😀",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-lachende-gesicht",
+     "task": "Tipp auf das lachende Gesicht!",
+     "prompt": "Tipp auf das lachende Gesicht!",
+     "options": [
+      "😢",
+      "😂",
+      "😴"
+     ],
+     "answer": "😂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-gesicht-das-weint",
+     "task": "Tipp auf das Gesicht, das weint!",
+     "prompt": "Tipp auf das Gesicht, das weint!",
+     "options": [
+      "😢",
+      "😮",
+      "😀"
+     ],
+     "answer": "😢",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-schlafende-gesicht",
+     "task": "Tipp auf das schlafende Gesicht!",
+     "prompt": "Tipp auf das schlafende Gesicht!",
+     "options": [
+      "😴",
+      "😠",
+      "😀"
+     ],
+     "answer": "😴",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-verliebte-gesicht",
+     "task": "Tipp auf das verliebte Gesicht!",
+     "prompt": "Tipp auf das verliebte Gesicht!",
+     "options": [
+      "😠",
+      "😍",
+      "😢"
+     ],
+     "answer": "😍",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-gesicht-das-staunt",
+     "task": "Tipp auf das Gesicht, das staunt!",
+     "prompt": "Tipp auf das Gesicht, das staunt!",
+     "options": [
+      "😴",
+      "😮",
+      "😢"
+     ],
+     "answer": "😮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-tipp-auf-das-gesicht-das-sich-aerg",
+     "task": "Tipp auf das Gesicht, das sich ärgert!",
+     "prompt": "Tipp auf das Gesicht, das sich ärgert!",
+     "options": [
+      "😠",
+      "😴",
+      "😊"
+     ],
+     "answer": "😠",
+     "picOptions": true
+    }
+   ],
+   "extra": 0,
+   "mix": true
+  },
+  {
+   "title": "Wie fühlst du dich? · Extra",
+   "icon": "💬",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-du-hast-geburtstag-wie-fuehlst-du-",
+     "task": "Du hast Geburtstag. Wie fühlst du dich?",
+     "prompt": "Du hast Geburtstag. Wie fühlst du dich?",
+     "options": [
+      "😢",
+      "😀",
+      "😠"
+     ],
+     "answer": "😀",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-dein-freund-zieht-weg-wie-fuehlst-",
+     "task": "Dein Freund zieht weg. Wie fühlst du dich?",
+     "prompt": "Dein Freund zieht weg. Wie fühlst du dich?",
+     "options": [
+      "😢",
+      "😀",
+      "😴"
+     ],
+     "answer": "😢",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-jemand-macht-dein-bild-kaputt-wie-",
+     "task": "Jemand macht dein Bild kaputt. Wie fühlst du dich?",
+     "prompt": "Jemand macht dein Bild kaputt. Wie fühlst du dich?",
+     "options": [
+      "😠",
+      "😴",
+      "😀"
+     ],
+     "answer": "😠",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-du-hast-lange-gespielt-und-bist-se",
+     "task": "Du hast lange gespielt und bist sehr müde. Wie fühlst du dich?",
+     "prompt": "Du hast lange gespielt und bist sehr müde. Wie fühlst du dich?",
+     "options": [
+      "😴",
+      "😮",
+      "😠"
+     ],
+     "answer": "😴",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-im-dunkeln-knackt-es-laut-wie-fueh",
+     "task": "Im Dunkeln knackt es laut. Wie fühlst du dich vielleicht?",
+     "prompt": "Im Dunkeln knackt es laut. Wie fühlst du dich vielleicht?",
+     "options": [
+      "😴",
+      "😀",
+      "😱"
+     ],
+     "answer": "😱",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wenn-ich-traurig-bin-kann-ich-es-j",
+     "task": "Stimmt das? Wenn ich traurig bin, kann ich es jemandem erzählen.",
+     "prompt": "Wenn ich traurig bin, kann ich es jemandem erzählen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💬"
+    }
+   ],
+   "extra": 1,
+   "mix": true
+  },
+  {
+   "title": "Regeln in der Klasse · Extra",
+   "icon": "🏫",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-rufen-alle-laut-durcheinander",
+     "task": "Stimmt das? Wir rufen alle laut durcheinander.",
+     "prompt": "Wir rufen alle laut durcheinander.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🗣️"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-helfen-einander",
+     "task": "Stimmt das? Wir helfen einander.",
+     "prompt": "Wir helfen einander.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🤝"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-gehen-leise-in-die-pause",
+     "task": "Stimmt das? Wir gehen leise in die Pause.",
+     "prompt": "Wir gehen leise in die Pause.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🚶"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-nehmen-anderen-die-stifte-weg",
+     "task": "Stimmt das? Wir nehmen anderen die Stifte weg.",
+     "prompt": "Wir nehmen anderen die Stifte weg.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "✏️"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-sagen-bitte-und-danke",
+     "task": "Stimmt das? Wir sagen bitte und danke.",
+     "prompt": "Wir sagen bitte und danke.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🙏"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-werfen-muell-auf-den-boden",
+     "task": "Stimmt das? Wir werfen Müll auf den Boden.",
+     "prompt": "Wir werfen Müll auf den Boden.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🧹"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wenn-die-lehrerin-spricht-sind-wir",
+     "task": "Stimmt das? Wenn die Lehrerin spricht, sind wir leise.",
+     "prompt": "Wenn die Lehrerin spricht, sind wir leise.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🧑‍🏫"
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Streit lösen · Extra",
+   "icon": "🤝",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-du-hast-jemandem-weh-getan-was-sag",
+     "task": "Du hast jemandem weh getan. Was sagst du?",
+     "prompt": "Du hast jemandem weh getan. Was sagst du?",
+     "options": [
+      "👊",
+      "🙏",
+      "😂"
+     ],
+     "answer": "🙏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-ihr-wollt-beide-das-gleiche-spiel-",
+     "task": "Ihr wollt beide das gleiche Spiel. Was hilft?",
+     "prompt": "Ihr wollt beide das gleiche Spiel. Was hilft?",
+     "options": [
+      "👊",
+      "😠",
+      "🤝"
+     ],
+     "answer": "🤝",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-beim-streit-hoeren-wir-einander-zu",
+     "task": "Stimmt das? Beim Streit hören wir einander zu.",
+     "prompt": "Beim Streit hören wir einander zu.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "👂"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wer-staerker-ist-hat-immer-recht",
+     "task": "Stimmt das? Wer stärker ist, hat immer recht.",
+     "prompt": "Wer stärker ist, hat immer recht.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💪"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-wir-koennen-uns-abwechseln",
+     "task": "Stimmt das? Wir können uns abwechseln.",
+     "prompt": "Wir können uns abwechseln.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🔁"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-gefuehle-ich-lache-das-andere-kind-aus",
+     "task": "Stimmt das? Ich lache das andere Kind aus.",
+     "prompt": "Ich lache das andere Kind aus.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "😂"
+    }
+   ],
+   "extra": 3,
+   "mix": true
   }
  ]
 }

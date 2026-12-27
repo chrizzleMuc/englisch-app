@@ -246,6 +246,259 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Was zieht der Magnet an? · Extra",
+   "icon": "🧲",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Zieht der Magnet das an?",
+     "groups": [
+      "🧲 zieht er an",
+      "❌ zieht er nicht an"
+     ],
+     "items": [
+      {
+       "id": "h1x-forschen-schluessel",
+       "pic": "🔑",
+       "text": "Schlüssel",
+       "group": "🧲 zieht er an"
+      },
+      {
+       "id": "h1x-forschen-socke",
+       "pic": "🧦",
+       "text": "Socke",
+       "group": "❌ zieht er nicht an"
+      },
+      {
+       "id": "h1x-forschen-schraube",
+       "pic": "🔩",
+       "text": "Schraube",
+       "group": "🧲 zieht er an"
+      },
+      {
+       "id": "h1x-forschen-blatt-papier",
+       "pic": "📝",
+       "text": "Blatt Papier",
+       "group": "❌ zieht er nicht an"
+      },
+      {
+       "id": "h1x-forschen-loeffel-aus-eisen",
+       "pic": "🥄",
+       "text": "Löffel aus Eisen",
+       "group": "🧲 zieht er an"
+      },
+      {
+       "id": "h1x-forschen-stein",
+       "pic": "🪨",
+       "text": "Stein",
+       "group": "❌ zieht er nicht an"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-der-magnet-zieht-papier-an",
+     "task": "Stimmt das? Der Magnet zieht Papier an.",
+     "prompt": "Der Magnet zieht Papier an.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "📝"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-der-magnet-zieht-eine-bueroklammer",
+     "task": "Stimmt das? Der Magnet zieht eine Büroklammer an.",
+     "prompt": "Der Magnet zieht eine Büroklammer an.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "📎"
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Schwimmt oder sinkt? · Extra",
+   "icon": "🦆",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Schwimmt das oder sinkt es?",
+     "groups": [
+      "🦆 schwimmt",
+      "⚓ sinkt"
+     ],
+     "items": [
+      {
+       "id": "h1x-forschen-ente-aus-gummi",
+       "pic": "🦆",
+       "text": "Ente aus Gummi",
+       "group": "🦆 schwimmt"
+      },
+      {
+       "id": "h1x-forschen-muenze",
+       "pic": "🪙",
+       "text": "Münze",
+       "group": "⚓ sinkt"
+      },
+      {
+       "id": "h1x-forschen-blatt",
+       "pic": "🍃",
+       "text": "Blatt",
+       "group": "🦆 schwimmt"
+      },
+      {
+       "id": "h1x-forschen-loeffel",
+       "pic": "🥄",
+       "text": "Löffel",
+       "group": "⚓ sinkt"
+      },
+      {
+       "id": "h1x-forschen-korken",
+       "pic": "🍾",
+       "text": "Korken",
+       "group": "🦆 schwimmt"
+      },
+      {
+       "id": "h1x-forschen-stein-2",
+       "pic": "🪨",
+       "text": "Stein",
+       "group": "⚓ sinkt"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-ein-boot-schwimmt-auf-dem-wasser",
+     "task": "Stimmt das? Ein Boot schwimmt auf dem Wasser.",
+     "prompt": "Ein Boot schwimmt auf dem Wasser.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "⛵"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-ein-schluessel-schwimmt",
+     "task": "Stimmt das? Ein Schlüssel schwimmt.",
+     "prompt": "Ein Schlüssel schwimmt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🔑"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Wasser · Extra",
+   "icon": "💧",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-was-wird-aus-eis-wenn-es-warm-wird",
+     "task": "Was wird aus Eis, wenn es warm wird?",
+     "prompt": "Was wird aus Eis, wenn es warm wird?",
+     "options": [
+      "💧",
+      "🔥",
+      "🪨"
+     ],
+     "answer": "💧",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-was-ist-gefrorenes-wasser",
+     "task": "Was ist gefrorenes Wasser?",
+     "prompt": "Was ist gefrorenes Wasser?",
+     "options": [
+      "🧂",
+      "🍦",
+      "🧊"
+     ],
+     "answer": "🧊",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-was-zeigt-dir-wie-warm-oder-kalt-e",
+     "task": "Was zeigt dir, wie warm oder kalt es ist?",
+     "prompt": "Was zeigt dir, wie warm oder kalt es ist?",
+     "options": [
+      "⏰",
+      "🧭",
+      "🌡️"
+     ],
+     "answer": "🌡️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-wasser-im-topf-wird-auf-dem-herd-h",
+     "task": "Stimmt das? Wasser im Topf wird auf dem Herd heiß.",
+     "prompt": "Wasser im Topf wird auf dem Herd heiß.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🔥"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-eis-ist-waermer-als-wasser",
+     "task": "Stimmt das? Eis ist wärmer als Wasser.",
+     "prompt": "Eis ist wärmer als Wasser.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🧊"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-forschen-zucker-loest-sich-im-tee-auf-wenn-",
+     "task": "Stimmt das? Zucker löst sich im Tee auf, wenn man rührt.",
+     "prompt": "Zucker löst sich im Tee auf, wenn man rührt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "☕"
+    }
+   ],
+   "extra": 2,
+   "mix": true
   }
  ]
 }

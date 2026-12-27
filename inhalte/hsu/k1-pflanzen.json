@@ -272,6 +272,264 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Was braucht die Pflanze? · Extra",
+   "icon": "💧",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-die-pflanze-steht-im-dunklen-kelle",
+     "task": "Die Pflanze steht im dunklen Keller. Was fehlt ihr?",
+     "prompt": "Die Pflanze steht im dunklen Keller. Was fehlt ihr?",
+     "options": [
+      "🧸",
+      "🍫",
+      "☀️"
+     ],
+     "answer": "☀️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-womit-giesst-du-die-blumen",
+     "task": "Womit gießt du die Blumen?",
+     "prompt": "Womit gießt du die Blumen?",
+     "options": [
+      "✏️",
+      "🍴",
+      "🪣"
+     ],
+     "answer": "🪣",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-worin-waechst-die-blume-im-zimmer",
+     "task": "Worin wächst die Blume im Zimmer?",
+     "prompt": "Worin wächst die Blume im Zimmer?",
+     "options": [
+      "🪴",
+      "🧦",
+      "🥣"
+     ],
+     "answer": "🪴",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-pflanzen-brauchen-limo",
+     "task": "Stimmt das? Pflanzen brauchen Limo.",
+     "prompt": "Pflanzen brauchen Limo.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🥤"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-ohne-wasser-wird-die-pflanze-welk",
+     "task": "Stimmt das? Ohne Wasser wird die Pflanze welk.",
+     "prompt": "Ohne Wasser wird die Pflanze welk.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💧"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-pflanzen-wachsen-im-licht",
+     "task": "Stimmt das? Pflanzen wachsen im Licht.",
+     "prompt": "Pflanzen wachsen im Licht.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "☀️"
+    }
+   ],
+   "extra": 0,
+   "mix": true
+  },
+  {
+   "title": "Wie wächst das? · Extra",
+   "icon": "🌱",
+   "tasks": [
+    {
+     "kind": "order",
+     "pics": true,
+     "id": "h1x-pflanzen-wie-waechst-die-tulpe-leg-die-bild",
+     "task": "Wie wächst die Tulpe? Leg die Bilder der Reihe nach!",
+     "tiles": [
+      "🌱",
+      "🌿",
+      "🌷"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-welche-blume-ist-im-sommer-gross-u",
+     "task": "Welche Blume ist im Sommer groß und gelb?",
+     "prompt": "Welche Blume ist im Sommer groß und gelb?",
+     "options": [
+      "🍂",
+      "🌻",
+      "🌷"
+     ],
+     "answer": "🌻",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-was-waechst-an-einem-busch",
+     "task": "Was wächst an einem Busch?",
+     "prompt": "Was wächst an einem Busch?",
+     "options": [
+      "🥥",
+      "🍌",
+      "🫐"
+     ],
+     "answer": "🫐",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-was-waechst-unter-der-erde",
+     "task": "Was wächst unter der Erde?",
+     "prompt": "Was wächst unter der Erde?",
+     "options": [
+      "🧅",
+      "🍎",
+      "🍒"
+     ],
+     "answer": "🧅",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-aus-einem-samen-waechst-eine-pflan",
+     "task": "Stimmt das? Aus einem Samen wächst eine Pflanze.",
+     "prompt": "Aus einem Samen wächst eine Pflanze.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌱"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-aepfel-wachsen-unter-der-erde",
+     "task": "Stimmt das? Äpfel wachsen unter der Erde.",
+     "prompt": "Äpfel wachsen unter der Erde.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍎"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Baum oder Blume? · Extra",
+   "icon": "🌳",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Ist das ein Baum oder eine Blume?",
+     "groups": [
+      "🌳 Baum",
+      "💐 Blume"
+     ],
+     "items": [
+      {
+       "id": "h1x-pflanzen-laubbaum",
+       "pic": "🌳",
+       "text": "Laubbaum",
+       "group": "🌳 Baum"
+      },
+      {
+       "id": "h1x-pflanzen-kirschbluete",
+       "pic": "🌸",
+       "text": "Kirschblüte",
+       "group": "💐 Blume"
+      },
+      {
+       "id": "h1x-pflanzen-tannenbaum",
+       "pic": "🎄",
+       "text": "Tannenbaum",
+       "group": "🌳 Baum"
+      },
+      {
+       "id": "h1x-pflanzen-gaensebluemchen",
+       "pic": "🌼",
+       "text": "Gänseblümchen",
+       "group": "💐 Blume"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-ein-baum-hat-einen-dicken-stamm",
+     "task": "Stimmt das? Ein Baum hat einen dicken Stamm.",
+     "prompt": "Ein Baum hat einen dicken Stamm.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌳"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-die-bluete-ist-unter-der-erde",
+     "task": "Stimmt das? Die Blüte ist unter der Erde.",
+     "prompt": "Die Blüte ist unter der Erde.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌸"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-pflanzen-im-herbst-fallen-viele-blaetter-vo",
+     "task": "Stimmt das? Im Herbst fallen viele Blätter vom Baum.",
+     "prompt": "Im Herbst fallen viele Blätter vom Baum.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍂"
+    }
+   ],
+   "extra": 2
   }
  ]
 }
