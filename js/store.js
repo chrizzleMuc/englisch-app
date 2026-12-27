@@ -312,6 +312,12 @@ export function zzInit(pid) {
     z.diaStart = diamonds(pid);
   }
 }
+// Eltern: Diamanten fürs Konto jetzt auf 0 setzen (bisher Verdientes gilt als eingetauscht)
+export function zzDiaReset(pid) {
+  const z = zz(pid);
+  z.diaFrom = Date.now();
+  z.diaStart = diamonds(pid);
+}
 export function zzDiamonds(pid) {
   const z = zz(pid);
   if (!z.diaFrom) return 0;

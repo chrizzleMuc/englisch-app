@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 50;
+const APP_VERSION = 51;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -3666,6 +3666,7 @@ cloud.onChange((st) => {
   if (current.view === "profiles") showProfiles();
   else if (current.view === "home") showHome();
   else if (current.view === "subjects") showHome();
+  else zz.refresh();
 });
 
 function toast(text) {

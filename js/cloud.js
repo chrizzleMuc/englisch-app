@@ -256,8 +256,16 @@ export function sync() {
       setStatus({ state: "ok", at: new Date().toISOString(), changed });
       return true;
     } catch (e) {
-      const offline = !navigator.onLine || e instanceof TypeError;
-      setStatus({ state: offline ? "offline" : "error", error: offline ? "Kein Internet. Wird später abgeglichen." : e.message });
+      // Nur "kein Internet", wenn das Gerät wirklich offline ist. Sonst den echten Grund zeigen,
+      // z. B. Online-Speicher pausiert/nicht erreichbar oder ein Programmfehler beim Zusammenführen.
+      const offline = !navigator.onLine;
+      const unreachable = !offline && e instanceof TypeError && /fetch|network|load/i.test(e.message);
+      setStatus({
+        state: offline ? "offline" : "error",
+        error: offline ? "Kein Internet. Wird später abgeglichen."
+          : unreachable ? "Online-Speicher nicht erreichbar (" + e.message + "). Wird später nochmal versucht."
+          : "Fehler beim Abgleich: " + e.message
+      });
       return false;
     } finally {
       running = null;
