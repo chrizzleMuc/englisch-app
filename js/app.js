@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 49;
+const APP_VERSION = 50;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -121,7 +121,7 @@ function homeHeader(p) {
         <span class="who">${p.test ? `<span class="test-badge">🧪 Test</span>` : esc(pname(p))}</span>
         <span class="stat">🔥 ${store.streakCount(p.id)}</span>
         <span class="stat">⭐ ${store.totalStars(p.id)}</span>
-        <span class="stat">💎 ${store.diamonds(p.id)}</span>
+        <span class="stat">💎 ${p.test ? store.diamonds(p.id) : (store.zzInit(p.id), store.zzDiamonds(p.id))}</span>
       </header>`;
 }
 
@@ -306,7 +306,7 @@ function startLesson(unitId, n, focus = []) {
     }
   }
   const steps = [...review, ...own];
-  const lesson = { u, n, steps, pos: 0, reviewCount: review.length, school, isTest, right: 0, total: 0, missed: [], wrongClicks: 0, started: Date.now() };
+  const lesson = { u, n, steps, pos: 0, reviewCount: review.length, d0: store.diamonds(current.profile), school, isTest, right: 0, total: 0, missed: [], wrongClicks: 0, started: Date.now() };
   nextStep(lesson);
 }
 
@@ -736,7 +736,7 @@ function finishLesson(lesson) {
   const pid = current.profile;
   const first = !store.lessonDone(pid, lesson.u.id, lesson.n);
   store.setLessonDone(pid, lesson.u.id, lesson.n);
-  const gained = store.awardLesson(pid, lesson.u.id, lesson.n, 2);
+  const gained = Math.max(store.awardLesson(pid, lesson.u.id, lesson.n, 2), store.diamonds(pid) - (lesson.d0 ?? store.diamonds(pid)));
   const streak = store.touchStreak(pid);
   store.save();
   const isLast = lesson.n === 4;
@@ -2953,6 +2953,7 @@ function finishSchoolLesson(lesson) {
     store.setLessonDone(pid, u.id, lesson.n);
     if (lesson.reviewCount) gained += store.awardDailyBonus(pid);
   }
+  if (lesson.d0 !== undefined) gained = Math.max(gained, store.diamonds(pid) - lesson.d0);
   store.logAttempt(pid, {
     u: u.id, n: lesson.n, pct, right: lesson.right, total: lesson.total,
     wrong: lesson.wrongClicks, sec: Math.round((Date.now() - lesson.started) / 1000), ok: passed

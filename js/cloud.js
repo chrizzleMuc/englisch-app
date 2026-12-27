@@ -175,13 +175,16 @@ function mergeProfile(a = {}, b = {}) {
   // Diamanten: bestes Ergebnis pro Lektion, Tagesboni vereinigen (nur nach dem letzten Zurücksetzen)
   const best = {};
   const bonus = {};
+  const rev = {};
   for (const src of [a, b].filter(fresh)) {
     for (const [u, m] of Object.entries(src.best || {})) {
       best[u] = best[u] || {};
       for (const [n, v] of Object.entries(m || {})) best[u][n] = Math.max(num(best[u][n]), num(v));
     }
     Object.assign(bonus, src.bonus || {});
+    for (const [d, v] of Object.entries(src.rev || {})) rev[d] = Math.max(num(rev[d]), num(v));
   }
+  out.rev = rev;
   const rewardsGot = {};
   for (const src of [a, b].filter(fresh)) Object.assign(rewardsGot, src.rewardsGot || {});
   out.rewardsGot = rewardsGot;
