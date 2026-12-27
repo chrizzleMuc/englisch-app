@@ -8,8 +8,10 @@ import * as photos from "./photos.js";
 import { pic, zeichImg } from "./pics.js";
 import { vis, visText, geheimSvg } from "./mathpics.js";
 import * as cloud from "./cloud.js";
+import * as zz from "./zockzeit.js";
+import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 48;
+const APP_VERSION = 49;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -42,6 +44,7 @@ function voiceMode(pid = current.profile) {
 function render(html) {
   current.view = null;
   stopAudio();
+  document.body.classList.remove("zz-theme");
   setGerman(voiceMode() !== "aus");
   current.screen = {};
   app.innerHTML = html;
@@ -73,9 +76,14 @@ function showProfiles() {
             ${pname(p) !== p.title ? `<span class="pclass">${esc(p.title)}</span>` : ""}
           </button>`).join("")}
       </div>
+      <button class="go-btn zz-start" id="zzopen">${pic("🎮")} Belohnungen</button>
       <button class="link-btn" id="parents">🔒 Elternbereich</button>
     </div>`);
   current.view = "profiles";
+  $("zzopen").onclick = () => {
+    chime("pop");
+    zz.showChoose();
+  };
   on(".profile-card", "click", (e) => {
     current.profile = e.currentTarget.dataset.id;
     chime("pop");
@@ -850,7 +858,7 @@ function wireVoice(token, say, key, word) {
 }
 
 
-// ---------- Vorlesen im Sachunterricht (Wunsch Christin, Version 36) ----------
+// ---------- Vorlesen in HSU (Wunsch Christin, Version 36) ----------
 // Jeder längere Text (Merkkarte, Frage, Erklärung) bekommt einen eigenen Lautsprecher-Knopf.
 let readAloud = false;
 const SAY_SEL = ".rule-list li, .rule-ex p, .rule-trick, .prompt-text, .explain, .task";
@@ -2987,7 +2995,7 @@ function smileys(pct, right, total) {
 // ---------- Belohnung erreicht: Feuerwerk und Text ----------
 function showRewards(pid) {
   const got = store.newRewards(pid);
-  if (!got.length) return;
+  if (!got.length) return zz.tradePopup(pid);
   store.save();
   const box = document.createElement("div");
   box.className = "reward-overlay";
@@ -3009,7 +3017,10 @@ function showRewards(pid) {
   document.body.appendChild(box);
   chime("win");
   setTimeout(() => chime("win"), 700);
-  box.querySelector("#rewardok").onclick = () => box.remove();
+  box.querySelector("#rewardok").onclick = () => {
+    box.remove();
+    zz.tradePopup(pid);
+  };
 }
 
 // ---------- Probe: Arbeit über mehrere Einheiten mit Note ----------
@@ -3122,6 +3133,24 @@ const lsSet = (k, v) => {
   }
 };
 const validPin = (c) => /^\d{4,8}$/.test(c);
+
+// Eltern-Code prüfen (auch für das Zockzeit-Konto): "ok" | "wrong" | "locked" | "nopin"
+async function checkPin(code) {
+  if (!lsGet(PIN_KEY)) return "nopin";
+  const lock = JSON.parse(lsGet(PIN_LOCK_KEY) || '{"n":0,"until":0}');
+  if (Date.now() < lock.until) return "locked";
+  if ((await pinHash(code)) === lsGet(PIN_KEY)) {
+    lsSet(PIN_LOCK_KEY, '{"n":0,"until":0}');
+    return "ok";
+  }
+  lock.n++;
+  if (lock.n >= 3) {
+    lock.until = Date.now() + 60000;
+    lock.n = 0;
+  }
+  lsSet(PIN_LOCK_KEY, JSON.stringify(lock));
+  return lock.until > Date.now() ? "locked" : "wrong";
+}
 
 function showParentGate(msg = "") {
   if (!lsGet(PIN_KEY)) return showPinSetup(showParents, "");
@@ -3311,7 +3340,8 @@ function evalChild(p) {
 }
 function rewardsChild(p) {
   const pr = store.profile(p.id);
-  return `<details class="fold sub-fold" data-key="rw-${p.id}"><summary>🎁 Belohnungen <span class="small">· jetzt ${store.diamonds(p.id)} 💎</span></summary>
+  return `<details class="fold sub-fold" data-key="rw-${p.id}"><summary>🎁 Extra-Belohnungen (einmalig) <span class="small">· jetzt ${store.diamonds(p.id)} 💎 insgesamt</span></summary>
+    <p class="small">Zockzeit für Diamanten stellst du unten bei „Zockzeit-Konto“ als Kurs ein. Hier nur einmalige Belohnungen wie „Eis essen“.</p>
     ${pr.rewards.length ? `<table class="words eval"><tr><th>ab</th><th>Belohnung</th><th></th><th></th></tr>
       ${pr.rewards.map((r) => `<tr><td>${r.at} 💎</td><td>${esc(r.text)}</td><td>${pr.rewardsGot[r.id] ? `✅ ${new Date(pr.rewardsGot[r.id]).toLocaleDateString("de-DE")}` : ""}</td><td><button class="link-btn rw-del" data-p="${p.id}" data-id="${r.id}" aria-label="Löschen">✕</button></td></tr>`).join("")}
     </table>` : `<p class="small">Noch keine Belohnung festgelegt.</p>`}
@@ -3382,6 +3412,7 @@ function showParents(msg = "") {
       ${msg ? `<p class="notice">${msg}</p>` : ""}
       ${content.errors.length ? `<section class="errors"><h3>⚠️ Probleme mit den Inhalten</h3><ul>${content.errors.map((e) => `<li>${esc(e)}</li>`).join("")}</ul></section>` : ""}
       ${PROFILES.map(childHtml).join("")}
+      ${zz.parentsHtml()}
       <details class="psec" data-key="sec-2996"><summary><h3>Lernstand</h3></summary>
         <p class="small">Lernkartei: Jede Aufgabe wandert bei richtiger Antwort einen Kasten weiter (1 → 5), bei falscher zurück in Kasten 1. Eine Einheit ist geschafft 🏆, wenn alles mindestens in Kasten 3 ist. Fällig heute: ${PROFILES.map((p) => `${esc(pname(p))} ${store.dueCards(p.id).length}`).join(", ")}.</p>
         ${content.subjects.flatMap((s) => s.stages.map((st) => ({ s, st }))).map(({ s, st }) => `<details class="fold sub-fold" data-key="ls-${st.id}"><summary>${esc(s.title)} · ${esc(st.title)}</summary>
@@ -3428,7 +3459,7 @@ function showParents(msg = "") {
         <button class="wide-btn" id="pinchange">Code ändern</button>
       </details>
       ${Object.keys(content.fotos || {}).length ? `<details class="psec" data-key="sec-fotos"><summary><h3>📷 Bildnachweis</h3></summary>
-        <p class="small">Die Fotos im Sachunterricht stammen von Wikimedia Commons und stehen unter freien Lizenzen. Sie wurden verkleinert.</p>
+        <p class="small">Die Fotos in HSU stammen von Wikimedia Commons und stehen unter freien Lizenzen. Sie wurden verkleinert.</p>
         <ul class="credits">${Object.values(content.fotos).sort((a, b) => a.label.localeCompare(b.label, "de")).map((f) => `<li><b>${esc(f.label)}</b>: ${esc(f.artist || "unbekannt")}, <a href="${esc(f.licurl || f.page)}" target="_blank" rel="noopener">${esc(f.lic)}</a>, <a href="${esc(f.page)}" target="_blank" rel="noopener">Quelle</a></li>`).join("")}</ul>
       </details>` : ""}
       <details class="psec" data-key="sec-93725"><summary><h3>Zurücksetzen</h3></summary>
@@ -3440,6 +3471,7 @@ function showParents(msg = "") {
   rememberFolds();
   fillPhotos();
   wireCloud();
+  zz.wireParents();
   on(".name-input", "change", (e) => {
     store.profile(e.target.dataset.p).name = e.target.value.trim();
     store.touchPrefs(e.target.dataset.p);
@@ -3615,9 +3647,17 @@ if (cloud.configured()) {
 loadContent()
   .then(() => (cloud.loggedIn() ? Promise.race([cloud.sync(), wait(4000)]) : null))
   .then(() => {
+    // Zockzeit-Konto starten: bisherige Diamanten zählen als eingetauscht (Start bei 0)
+    let fresh = false;
+    for (const p of PROFILES) if (!store.zz(p.id).diaFrom) (store.zzInit(p.id), (fresh = true));
+    if (fresh) store.save();
+    zz.recoverRun();
+    zzmedia.cleanup();
     showProfiles();
     if (loginNote) toast(loginNote.ok ? "✅ " + loginNote.message + ". Der Lernstand wird jetzt online gespeichert." : "⚠️ Anmeldung fehlgeschlagen: " + loginNote.message);
   });
+
+zz.init({ render, esc, $, on, pic, chime, pname, profiles: PROFILES, showProfiles, checkPin, showParents: (m) => showParents(m) });
 
 // Neuer Stand von einem anderen Gerät: Übersichtsseiten gleich neu zeichnen (nicht mitten in einer Lektion)
 cloud.onChange((st) => {

@@ -48,6 +48,16 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 49
+
+- Neu auf der Startseite: **Belohnungen**, ein Zockzeit-Konto je Kind mit eigener Farbwelt (Nachtblau-Türkis).
+- Zeit verdienen: Klavier üben (Mikrofon prüft, ob gespielt wird, Hörproben für Eltern), Ich komponiere (nur 3. Klasse, Lieder mit Namen, Notenblatt-Foto oder Vorspielen), Vorlesen. Alles 1 : 1, Eltern bestätigen mit dem Eltern-Code.
+- Learnino-Diamanten tauschen: Kurs je Kind im Elternbereich (Start 50 💎 bzw. 20 💎 = 15 Min.). Beim Start zählen die bisherigen Diamanten als eingetauscht.
+- Vorschuss-Deal: höchstens 30 Min., nur einer auf einmal, Zinsen vorher sichtbar vereinbart.
+- Eltern buchen gezockte Minuten ab oder schenken Minuten mit „wofür“, für ein Kind oder beide; letzte Buchung rückgängig.
+- Fach „Sachunterricht“ heißt jetzt „HSU“.
+- Hörproben, Aufnahmen und Fotos bleiben nur auf dem Gerät; Hörproben werden nach 30 Tagen gelöscht.
+
 ## Version 48
 - **Deutsch 3. Klasse für Nathans Probe „Wir wiederholen fleißig!“**, nur Wörter aus dem Unterricht, nichts auf Zeit:
   - **Lernwörter 2** (zählen, fühlen, fahren, der Stuhl, führen, sehr, der Zahn, nehmen, kehren, rühren, mehr, die Zahl, der Lehrer, die Lehrerin, wohnen, wählen): richtig geschrieben?, Silben trennen, Mehrzahl, Verben beugen (du nimmst, er nimmt, ihr nehmt; du fährst), Wortarten, ABC, Lückentext zum Diktat „Ein besonderes Schulprojekt“, Ins Heft, Test.

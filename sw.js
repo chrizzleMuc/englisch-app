@@ -1,5 +1,5 @@
 // Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-48";
+const VERSION = "learnino-49";
 const FILES = [
   "./",
   "index.html",
@@ -17,6 +17,13 @@ const FILES = [
   "js/photos.js",
   "js/pics.js",
   "js/mathpics.js",
+  "js/zockzeit.js",
+  "js/zzmedia.js",
+  "img/emoji/1f3ae.webp",
+  "img/emoji/1f3b9.webp",
+  "img/emoji/1f3bc.webp",
+  "img/emoji/1f4f7.webp",
+  "img/emoji/1f48e.webp",
   "img/malen/eichhoernchen.png",
   "img/malen/eichhoernchen-map.png",
   "img/malen/piraten.png",
