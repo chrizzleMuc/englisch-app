@@ -188,99 +188,8 @@
      ],
      "answer": "M m",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-mund",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Mund",
-     "pic": "👄",
-     "say": "Mund. Womit fängt Mund an?",
-     "options": [
-      "I i",
-      "O o",
-      "M m"
-     ],
-     "answer": "M m",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-maske",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Maske",
-     "pic": "🎭",
-     "say": "Maske. Womit fängt Maske an?",
-     "options": [
-      "I i",
-      "M m",
-      "A a"
-     ],
-     "answer": "M m",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-mantel",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Mantel",
-     "pic": "🧥",
-     "say": "Mantel. Womit fängt Mantel an?",
-     "options": [
-      "O o",
-      "M m",
-      "A a"
-     ],
-     "answer": "M m",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-maedchen",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Mädchen",
-     "pic": "👧",
-     "say": "Mädchen. Womit fängt Mädchen an?",
-     "options": [
-      "M m",
-      "I i",
-      "A a"
-     ],
-     "answer": "M m",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-magnet",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Magnet",
-     "pic": "🧲",
-     "say": "Magnet. Womit fängt Magnet an?",
-     "options": [
-      "O o",
-      "A a",
-      "M m"
-     ],
-     "answer": "M m",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-mama",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Mama",
-     "pic": "👩",
-     "say": "Mama. Womit fängt Mama an?",
-     "options": [
-      "O o",
-      "M m",
-      "A a"
-     ],
-     "answer": "M m",
-     "bigOptions": true
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "O, A und E",
@@ -480,69 +389,8 @@
      ],
      "answer": "E e",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-arm",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Arm",
-     "pic": "💪",
-     "say": "Arm. Womit fängt Arm an?",
-     "options": [
-      "E e",
-      "A a",
-      "O o"
-     ],
-     "answer": "A a",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-esel",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Esel",
-     "pic": "🫏",
-     "say": "Esel. Womit fängt Esel an?",
-     "options": [
-      "E e",
-      "I i",
-      "O o"
-     ],
-     "answer": "E e",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-erdbeere",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Erdbeere",
-     "pic": "🍓",
-     "say": "Erdbeere. Womit fängt Erdbeere an?",
-     "options": [
-      "U u",
-      "E e",
-      "O o"
-     ],
-     "answer": "E e",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-erde",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Erde",
-     "pic": "🌍",
-     "say": "Erde. Womit fängt Erde an?",
-     "options": [
-      "U u",
-      "O o",
-      "E e"
-     ],
-     "answer": "E e",
-     "bigOptions": true
     }
-   ],
-   "draw": 13
+   ]
   },
   {
    "title": "L und T",
@@ -727,159 +575,8 @@
      ],
      "answer": "L l",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-laterne",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Laterne",
-     "pic": "🏮",
-     "say": "Laterne. Womit fängt Laterne an?",
-     "options": [
-      "A a",
-      "L l",
-      "M m"
-     ],
-     "answer": "L l",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-lolli",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Lolli",
-     "pic": "🍭",
-     "say": "Lolli. Womit fängt Lolli an?",
-     "options": [
-      "L l",
-      "O o",
-      "M m"
-     ],
-     "answer": "L l",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-laub",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Laub",
-     "pic": "🍂",
-     "say": "Laub. Womit fängt Laub an?",
-     "options": [
-      "L l",
-      "T t",
-      "M m"
-     ],
-     "answer": "L l",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-tasse",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Tasse",
-     "pic": "☕",
-     "say": "Tasse. Womit fängt Tasse an?",
-     "options": [
-      "A a",
-      "T t",
-      "L l"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-teddy",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Teddy",
-     "pic": "🧸",
-     "say": "Teddy. Womit fängt Teddy an?",
-     "options": [
-      "T t",
-      "A a",
-      "L l"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-trommel",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Trommel",
-     "pic": "🥁",
-     "say": "Trommel. Womit fängt Trommel an?",
-     "options": [
-      "L l",
-      "T t",
-      "O o"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-trompete",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Trompete",
-     "pic": "🎺",
-     "say": "Trompete. Womit fängt Trompete an?",
-     "options": [
-      "A a",
-      "T t",
-      "O o"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-traktor",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Traktor",
-     "pic": "🚜",
-     "say": "Traktor. Womit fängt Traktor an?",
-     "options": [
-      "O o",
-      "A a",
-      "T t"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-tanne",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Tanne",
-     "pic": "🌲",
-     "say": "Tanne. Womit fängt Tanne an?",
-     "options": [
-      "L l",
-      "O o",
-      "T t"
-     ],
-     "answer": "T t",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-an-torte",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Torte",
-     "pic": "🎂",
-     "say": "Torte. Womit fängt Torte an?",
-     "options": [
-      "O o",
-      "L l",
-      "T t"
-     ],
-     "answer": "T t",
-     "bigOptions": true
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "R und S",
@@ -1064,7 +761,600 @@
      ],
      "answer": "R r",
      "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Alles gemischt",
+   "icon": "🔀",
+   "pick": "k1-an-",
+   "count": 10
+  },
+  {
+   "title": "Was passt nicht?",
+   "icon": "❌",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-u1",
+     "task": "Welches Bild fängt NICHT mit U an?",
+     "prompt": "U u",
+     "say": "Welches Bild fängt nicht mit U an?",
+     "options": [
+      "🧦",
+      "⌚",
+      "🛸"
+     ],
+     "answer": "🧦",
+     "picOptions": true,
+     "explain": "Socken fängt mit S an. Uhr und Ufo fangen mit U an."
     },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-r1",
+     "task": "Welches Bild fängt NICHT mit R an?",
+     "prompt": "R r",
+     "say": "Welches Bild fängt nicht mit R an?",
+     "options": [
+      "🏝️",
+      "🌹",
+      "🌧️"
+     ],
+     "answer": "🏝️",
+     "picOptions": true,
+     "explain": "Insel fängt mit I an. Rose und Regen fangen mit R an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-e1",
+     "task": "Welches Bild fängt NICHT mit E an?",
+     "prompt": "E e",
+     "say": "Welches Bild fängt nicht mit E an?",
+     "options": [
+      "🥗",
+      "🐘",
+      "🥚"
+     ],
+     "answer": "🥗",
+     "picOptions": true,
+     "explain": "Salat fängt mit S an. Elefant und Ei fangen mit E an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-s1",
+     "task": "Welches Bild fängt NICHT mit S an?",
+     "prompt": "S s",
+     "say": "Welches Bild fängt nicht mit S an?",
+     "options": [
+      "🥗",
+      "🦉",
+      "🧼"
+     ],
+     "answer": "🦉",
+     "picOptions": true,
+     "explain": "Uhu fängt mit U an. Salat und Seife fangen mit S an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-t1",
+     "task": "Welches Bild fängt NICHT mit T an?",
+     "prompt": "T t",
+     "say": "Welches Bild fängt nicht mit T an?",
+     "options": [
+      "🐯",
+      "🍅",
+      "📻"
+     ],
+     "answer": "📻",
+     "picOptions": true,
+     "explain": "Radio fängt mit R an. Tomate und Tiger fangen mit T an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-o0",
+     "task": "Welches Bild fängt NICHT mit O an?",
+     "prompt": "O o",
+     "say": "Welches Bild fängt nicht mit O an?",
+     "options": [
+      "🤖",
+      "👂",
+      "🐙"
+     ],
+     "answer": "🤖",
+     "picOptions": true,
+     "explain": "Roboter fängt mit R an. Ohr und Oktopus fangen mit O an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-o1",
+     "task": "Welches Bild fängt NICHT mit O an?",
+     "prompt": "O o",
+     "say": "Welches Bild fängt nicht mit O an?",
+     "options": [
+      "👂",
+      "🍅",
+      "🐙"
+     ],
+     "answer": "🍅",
+     "picOptions": true,
+     "explain": "Tomate fängt mit T an. Ohr und Oktopus fangen mit O an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-a1",
+     "task": "Welches Bild fängt NICHT mit A an?",
+     "prompt": "A a",
+     "say": "Welches Bild fängt nicht mit A an?",
+     "options": [
+      "🐒",
+      "🐯",
+      "⚓"
+     ],
+     "answer": "🐯",
+     "picOptions": true,
+     "explain": "Tiger fängt mit T an. Affe und Anker fangen mit A an."
+    }
+   ]
+  },
+  {
+   "title": "Was passt nicht? 2",
+   "icon": "❌",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-l0",
+     "task": "Welches Bild fängt NICHT mit L an?",
+     "prompt": "L l",
+     "say": "Welches Bild fängt nicht mit L an?",
+     "options": [
+      "🦁",
+      "🦙",
+      "🦔"
+     ],
+     "answer": "🦔",
+     "picOptions": true,
+     "explain": "Igel fängt mit I an. Löwe und Lama fangen mit L an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-a0",
+     "task": "Welches Bild fängt NICHT mit A an?",
+     "prompt": "A a",
+     "say": "Welches Bild fängt nicht mit A an?",
+     "options": [
+      "🐒",
+      "🌧️",
+      "🐜"
+     ],
+     "answer": "🌧️",
+     "picOptions": true,
+     "explain": "Regen fängt mit R an. Affe und Ameise fangen mit A an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-s0",
+     "task": "Welches Bild fängt NICHT mit S an?",
+     "prompt": "S s",
+     "say": "Welches Bild fängt nicht mit S an?",
+     "options": [
+      "🛋️",
+      "🌞",
+      "🦙"
+     ],
+     "answer": "🦙",
+     "picOptions": true,
+     "explain": "Lama fängt mit L an. Sonne und Sofa fangen mit S an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-u0",
+     "task": "Welches Bild fängt NICHT mit U an?",
+     "prompt": "U u",
+     "say": "Welches Bild fängt nicht mit U an?",
+     "options": [
+      "🌙",
+      "🛸",
+      "⌚"
+     ],
+     "answer": "🌙",
+     "picOptions": true,
+     "explain": "Mond fängt mit M an. Ufo und Uhr fangen mit U an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-r0",
+     "task": "Welches Bild fängt NICHT mit R an?",
+     "prompt": "R r",
+     "say": "Welches Bild fängt nicht mit R an?",
+     "options": [
+      "💍",
+      "🐙",
+      "🤖"
+     ],
+     "answer": "🐙",
+     "picOptions": true,
+     "explain": "Oktopus fängt mit O an. Ring und Roboter fangen mit R an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-t0",
+     "task": "Welches Bild fängt NICHT mit T an?",
+     "prompt": "T t",
+     "say": "Welches Bild fängt nicht mit T an?",
+     "options": [
+      "🚪",
+      "🚕",
+      "🦔"
+     ],
+     "answer": "🦔",
+     "picOptions": true,
+     "explain": "Igel fängt mit I an. Tür und Taxi fangen mit T an."
+    },
+    {
+     "kind": "choice",
+     "id": "k1-an-nicht-m1",
+     "task": "Welches Bild fängt NICHT mit M an?",
+     "prompt": "M m",
+     "say": "Welches Bild fängt nicht mit M an?",
+     "options": [
+      "🛋️",
+      "🔪",
+      "🌽"
+     ],
+     "answer": "🛋️",
+     "picOptions": true,
+     "explain": "Sofa fängt mit S an. Mais und Messer fangen mit M an."
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "k1-an-foto",
+     "task": "Schreib je eine Reihe M m, L l und T t in dein Heft. Schön langsam!",
+     "say": "Schreib je eine Reihe M, L und T in dein Heft. Groß und klein. Schön langsam!",
+     "show": [
+      "M m",
+      "L l",
+      "T t"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  },
+  {
+   "title": "M, I und U · Extra",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-an-mund",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Mund",
+     "pic": "👄",
+     "say": "Mund. Womit fängt Mund an?",
+     "options": [
+      "I i",
+      "O o",
+      "M m"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-maske",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Maske",
+     "pic": "🎭",
+     "say": "Maske. Womit fängt Maske an?",
+     "options": [
+      "I i",
+      "M m",
+      "A a"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-mantel",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Mantel",
+     "pic": "🧥",
+     "say": "Mantel. Womit fängt Mantel an?",
+     "options": [
+      "O o",
+      "M m",
+      "A a"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-maedchen",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Mädchen",
+     "pic": "👧",
+     "say": "Mädchen. Womit fängt Mädchen an?",
+     "options": [
+      "M m",
+      "I i",
+      "A a"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-magnet",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Magnet",
+     "pic": "🧲",
+     "say": "Magnet. Womit fängt Magnet an?",
+     "options": [
+      "O o",
+      "A a",
+      "M m"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-mama",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Mama",
+     "pic": "👩",
+     "say": "Mama. Womit fängt Mama an?",
+     "options": [
+      "O o",
+      "M m",
+      "A a"
+     ],
+     "answer": "M m",
+     "bigOptions": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "O, A und E · Extra",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-an-arm",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Arm",
+     "pic": "💪",
+     "say": "Arm. Womit fängt Arm an?",
+     "options": [
+      "E e",
+      "A a",
+      "O o"
+     ],
+     "answer": "A a",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-esel",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Esel",
+     "pic": "🫏",
+     "say": "Esel. Womit fängt Esel an?",
+     "options": [
+      "E e",
+      "I i",
+      "O o"
+     ],
+     "answer": "E e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-erdbeere",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Erdbeere",
+     "pic": "🍓",
+     "say": "Erdbeere. Womit fängt Erdbeere an?",
+     "options": [
+      "U u",
+      "E e",
+      "O o"
+     ],
+     "answer": "E e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-erde",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Erde",
+     "pic": "🌍",
+     "say": "Erde. Womit fängt Erde an?",
+     "options": [
+      "U u",
+      "O o",
+      "E e"
+     ],
+     "answer": "E e",
+     "bigOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "L und T · Extra",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-an-laterne",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Laterne",
+     "pic": "🏮",
+     "say": "Laterne. Womit fängt Laterne an?",
+     "options": [
+      "A a",
+      "L l",
+      "M m"
+     ],
+     "answer": "L l",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-lolli",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Lolli",
+     "pic": "🍭",
+     "say": "Lolli. Womit fängt Lolli an?",
+     "options": [
+      "L l",
+      "O o",
+      "M m"
+     ],
+     "answer": "L l",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-laub",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Laub",
+     "pic": "🍂",
+     "say": "Laub. Womit fängt Laub an?",
+     "options": [
+      "L l",
+      "T t",
+      "M m"
+     ],
+     "answer": "L l",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-tasse",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Tasse",
+     "pic": "☕",
+     "say": "Tasse. Womit fängt Tasse an?",
+     "options": [
+      "A a",
+      "T t",
+      "L l"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-teddy",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Teddy",
+     "pic": "🧸",
+     "say": "Teddy. Womit fängt Teddy an?",
+     "options": [
+      "T t",
+      "A a",
+      "L l"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-trommel",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Trommel",
+     "pic": "🥁",
+     "say": "Trommel. Womit fängt Trommel an?",
+     "options": [
+      "L l",
+      "T t",
+      "O o"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-trompete",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Trompete",
+     "pic": "🎺",
+     "say": "Trompete. Womit fängt Trompete an?",
+     "options": [
+      "A a",
+      "T t",
+      "O o"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-traktor",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Traktor",
+     "pic": "🚜",
+     "say": "Traktor. Womit fängt Traktor an?",
+     "options": [
+      "O o",
+      "A a",
+      "T t"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-tanne",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Tanne",
+     "pic": "🌲",
+     "say": "Tanne. Womit fängt Tanne an?",
+     "options": [
+      "L l",
+      "O o",
+      "T t"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-an-torte",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Torte",
+     "pic": "🎂",
+     "say": "Torte. Womit fängt Torte an?",
+     "options": [
+      "O o",
+      "L l",
+      "T t"
+     ],
+     "answer": "T t",
+     "bigOptions": true
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "R und S · Extra",
+   "icon": "🔤",
+   "tasks": [
     {
      "kind": "choice",
      "id": "k1x-an-rad",
@@ -1201,138 +1491,12 @@
      "bigOptions": true
     }
    ],
-   "draw": 12
+   "extra": 3
   },
   {
-   "title": "Alles gemischt",
-   "icon": "🔀",
-   "pick": "k1-an-",
-   "count": 10
-  },
-  {
-   "title": "Was passt nicht?",
+   "title": "Was passt nicht? · Extra",
    "icon": "❌",
    "tasks": [
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-u1",
-     "task": "Welches Bild fängt NICHT mit U an?",
-     "prompt": "U u",
-     "say": "Welches Bild fängt nicht mit U an?",
-     "options": [
-      "🧦",
-      "⌚",
-      "🛸"
-     ],
-     "answer": "🧦",
-     "picOptions": true,
-     "explain": "Socken fängt mit S an. Uhr und Ufo fangen mit U an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-r1",
-     "task": "Welches Bild fängt NICHT mit R an?",
-     "prompt": "R r",
-     "say": "Welches Bild fängt nicht mit R an?",
-     "options": [
-      "🏝️",
-      "🌹",
-      "🌧️"
-     ],
-     "answer": "🏝️",
-     "picOptions": true,
-     "explain": "Insel fängt mit I an. Rose und Regen fangen mit R an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-e1",
-     "task": "Welches Bild fängt NICHT mit E an?",
-     "prompt": "E e",
-     "say": "Welches Bild fängt nicht mit E an?",
-     "options": [
-      "🥗",
-      "🐘",
-      "🥚"
-     ],
-     "answer": "🥗",
-     "picOptions": true,
-     "explain": "Salat fängt mit S an. Elefant und Ei fangen mit E an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-s1",
-     "task": "Welches Bild fängt NICHT mit S an?",
-     "prompt": "S s",
-     "say": "Welches Bild fängt nicht mit S an?",
-     "options": [
-      "🥗",
-      "🦉",
-      "🧼"
-     ],
-     "answer": "🦉",
-     "picOptions": true,
-     "explain": "Uhu fängt mit U an. Salat und Seife fangen mit S an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-t1",
-     "task": "Welches Bild fängt NICHT mit T an?",
-     "prompt": "T t",
-     "say": "Welches Bild fängt nicht mit T an?",
-     "options": [
-      "🐯",
-      "🍅",
-      "📻"
-     ],
-     "answer": "📻",
-     "picOptions": true,
-     "explain": "Radio fängt mit R an. Tomate und Tiger fangen mit T an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-o0",
-     "task": "Welches Bild fängt NICHT mit O an?",
-     "prompt": "O o",
-     "say": "Welches Bild fängt nicht mit O an?",
-     "options": [
-      "🤖",
-      "👂",
-      "🐙"
-     ],
-     "answer": "🤖",
-     "picOptions": true,
-     "explain": "Roboter fängt mit R an. Ohr und Oktopus fangen mit O an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-o1",
-     "task": "Welches Bild fängt NICHT mit O an?",
-     "prompt": "O o",
-     "say": "Welches Bild fängt nicht mit O an?",
-     "options": [
-      "👂",
-      "🍅",
-      "🐙"
-     ],
-     "answer": "🍅",
-     "picOptions": true,
-     "explain": "Tomate fängt mit T an. Ohr und Oktopus fangen mit O an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-a1",
-     "task": "Welches Bild fängt NICHT mit A an?",
-     "prompt": "A a",
-     "say": "Welches Bild fängt nicht mit A an?",
-     "options": [
-      "🐒",
-      "🐯",
-      "⚓"
-     ],
-     "answer": "🐯",
-     "picOptions": true,
-     "explain": "Tiger fängt mit T an. Affe und Anker fangen mit A an."
-    },
     {
      "kind": "choice",
      "id": "k1x-an-nicht-0",
@@ -1454,117 +1618,12 @@
      "explain": "Rucksack fängt mit R an. Mantel und Mädchen fangen mit M an."
     }
    ],
-   "draw": 8
+   "extra": 5
   },
   {
-   "title": "Was passt nicht? 2",
+   "title": "Was passt nicht? 2 · Extra",
    "icon": "❌",
    "tasks": [
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-l0",
-     "task": "Welches Bild fängt NICHT mit L an?",
-     "prompt": "L l",
-     "say": "Welches Bild fängt nicht mit L an?",
-     "options": [
-      "🦁",
-      "🦙",
-      "🦔"
-     ],
-     "answer": "🦔",
-     "picOptions": true,
-     "explain": "Igel fängt mit I an. Löwe und Lama fangen mit L an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-a0",
-     "task": "Welches Bild fängt NICHT mit A an?",
-     "prompt": "A a",
-     "say": "Welches Bild fängt nicht mit A an?",
-     "options": [
-      "🐒",
-      "🌧️",
-      "🐜"
-     ],
-     "answer": "🌧️",
-     "picOptions": true,
-     "explain": "Regen fängt mit R an. Affe und Ameise fangen mit A an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-s0",
-     "task": "Welches Bild fängt NICHT mit S an?",
-     "prompt": "S s",
-     "say": "Welches Bild fängt nicht mit S an?",
-     "options": [
-      "🛋️",
-      "🌞",
-      "🦙"
-     ],
-     "answer": "🦙",
-     "picOptions": true,
-     "explain": "Lama fängt mit L an. Sonne und Sofa fangen mit S an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-u0",
-     "task": "Welches Bild fängt NICHT mit U an?",
-     "prompt": "U u",
-     "say": "Welches Bild fängt nicht mit U an?",
-     "options": [
-      "🌙",
-      "🛸",
-      "⌚"
-     ],
-     "answer": "🌙",
-     "picOptions": true,
-     "explain": "Mond fängt mit M an. Ufo und Uhr fangen mit U an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-r0",
-     "task": "Welches Bild fängt NICHT mit R an?",
-     "prompt": "R r",
-     "say": "Welches Bild fängt nicht mit R an?",
-     "options": [
-      "💍",
-      "🐙",
-      "🤖"
-     ],
-     "answer": "🐙",
-     "picOptions": true,
-     "explain": "Oktopus fängt mit O an. Ring und Roboter fangen mit R an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-t0",
-     "task": "Welches Bild fängt NICHT mit T an?",
-     "prompt": "T t",
-     "say": "Welches Bild fängt nicht mit T an?",
-     "options": [
-      "🚪",
-      "🚕",
-      "🦔"
-     ],
-     "answer": "🦔",
-     "picOptions": true,
-     "explain": "Igel fängt mit I an. Tür und Taxi fangen mit T an."
-    },
-    {
-     "kind": "choice",
-     "id": "k1-an-nicht-m1",
-     "task": "Welches Bild fängt NICHT mit M an?",
-     "prompt": "M m",
-     "say": "Welches Bild fängt nicht mit M an?",
-     "options": [
-      "🛋️",
-      "🔪",
-      "🌽"
-     ],
-     "answer": "🛋️",
-     "picOptions": true,
-     "explain": "Sofa fängt mit S an. Mais und Messer fangen mit M an."
-    },
     {
      "kind": "choice",
      "id": "k1x-an-nicht2-0",
@@ -1671,30 +1730,7 @@
      "explain": "Suppe fängt mit S an. Raupe und Rad fangen mit R an."
     }
    ],
-   "draw": 7
-  },
-  {
-   "title": "Ins Heft",
-   "icon": "✍️",
-   "tasks": [
-    {
-     "kind": "photo",
-     "id": "k1-an-foto",
-     "task": "Schreib je eine Reihe M m, L l und T t in dein Heft. Schön langsam!",
-     "say": "Schreib je eine Reihe M, L und T in dein Heft. Groß und klein. Schön langsam!",
-     "show": [
-      "M m",
-      "L l",
-      "T t"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Test",
-   "icon": "🏆",
-   "test": true,
-   "count": 12
+   "extra": 6
   }
  ]
 }

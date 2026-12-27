@@ -173,69 +173,8 @@
      ],
      "answer": "W w",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-waage",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Waage",
-     "pic": "⚖️",
-     "say": "Waage. Womit fängt Waage an?",
-     "options": [
-      "N n",
-      "D d",
-      "W w"
-     ],
-     "answer": "W w",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-weintrauben",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Weintrauben",
-     "pic": "🍇",
-     "say": "Weintrauben. Womit fängt Weintrauben an?",
-     "options": [
-      "W w",
-      "D d",
-      "M m"
-     ],
-     "answer": "W w",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-wasser",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Wasser",
-     "pic": "💧",
-     "say": "Wasser. Womit fängt Wasser an?",
-     "options": [
-      "D d",
-      "W w",
-      "B b"
-     ],
-     "answer": "W w",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-drachen",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Drachen",
-     "pic": "🪁",
-     "say": "Drachen. Womit fängt Drachen an?",
-     "options": [
-      "D d",
-      "B b",
-      "N n"
-     ],
-     "answer": "D d",
-     "bigOptions": true
     }
-   ],
-   "draw": 11
+   ]
   },
   {
    "title": "N und Sch",
@@ -420,129 +359,8 @@
      ],
      "answer": "N n",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-nuss",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Nuss",
-     "pic": "🥜",
-     "say": "Nuss. Womit fängt Nuss an?",
-     "options": [
-      "W w",
-      "N n",
-      "M m"
-     ],
-     "answer": "N n",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-nadel",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Nadel",
-     "pic": "🪡",
-     "say": "Nadel. Womit fängt Nadel an?",
-     "options": [
-      "M m",
-      "W w",
-      "N n"
-     ],
-     "answer": "N n",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schwein",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schwein",
-     "pic": "🐷",
-     "say": "Schwein. Womit fängt Schwein an?",
-     "options": [
-      "Sch sch",
-      "S s",
-      "M m"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schokolade",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schokolade",
-     "pic": "🍫",
-     "say": "Schokolade. Womit fängt Schokolade an?",
-     "options": [
-      "W w",
-      "Sch sch",
-      "M m"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schneemann",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schneemann",
-     "pic": "⛄",
-     "say": "Schneemann. Womit fängt Schneemann an?",
-     "options": [
-      "Sch sch",
-      "W w",
-      "S s"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schlitten",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schlitten",
-     "pic": "🛷",
-     "say": "Schlitten. Womit fängt Schlitten an?",
-     "options": [
-      "Sch sch",
-      "W w",
-      "N n"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schule",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schule",
-     "pic": "🏫",
-     "say": "Schule. Womit fängt Schule an?",
-     "options": [
-      "M m",
-      "Sch sch",
-      "W w"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-b2-schmetterling",
-     "task": "Womit fängt das Wort an?",
-     "prompt": "Schmetterling",
-     "pic": "🦋",
-     "say": "Schmetterling. Womit fängt Schmetterling an?",
-     "options": [
-      "N n",
-      "M m",
-      "Sch sch"
-     ],
-     "answer": "Sch sch",
-     "bigOptions": true
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "Ei, K und B",
@@ -787,7 +605,438 @@
      ],
      "answer": "B b",
      "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Alles gemischt",
+   "icon": "🔁",
+   "pick": "k1-b2-an-",
+   "count": 12
+  },
+  {
+   "title": "D oder B?",
+   "icon": "🐻",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-banane",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_anane",
+     "pic": "🍌",
+     "showText": true,
+     "say": "Banane. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
     },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-delfin",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_elfin",
+     "pic": "🐬",
+     "showText": true,
+     "say": "Delfin. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-baer",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_är",
+     "pic": "🐻",
+     "showText": true,
+     "say": "Bär. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-buch",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_uch",
+     "pic": "📖",
+     "showText": true,
+     "say": "Buch. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-blume",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_lume",
+     "pic": "🌸",
+     "showText": true,
+     "say": "Blume. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-ball",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_all",
+     "pic": "⚽",
+     "showText": true,
+     "say": "Ball. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-dose",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_ose",
+     "pic": "🥫",
+     "showText": true,
+     "say": "Dose. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-dino",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_ino",
+     "pic": "🦕",
+     "showText": true,
+     "say": "Dino. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-daumen",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_aumen",
+     "pic": "👍",
+     "showText": true,
+     "say": "Daumen. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-drache",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_rache",
+     "pic": "🐉",
+     "showText": true,
+     "say": "Drache. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-bus",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_us",
+     "pic": "🚌",
+     "showText": true,
+     "say": "Bus. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "B",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1-b2-db-dusche",
+     "task": "D oder B? Was hörst du am Anfang?",
+     "prompt": "_usche",
+     "pic": "🚿",
+     "showText": true,
+     "say": "Dusche. Hörst du D oder B?",
+     "options": [
+      "D",
+      "B"
+     ],
+     "answer": "D",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "k1-b2-foto",
+     "task": "Schreib je eine Reihe W w, D d, N n, Sch sch, Ei ei, K k und B b in dein Heft. Schön langsam!",
+     "say": "Schreib je eine Reihe W, D, N, Sch, Ei, K und B in dein Heft. Groß und klein. Schön langsam!",
+     "show": [
+      "W w",
+      "D d",
+      "N n",
+      "Sch sch",
+      "Ei ei",
+      "K k",
+      "B b"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  },
+  {
+   "title": "W und D · Extra",
+   "icon": "🐋",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-b2-waage",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Waage",
+     "pic": "⚖️",
+     "say": "Waage. Womit fängt Waage an?",
+     "options": [
+      "N n",
+      "D d",
+      "W w"
+     ],
+     "answer": "W w",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-weintrauben",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Weintrauben",
+     "pic": "🍇",
+     "say": "Weintrauben. Womit fängt Weintrauben an?",
+     "options": [
+      "W w",
+      "D d",
+      "M m"
+     ],
+     "answer": "W w",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-wasser",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Wasser",
+     "pic": "💧",
+     "say": "Wasser. Womit fängt Wasser an?",
+     "options": [
+      "D d",
+      "W w",
+      "B b"
+     ],
+     "answer": "W w",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-drachen",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Drachen",
+     "pic": "🪁",
+     "say": "Drachen. Womit fängt Drachen an?",
+     "options": [
+      "D d",
+      "B b",
+      "N n"
+     ],
+     "answer": "D d",
+     "bigOptions": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "N und Sch · Extra",
+   "icon": "🐑",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-b2-nuss",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Nuss",
+     "pic": "🥜",
+     "say": "Nuss. Womit fängt Nuss an?",
+     "options": [
+      "W w",
+      "N n",
+      "M m"
+     ],
+     "answer": "N n",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-nadel",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Nadel",
+     "pic": "🪡",
+     "say": "Nadel. Womit fängt Nadel an?",
+     "options": [
+      "M m",
+      "W w",
+      "N n"
+     ],
+     "answer": "N n",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schwein",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schwein",
+     "pic": "🐷",
+     "say": "Schwein. Womit fängt Schwein an?",
+     "options": [
+      "Sch sch",
+      "S s",
+      "M m"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schokolade",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schokolade",
+     "pic": "🍫",
+     "say": "Schokolade. Womit fängt Schokolade an?",
+     "options": [
+      "W w",
+      "Sch sch",
+      "M m"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schneemann",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schneemann",
+     "pic": "⛄",
+     "say": "Schneemann. Womit fängt Schneemann an?",
+     "options": [
+      "Sch sch",
+      "W w",
+      "S s"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schlitten",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schlitten",
+     "pic": "🛷",
+     "say": "Schlitten. Womit fängt Schlitten an?",
+     "options": [
+      "Sch sch",
+      "W w",
+      "N n"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schule",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schule",
+     "pic": "🏫",
+     "say": "Schule. Womit fängt Schule an?",
+     "options": [
+      "M m",
+      "Sch sch",
+      "W w"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-b2-schmetterling",
+     "task": "Womit fängt das Wort an?",
+     "prompt": "Schmetterling",
+     "pic": "🦋",
+     "say": "Schmetterling. Womit fängt Schmetterling an?",
+     "options": [
+      "N n",
+      "M m",
+      "Sch sch"
+     ],
+     "answer": "Sch sch",
+     "bigOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Ei, K und B · Extra",
+   "icon": "🥚",
+   "tasks": [
     {
      "kind": "choice",
      "id": "k1x-b2-eichhoernchen",
@@ -1029,210 +1278,12 @@
      "bigOptions": true
     }
    ],
-   "draw": 16
+   "extra": 2
   },
   {
-   "title": "Alles gemischt",
-   "icon": "🔁",
-   "pick": "k1-b2-an-",
-   "count": 12
-  },
-  {
-   "title": "D oder B?",
+   "title": "D oder B? · Extra",
    "icon": "🐻",
    "tasks": [
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-banane",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_anane",
-     "pic": "🍌",
-     "showText": true,
-     "say": "Banane. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-delfin",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_elfin",
-     "pic": "🐬",
-     "showText": true,
-     "say": "Delfin. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-baer",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_är",
-     "pic": "🐻",
-     "showText": true,
-     "say": "Bär. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-buch",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_uch",
-     "pic": "📖",
-     "showText": true,
-     "say": "Buch. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-blume",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_lume",
-     "pic": "🌸",
-     "showText": true,
-     "say": "Blume. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-ball",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_all",
-     "pic": "⚽",
-     "showText": true,
-     "say": "Ball. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-dose",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_ose",
-     "pic": "🥫",
-     "showText": true,
-     "say": "Dose. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-dino",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_ino",
-     "pic": "🦕",
-     "showText": true,
-     "say": "Dino. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-daumen",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_aumen",
-     "pic": "👍",
-     "showText": true,
-     "say": "Daumen. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-drache",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_rache",
-     "pic": "🐉",
-     "showText": true,
-     "say": "Drache. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-bus",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_us",
-     "pic": "🚌",
-     "showText": true,
-     "say": "Bus. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "B",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1-b2-db-dusche",
-     "task": "D oder B? Was hörst du am Anfang?",
-     "prompt": "_usche",
-     "pic": "🚿",
-     "showText": true,
-     "say": "Dusche. Hörst du D oder B?",
-     "options": [
-      "D",
-      "B"
-     ],
-     "answer": "D",
-     "keepOrder": true,
-     "bigOptions": true
-    },
     {
      "kind": "choice",
      "id": "k1x-b2-db-baum",
@@ -1330,34 +1381,7 @@
      "bigOptions": true
     }
    ],
-   "draw": 12
-  },
-  {
-   "title": "Ins Heft",
-   "icon": "✏️",
-   "tasks": [
-    {
-     "kind": "photo",
-     "id": "k1-b2-foto",
-     "task": "Schreib je eine Reihe W w, D d, N n, Sch sch, Ei ei, K k und B b in dein Heft. Schön langsam!",
-     "say": "Schreib je eine Reihe W, D, N, Sch, Ei, K und B in dein Heft. Groß und klein. Schön langsam!",
-     "show": [
-      "W w",
-      "D d",
-      "N n",
-      "Sch sch",
-      "Ei ei",
-      "K k",
-      "B b"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Test",
-   "icon": "⭐",
-   "test": true,
-   "count": 12
+   "extra": 4
   }
  ]
 }

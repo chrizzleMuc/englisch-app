@@ -43,14 +43,18 @@ function checkSchool(unit, path) {
   unit.phrases = [];
   unit.lessons = unit.lessons || [];
   unit.singles = [];
+  unit.coreIds = []; // ohne Extra-Lektionen: zählt für 🏆, damit neue Übungen nichts wegnehmen
   if (!unit.lessons.length) err("Die Einheit hat keine Lektionen.");
   const add = (q) => {
     if (!q.id) return err(`Eine Aufgabe (${q.kind}) hat keine id.`);
     if (content.items.has(q.id)) err(`Die ID ${q.id} gibt es doppelt.`);
     content.items.set(q.id, { id: q.id, kind: "task", unit: unit.id, q });
     unit.singles.push(q);
+    if (!extra) unit.coreIds.push(q.id);
   };
+  let extra = false;
   for (const l of unit.lessons) {
+    extra = l.extra !== undefined;
     l.tasks = l.tasks || [];
     for (const t of l.tasks) {
       if (!KINDS.includes(t.kind)) {

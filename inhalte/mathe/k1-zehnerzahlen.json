@@ -118,113 +118,8 @@
      "prompt": "10 Zehner =",
      "answer": "100",
      "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-0",
-     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
-     "options": [
-      "70",
-      "7",
-      "80"
-     ],
-     "answer": "70",
-     "vis": "menge:🔟*7",
-     "prompt": "7 Zehner",
-     "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-1",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "10 = ☐ Zehner",
-     "answer": "1",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-3",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "40 = ☐ Zehner",
-     "answer": "4",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-5",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "100 = ☐ Zehner",
-     "answer": "10",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-6",
-     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
-     "options": [
-      "100",
-      "10",
-      "90"
-     ],
-     "answer": "100",
-     "vis": "menge:🔟*10",
-     "prompt": "10 Zehner",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-8",
-     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
-     "options": [
-      "50",
-      "5",
-      "60"
-     ],
-     "answer": "50",
-     "vis": "menge:🔟*5",
-     "prompt": "5 Zehner",
-     "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-9",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "70 = ☐ Zehner",
-     "answer": "7",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-15",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "80 = ☐ Zehner",
-     "answer": "8",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-21",
-     "task": "Wie viele Zehner sind das?",
-     "prompt": "60 = ☐ Zehner",
-     "answer": "6",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-22",
-     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
-     "options": [
-      "90",
-      "9",
-      "100"
-     ],
-     "answer": "90",
-     "vis": "menge:🔟*9",
-     "prompt": "9 Zehner",
-     "bigOptions": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Zehnerzahlen vergleichen",
@@ -341,121 +236,8 @@
      "prompt": "100 ☐ 90",
      "keepOrder": true,
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-0",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "20 ☐ 80",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-1",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "30 ☐ 80",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-2",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "90 ☐ 30",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-3",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "90 ☐ 50",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-4",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "=",
-     "prompt": "60 ☐ 60",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-5",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "50 ☐ 70",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-6",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "70 ☐ 20",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-8",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "=",
-     "prompt": "30 ☐ 30",
-     "keepOrder": true,
-     "bigOptions": true
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Zehnerfolge",
@@ -532,81 +314,8 @@
      "answer": "70",
      "num": true,
      "vis": "zug:90,80,?,60"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-0",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "40",
-     "num": true,
-     "vis": "zug:50,?,30,20"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-1",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "40",
-     "num": true,
-     "vis": "zug:10,20,30,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-3",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "60",
-     "num": true,
-     "vis": "zug:30,40,50,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-4",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "80",
-     "num": true,
-     "vis": "zug:70,?,90,100"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-5",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "70",
-     "num": true,
-     "vis": "zug:100,90,80,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-6",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "20",
-     "num": true,
-     "vis": "zug:50,40,30,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-7",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "60",
-     "num": true,
-     "vis": "zug:50,?,70,80"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-zehnerfolge-8",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "80",
-     "num": true,
-     "vis": "zug:50,60,70,?"
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Plus mit Zehnern",
@@ -691,89 +400,8 @@
      "prompt": "50 + 50 =",
      "answer": "100",
      "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-0",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "70 + 20 =",
-     "answer": "90",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-1",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "40 + 60 =",
-     "answer": "100",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-3",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "70 + 10 =",
-     "answer": "80",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-4",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "60 + 20 =",
-     "answer": "80",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-5",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "90 + 10 =",
-     "answer": "100",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-6",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "30 + 10 =",
-     "answer": "40",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-15",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "80 + 20 =",
-     "answer": "100",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-18",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "10 + 10 =",
-     "answer": "20",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-20",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "10 + 50 =",
-     "answer": "60",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-plus-mit-zehnern-27",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "40 + 50 =",
-     "answer": "90",
-     "num": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Minus mit Zehnern",
@@ -858,66 +486,772 @@
      "prompt": "70 − 30 =",
      "answer": "40",
      "num": true
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  },
+  {
+   "title": "Zehnerzahlen erkennen · Extra",
+   "icon": "🔟",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-1",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "60 = ☐ Zehner",
+     "answer": "6",
+     "num": true
     },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-2",
+     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
+     "options": [
+      "50",
+      "5",
+      "60"
+     ],
+     "answer": "50",
+     "vis": "menge:🔟*5",
+     "prompt": "5 Zehner",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-3",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "70 = ☐ Zehner",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-4",
+     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
+     "options": [
+      "70",
+      "7",
+      "80"
+     ],
+     "answer": "70",
+     "vis": "menge:🔟*7",
+     "prompt": "7 Zehner",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-7",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "90 = ☐ Zehner",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-9",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "80 = ☐ Zehner",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-10",
+     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
+     "options": [
+      "90",
+      "9",
+      "100"
+     ],
+     "answer": "90",
+     "vis": "menge:🔟*9",
+     "prompt": "9 Zehner",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-13",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "10 = ☐ Zehner",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-14",
+     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
+     "options": [
+      "80",
+      "8",
+      "90"
+     ],
+     "answer": "80",
+     "vis": "menge:🔟*8",
+     "prompt": "8 Zehner",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-21",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "100 = ☐ Zehner",
+     "answer": "10",
+     "num": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Zehnerzahlen erkennen · Extra 2",
+   "icon": "🔟",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-23",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "50 = ☐ Zehner",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-25",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "40 = ☐ Zehner",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-28",
+     "task": "Wie viel ist das? Jedes Bild ist ein Zehner.",
+     "options": [
+      "100",
+      "10",
+      "90"
+     ],
+     "answer": "100",
+     "vis": "menge:🔟*10",
+     "prompt": "10 Zehner",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-39",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "30 = ☐ Zehner",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-erkennen-63",
+     "task": "Wie viele Zehner sind das?",
+     "prompt": "20 = ☐ Zehner",
+     "answer": "2",
+     "num": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Zehnerzahlen vergleichen · Extra",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-0",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "30 ☐ 10",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-2",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "60 ☐ 50",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-3",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "60 ☐ 100",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-4",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "90 ☐ 90",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-5",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "30 ☐ 70",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-6",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "60 ☐ 90",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-7",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "90 ☐ 40",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-10",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "60 ☐ 80",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Zehnerzahlen vergleichen · Extra 2",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-11",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "80 ☐ 90",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-12",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "40 ☐ 70",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-13",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "90 ☐ 20",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-14",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "10 ☐ 10",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-16",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "80 ☐ 70",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-17",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "80 ☐ 30",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-18",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "20 ☐ 90",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zehnerzahlen-zehnerzahlen-vergleichen-21",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "10 ☐ 80",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Zehnerfolge · Extra",
+   "icon": "🚂",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-0",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "30",
+     "num": true,
+     "vis": "zug:20,?,40,50"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "zug:20,30,?,50"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "30",
+     "num": true,
+     "vis": "zug:50,40,?,20"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:30,40,?,60"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "zug:10,20,30,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:60,?,40,30"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "80",
+     "num": true,
+     "vis": "zug:90,?,70,60"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:20,30,40,?"
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Zehnerfolge · Extra 2",
+   "icon": "🚂",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:70,60,?,40"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "80",
+     "num": true,
+     "vis": "zug:70,?,90,100"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "10",
+     "num": true,
+     "vis": "zug:40,30,20,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "zug:50,?,30,20"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "zug:30,?,50,60"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-16",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "90",
+     "num": true,
+     "vis": "zug:70,80,?,100"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-17",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "90",
+     "num": true,
+     "vis": "zug:60,70,80,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-zehnerfolge-18",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "20",
+     "num": true,
+     "vis": "zug:50,40,30,?"
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Plus mit Zehnern · Extra",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-0",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 + 20 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-1",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "90 + 10 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-2",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "60 + 20 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-3",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "70 + 20 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-4",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "20 + 70 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-7",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 + 40 =",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-10",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "40 + 20 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-11",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "70 + 10 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-12",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 + 60 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-13",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 + 70 =",
+     "answer": "100",
+     "num": true
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Plus mit Zehnern · Extra 2",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-14",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "50 + 30 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-17",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 + 10 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-19",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "20 + 60 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-24",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 + 50 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-27",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "20 + 80 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-28",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "10 + 70 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-32",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "60 + 30 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-33",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "50 + 20 =",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-35",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "50 + 40 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-plus-mit-zehnern-38",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "10 + 10 =",
+     "answer": "20",
+     "num": true
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Minus mit Zehnern · Extra",
+   "icon": "➖",
+   "tasks": [
     {
      "kind": "type",
      "id": "m1x-zehnerzahlen-minus-mit-zehnern-0",
      "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "90 − 50 =",
-     "answer": "40",
+     "prompt": "50 − 30 =",
+     "answer": "20",
      "num": true
     },
     {
      "kind": "type",
      "id": "m1x-zehnerzahlen-minus-mit-zehnern-1",
      "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "90 − 10 =",
-     "answer": "80",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-2",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "70 − 20 =",
-     "answer": "50",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-3",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "60 − 20 =",
-     "answer": "40",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-4",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "20 − 10 =",
-     "answer": "10",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-9",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "30 − 10 =",
-     "answer": "20",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-10",
-     "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "40 − 40 =",
+     "prompt": "20 − 20 =",
      "answer": "0",
      "num": true
     },
     {
      "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-11",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-3",
      "task": "Rechne. Denk an die kleine Aufgabe.",
      "prompt": "10 − 10 =",
      "answer": "0",
@@ -925,28 +1259,149 @@
     },
     {
      "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-12",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-4",
      "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "50 − 50 =",
+     "prompt": "40 − 30 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-5",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "60 − 60 =",
      "answer": "0",
      "num": true
     },
     {
      "kind": "type",
-     "id": "m1x-zehnerzahlen-minus-mit-zehnern-15",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-6",
      "task": "Rechne. Denk an die kleine Aufgabe.",
-     "prompt": "50 − 20 =",
-     "answer": "30",
+     "prompt": "20 − 10 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-7",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "40 − 20 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-9",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 − 20 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-10",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "90 − 40 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-11",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "70 − 70 =",
+     "answer": "0",
      "num": true
     }
    ],
-   "draw": 10
+   "extra": 4
   },
   {
-   "title": "Test",
-   "icon": "⭐",
-   "test": true,
-   "count": 10
+   "title": "Minus mit Zehnern · Extra 2",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-13",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 − 30 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-14",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 − 40 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-17",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 − 10 =",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-19",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "70 − 60 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-21",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "30 − 20 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-24",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 − 30 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-29",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "70 − 10 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-31",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "80 − 80 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-32",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "90 − 70 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zehnerzahlen-minus-mit-zehnern-34",
+     "task": "Rechne. Denk an die kleine Aufgabe.",
+     "prompt": "90 − 80 =",
+     "answer": "10",
+     "num": true
+    }
+   ],
+   "extra": 4
   }
  ]
 }

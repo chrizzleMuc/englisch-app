@@ -149,149 +149,8 @@
      ],
      "answer": "al",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-mo",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "mo",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "om",
-      "mo",
-      "mu"
-     ],
-     "answer": "mo",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-om",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "om",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "mo",
-      "on",
-      "om"
-     ],
-     "answer": "om",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-lu",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "lu",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "lu",
-      "la",
-      "ul"
-     ],
-     "answer": "lu",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-ul",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "ul",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "ul",
-      "ol",
-      "lu"
-     ],
-     "answer": "ul",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-el",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "el",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "le",
-      "el",
-      "et"
-     ],
-     "answer": "el",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-le",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "le",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "le",
-      "li",
-      "el"
-     ],
-     "answer": "le",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-ri",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "ri",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "ir",
-      "ri",
-      "ra"
-     ],
-     "answer": "ri",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-ir",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "ir",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "is",
-      "ri",
-      "ir"
-     ],
-     "answer": "ir",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-ta",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "ta",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "ta",
-      "at",
-      "te"
-     ],
-     "answer": "ta",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gleich-at",
-     "task": "Finde die gleiche Silbe!",
-     "prompt": "at",
-     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
-     "options": [
-      "ta",
-      "at",
-      "an"
-     ],
-     "answer": "at",
-     "bigOptions": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Welche Silbe fehlt? 1",
@@ -424,137 +283,8 @@
      "showText": true,
      "bigOptions": true,
      "explain": "Salat: Salat. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-esel",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "E __",
-     "say": "Esel. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "sel",
-      "les"
-     ],
-     "answer": "sel",
-     "pic": "🫏",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Esel: Esel. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-tulpe",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "__ pe",
-     "say": "Tulpe. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "Tul",
-      "Lut"
-     ],
-     "answer": "Tul",
-     "pic": "🌷",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Tulpe: Tulpe. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-radio",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Ra __ o",
-     "say": "Radio. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "di",
-      "id"
-     ],
-     "answer": "di",
-     "pic": "📻",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Radio: Radio. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-roboter",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Ro __ ter",
-     "say": "Roboter. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "bo",
-      "ob"
-     ],
-     "answer": "bo",
-     "pic": "🤖",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Roboter: Roboter. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-telefon",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Te __ fon",
-     "say": "Telefon. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "le",
-      "el"
-     ],
-     "answer": "le",
-     "pic": "☎️",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Telefon: Telefon. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-banane",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Ba __ ne",
-     "say": "Banane. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "na",
-      "an"
-     ],
-     "answer": "na",
-     "pic": "🍌",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Banane: Banane. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-kamera",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Ka __ ra",
-     "say": "Kamera. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "me",
-      "em"
-     ],
-     "answer": "me",
-     "pic": "📷",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Kamera: Kamera. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-lolli",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Lol __",
-     "say": "Lolli. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "li",
-      "il"
-     ],
-     "answer": "li",
-     "pic": "🍭",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Lolli: Lolli. Lies immer von links nach rechts."
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Welche Silbe fehlt? 2",
@@ -703,153 +433,8 @@
      "showText": true,
      "bigOptions": true,
      "explain": "Mama: Mama. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-mantel",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "__ tel",
-     "say": "Mantel. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "Man",
-      "Nam"
-     ],
-     "answer": "Man",
-     "pic": "🧥",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Mantel: Mantel. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-melone",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Me lo __",
-     "say": "Melone. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "ne",
-      "en"
-     ],
-     "answer": "ne",
-     "pic": "🍉",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Melone: Melone. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-rakete",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Ra ke __",
-     "say": "Rakete. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "te",
-      "et"
-     ],
-     "answer": "te",
-     "pic": "🚀",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Rakete: Rakete. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-tomate",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "To ma __",
-     "say": "Tomate. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "te",
-      "et"
-     ],
-     "answer": "te",
-     "pic": "🍅",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Tomate: Tomate. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-laterne",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "La __ ne",
-     "say": "Laterne. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "ter",
-      "ret"
-     ],
-     "answer": "ter",
-     "pic": "🏮",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Laterne: Laterne. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-trompete",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Trom __ te",
-     "say": "Trompete. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "pe",
-      "ep"
-     ],
-     "answer": "pe",
-     "pic": "🎺",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Trompete: Trompete. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-regenbogen",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "Re __ bo gen",
-     "say": "Regenbogen. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "gen",
-      "neg"
-     ],
-     "answer": "gen",
-     "pic": "🌈",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Regenbogen: Regenbogen. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-tiger",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "__ ger",
-     "say": "Tiger. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "Ti",
-      "It"
-     ],
-     "answer": "Ti",
-     "pic": "🐯",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Tiger: Tiger. Lies immer von links nach rechts."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-gap-erde",
-     "task": "Welche Silbe fehlt?",
-     "prompt": "__ de",
-     "say": "Erde. Welche Silbe fehlt? Lies von links nach rechts.",
-     "options": [
-      "Er",
-      "Re"
-     ],
-     "answer": "Er",
-     "pic": "🌍",
-     "showText": true,
-     "bigOptions": true,
-     "explain": "Erde: Erde. Lies immer von links nach rechts."
     }
-   ],
-   "draw": 9
+   ]
   },
   {
    "title": "am oder ma? im oder mi?",
@@ -1035,189 +620,8 @@
      "keepOrder": true,
      "bigOptions": true,
      "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-0",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Der Fisch ist ___ Wasser.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-1",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Mama ist ___ Telefon.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-2",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Der Teddy liegt ___ Bett.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-3",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Wir sitzen ___ Tisch.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-4",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Die Kuh ist ___ Stall.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-5",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Das Boot ist ___ Ufer.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-6",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Oma ist ___ Garten.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-7",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Lea wartet ___ Tor.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-8",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Der Esel ist ___ Stall.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-9",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Tim steht ___ Fenster.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-10",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Die Raupe sitzt ___ Laub.",
-     "say": "Was passt in die Lücke? im oder mi?",
-     "options": [
-      "im",
-      "mi"
-     ],
-     "answer": "im",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
-    },
-    {
-     "kind": "choice",
-     "id": "k1x-lr-satz-11",
-     "task": "Was passt in die Lücke?",
-     "prompt": "Der Rucksack hängt ___ Haken.",
-     "say": "Was passt in die Lücke? am oder ma?",
-     "options": [
-      "am",
-      "ma"
-     ],
-     "answer": "am",
-     "keepOrder": true,
-     "bigOptions": true,
-     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "Richtig herum lesen",
@@ -1448,7 +852,659 @@
      "answer": "Eis",
      "pic": "🍦",
      "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✍️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "k1-lr-foto",
+     "task": "Schreib die Silben paarweise in dein Heft: am – ma, im – mi, om – mo, um – mu. Mal unter jede Silbe einen Pfeil nach rechts.",
+     "say": "Schreib die Silben paarweise in dein Heft. Am und ma, im und mi, om und mo, um und mu. Mal unter jede Silbe einen Pfeil nach rechts.",
+     "show": [
+      "am – ma",
+      "im – mi",
+      "om – mo",
+      "um – mu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "🏆",
+   "test": true,
+   "count": 12
+  },
+  {
+   "title": "Gleiche Silbe finden · Extra",
+   "icon": "👀",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-mo",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "mo",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "om",
+      "mo",
+      "mu"
+     ],
+     "answer": "mo",
+     "bigOptions": true
     },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-om",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "om",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "mo",
+      "on",
+      "om"
+     ],
+     "answer": "om",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-lu",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "lu",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "lu",
+      "la",
+      "ul"
+     ],
+     "answer": "lu",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-ul",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "ul",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "ul",
+      "ol",
+      "lu"
+     ],
+     "answer": "ul",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-el",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "el",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "le",
+      "el",
+      "et"
+     ],
+     "answer": "el",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-le",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "le",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "le",
+      "li",
+      "el"
+     ],
+     "answer": "le",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-ri",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "ri",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "ir",
+      "ri",
+      "ra"
+     ],
+     "answer": "ri",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-ir",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "ir",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "is",
+      "ri",
+      "ir"
+     ],
+     "answer": "ir",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-ta",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "ta",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "ta",
+      "at",
+      "te"
+     ],
+     "answer": "ta",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gleich-at",
+     "task": "Finde die gleiche Silbe!",
+     "prompt": "at",
+     "say": "Schau genau. Wo steht die gleiche Silbe? Achte auf den ersten Buchstaben.",
+     "options": [
+      "ta",
+      "at",
+      "an"
+     ],
+     "answer": "at",
+     "bigOptions": true
+    }
+   ],
+   "extra": 0,
+   "mix": true
+  },
+  {
+   "title": "Welche Silbe fehlt? 1 · Extra",
+   "icon": "👉",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-esel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "E __",
+     "say": "Esel. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "sel",
+      "les"
+     ],
+     "answer": "sel",
+     "pic": "🫏",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Esel: Esel. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-tulpe",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "__ pe",
+     "say": "Tulpe. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "Tul",
+      "Lut"
+     ],
+     "answer": "Tul",
+     "pic": "🌷",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Tulpe: Tulpe. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-radio",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ra __ o",
+     "say": "Radio. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "di",
+      "id"
+     ],
+     "answer": "di",
+     "pic": "📻",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Radio: Radio. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-roboter",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ro __ ter",
+     "say": "Roboter. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "bo",
+      "ob"
+     ],
+     "answer": "bo",
+     "pic": "🤖",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Roboter: Roboter. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-telefon",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Te __ fon",
+     "say": "Telefon. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "le",
+      "el"
+     ],
+     "answer": "le",
+     "pic": "☎️",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Telefon: Telefon. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-banane",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ba __ ne",
+     "say": "Banane. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "na",
+      "an"
+     ],
+     "answer": "na",
+     "pic": "🍌",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Banane: Banane. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-kamera",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ka __ ra",
+     "say": "Kamera. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "me",
+      "em"
+     ],
+     "answer": "me",
+     "pic": "📷",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Kamera: Kamera. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-lolli",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Lol __",
+     "say": "Lolli. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "li",
+      "il"
+     ],
+     "answer": "li",
+     "pic": "🍭",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Lolli: Lolli. Lies immer von links nach rechts."
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Welche Silbe fehlt? 2 · Extra",
+   "icon": "👉",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-mantel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "__ tel",
+     "say": "Mantel. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "Man",
+      "Nam"
+     ],
+     "answer": "Man",
+     "pic": "🧥",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Mantel: Mantel. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-melone",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Me lo __",
+     "say": "Melone. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "ne",
+      "en"
+     ],
+     "answer": "ne",
+     "pic": "🍉",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Melone: Melone. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-rakete",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ra ke __",
+     "say": "Rakete. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "te",
+      "et"
+     ],
+     "answer": "te",
+     "pic": "🚀",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Rakete: Rakete. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-tomate",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "To ma __",
+     "say": "Tomate. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "te",
+      "et"
+     ],
+     "answer": "te",
+     "pic": "🍅",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Tomate: Tomate. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-laterne",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "La __ ne",
+     "say": "Laterne. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "ter",
+      "ret"
+     ],
+     "answer": "ter",
+     "pic": "🏮",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Laterne: Laterne. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-trompete",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Trom __ te",
+     "say": "Trompete. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "pe",
+      "ep"
+     ],
+     "answer": "pe",
+     "pic": "🎺",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Trompete: Trompete. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-regenbogen",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Re __ bo gen",
+     "say": "Regenbogen. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "gen",
+      "neg"
+     ],
+     "answer": "gen",
+     "pic": "🌈",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Regenbogen: Regenbogen. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-tiger",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "__ ger",
+     "say": "Tiger. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "Ti",
+      "It"
+     ],
+     "answer": "Ti",
+     "pic": "🐯",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Tiger: Tiger. Lies immer von links nach rechts."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-gap-erde",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "__ de",
+     "say": "Erde. Welche Silbe fehlt? Lies von links nach rechts.",
+     "options": [
+      "Er",
+      "Re"
+     ],
+     "answer": "Er",
+     "pic": "🌍",
+     "showText": true,
+     "bigOptions": true,
+     "explain": "Erde: Erde. Lies immer von links nach rechts."
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "am oder ma? im oder mi? · Extra",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-0",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Der Fisch ist ___ Wasser.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-1",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Mama ist ___ Telefon.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-2",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Der Teddy liegt ___ Bett.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-3",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Wir sitzen ___ Tisch.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-4",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Die Kuh ist ___ Stall.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-5",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Das Boot ist ___ Ufer.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-6",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Oma ist ___ Garten.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-7",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Lea wartet ___ Tor.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-8",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Der Esel ist ___ Stall.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-9",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Tim steht ___ Fenster.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-10",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Die Raupe sitzt ___ Laub.",
+     "say": "Was passt in die Lücke? im oder mi?",
+     "options": [
+      "im",
+      "mi"
+     ],
+     "answer": "im",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„im“: zuerst i, dann m. Von links nach rechts lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-lr-satz-11",
+     "task": "Was passt in die Lücke?",
+     "prompt": "Der Rucksack hängt ___ Haken.",
+     "say": "Was passt in die Lücke? am oder ma?",
+     "options": [
+      "am",
+      "ma"
+     ],
+     "answer": "am",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "„am“: zuerst a, dann m. Von links nach rechts lesen."
+    }
+   ],
+   "extra": 3,
+   "mix": true
+  },
+  {
+   "title": "Richtig herum lesen · Extra",
+   "icon": "🔁",
+   "tasks": [
     {
      "kind": "choice",
      "id": "k1x-lr-wort-esel",
@@ -1675,31 +1731,8 @@
      "bigOptions": true
     }
    ],
-   "draw": 15
-  },
-  {
-   "title": "Ins Heft",
-   "icon": "✍️",
-   "tasks": [
-    {
-     "kind": "photo",
-     "id": "k1-lr-foto",
-     "task": "Schreib die Silben paarweise in dein Heft: am – ma, im – mi, om – mo, um – mu. Mal unter jede Silbe einen Pfeil nach rechts.",
-     "say": "Schreib die Silben paarweise in dein Heft. Am und ma, im und mi, om und mo, um und mu. Mal unter jede Silbe einen Pfeil nach rechts.",
-     "show": [
-      "am – ma",
-      "im – mi",
-      "om – mo",
-      "um – mu"
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Test",
-   "icon": "🏆",
-   "test": true,
-   "count": 12
+   "extra": 4,
+   "mix": true
   }
  ]
 }

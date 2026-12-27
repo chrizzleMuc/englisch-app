@@ -148,149 +148,8 @@
      "vis": "zf:19",
      "prompt": "19 Punkte",
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-1",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "10",
-      "11",
-      "12"
-     ],
-     "answer": "10",
-     "vis": "menge:⭐*10",
-     "prompt": "10 × ⭐",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-3",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "16",
-      "13",
-      "14"
-     ],
-     "answer": "13",
-     "vis": "menge:🎈*13",
-     "prompt": "13 × 🎈",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-4",
-     "task": "Wie viele Punkte sind es? Ein Zehner und …",
-     "options": [
-      "10",
-      "11",
-      "13"
-     ],
-     "answer": "10",
-     "vis": "zf:10",
-     "prompt": "10 Punkte",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-5",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "12",
-      "14",
-      "15"
-     ],
-     "answer": "15",
-     "vis": "menge:🦆*15",
-     "prompt": "15 × 🦆",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-7",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "13",
-      "14",
-      "15"
-     ],
-     "answer": "15",
-     "vis": "menge:🚗*15",
-     "prompt": "15 × 🚗",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-9",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "16",
-      "13",
-      "14"
-     ],
-     "answer": "13",
-     "vis": "menge:🍓*13",
-     "prompt": "13 × 🍓",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-11",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "10",
-      "11",
-      "12"
-     ],
-     "answer": "11",
-     "vis": "menge:🧸*11",
-     "prompt": "11 × 🧸",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-13",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "18",
-      "19",
-      "20"
-     ],
-     "answer": "20",
-     "vis": "menge:🐣*20",
-     "prompt": "20 × 🐣",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-17",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "12",
-      "13",
-      "15"
-     ],
-     "answer": "15",
-     "vis": "menge:🎈*15",
-     "prompt": "15 × 🎈",
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zaehlen-bis-20-19",
-     "task": "Wie viele sind es? Zähle in Fünferschritten!",
-     "options": [
-      "11",
-      "12",
-      "13"
-     ],
-     "answer": "11",
-     "vis": "menge:🦆*11",
-     "prompt": "11 × 🦆",
-     "bigOptions": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Zahlen zeigen",
@@ -407,37 +266,8 @@
      "prompt": "18",
      "showText": true,
      "visOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zahlen-zeigen-0",
-     "task": "Welches Feld zeigt die Zahl?",
-     "options": [
-      "zf:13",
-      "zf:14",
-      "zf:15"
-     ],
-     "answer": "zf:15",
-     "prompt": "15",
-     "showText": true,
-     "visOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-zahlen-zeigen-6",
-     "task": "Welches Feld zeigt die Zahl?",
-     "options": [
-      "zf:18",
-      "zf:19",
-      "zf:20"
-     ],
-     "answer": "zf:20",
-     "prompt": "20",
-     "showText": true,
-     "visOptions": true
     }
-   ],
-   "draw": 8
+   ]
   },
   {
    "title": "Nachbarzahlen",
@@ -532,99 +362,8 @@
      "answer": "9",
      "num": true,
      "vis": "zug:?,10"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-1",
-     "task": "Welche Zahl kommt davor?",
-     "prompt": "",
-     "answer": "16",
-     "num": true,
-     "vis": "zug:?,17"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-2",
-     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
-     "prompt": "",
-     "answer": "14",
-     "num": true,
-     "vis": "zug:?,15,16"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-3",
-     "task": "Welche Zahl kommt davor?",
-     "prompt": "",
-     "answer": "12",
-     "num": true,
-     "vis": "zug:?,13"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-5",
-     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
-     "prompt": "",
-     "answer": "18",
-     "num": true,
-     "vis": "zug:?,19,20"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-6",
-     "task": "Welche Zahl kommt danach?",
-     "prompt": "",
-     "answer": "16",
-     "num": true,
-     "vis": "zug:15,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-8",
-     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
-     "prompt": "",
-     "answer": "13",
-     "num": true,
-     "vis": "zug:?,14,15"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-10",
-     "task": "Welche Zahl kommt danach?",
-     "prompt": "",
-     "answer": "17",
-     "num": true,
-     "vis": "zug:16,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-11",
-     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
-     "prompt": "",
-     "answer": "17",
-     "num": true,
-     "vis": "zug:?,18,19"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-17",
-     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
-     "prompt": "",
-     "answer": "15",
-     "num": true,
-     "vis": "zug:?,16,17"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-nachbarzahlen-19",
-     "task": "Welche Zahl kommt davor?",
-     "prompt": "",
-     "answer": "13",
-     "num": true,
-     "vis": "zug:?,14"
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Zahlenfolgen",
@@ -719,99 +458,8 @@
      "answer": "17",
      "num": true,
      "vis": "zug:13,15,?,19"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-0",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "15",
-     "num": true,
-     "vis": "zug:17,16,?,14"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-1",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "12",
-     "num": true,
-     "vis": "zug:18,16,14,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-2",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "13",
-     "num": true,
-     "vis": "zug:12,?,14,15"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-3",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "18",
-     "num": true,
-     "vis": "zug:14,16,?,20"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-4",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "15",
-     "num": true,
-     "vis": "zug:11,13,?,17"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-5",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "16",
-     "num": true,
-     "vis": "zug:14,?,18,20"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-6",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "10",
-     "num": true,
-     "vis": "zug:16,14,12,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-7",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "17",
-     "num": true,
-     "vis": "zug:14,15,16,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-8",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "13",
-     "num": true,
-     "vis": "zug:10,11,12,?"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-zahlenfolgen-9",
-     "task": "Welche Zahl fehlt?",
-     "prompt": "",
-     "answer": "13",
-     "num": true,
-     "vis": "zug:16,15,14,?"
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Vergleichen",
@@ -984,177 +632,8 @@
      "prompt": "10 ☐ 11",
      "keepOrder": true,
      "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-0",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "9 ☐ 15",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-1",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "18 ☐ 16",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-2",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "9 ☐ 18",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-3",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "17 ☐ 13",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-4",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "=",
-     "prompt": "11 ☐ 11",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-5",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "8 ☐ 12",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-6",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "8 ☐ 5",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-7",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "9 ☐ 14",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-8",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "7 ☐ 13",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-9",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "=",
-     "prompt": "7 ☐ 7",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-10",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": ">",
-     "prompt": "14 ☐ 7",
-     "keepOrder": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-vergleichen-11",
-     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
-     "options": [
-      "<",
-      ">",
-      "="
-     ],
-     "answer": "<",
-     "prompt": "8 ☐ 20",
-     "keepOrder": true,
-     "bigOptions": true
     }
-   ],
-   "draw": 12
+   ]
   },
   {
    "title": "Verdoppeln und Halbieren",
@@ -1311,151 +790,8 @@
      "prompt": "Die Hälfte von 20",
      "showText": true,
      "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-0",
-     "task": "Verdopple die Zahl.",
-     "prompt": "10 + 10 =",
-     "answer": "20",
-     "num": true,
-     "vis": "zf:10+10"
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-1",
-     "task": "Was ist die Hälfte?",
-     "options": [
-      "9",
-      "6",
-      "7"
-     ],
-     "answer": "9",
-     "prompt": "Die Hälfte von 18",
-     "showText": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-4",
-     "task": "Verdopple die Zahl.",
-     "prompt": "8 + 8 =",
-     "answer": "16",
-     "num": true,
-     "vis": "zf:8+8"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-6",
-     "task": "Verdopple die Zahl.",
-     "prompt": "6 + 6 =",
-     "answer": "12",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-8",
-     "task": "Verdopple die Zahl.",
-     "prompt": "3 + 3 =",
-     "answer": "6",
-     "num": true,
-     "vis": "zf:3+3"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-10",
-     "task": "Verdopple die Zahl.",
-     "prompt": "7 + 7 =",
-     "answer": "14",
-     "num": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-11",
-     "task": "Was ist die Hälfte?",
-     "options": [
-      "1",
-      "2",
-      "3"
-     ],
-     "answer": "1",
-     "prompt": "Die Hälfte von 2",
-     "showText": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-15",
-     "task": "Was ist die Hälfte?",
-     "options": [
-      "8",
-      "5",
-      "6"
-     ],
-     "answer": "6",
-     "prompt": "Die Hälfte von 12",
-     "showText": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-16",
-     "task": "Verdopple die Zahl.",
-     "prompt": "1 + 1 =",
-     "answer": "2",
-     "num": true,
-     "vis": "zf:1+1"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-30",
-     "task": "Verdopple die Zahl.",
-     "prompt": "1 + 1 =",
-     "answer": "2",
-     "num": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-32",
-     "task": "Verdopple die Zahl.",
-     "prompt": "9 + 9 =",
-     "answer": "18",
-     "num": true,
-     "vis": "zf:9+9"
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-33",
-     "task": "Was ist die Hälfte?",
-     "options": [
-      "8",
-      "4",
-      "7"
-     ],
-     "answer": "7",
-     "prompt": "Die Hälfte von 14",
-     "showText": true,
-     "bigOptions": true
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-36",
-     "task": "Verdopple die Zahl.",
-     "prompt": "4 + 4 =",
-     "answer": "8",
-     "num": true,
-     "vis": "zf:4+4"
-    },
-    {
-     "kind": "type",
-     "id": "m1x-zahlen20-verdoppeln-und-halbieren-38",
-     "task": "Verdopple die Zahl.",
-     "prompt": "2 + 2 =",
-     "answer": "4",
-     "num": true
     }
-   ],
-   "draw": 14
+   ]
   },
   {
    "title": "Gerade und ungerade",
@@ -1600,135 +936,8 @@
      "prompt": "11",
      "showText": true,
      "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-0",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "gerade",
-     "vis": "zf:16",
-     "prompt": "16",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-1",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "ungerade",
-     "vis": "zf:17",
-     "prompt": "17",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-6",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "gerade",
-     "vis": "feld:2",
-     "prompt": "2",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-7",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "gerade",
-     "vis": "zf:18",
-     "prompt": "18",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-8",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "ungerade",
-     "vis": "feld:1",
-     "prompt": "1",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-12",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "gerade",
-     "vis": "zf:20",
-     "prompt": "20",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-14",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "ungerade",
-     "vis": "zf:19",
-     "prompt": "19",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-15",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "gerade",
-     "vis": "zf:14",
-     "prompt": "14",
-     "showText": true,
-     "keepOrder": true
-    },
-    {
-     "kind": "choice",
-     "id": "m1x-zahlen20-gerade-und-ungerade-32",
-     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
-     "options": [
-      "gerade",
-      "ungerade"
-     ],
-     "answer": "ungerade",
-     "vis": "feld:5",
-     "prompt": "5",
-     "showText": true,
-     "keepOrder": true
     }
-   ],
-   "draw": 10
+   ]
   },
   {
    "title": "Ins Heft",
@@ -1746,6 +955,1332 @@
    "icon": "⭐",
    "test": true,
    "count": 12
+  },
+  {
+   "title": "Zählen bis 20 · Extra",
+   "icon": "🔴",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-0",
+     "task": "Wie viele Punkte sind es? Ein Zehner und …",
+     "options": [
+      "10",
+      "11",
+      "13"
+     ],
+     "answer": "10",
+     "vis": "zf:10",
+     "prompt": "10 Punkte",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-1",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "18",
+      "14"
+     ],
+     "answer": "16",
+     "vis": "menge:⭐*16",
+     "prompt": "16 × ⭐",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-3",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "10",
+      "11",
+      "13"
+     ],
+     "answer": "11",
+     "vis": "menge:🎈*11",
+     "prompt": "11 × 🎈",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-5",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "17",
+      "19"
+     ],
+     "answer": "19",
+     "vis": "menge:🦆*19",
+     "prompt": "19 × 🦆",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-7",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "18",
+      "19",
+      "20"
+     ],
+     "answer": "20",
+     "vis": "menge:🚗*20",
+     "prompt": "20 × 🚗",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-9",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "17",
+      "18",
+      "19"
+     ],
+     "answer": "19",
+     "vis": "menge:🍓*19",
+     "prompt": "19 × 🍓",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-11",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "17",
+      "15"
+     ],
+     "answer": "16",
+     "vis": "menge:🧸*16",
+     "prompt": "16 × 🧸",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-13",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "17",
+      "19",
+      "20"
+     ],
+     "answer": "19",
+     "vis": "menge:🐣*19",
+     "prompt": "19 × 🐣",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-15",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "10",
+      "11",
+      "14"
+     ],
+     "answer": "11",
+     "vis": "menge:⭐*11",
+     "prompt": "11 × ⭐",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-17",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "11",
+      "12",
+      "13"
+     ],
+     "answer": "13",
+     "vis": "menge:🎈*13",
+     "prompt": "13 × 🎈",
+     "bigOptions": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Zählen bis 20 · Extra 2",
+   "icon": "🔴",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-19",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "18",
+      "13"
+     ],
+     "answer": "16",
+     "vis": "menge:🦆*16",
+     "prompt": "16 × 🦆",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-21",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "17",
+      "18",
+      "19"
+     ],
+     "answer": "19",
+     "vis": "menge:🚗*19",
+     "prompt": "19 × 🚗",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-25",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "12",
+      "15"
+     ],
+     "answer": "15",
+     "vis": "menge:🧸*15",
+     "prompt": "15 × 🧸",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-27",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "10",
+      "11",
+      "13"
+     ],
+     "answer": "10",
+     "vis": "menge:🐣*10",
+     "prompt": "10 × 🐣",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-29",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "10",
+      "12",
+      "13"
+     ],
+     "answer": "10",
+     "vis": "menge:⭐*10",
+     "prompt": "10 × ⭐",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-31",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "17",
+      "18",
+      "20"
+     ],
+     "answer": "20",
+     "vis": "menge:🎈*20",
+     "prompt": "20 × 🎈",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-33",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "13",
+      "14",
+      "15"
+     ],
+     "answer": "13",
+     "vis": "menge:🦆*13",
+     "prompt": "13 × 🦆",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-35",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "16",
+      "17",
+      "15"
+     ],
+     "answer": "15",
+     "vis": "menge:🚗*15",
+     "prompt": "15 × 🚗",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-37",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "10",
+      "11",
+      "13"
+     ],
+     "answer": "10",
+     "vis": "menge:🍓*10",
+     "prompt": "10 × 🍓",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-zaehlen-bis-20-39",
+     "task": "Wie viele sind es? Zähle in Fünferschritten!",
+     "options": [
+      "13",
+      "14",
+      "15"
+     ],
+     "answer": "14",
+     "vis": "menge:🧸*14",
+     "prompt": "14 × 🧸",
+     "bigOptions": true
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Nachbarzahlen · Extra",
+   "icon": "🚂",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-1",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "zug:?,12"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-2",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:?,15,16"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-5",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "zug:?,14,15"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-6",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "20",
+     "num": true,
+     "vis": "zug:19,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-8",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:?,19,20"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-10",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "17",
+     "num": true,
+     "vis": "zug:16,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-13",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "zug:?,17"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-14",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "17",
+     "num": true,
+     "vis": "zug:?,18,19"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-15",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "zug:?,13"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-17",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "15",
+     "num": true,
+     "vis": "zug:?,16,17"
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Nachbarzahlen · Extra 2",
+   "icon": "🚂",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-18",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "zug:15,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-20",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "zug:?,12,13"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-23",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "10",
+     "num": true,
+     "vis": "zug:?,11,12"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-24",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "zug:10,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-32",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "zug:?,13,14"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-38",
+     "task": "Welche Zahlen sind die Nachbarn? Schreib die Zahl davor.",
+     "prompt": "",
+     "answer": "9",
+     "num": true,
+     "vis": "zug:?,10,11"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-39",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "10",
+     "num": true,
+     "vis": "zug:?,11"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-nachbarzahlen-46",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "19",
+     "num": true,
+     "vis": "zug:18,?"
+    }
+   ],
+   "extra": 2
+  },
+  {
+   "title": "Zahlenfolgen · Extra",
+   "icon": "🔢",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-0",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "zug:15,14,?,12"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:18,16,?,12"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "15",
+     "num": true,
+     "vis": "zug:11,13,?,17"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "zug:19,17,15,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:12,?,16,18"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "zug:14,13,?,11"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:16,15,?,13"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:10,12,?,16"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "15",
+     "num": true,
+     "vis": "zug:17,16,?,14"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:20,?,16,14"
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Zahlenfolgen · Extra 2",
+   "icon": "🔢",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:20,19,?,17"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "20",
+     "num": true,
+     "vis": "zug:17,18,19,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-13",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "zug:18,16,14,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-14",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:14,16,?,20"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "zug:14,?,18,20"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-17",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "zug:16,?,12,10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-19",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:15,16,17,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-20",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "19",
+     "num": true,
+     "vis": "zug:20,?,18,17"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-21",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "zug:19,18,17,?"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-zahlenfolgen-22",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "zug:12,14,?,18"
+    }
+   ],
+   "extra": 3
+  },
+  {
+   "title": "Vergleichen · Extra",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-0",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "19 ☐ 20",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-1",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "5 ☐ 8",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-2",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "14 ☐ 12",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-3",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "12 ☐ 19",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-4",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "14 ☐ 14",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-5",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "7 ☐ 18",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-6",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "5 ☐ 6",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-7",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "18 ☐ 5",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-8",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "19 ☐ 11",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-10",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "15 ☐ 14",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-11",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "7 ☐ 14",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-12",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "13 ☐ 8",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "extra": 4
+  },
+  {
+   "title": "Vergleichen · Extra 2",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-13",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "10 ☐ 17",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-14",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "5 ☐ 5",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-15",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "9 ☐ 5",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-17",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "5 ☐ 11",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-18",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "14 ☐ 17",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-19",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "12 ☐ 12",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-20",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "15 ☐ 20",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-21",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "12 ☐ 13",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-22",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "17 ☐ 15",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-23",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "14 ☐ 6",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-24",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "8 ☐ 8",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-vergleichen-25",
+     "task": "Was passt in die Lücke? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "8 ☐ 5",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "extra": 4
+  },
+  {
+   "title": "Verdoppeln und Halbieren · Extra",
+   "icon": "✖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-1",
+     "task": "Was ist die Hälfte?",
+     "options": [
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": "1",
+     "prompt": "Die Hälfte von 2",
+     "showText": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-2",
+     "task": "Verdopple die Zahl.",
+     "prompt": "6 + 6 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-4",
+     "task": "Verdopple die Zahl.",
+     "prompt": "9 + 9 =",
+     "answer": "18",
+     "num": true,
+     "vis": "zf:9+9"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-6",
+     "task": "Verdopple die Zahl.",
+     "prompt": "1 + 1 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-7",
+     "task": "Was ist die Hälfte?",
+     "options": [
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "9",
+     "prompt": "Die Hälfte von 18",
+     "showText": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-8",
+     "task": "Verdopple die Zahl.",
+     "prompt": "4 + 4 =",
+     "answer": "8",
+     "num": true,
+     "vis": "zf:4+4"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-9",
+     "task": "Was ist die Hälfte?",
+     "options": [
+      "9",
+      "10",
+      "7"
+     ],
+     "answer": "7",
+     "prompt": "Die Hälfte von 14",
+     "showText": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-10",
+     "task": "Verdopple die Zahl.",
+     "prompt": "10 + 10 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-12",
+     "task": "Verdopple die Zahl.",
+     "prompt": "10 + 10 =",
+     "answer": "20",
+     "num": true,
+     "vis": "zf:10+10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-14",
+     "task": "Verdopple die Zahl.",
+     "prompt": "2 + 2 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-25",
+     "task": "Was ist die Hälfte?",
+     "options": [
+      "9",
+      "4",
+      "6"
+     ],
+     "answer": "6",
+     "prompt": "Die Hälfte von 12",
+     "showText": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-28",
+     "task": "Verdopple die Zahl.",
+     "prompt": "1 + 1 =",
+     "answer": "2",
+     "num": true,
+     "vis": "zf:1+1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-30",
+     "task": "Verdopple die Zahl.",
+     "prompt": "5 + 5 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-34",
+     "task": "Verdopple die Zahl.",
+     "prompt": "7 + 7 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-64",
+     "task": "Verdopple die Zahl.",
+     "prompt": "8 + 8 =",
+     "answer": "16",
+     "num": true,
+     "vis": "zf:8+8"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-zahlen20-verdoppeln-und-halbieren-92",
+     "task": "Verdopple die Zahl.",
+     "prompt": "3 + 3 =",
+     "answer": "6",
+     "num": true,
+     "vis": "zf:3+3"
+    }
+   ],
+   "extra": 5
+  },
+  {
+   "title": "Gerade und ungerade · Extra",
+   "icon": "⚪",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-2",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "vis": "zf:18",
+     "prompt": "18",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-3",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "vis": "zf:19",
+     "prompt": "19",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-5",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "vis": "feld:5",
+     "prompt": "5",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-6",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "vis": "zf:20",
+     "prompt": "20",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-11",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "vis": "feld:1",
+     "prompt": "1",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-13",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "vis": "feld:2",
+     "prompt": "2",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-17",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "vis": "zf:14",
+     "prompt": "14",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-25",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "vis": "zf:17",
+     "prompt": "17",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-33",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "vis": "zf:16",
+     "prompt": "16",
+     "showText": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-zahlen20-gerade-und-ungerade-38",
+     "task": "Gerade oder ungerade? Bleibt ein Punkt allein, ist die Zahl ungerade.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "vis": "zf:13",
+     "prompt": "13",
+     "showText": true,
+     "keepOrder": true
+    }
+   ],
+   "extra": 6
   }
  ]
 }
