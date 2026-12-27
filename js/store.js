@@ -80,6 +80,9 @@ export function profile(id) {
   p.log = p.log || [];
   p.rewards = p.rewards || [];
   p.rewardsGot = p.rewardsGot || {};
+  p.zz = p.zz || {};
+  p.zz.book = p.zz.book || [];
+  p.zz.songs = p.zz.songs || [];
   return p;
 }
 
@@ -225,6 +228,108 @@ export function newRewards(pid) {
   return got;
 }
 
+// ---------- Zockzeit-Konto (Version 49) ----------
+// Jede Gutschrift und Abbuchung ist eine eigene Buchung mit Kennung. So lassen sich die
+// Stände mehrerer Geräte zusammenführen, ohne dass Minuten doppelt zählen oder verloren gehen.
+// Buchung: { id, at, min, kind, text, pending?, undone?, dias?, borrow?, zins?, rate?, played?, ran?, song?, media? }
+// kind: klavier | lied | vorlesen | dia | gift | spiel | deal
+export const ZZ_MAX_DEAL = 30;
+export const ZZ_RATE_DEFAULT = { entdecker: { dia: 50, min: 15 }, pirat: { dia: 20, min: 15 } };
+const zid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+export function zz(pid) {
+  return profile(pid).zz;
+}
+export function zzRate(pid) {
+  return zz(pid).rate || ZZ_RATE_DEFAULT[pid] || { dia: 30, min: 15 };
+}
+export function zzInterest(pid) {
+  const v = zz(pid).interest;
+  return v === undefined ? 50 : Number(v);
+}
+export function zzSet(pid, key, val) {
+  const z = zz(pid);
+  z[key] = val;
+  z.setAt = Date.now();
+}
+// Gültige Buchungen in zeitlicher Reihenfolge
+export function zzEntries(pid) {
+  return zz(pid).book.filter((b) => !b.undone).sort((a, b) => a.at - b.at);
+}
+export function zzPending(pid) {
+  return zzEntries(pid).filter((b) => b.pending);
+}
+// Kontostand und offener Vorschuss, aus den Buchungen berechnet
+export function zzStatus(pid) {
+  let bal = 0;
+  let deal = null;
+  for (const b of zzEntries(pid)) {
+    if (b.pending) continue;
+    bal += Number(b.min) || 0;
+    if (b.kind === "deal") deal = { ...b, used: false };
+    else if (deal && b.kind === "spiel") deal.used = true;
+    if (deal && deal.used && bal >= 0) deal = null;
+  }
+  return { balance: bal, deal };
+}
+// Wie weit darf abgebucht werden? Ohne Vorschuss bis 0, mit Vorschuss bis -(geliehen + Zinsen).
+export function zzFloor(pid) {
+  const { deal } = zzStatus(pid);
+  return deal ? -(Number(deal.borrow) + Number(deal.zins)) : 0;
+}
+export function zzAdd(pid, entry) {
+  const b = { id: zid(), at: Date.now(), ...entry };
+  zz(pid).book.push(b);
+  return b;
+}
+export function zzConfirm(pid, id, min) {
+  const b = zz(pid).book.find((x) => x.id === id);
+  if (!b) return;
+  b.min = Math.max(0, Math.round(Number(min) || 0));
+  delete b.pending;
+  b.okAt = Date.now();
+}
+export function zzUndo(pid, id) {
+  const b = zz(pid).book.find((x) => x.id === id);
+  if (b) b.undone = Date.now();
+}
+// Diamanten zum Eintauschen: verdient minus schon eingetauscht. Beim ersten Mal (Start des Kontos)
+// zählen die bisherigen Diamanten als eingetauscht, das Konto startet also bei 0.
+export function zzInit(pid) {
+  const z = zz(pid);
+  if (!z.diaFrom) {
+    z.diaFrom = Date.now();
+    z.diaStart = diamonds(pid);
+  }
+}
+export function zzDiamonds(pid) {
+  const z = zz(pid);
+  if (!z.diaFrom) return 0;
+  const traded = zzEntries(pid).filter((b) => b.kind === "dia" && b.at >= z.diaFrom).reduce((n, b) => n + (Number(b.dias) || 0), 0);
+  return Math.max(0, diamonds(pid) - (Number(z.diaStart) || 0) - traded);
+}
+// Wie oft der Kurs voll ist (z. B. 2 × 50 💎)
+export function zzTradeable(pid) {
+  const r = zzRate(pid);
+  return r.dia > 0 ? Math.floor(zzDiamonds(pid) / r.dia) : 0;
+}
+export function zzTrade(pid) {
+  const r = zzRate(pid);
+  const n = zzTradeable(pid);
+  if (!n) return null;
+  return zzAdd(pid, { kind: "dia", dias: n * r.dia, min: n * r.min, text: `Learnino ${n * r.dia} 💎` });
+}
+export function zzSong(pid, name) {
+  const z = zz(pid);
+  const key = String(name).trim().slice(0, 40);
+  let s = z.songs.find((x) => x.name.toLowerCase() === key.toLowerCase());
+  if (!s) {
+    s = { id: zid(), name: key, at: Date.now() };
+    z.songs.push(s);
+  }
+  return s;
+}
+
 // ---------- Notenspiegel für Proben ----------
 export const GRADE_DEFAULT = [95, 80, 65, 50, 25]; // ab so viel % gibt es Note 1, 2, 3, 4, 5; darunter 6
 export function gradeScale() {
@@ -348,10 +453,16 @@ export function savedAt() {
   return state.savedAt;
 }
 
+// Das Zockzeit-Konto bleibt beim Zurücksetzen des Lernstands erhalten; Diamanten zählen ab 0 neu.
+function keepZz(z) {
+  if (!z) return undefined;
+  return { ...z, diaFrom: z.diaFrom ? Date.now() : undefined, diaStart: 0 };
+}
+
 // Zurücksetzen merkt sich den Zeitpunkt, damit der Online-Abgleich den alten Stand nicht zurückholt
 export function resetProfile(pid) {
   const keep = state.profiles[pid] || {};
-  state.profiles[pid] = { name: keep.name, voice: keep.voice, pass: keep.pass, prefsAt: keep.prefsAt, resetAt: Date.now() };
+  state.profiles[pid] = { name: keep.name, voice: keep.voice, pass: keep.pass, prefsAt: keep.prefsAt, resetAt: Date.now(), zz: keepZz(keep.zz) };
   save();
 }
 
@@ -359,6 +470,6 @@ export function resetAll() {
   const ids = Object.keys(state.profiles);
   const old = state.profiles;
   state = blank();
-  for (const id of ids) state.profiles[id] = { name: old[id].name, voice: old[id].voice, pass: old[id].pass, prefsAt: old[id].prefsAt, resetAt: Date.now() };
+  for (const id of ids) state.profiles[id] = { name: old[id].name, voice: old[id].voice, pass: old[id].pass, prefsAt: old[id].prefsAt, resetAt: Date.now(), zz: keepZz(old[id].zz) };
   save();
 }

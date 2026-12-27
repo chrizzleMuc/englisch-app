@@ -198,6 +198,27 @@ function mergeProfile(a = {}, b = {}) {
   const sb = fresh(b) ? b.streak : null;
   out.streak = !sa ? sb : !sb ? sa : (sb.last || "") > (sa.last || "") || ((sb.last || "") === (sa.last || "") && num(sb.count) > num(sa.count)) ? sb : sa;
   if (!out.streak) delete out.streak;
+  if (a.zz || b.zz) out.zz = mergeZz(a.zz || {}, b.zz || {});
+  return out;
+}
+
+// Zockzeit: Buchungen vereinigen (Rückgängig und Bestätigung gewinnen), Einstellungen: neueste
+function mergeZz(a, b) {
+  const set = num(b.setAt) > num(a.setAt) ? b : a;
+  const dia = num(b.diaFrom) > num(a.diaFrom) ? b : a;
+  const book = new Map();
+  for (const x of [...(a.book || []), ...(b.book || [])]) {
+    if (!x || !x.id) continue;
+    const y = book.get(x.id);
+    if (!y) book.set(x.id, x);
+    else book.set(x.id, { ...y, ...x, undone: y.undone || x.undone, ...(y.pending && x.pending ? {} : { pending: undefined, min: num(y.okAt) > num(x.okAt) ? y.min : x.min, okAt: Math.max(num(y.okAt), num(x.okAt)) || undefined }) });
+  }
+  const songs = new Map();
+  for (const s of [...(a.songs || []), ...(b.songs || [])]) if (s && s.id) songs.set(s.id, s);
+  const out = { ...a, ...b, rate: set.rate, interest: set.interest, mic: set.mic, setAt: set.setAt, diaFrom: dia.diaFrom, diaStart: dia.diaStart };
+  out.book = [...book.values()].sort((x, y) => x.at - y.at);
+  out.songs = [...songs.values()];
+  for (const k of Object.keys(out)) if (out[k] === undefined) delete out[k];
   return out;
 }
 

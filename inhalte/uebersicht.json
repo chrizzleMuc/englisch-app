@@ -176,13 +176,13 @@
     },
     {
       "id": "hsu",
-      "title": "Sachunterricht",
+      "title": "HSU",
       "image": "🌍",
       "color": "#2e9c5a",
       "stages": [
         {
           "id": "hsu-k1",
-          "title": "1. Klasse · Sachunterricht",
+          "title": "1. Klasse · HSU",
           "kinder": [
             "entdecker"
           ],
@@ -200,7 +200,7 @@
         },
         {
           "id": "hsu-k3",
-          "title": "3. Klasse · Sachunterricht",
+          "title": "3. Klasse · HSU",
           "kinder": [
             "pirat"
           ],

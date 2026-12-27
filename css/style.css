@@ -1097,3 +1097,74 @@ button.br-dot { cursor: pointer; width: 38px; height: 38px; }
 .br-abc .br-dot { width: 9px; height: 9px; border-width: 1px; }
 .br-sol { text-align: center; font-size: 1.6em; letter-spacing: 14px; color: #fff3b0; }
 .lesetext summary .say-lt { margin-left: 6px; }
+
+/* Zockzeit-Konto "Belohnungen" (Version 49): eigene Farbwelt Nachtblau-Türkis */
+.zz-start { margin-top: 8px; min-width: 240px; font-size: 21px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+.zz-start .emo { width: 34px; height: 34px; }
+html:has(body.zz-theme), body.zz-theme {
+  background: linear-gradient(170deg, #3fb8e8 0%, #2a6fdb 40%, #1f3fa8 70%, #101d5c 100%) fixed;
+  --card: #dcefff; --card-ink: #173a7a; --card-muted: #4a6aa0; --card-sel: #f0f8ff; --line: #9ec4f0; --brand: #1f5fd0;
+  --muted: #e2f2ff; --shadow: 0 5px 0 rgba(8, 30, 90, .55);
+}
+.zz { max-width: 560px; gap: 14px; }
+.zz .bar .who { font-size: 22px; font-weight: 900; display: flex; align-items: center; gap: 8px; }
+.zz .emo { width: 34px; height: 34px; vertical-align: middle; }
+.zz-card { background: var(--card); color: var(--card-ink); border-radius: 20px; padding: 14px 16px; box-shadow: var(--shadow); text-align: left; display: flex; flex-direction: column; gap: 8px; }
+.zz-card h3 { margin: 0; font-size: 18px; color: var(--card-ink); }
+.zz-card p { margin: 0; }
+.zz-balance { text-align: center; align-items: center; }
+.zz-big { font-size: 58px; font-weight: 900; line-height: 1; }
+.zz-big small { font-size: 24px; }
+.zz-big.neg { color: var(--bad); }
+.zz-bigicon .emo { width: 72px; height: 72px; }
+.zz-pending { flex-direction: row; align-items: center; gap: 12px; border: 3px solid var(--gold); font: inherit; cursor: pointer; }
+.zz-pending span, .zz-dia > span:not(.zz-gem) { display: flex; flex-direction: column; flex: 1; }
+.zz-pending small, .zz-dia small { color: var(--card-muted); font-size: 14px; }
+.zz-dia { flex-direction: row; align-items: center; gap: 12px; }
+.zz-trade { min-width: 0; padding: 10px 16px; font-size: 18px; }
+.zz-label { margin: 4px 0 -4px; color: var(--muted); font-size: 15px; }
+.zz-act { display: flex; align-items: center; gap: 14px; background: var(--card); color: var(--card-ink); border-radius: 18px; padding: 14px 16px; font-size: 20px; font-weight: 800; box-shadow: var(--shadow); text-align: left; }
+.zz-act span { flex: 1; }
+.zz-act .emo { width: 42px; height: 42px; }
+.zz-act em { font-style: normal; background: var(--gold); color: #3d2600; border-radius: 999px; padding: 3px 10px; font-size: 13px; font-weight: 900; }
+.zz-hist div { display: flex; justify-content: space-between; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 15px; align-items: center; }
+.zz-hist div:last-child { border-bottom: none; }
+.zz-hist .plus, .zz-sum .plus { color: var(--good); }
+.zz-hist .minus, .zz-sum .minus { color: var(--bad); }
+.zz-row > * { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px; }
+.zz-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.zz-chip { flex: 1; min-width: 56px; background: var(--card-sel); color: var(--card-ink); border: 2px solid var(--line); border-radius: 12px; padding: 10px 8px; font-weight: 800; font-size: 17px; }
+.zz-chip.on { background: var(--brand); border-color: var(--brand); color: #fff; }
+.zz-chip small { font-weight: 600; opacity: .8; }
+.zz-tabs .zz-chip { background: var(--card); }
+.zz-tabs .zz-chip.on { background: var(--gold); border-color: var(--gold-dark); color: #3d2600; }
+.zz-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.zz-line .zz-chips { flex: 1; }
+.zz-num { width: 80px; text-align: center; font-weight: 800; }
+.zz .input { width: 100%; }
+.zz .zz-num { width: 80px; }
+.zz-pin { letter-spacing: 6px; }
+.zz-sum div { display: flex; justify-content: space-between; font-size: 18px; }
+.zz-sum .tot { border-top: 2px solid var(--line); padding-top: 6px; }
+.zz-timer { align-items: stretch; }
+.zz-ringbox { position: relative; width: min(290px, 80vw); aspect-ratio: 1; margin: 6px auto 0; }
+.zz-ring { width: 100%; height: 100%; }
+.zz-ring .track { fill: none; stroke: rgba(255, 255, 255, .2); stroke-width: 26; }
+.zz-ring .fill { fill: none; stroke: var(--gold); stroke-width: 26; stroke-linecap: round; transition: stroke-dashoffset .3s linear; }
+.zz-time { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.zz-time b { font-size: 60px; font-weight: 900; }
+.zz-time span { color: var(--muted); font-size: 16px; }
+.zz-laps { text-align: center; margin: 0; color: var(--gold); font-weight: 800; min-height: 1em; }
+.zz-mic { flex-direction: row; align-items: center; gap: 12px; }
+.zz-mic > span:nth-child(2) { display: flex; flex-direction: column; flex: 1; }
+.zz-mic small { color: var(--card-muted); }
+.zz-meter { width: 14px; height: 40px; background: var(--card-sel); border-radius: 7px; display: flex; align-items: flex-end; overflow: hidden; }
+.zz-meter i { display: block; width: 100%; height: 0; background: var(--brand); transition: height .2s; }
+.zz-hint { text-align: center; color: var(--muted) !important; }
+.zz-media { display: flex; flex-wrap: wrap; gap: 8px; }
+.zz-media img { max-width: 100%; max-height: 260px; border-radius: 12px; }
+.zz-testbar { position: relative; height: 22px; background: var(--card-sel); border-radius: 11px; overflow: hidden; margin: 6px 0; }
+.zz-testbar i { display: block; height: 100%; width: 0; background: var(--brand); transition: width .15s; }
+.zz-testbar b { position: absolute; top: 0; bottom: 0; width: 3px; background: var(--bad); left: 50%; }
+#zzsens { flex: 1; }
+.zz-card .link-btn, .zz-undo { color: var(--brand); font-weight: 800; white-space: nowrap; }
