@@ -144,7 +144,7 @@ function histText(b) {
   if (b.kind === "lied") return `Komponiert: ${b.song || "Lied"}`;
   if (b.kind === "vorlesen") return `Vorgelesen${b.text ? ": " + b.text : ""}`;
   if (b.kind === "gift") return `${b.text || "Geschenkt"}`;
-  if (b.kind === "anton") return `Anton: ${b.n} Min. gelernt${b.text ? " · " + b.text : ""}`;
+  if (b.kind === "anton") return `Anton: ${b.n} ✓ richtig${b.text ? " · " + b.text : ""}`;
   if (b.kind === "spiel") return `Gezockt${b.text ? " · " + b.text : ""}`;
   return b.text || k.short;
 }
@@ -548,7 +548,7 @@ function showBookGate(pid) {
   ctx.$("zzpin").focus();
 }
 
-const antonMin = (pid, n) => Math.round(n * store.zzAnton(pid));
+const antonMin = (pid, n) => Math.round(n / store.zzAnton(pid));
 const antonToday = (pid) => store.zzEntries(pid).filter((b) => b.kind === "anton" && new Date(b.at).toDateString() === new Date().toDateString()).reduce((x, b) => x + (Number(b.n) || 0), 0);
 
 // Wird erst nach dem Eltern-Code aufgerufen (Konto oder Elternbereich)
@@ -568,7 +568,7 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
         <h3 id="amth">Wie viele Minuten?</h3>
         <p class="small" id="antoninfo" hidden></p>
         <div class="zz-chips" id="amt">${[5, 10, 15, 30, 45, 60].map((v) => `<button class="zz-chip" data-v="${v}">${v}</button>`).join("")}</div>
-        <input class="input" id="own" inputmode="numeric" maxlength="3" placeholder="oder eigene Zahl">
+        <input class="input" id="own" inputmode="numeric" maxlength="4" placeholder="oder eigene Zahl">
         <input class="input" id="why" maxlength="60" autocomplete="off">
         <p class="small pin-msg" id="msg"></p>
       </section>
@@ -583,12 +583,13 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
     ctx.$("why").placeholder = mode === "gift" ? "Wofür? (Pflicht) z. B. Zeugnis, Deal, besondere Hilfe" : mode === "anton" ? "Notiz (freiwillig) z. B. Mathe Uhrzeit" : "Notiz (freiwillig) z. B. Switch mit Ben";
     const n = who.size === ctx.profiles.length && who.size > 1 ? "beide" : [...who].map(kidName).join(", ") || "…";
     const isA = mode === "anton";
-    ctx.$("amth").textContent = isA ? "Wie viele Minuten bei Anton gelernt? (Zeiten im Anton-Verlauf zusammenzählen)" : "Wie viele Minuten?";
+    ctx.$("amth").textContent = isA ? "Wie viele richtige Antworten (✓) bei Anton? (grüne Zahlen im Anton-Verlauf zusammenzählen)" : "Wie viele Minuten?";
     const info = ctx.$("antoninfo");
     info.hidden = !isA;
-    if (isA) info.textContent = [...who].map((p) => `${kidName(p)}: 1 Anton-Minute = ${String(store.zzAnton(p)).replace(".", ",")} Min. Zockzeit · heute schon ${antonToday(p)} Min. eingetragen`).join(" · ");
+    ctx.$("amt").hidden = isA;
+    if (isA) info.textContent = [...who].map((p) => `${kidName(p)}: ${store.zzAnton(p)} ✓ = 1 Min. Zockzeit · heute schon ${antonToday(p)} ✓ eingetragen`).join(" · ");
     ctx.$("ok").textContent = isA
-      ? `Anton ${amount} Min. → +${[...who].map((p) => antonMin(p, amount)).join(" / ")} Min. für ${n} buchen`
+      ? `Anton ${amount} ✓ → +${[...who].map((p) => antonMin(p, amount)).join(" / ")} Min. für ${n} buchen`
       : `${mode === "gift" ? "+" : "−"}${amount} Min. für ${n} buchen`;
   };
   draw();
@@ -615,7 +616,7 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
   ctx.$("ok").onclick = () => {
     const why = ctx.$("why").value.trim();
     if (!who.size) return (ctx.$("msg").textContent = "Bitte ein Kind wählen.");
-    if (!(amount > 0 && amount <= 600)) return (ctx.$("msg").textContent = "Bitte eine Zahl eingeben.");
+    if (!(amount > 0 && amount <= (mode === "anton" ? 5000 : 600))) return (ctx.$("msg").textContent = "Bitte eine Zahl eingeben.");
     if (mode === "gift" && !why) return (ctx.$("msg").textContent = "Bitte eintragen, wofür die Minuten sind.");
     if (mode === "spiel") {
       const short = [...who].filter((p) => store.zzStatus(p).balance - amount < store.zzFloor(p));
@@ -628,7 +629,7 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
     for (const p of who) store.zzAdd(p, mode === "anton" ? { kind: "anton", n: amount, min: antonMin(p, amount), text: why || undefined } : { kind: mode, min: mode === "gift" ? amount : -amount, text: why || undefined });
     store.save();
     ctx.chime("pop");
-    showBook([...who], back, mode === "anton" ? `✅ Gebucht: Anton ${amount} Min. für ${[...who].map(kidName).join(" und ")}.` : `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
+    showBook([...who], back, mode === "anton" ? `✅ Gebucht: Anton ${amount} ✓ für ${[...who].map(kidName).join(" und ")}.` : `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
   };
   if (ctx.$("undo")) ctx.$("undo").onclick = () => {
     if (!confirm("Letzte Buchung rückgängig machen?")) return;
@@ -683,9 +684,9 @@ export function parentsHtml() {
       const r = store.zzRate(p.id);
       return `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-rd" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${r.dia}"> <span class="small">💎 =</span> <input class="input zz-num zz-rm" data-p="${p.id}" inputmode="numeric" maxlength="3" value="${r.min}"> <span class="small">Min.</span></div>`;
     }).join("")}
-    <h4>Anton-Lernzeit</h4>
-    <p class="small">Im Anton-Verlauf steht bei jeder Übung die Zeit. Zusammenzählen und im Buchen unter „+ Anton“ eintragen. Übungen mit vielen ✗ oder ganz kurzen Zeiten kannst du weglassen.</p>
-    ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><span class="small">1 Anton-Min. =</span> <input class="input zz-num zz-an" data-p="${p.id}" inputmode="decimal" maxlength="4" value="${String(store.zzAnton(p.id)).replace(".", ",")}"> <span class="small">Min.</span></div>`).join("")}
+    <h4>Anton: richtige Antworten</h4>
+    <p class="small">Im Anton-Verlauf steht bei jeder Übung die Zahl der richtigen Antworten (grün ✓). Zusammenzählen und im Buchen unter „+ Anton“ eintragen. Die Zeit taugt nicht, weil sie auch läuft, wenn das Tablet nur herumliegt. Sehr leichte, oft wiederholte Übungen kannst du weglassen.</p>
+    ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-an" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${store.zzAnton(p.id)}"> <span class="small">✓ = 1 Min.</span></div>`).join("")}
     <h4>Zinsen beim Vorschuss (Voreinstellung)</h4>
     ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><select class="input zz-int" data-p="${p.id}">${[0, 25, 50, 100].map((v) => `<option value="${v}" ${store.zzInterest(p.id) === v ? "selected" : ""}>${v} %</option>`).join("")}</select></div>`).join("")}
     <button class="wide-btn" id="zzsave">Kurse und Zinsen speichern</button>
@@ -707,8 +708,8 @@ export function wireParents() {
       const m = parseInt(document.querySelector(`.zz-rm[data-p="${p.id}"]`).value, 10);
       if (!(d > 0 && m > 0)) return alert("Bitte bei Diamanten und Minuten Zahlen über 0 eintragen.");
       store.zzSet(p.id, "rate", { dia: d, min: m });
-      const an = parseFloat(String(document.querySelector(`.zz-an[data-p="${p.id}"]`).value).replace(",", "."));
-      if (!(an > 0 && an <= 30)) return alert("Bitte bei Anton eine Minutenzahl über 0 eintragen.");
+      const an = parseInt(document.querySelector(`.zz-an[data-p="${p.id}"]`).value, 10);
+      if (!(an > 0)) return alert("Bitte bei Anton eine Zahl über 0 eintragen.");
       store.zzSet(p.id, "anton", an);
       store.zzSet(p.id, "interest", Number(document.querySelector(`.zz-int[data-p="${p.id}"]`).value));
     }

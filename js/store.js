@@ -251,7 +251,7 @@ export function zzRate(pid) {
 }
 export function zzAnton(pid) {
   const v = Number(zz(pid).anton);
-  return v > 0 ? v : 0.5; // Voreinstellung: 2 Anton-Minuten = 1 Minute Zockzeit
+  return v >= 1 ? Math.round(v) : 20; // Voreinstellung: 20 richtige Antworten bei Anton = 1 Minute Zockzeit
 }
 export function zzInterest(pid) {
   const v = zz(pid).interest;
