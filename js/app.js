@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 55;
+const APP_VERSION = 56;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -3339,7 +3339,7 @@ function evalChild(p) {
     .filter(([id, c]) => c.miss && item(id))
     .sort((a, b) => b[1].miss - a[1].miss)
     .slice(0, 10);
-  return `<details class="fold sub-fold" data-key="ev-${p.id}"><summary>📊 Auswertung <span class="small">${week.length ? `· 7 Tage: ${week.length} Durchgänge an ${days} Tagen, ⌀ ${avg} %` : "· noch keine Durchgänge"}</span></summary>
+  return `<details class="fold sub-fold" data-key="ev-${p.id}"><summary>📊 Auswertung <span class="small">${week.length ? `· 7 Tage: ${week.length} Durchgänge an ${days} Tagen, ⌀ ${avg} %` : log.length ? `· 7 Tage keine, zuletzt ${new Date(log[0].at).toLocaleDateString("de-DE")}` : "· noch keine Durchgänge"}</span></summary>
     ${log.length ? `<table class="words eval"><tr><th>Wann</th><th>Lektion</th><th>Ergebnis</th><th>Fehl&shy;klicks</th><th>Dauer</th></tr>
       ${log.slice(0, 15).map((x) => `<tr class="${x.ok ? "" : "fail"}"><td>${fmt(x.at)}</td><td>${esc(lessonName(x.u, x.n))}</td><td>${x.pct} % ${x.note ? `· Note ${x.note}` : x.ok ? "✓" : "✗"}</td><td>${x.wrong}</td><td>${dur(x.sec)}</td></tr>`).join("")}
     </table>` : ""}
@@ -3354,8 +3354,8 @@ function evalChild(p) {
 }
 function rewardsChild(p) {
   const pr = store.profile(p.id);
-  return `<details class="fold sub-fold" data-key="rw-${p.id}"><summary>🎁 Extra-Belohnungen (einmalig) <span class="small">· jetzt ${store.diamonds(p.id)} 💎 insgesamt</span></summary>
-    <p class="small">Zockzeit für Diamanten stellst du unten bei „Zockzeit-Konto“ als Kurs ein. Hier nur einmalige Belohnungen wie „Eis essen“.</p>
+  return `<details class="fold sub-fold" data-key="rw-${p.id}"><summary>🎁 Extra-Belohnungen (einmalig) <span class="small">· ${store.zzEarned(p.id)} 💎 seit Kontostart</span></summary>
+    <p class="small">Zockzeit für Diamanten stellst du unten bei „Zockzeit-Konto“ als Kurs ein. Hier nur einmalige Belohnungen wie „Eis essen“. Es zählen alle Diamanten seit Kontostart, auch schon eingetauschte.</p>
     ${pr.rewards.length ? `<table class="words eval"><tr><th>ab</th><th>Belohnung</th><th></th><th></th></tr>
       ${pr.rewards.map((r) => `<tr><td>${r.at} 💎</td><td>${esc(r.text)}</td><td>${pr.rewardsGot[r.id] ? `✅ ${new Date(pr.rewardsGot[r.id]).toLocaleDateString("de-DE")}` : ""}</td><td><button class="link-btn rw-del" data-p="${p.id}" data-id="${r.id}" aria-label="Löschen">✕</button></td></tr>`).join("")}
     </table>` : `<p class="small">Noch keine Belohnung festgelegt.</p>`}

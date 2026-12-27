@@ -236,7 +236,7 @@ export function removeReward(pid, id) {
 // Neu erreichte Belohnungen (werden als erreicht markiert)
 export function newRewards(pid) {
   const p = profile(pid);
-  const d = diamonds(pid);
+  const d = zzEarned(pid);
   const got = [];
   for (const r of p.rewards) {
     if (d >= r.at && !p.rewardsGot[r.id]) {
@@ -331,11 +331,17 @@ export function zzDiaReset(pid) {
   z.diaFrom = Date.now();
   z.diaStart = 0;
 }
-export function zzDiamonds(pid) {
+// Seit Kontostart verdiente Diamanten (alte vor dem Start zählen nicht)
+export function zzEarned(pid) {
   const p = profile(pid);
   const z = zz(pid);
   if (!z.diaFrom) return 0;
-  const earned = (p.dlog || []).filter((d) => d.at >= z.diaFrom).reduce((n, d) => n + (Number(d.n) || 0), 0);
+  return (p.dlog || []).filter((d) => d.at >= z.diaFrom).reduce((n, d) => n + (Number(d.n) || 0), 0);
+}
+export function zzDiamonds(pid) {
+  const z = zz(pid);
+  if (!z.diaFrom) return 0;
+  const earned = zzEarned(pid);
   const traded = zzEntries(pid).filter((b) => b.kind === "dia" && b.at >= z.diaFrom).reduce((n, b) => n + (Number(b.dias) || 0), 0);
   return Math.max(0, earned - traded);
 }
