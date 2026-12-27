@@ -1,0 +1,404 @@
+{
+ "id": "h2-zeit",
+ "type": "schule",
+ "title_de": "Zeit: Tage, Monate, Jahr",
+ "image": "📅",
+ "color": "#7b3fe4",
+ "lessons": [
+  {
+   "title": "Wochentage",
+   "icon": "📅",
+   "tasks": [
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-wochentage-in-die-",
+     "task": "Bring die Wochentage in die richtige Reihenfolge.",
+     "tiles": [
+      "Montag",
+      "Dienstag",
+      "Mittwoch",
+      "Donnerstag",
+      "Freitag"
+     ],
+     "explain": "Danach kommen Samstag und Sonntag."
+    },
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-tage-in-die-richti",
+     "task": "Bring die Tage in die richtige Reihenfolge.",
+     "tiles": [
+      "Freitag",
+      "Samstag",
+      "Sonntag",
+      "Montag"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-welcher-tag-kommt-nach-mittw",
+     "task": "Welcher Tag kommt nach Mittwoch?",
+     "prompt": "Welcher Tag kommt nach Mittwoch?",
+     "options": [
+      "Dienstag",
+      "Donnerstag",
+      "Freitag"
+     ],
+     "answer": "Donnerstag"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-welcher-tag-kommt-vor-montag",
+     "task": "Welcher Tag kommt vor Montag?",
+     "prompt": "Welcher Tag kommt vor Montag?",
+     "options": [
+      "Samstag",
+      "Dienstag",
+      "Sonntag"
+     ],
+     "answer": "Sonntag"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-wie-viele-tage-hat-eine-woch",
+     "task": "Wie viele Tage hat eine Woche?",
+     "prompt": "Wie viele Tage hat eine Woche?",
+     "options": [
+      "7",
+      "5",
+      "10"
+     ],
+     "answer": "7",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-heute-ist-dienstag-welcher-t",
+     "task": "Heute ist Dienstag. Welcher Tag war gestern?",
+     "prompt": "Heute ist Dienstag. Welcher Tag war gestern?",
+     "options": [
+      "Montag",
+      "Mittwoch",
+      "Sonntag"
+     ],
+     "answer": "Montag"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-heute-ist-freitag-welcher-ta",
+     "task": "Heute ist Freitag. Welcher Tag ist morgen?",
+     "prompt": "Heute ist Freitag. Welcher Tag ist morgen?",
+     "options": [
+      "Samstag",
+      "Sonntag",
+      "Donnerstag"
+     ],
+     "answer": "Samstag"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Monate und Jahreszeiten",
+   "icon": "🍂",
+   "tasks": [
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-monate-in-die-rich",
+     "task": "Bring die Monate in die richtige Reihenfolge.",
+     "tiles": [
+      "Januar",
+      "Februar",
+      "März",
+      "April"
+     ]
+    },
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-monate-in-die-rich-2",
+     "task": "Bring die Monate in die richtige Reihenfolge.",
+     "tiles": [
+      "Juni",
+      "Juli",
+      "August",
+      "September"
+     ]
+    },
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-jahreszeiten-in-di",
+     "task": "Bring die Jahreszeiten in die richtige Reihenfolge, angefangen mit dem Frühling.",
+     "tiles": [
+      "Frühling",
+      "Sommer",
+      "Herbst",
+      "Winter"
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-wie-viele-monate-hat-ein-jah",
+     "task": "Wie viele Monate hat ein Jahr?",
+     "prompt": "Wie viele Monate hat ein Jahr?",
+     "options": [
+      "12",
+      "10",
+      "7"
+     ],
+     "answer": "12",
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-in-welchem-monat-ist-weihnac",
+     "task": "In welchem Monat ist Weihnachten?",
+     "prompt": "In welchem Monat ist Weihnachten?",
+     "options": [
+      "April",
+      "Dezember",
+      "Juli"
+     ],
+     "answer": "Dezember",
+     "pic": "🎄"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-in-welcher-jahreszeit-fallen",
+     "task": "In welcher Jahreszeit fallen die Blätter?",
+     "prompt": "In welcher Jahreszeit fallen die Blätter?",
+     "options": [
+      "Herbst",
+      "Sommer",
+      "Frühling"
+     ],
+     "answer": "Herbst",
+     "pic": "🍂"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-welcher-monat-kommt-nach-mai",
+     "task": "Welcher Monat kommt nach Mai?",
+     "prompt": "Welcher Monat kommt nach Mai?",
+     "options": [
+      "Juni",
+      "April",
+      "Juli"
+     ],
+     "answer": "Juni"
+    },
+    {
+     "kind": "sort",
+     "task": "Zu welcher Jahreszeit gehört der Monat?",
+     "review": "Zu welcher Jahreszeit gehört der Monat?",
+     "groups": [
+      "Frühling",
+      "Sommer",
+      "Herbst",
+      "Winter"
+     ],
+     "items": [
+      {
+       "id": "h2-zeit-jz-april",
+       "text": "April",
+       "group": "Frühling"
+      },
+      {
+       "id": "h2-zeit-jz-mai",
+       "text": "Mai",
+       "group": "Frühling"
+      },
+      {
+       "id": "h2-zeit-jz-juli",
+       "text": "Juli",
+       "group": "Sommer"
+      },
+      {
+       "id": "h2-zeit-jz-august",
+       "text": "August",
+       "group": "Sommer"
+      },
+      {
+       "id": "h2-zeit-jz-oktober",
+       "text": "Oktober",
+       "group": "Herbst"
+      },
+      {
+       "id": "h2-zeit-jz-november",
+       "text": "November",
+       "group": "Herbst"
+      },
+      {
+       "id": "h2-zeit-jz-januar",
+       "text": "Januar",
+       "group": "Winter"
+      },
+      {
+       "id": "h2-zeit-jz-februar",
+       "text": "Februar",
+       "group": "Winter"
+      }
+     ]
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Feste im Jahr",
+   "icon": "🎉",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zeit-welches-bild-passt-zu-ostern",
+     "task": "Welches Bild passt zu Ostern?",
+     "prompt": "Welches Bild passt zu Ostern?",
+     "options": [
+      "🎄",
+      "🐣",
+      "🎃"
+     ],
+     "answer": "🐣",
+     "picOptions": true,
+     "explain": "Ostern ist im Frühling."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-welches-bild-passt-zu-weihna",
+     "task": "Welches Bild passt zu Weihnachten?",
+     "prompt": "Welches Bild passt zu Weihnachten?",
+     "options": [
+      "🎄",
+      "🐣",
+      "🏖️"
+     ],
+     "answer": "🎄",
+     "picOptions": true,
+     "explain": "Weihnachten ist am 24. bis 26. Dezember."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-was-traegt-man-an-sankt-mart",
+     "task": "Was trägt man an Sankt Martin?",
+     "prompt": "Was trägt man an Sankt Martin?",
+     "options": [
+      "🎈",
+      "☂️",
+      "🏮"
+     ],
+     "answer": "🏮",
+     "picOptions": true,
+     "explain": "Am 11. November gehen Kinder mit Laternen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-was-feiert-man-im-februar-an",
+     "task": "Was feiert man im Februar an Fasching?",
+     "prompt": "Was feiert man im Februar an Fasching?",
+     "options": [
+      "🎭",
+      "🐣",
+      "🎄"
+     ],
+     "answer": "🎭",
+     "picOptions": true,
+     "explain": "An Fasching verkleidet man sich."
+    },
+    {
+     "kind": "order",
+     "id": "h2-zeit-bring-die-feste-in-die-reihe",
+     "task": "Bring die Feste in die Reihenfolge des Jahres, angefangen im Januar.",
+     "tiles": [
+      "Fasching",
+      "Ostern",
+      "Sankt Martin",
+      "Weihnachten"
+     ]
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Früher und heute",
+   "icon": "⏳",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Was gehört zusammen: früher und heute?",
+     "review": "Was gehört zusammen: früher und heute?",
+     "pairs": [
+      {
+       "id": "h2-zeit-frueher-kerze",
+       "a": "Kerze",
+       "b": "Glühbirne"
+      },
+      {
+       "id": "h2-zeit-frueher-waschbrett",
+       "a": "Waschbrett",
+       "b": "Waschmaschine"
+      },
+      {
+       "id": "h2-zeit-frueher-kutsche",
+       "a": "Kutsche",
+       "b": "Auto"
+      },
+      {
+       "id": "h2-zeit-frueher-brief",
+       "a": "Brief",
+       "b": "Nachricht auf dem Handy"
+      },
+      {
+       "id": "h2-zeit-frueher-tafel-und-kreide",
+       "a": "Tafel und Kreide",
+       "b": "Tablet"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-frueher-gab-es-kein-fernsehe",
+     "task": "Stimmt das? Früher gab es kein Fernsehen.",
+     "prompt": "Früher gab es kein Fernsehen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Das Fernsehen gibt es erst seit etwa 70 Jahren in fast allen Familien."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-oma-hat-als-kind-mit-dem-han",
+     "task": "Stimmt das? Oma hat als Kind mit dem Handy telefoniert.",
+     "prompt": "Oma hat als Kind mit dem Handy telefoniert.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Als Oma Kind war, gab es nur Telefone mit Kabel."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zeit-womit-haben-kinder-frueher-o",
+     "task": "Womit haben Kinder früher oft gespielt?",
+     "prompt": "Womit haben Kinder früher oft gespielt?",
+     "options": [
+      "mit Spielekonsolen",
+      "mit Murmeln, Kreisel und Holzspielzeug",
+      "mit Tablets"
+     ],
+     "answer": "mit Murmeln, Kreisel und Holzspielzeug"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

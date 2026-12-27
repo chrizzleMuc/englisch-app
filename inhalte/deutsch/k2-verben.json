@@ -1,0 +1,722 @@
+{
+ "id": "d2-verben",
+ "type": "schule",
+ "title_de": "Verben",
+ "image": "🔴",
+ "color": "#e5484d",
+ "lessons": [
+  {
+   "title": "Verben erkennen",
+   "icon": "🔴",
+   "tasks": [
+    {
+     "kind": "sort",
+     "id": "d2-vb-sort1",
+     "task": "Ist das ein Verb? Verben sagen, was jemand tut.",
+     "review": "Verb oder nicht?",
+     "groups": [
+      "Verb",
+      "kein Verb"
+     ],
+     "items": [
+      {
+       "id": "d2-vb-sort1-laufen",
+       "text": "laufen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-malen",
+       "text": "malen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-singen",
+       "text": "singen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-lesen",
+       "text": "lesen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-spielen",
+       "text": "spielen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-schlafen",
+       "text": "schlafen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort1-hund",
+       "text": "Hund",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort1-tisch",
+       "text": "Tisch",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort1-gross",
+       "text": "groß",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort1-blume",
+       "text": "Blume",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort1-rot",
+       "text": "rot",
+       "group": "kein Verb"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "id": "d2-vb-sort2",
+     "task": "Ist das ein Verb? Verben sagen, was jemand tut.",
+     "review": "Verb oder nicht?",
+     "groups": [
+      "Verb",
+      "kein Verb"
+     ],
+     "items": [
+      {
+       "id": "d2-vb-sort2-essen",
+       "text": "essen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-trinken",
+       "text": "trinken",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-springen",
+       "text": "springen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-lachen",
+       "text": "lachen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-schreiben",
+       "text": "schreiben",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-tanzen",
+       "text": "tanzen",
+       "group": "Verb"
+      },
+      {
+       "id": "d2-vb-sort2-ball",
+       "text": "Ball",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort2-klein",
+       "text": "klein",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort2-schule",
+       "text": "Schule",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort2-leise",
+       "text": "leise",
+       "group": "kein Verb"
+      },
+      {
+       "id": "d2-vb-sort2-apfel",
+       "text": "Apfel",
+       "group": "kein Verb"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Die Grundform",
+   "icon": "📗",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-er-spielt",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "er spielt",
+     "options": [
+      "spielen",
+      "spiele",
+      "spielst"
+     ],
+     "answer": "spielen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-sie-malt",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "sie malt",
+     "options": [
+      "malen",
+      "malst",
+      "male"
+     ],
+     "answer": "malen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-du-singst",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "du singst",
+     "options": [
+      "singe",
+      "singt",
+      "singen"
+     ],
+     "answer": "singen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-ich-lache",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "ich lache",
+     "options": [
+      "lachen",
+      "lache",
+      "lacht"
+     ],
+     "answer": "lachen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-er-huepft",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "er hüpft",
+     "options": [
+      "hüpfst",
+      "hüpfe",
+      "hüpfen"
+     ],
+     "answer": "hüpfen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-sie-tanzt",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "sie tanzt",
+     "options": [
+      "tanzst",
+      "tanzen",
+      "tanze"
+     ],
+     "answer": "tanzen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-du-baust",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "du baust",
+     "options": [
+      "baue",
+      "bauen",
+      "baut"
+     ],
+     "answer": "bauen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-ich-male",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "ich male",
+     "options": [
+      "malen",
+      "malt",
+      "male"
+     ],
+     "answer": "malen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-er-kocht",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "er kocht",
+     "options": [
+      "kochen",
+      "koche",
+      "kochst"
+     ],
+     "answer": "kochen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-sie-lernt",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "sie lernt",
+     "options": [
+      "lerne",
+      "lernst",
+      "lernen"
+     ],
+     "answer": "lernen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-du-rufst",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "du rufst",
+     "options": [
+      "rufen",
+      "ruft",
+      "rufe"
+     ],
+     "answer": "rufen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-er-schwimmt",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "er schwimmt",
+     "options": [
+      "schwimmen",
+      "schwimme",
+      "schwimmst"
+     ],
+     "answer": "schwimmen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-sie-kauft",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "sie kauft",
+     "options": [
+      "kaufen",
+      "kaufst",
+      "kaufe"
+     ],
+     "answer": "kaufen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-gf-ich-trinke",
+     "task": "Wie heißt die Grundform? Die Grundform endet auf -en.",
+     "prompt": "ich trinke",
+     "options": [
+      "trinke",
+      "trinken",
+      "trinkt"
+     ],
+     "answer": "trinken",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "ich, du, er",
+   "icon": "👤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-spielen-ich",
+     "task": "Welche Form von „spielen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "spiele",
+      "spielst",
+      "spielt"
+     ],
+     "answer": "spiele",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-spielen-du",
+     "task": "Welche Form von „spielen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "spiele",
+      "spielst",
+      "spielt"
+     ],
+     "answer": "spielst",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-spielen-er",
+     "task": "Welche Form von „spielen“ passt?",
+     "prompt": "er ___",
+     "options": [
+      "spiele",
+      "spielst",
+      "spielt"
+     ],
+     "answer": "spielt",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-malen-ich",
+     "task": "Welche Form von „malen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "male",
+      "malst",
+      "malt"
+     ],
+     "answer": "male",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-malen-du",
+     "task": "Welche Form von „malen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "male",
+      "malst",
+      "malt"
+     ],
+     "answer": "malst",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-malen-sie",
+     "task": "Welche Form von „malen“ passt?",
+     "prompt": "sie ___",
+     "options": [
+      "male",
+      "malst",
+      "malt"
+     ],
+     "answer": "malt",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-singen-ich",
+     "task": "Welche Form von „singen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "singe",
+      "singst",
+      "singt"
+     ],
+     "answer": "singe",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-singen-du",
+     "task": "Welche Form von „singen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "singe",
+      "singst",
+      "singt"
+     ],
+     "answer": "singst",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-singen-er",
+     "task": "Welche Form von „singen“ passt?",
+     "prompt": "er ___",
+     "options": [
+      "singe",
+      "singst",
+      "singt"
+     ],
+     "answer": "singt",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-lachen-ich",
+     "task": "Welche Form von „lachen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "lache",
+      "lachst",
+      "lacht"
+     ],
+     "answer": "lache",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-lachen-du",
+     "task": "Welche Form von „lachen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "lache",
+      "lachst",
+      "lacht"
+     ],
+     "answer": "lachst",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-lachen-sie",
+     "task": "Welche Form von „lachen“ passt?",
+     "prompt": "sie ___",
+     "options": [
+      "lache",
+      "lachst",
+      "lacht"
+     ],
+     "answer": "lacht",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-kochen-ich",
+     "task": "Welche Form von „kochen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "koche",
+      "kochst",
+      "kocht"
+     ],
+     "answer": "koche",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-kochen-du",
+     "task": "Welche Form von „kochen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "koche",
+      "kochst",
+      "kocht"
+     ],
+     "answer": "kochst",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-kochen-er",
+     "task": "Welche Form von „kochen“ passt?",
+     "prompt": "er ___",
+     "options": [
+      "koche",
+      "kochst",
+      "kocht"
+     ],
+     "answer": "kocht",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-bauen-ich",
+     "task": "Welche Form von „bauen“ passt?",
+     "prompt": "ich ___",
+     "options": [
+      "baue",
+      "baust",
+      "baut"
+     ],
+     "answer": "baue",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-bauen-du",
+     "task": "Welche Form von „bauen“ passt?",
+     "prompt": "du ___",
+     "options": [
+      "baue",
+      "baust",
+      "baut"
+     ],
+     "answer": "baust",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-vb-pf-bauen-es",
+     "task": "Welche Form von „bauen“ passt?",
+     "prompt": "es ___",
+     "options": [
+      "baue",
+      "baust",
+      "baut"
+     ],
+     "answer": "baut",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "draw": 12
+  },
+  {
+   "title": "Verben rot anmalen",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-0",
+     "task": "Male alle Verben rot an!",
+     "text": "Der Hund [bellt|Verb] laut.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: bellt"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-1",
+     "task": "Male alle Verben rot an!",
+     "text": "Lea [malt|Verb] ein Bild.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: malt"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-2",
+     "task": "Male alle Verben rot an!",
+     "text": "Die Kinder [spielen|Verb] und [lachen|Verb].",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verben: spielen, lachen"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-3",
+     "task": "Male alle Verben rot an!",
+     "text": "Opa [liest|Verb] die Zeitung.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: liest"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-4",
+     "task": "Male alle Verben rot an!",
+     "text": "Die Ente [schwimmt|Verb] im Teich.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: schwimmt"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-5",
+     "task": "Male alle Verben rot an!",
+     "text": "Wir [singen|Verb] ein Lied und [tanzen|Verb].",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verben: singen, tanzen"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-6",
+     "task": "Male alle Verben rot an!",
+     "text": "Mama [kocht|Verb] Suppe.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: kocht"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-vb-mk-7",
+     "task": "Male alle Verben rot an!",
+     "text": "Der Vogel [fliegt|Verb] zum Nest.",
+     "colors": [
+      {
+       "key": "Verb",
+       "label": "Verb",
+       "color": "#e5484d"
+      }
+     ],
+     "explain": "Verb: fliegt"
+    }
+   ],
+   "draw": 4
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

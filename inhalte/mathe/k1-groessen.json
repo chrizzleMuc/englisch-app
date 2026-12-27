@@ -112,8 +112,35 @@
      "answer": "geld:2",
      "visOptions": true,
      "prompt": "2 Euro"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-muenzen-erkennen-0",
+     "task": "Wo ist die 1 Cent-Münze?",
+     "options": [
+      "geld:0.01",
+      "geld:1",
+      "geld:2"
+     ],
+     "answer": "geld:0.01",
+     "visOptions": true,
+     "prompt": "1 Cent"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-muenzen-erkennen-1",
+     "task": "Wo ist die 2 Cent-Münze?",
+     "options": [
+      "geld:0.02",
+      "geld:0.01",
+      "geld:0.2"
+     ],
+     "answer": "geld:0.02",
+     "visOptions": true,
+     "prompt": "2 Cent"
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Scheine erkennen",
@@ -292,8 +319,99 @@
      "answer": "8",
      "num": true,
      "vis": "geld:2,2,2,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-0",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "20",
+     "num": true,
+     "vis": "geld:10,10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-3",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "geld:2,1,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-4",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "geld:5,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-5",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "17",
+     "num": true,
+     "vis": "geld:10,5,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-7",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "2",
+     "num": true,
+     "vis": "geld:1,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-8",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "geld:10,2,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-14",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "19",
+     "num": true,
+     "vis": "geld:10,5,2,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-16",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "geld:5,5,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-19",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "geld:10,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-groessen-geld-zaehlen-21",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "8",
+     "num": true,
+     "vis": "geld:5,2,1"
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Einkaufen",
@@ -382,8 +500,93 @@
      "vis": "menge:🎲*1",
      "prompt": "Du hast 20 €. Du kaufst ein Spiel für 10 €. Wie viel Euro bleiben übrig?",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-0",
+     "task": "Ein Apfel kostet 1 €. Du kaufst 4 Äpfel. Wie viel Euro kostet das?",
+     "options": [
+      "2 €",
+      "3 €",
+      "4 €"
+     ],
+     "answer": "4 €",
+     "vis": "menge:🍎*1",
+     "prompt": "Ein Apfel kostet 1 €. Du kaufst 4 Äpfel. Wie viel Euro kostet das?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-1",
+     "task": "Ein Eis kostet 3 €. Du bezahlst mit 5 €. Wie viel Euro bekommst du zurück?",
+     "options": [
+      "1 €",
+      "2 €",
+      "5 €"
+     ],
+     "answer": "2 €",
+     "vis": "menge:🍦*1",
+     "prompt": "Ein Eis kostet 3 €. Du bezahlst mit 5 €. Wie viel Euro bekommst du zurück?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-2",
+     "task": "Ein Kuchen kostet 6 €, ein Saft 2 €. Wie viel kostet beides?",
+     "options": [
+      "8 €",
+      "10 €",
+      "6 €"
+     ],
+     "answer": "8 €",
+     "vis": "menge:🍰*1",
+     "prompt": "Ein Kuchen kostet 6 €, ein Saft 2 €. Wie viel kostet beides?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-3",
+     "task": "Du hast 10 €. Ein Ball kostet 8 €. Wie viel Euro bleiben übrig?",
+     "options": [
+      "2 €",
+      "3 €",
+      "5 €"
+     ],
+     "answer": "2 €",
+     "vis": "menge:⚽*1",
+     "prompt": "Du hast 10 €. Ein Ball kostet 8 €. Wie viel Euro bleiben übrig?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-4",
+     "task": "Ein Teddy kostet 9 €. Du hast 6 €. Wie viel Euro fehlen dir?",
+     "options": [
+      "0 €",
+      "3 €",
+      "4 €"
+     ],
+     "answer": "3 €",
+     "vis": "menge:🧸*1",
+     "prompt": "Ein Teddy kostet 9 €. Du hast 6 €. Wie viel Euro fehlen dir?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-einkaufen-5",
+     "task": "Zwei Brezeln kosten zusammen 2 €. Was kostet eine Brezel?",
+     "options": [
+      "1 €",
+      "3 €",
+      "4 €"
+     ],
+     "answer": "1 €",
+     "vis": "menge:🥨*1",
+     "prompt": "Zwei Brezeln kosten zusammen 2 €. Was kostet eine Brezel?",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 6
   },
   {
    "title": "Die Uhr lesen",
@@ -518,8 +721,33 @@
      "answer": "2 Uhr",
      "vis": "uhr:2",
      "bigOptions": false
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-die-uhr-lesen-5",
+     "task": "Wie spät ist es? Der kurze rote Zeiger zeigt die Stunde.",
+     "options": [
+      "1 Uhr",
+      "11 Uhr",
+      "6 Uhr"
+     ],
+     "answer": "11 Uhr",
+     "vis": "uhr:11"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-die-uhr-lesen-8",
+     "task": "Wie spät ist es? Der kurze rote Zeiger zeigt die Stunde.",
+     "options": [
+      "8 Uhr",
+      "5 Uhr",
+      "6 Uhr"
+     ],
+     "answer": "5 Uhr",
+     "vis": "uhr:5"
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Uhrzeit finden",
@@ -628,8 +856,61 @@
      "answer": "uhr:3",
      "visOptions": true,
      "prompt": "3 Uhr"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-uhrzeit-finden-1",
+     "task": "Wo ist es 4 Uhr?",
+     "options": [
+      "uhr:4",
+      "uhr:12",
+      "uhr:9"
+     ],
+     "answer": "uhr:4",
+     "visOptions": true,
+     "prompt": "4 Uhr"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-uhrzeit-finden-2",
+     "task": "Wo ist es 7 Uhr?",
+     "options": [
+      "uhr:7",
+      "uhr:3",
+      "uhr:9"
+     ],
+     "answer": "uhr:7",
+     "visOptions": true,
+     "prompt": "7 Uhr"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-uhrzeit-finden-16",
+     "task": "Wo ist es 10 Uhr?",
+     "options": [
+      "uhr:10",
+      "uhr:5",
+      "uhr:9"
+     ],
+     "answer": "uhr:10",
+     "visOptions": true,
+     "prompt": "10 Uhr"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-uhrzeit-finden-30",
+     "task": "Wo ist es 1 Uhr?",
+     "options": [
+      "uhr:1",
+      "uhr:9",
+      "uhr:8"
+     ],
+     "answer": "uhr:1",
+     "visOptions": true,
+     "prompt": "1 Uhr"
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Halbe Stunden",
@@ -706,8 +987,85 @@
      ],
      "answer": "halb 10",
      "vis": "uhr:9:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-0",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt nach unten: Es ist halb.",
+     "options": [
+      "halb 6",
+      "5 Uhr",
+      "halb 5"
+     ],
+     "answer": "halb 6",
+     "vis": "uhr:5:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-1",
+     "task": "Wo ist es halb 1?",
+     "options": [
+      "uhr:12:30",
+      "uhr:1",
+      "uhr:1:30"
+     ],
+     "answer": "uhr:12:30",
+     "visOptions": true,
+     "prompt": "halb 1"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-3",
+     "task": "Wo ist es halb 3?",
+     "options": [
+      "uhr:2:30",
+      "uhr:3",
+      "uhr:3:30"
+     ],
+     "answer": "uhr:2:30",
+     "visOptions": true,
+     "prompt": "halb 3"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-4",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt nach unten: Es ist halb.",
+     "options": [
+      "halb 7",
+      "6 Uhr",
+      "halb 6"
+     ],
+     "answer": "halb 7",
+     "vis": "uhr:6:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-5",
+     "task": "Wo ist es halb 4?",
+     "options": [
+      "uhr:3:30",
+      "uhr:4",
+      "uhr:4:30"
+     ],
+     "answer": "uhr:3:30",
+     "visOptions": true,
+     "prompt": "halb 4"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-groessen-halbe-stunden-7",
+     "task": "Wo ist es halb 7?",
+     "options": [
+      "uhr:6:30",
+      "uhr:7",
+      "uhr:7:30"
+     ],
+     "answer": "uhr:6:30",
+     "visOptions": true,
+     "prompt": "halb 7"
     }
-   ]
+   ],
+   "draw": 6
   },
   {
    "title": "Test",

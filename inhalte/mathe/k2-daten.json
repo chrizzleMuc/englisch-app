@@ -1,0 +1,660 @@
+{
+ "id": "m2-daten",
+ "type": "schule",
+ "title_de": "Daten und Zufall",
+ "image": "📊",
+ "color": "#7b3fe4",
+ "lessons": [
+  {
+   "title": "Säulenbilder lesen",
+   "icon": "📊",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🐶=3,🍦=9,🎈=8",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🐶",
+      "🍦",
+      "🎈"
+     ],
+     "answer": "🍦",
+     "vis": "balken:🐶=3,🍦=9,🎈=8",
+     "picOptions": true,
+     "prompt": "🐶=3,🍦=9,🎈=8"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-⚽=8,🚗=4,🍦=6",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "balken:⚽=8,🚗=4,🍦=6"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🍌=4,🐱=9,⚽=6",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "19",
+     "num": true,
+     "vis": "balken:🍌=4,🐱=9,⚽=6"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🍌=6,🐰=9,🍎=1",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🍌",
+      "🐰",
+      "🍎"
+     ],
+     "answer": "🐰",
+     "vis": "balken:🍌=6,🐰=9,🍎=1",
+     "picOptions": true,
+     "prompt": "🍌=6,🐰=9,🍎=1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🐱=3,🐰=7,🎈=1",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "balken:🐱=3,🐰=7,🎈=1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🍦=3,🐶=2,🍓=6",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "balken:🍦=3,🐶=2,🍓=6"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🍎=3,🐱=6,🚗=7",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🍎",
+      "🐱",
+      "🚗"
+     ],
+     "answer": "🚗",
+     "vis": "balken:🍎=3,🐱=6,🚗=7",
+     "picOptions": true,
+     "prompt": "🍎=3,🐱=6,🚗=7"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🍦=1,🍎=9,🍌=4",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "8",
+     "num": true,
+     "vis": "balken:🍦=1,🍎=9,🍌=4"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🎈=5,🐰=3,🐱=9",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "17",
+     "num": true,
+     "vis": "balken:🎈=5,🐰=3,🐱=9"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🎈=5,⚽=1,🐰=9",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🎈",
+      "⚽",
+      "🐰"
+     ],
+     "answer": "🐰",
+     "vis": "balken:🎈=5,⚽=1,🐰=9",
+     "picOptions": true,
+     "prompt": "🎈=5,⚽=1,🐰=9"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🐱=3,⚽=5,🍎=4",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "2",
+     "num": true,
+     "vis": "balken:🐱=3,⚽=5,🍎=4"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🍓=4,🎈=1,🍎=7",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "balken:🍓=4,🎈=1,🍎=7"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-⚽=2,🍌=6,🎈=5",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "⚽",
+      "🍌",
+      "🎈"
+     ],
+     "answer": "🍌",
+     "vis": "balken:⚽=2,🍌=6,🎈=5",
+     "picOptions": true,
+     "prompt": "⚽=2,🍌=6,🎈=5"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🎈=3,🍓=2,⚽=6",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "4",
+     "num": true,
+     "vis": "balken:🎈=3,🍓=2,⚽=6"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🐶=6,🐰=4,🍌=3",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "balken:🐶=6,🐰=4,🍌=3"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🚗=4,🍎=8,🎈=2",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🚗",
+      "🍎",
+      "🎈"
+     ],
+     "answer": "🍎",
+     "vis": "balken:🚗=4,🍎=8,🎈=2",
+     "picOptions": true,
+     "prompt": "🚗=4,🍎=8,🎈=2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🐱=8,🍎=5,🐶=2",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "balken:🐱=8,🍎=5,🐶=2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-sum-🍎=7,🚗=2,🍌=9",
+     "task": "Wie viele sind es zusammen?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "balken:🍎=7,🚗=2,🍌=9"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-max-🚗=8,🍦=3,🐶=6",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🚗",
+      "🍦",
+      "🐶"
+     ],
+     "answer": "🚗",
+     "vis": "balken:🚗=8,🍦=3,🐶=6",
+     "picOptions": true,
+     "prompt": "🚗=8,🍦=3,🐶=6"
+    },
+    {
+     "kind": "type",
+     "id": "m2-dat-diff-🐰=9,⚽=7,🚗=2",
+     "task": "Wie viele mehr sind es? Vergleiche die höchste und die niedrigste Säule.",
+     "prompt": "",
+     "answer": "7",
+     "num": true,
+     "vis": "balken:🐰=9,⚽=7,🚗=2"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Strichlisten",
+   "icon": "🔢",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-14",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "9",
+      "14",
+      "15"
+     ],
+     "answer": "14",
+     "vis": "strich:14",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-19",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "24",
+      "19",
+      "14"
+     ],
+     "answer": "19",
+     "vis": "strich:19",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-11",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "10",
+      "11",
+      "12"
+     ],
+     "answer": "11",
+     "vis": "strich:11",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-13",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "18",
+      "12",
+      "13"
+     ],
+     "answer": "13",
+     "vis": "strich:13",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-17",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "16",
+      "17",
+      "12"
+     ],
+     "answer": "17",
+     "vis": "strich:17",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-16",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "16",
+      "17",
+      "15"
+     ],
+     "answer": "16",
+     "vis": "strich:16",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-9",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "9",
+      "4",
+      "14"
+     ],
+     "answer": "9",
+     "vis": "strich:9",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-22",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "17",
+      "22",
+      "23"
+     ],
+     "answer": "22",
+     "vis": "strich:22",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-6",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "1",
+      "6",
+      "7"
+     ],
+     "answer": "6",
+     "vis": "strich:6",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-18",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "17",
+      "18",
+      "13"
+     ],
+     "answer": "18",
+     "vis": "strich:18",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-4",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "9",
+      "3",
+      "4"
+     ],
+     "answer": "4",
+     "vis": "strich:4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-8",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "8",
+      "9",
+      "7"
+     ],
+     "answer": "8",
+     "vis": "strich:8",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-7",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "2",
+      "6",
+      "7"
+     ],
+     "answer": "7",
+     "vis": "strich:7",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-21",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "16",
+      "20",
+      "21"
+     ],
+     "answer": "21",
+     "vis": "strich:21",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-5",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "5",
+     "vis": "strich:5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-23",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "18",
+      "22",
+      "23"
+     ],
+     "answer": "23",
+     "vis": "strich:23",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-15",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "16",
+      "10",
+      "15"
+     ],
+     "answer": "15",
+     "vis": "strich:15",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-10",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "10",
+      "5",
+      "15"
+     ],
+     "answer": "10",
+     "vis": "strich:10",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-20",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "25",
+      "19",
+      "20"
+     ],
+     "answer": "20",
+     "vis": "strich:20",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-strich-12",
+     "task": "Strichliste: Wie viele sind es? Ein Bündel hat 5 Striche.",
+     "options": [
+      "11",
+      "12",
+      "7"
+     ],
+     "answer": "12",
+     "vis": "strich:12",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Sicher, möglich, unmöglich",
+   "icon": "🎲",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-0",
+     "task": "In der Kiste sind nur rote Kugeln. Du ziehst eine Kugel. Sie ist rot.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "sicher",
+     "keepOrder": true,
+     "prompt": "In der Kiste sind nur rote Kugeln. Du ziehst eine Kugel. Sie ist rot.",
+     "vis": "menge:🔴*6"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-1",
+     "task": "In der Kiste sind nur rote Kugeln. Du ziehst eine blaue Kugel.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "unmöglich",
+     "keepOrder": true,
+     "prompt": "In der Kiste sind nur rote Kugeln. Du ziehst eine blaue Kugel.",
+     "vis": "menge:🔴*6"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-2",
+     "task": "In der Kiste sind rote und blaue Kugeln. Du ziehst eine blaue Kugel.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "möglich",
+     "keepOrder": true,
+     "prompt": "In der Kiste sind rote und blaue Kugeln. Du ziehst eine blaue Kugel.",
+     "vis": "menge:🔴*3+🔵*3"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-3",
+     "task": "In der Kiste sind rote und blaue Kugeln. Du ziehst eine gelbe Kugel.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "unmöglich",
+     "keepOrder": true,
+     "prompt": "In der Kiste sind rote und blaue Kugeln. Du ziehst eine gelbe Kugel.",
+     "vis": "menge:🔴*3+🔵*3"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-4",
+     "task": "Du würfelst mit einem normalen Würfel. Du würfelst eine 6.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "möglich",
+     "keepOrder": true,
+     "prompt": "Du würfelst mit einem normalen Würfel. Du würfelst eine 6."
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-5",
+     "task": "Du würfelst mit einem normalen Würfel. Du würfelst eine 7.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "unmöglich",
+     "keepOrder": true,
+     "prompt": "Du würfelst mit einem normalen Würfel. Du würfelst eine 7."
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-6",
+     "task": "Du würfelst. Die Zahl ist kleiner als 7.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "sicher",
+     "keepOrder": true,
+     "prompt": "Du würfelst. Die Zahl ist kleiner als 7."
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-7",
+     "task": "Morgen geht die Sonne auf.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "sicher",
+     "keepOrder": true,
+     "prompt": "Morgen geht die Sonne auf."
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-8",
+     "task": "In der Tüte sind nur grüne Bonbons. Du nimmst ein grünes.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "sicher",
+     "keepOrder": true,
+     "prompt": "In der Tüte sind nur grüne Bonbons. Du nimmst ein grünes.",
+     "vis": "menge:🟢*5"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-9",
+     "task": "In der Tüte sind gelbe und grüne Bonbons. Du nimmst ein gelbes.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "möglich",
+     "keepOrder": true,
+     "prompt": "In der Tüte sind gelbe und grüne Bonbons. Du nimmst ein gelbes.",
+     "vis": "menge:🟡*4+🟢*2"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dat-zuf-10",
+     "task": "Ein Hund lernt fliegen.",
+     "options": [
+      "sicher",
+      "möglich",
+      "unmöglich"
+     ],
+     "answer": "unmöglich",
+     "keepOrder": true,
+     "prompt": "Ein Hund lernt fliegen."
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

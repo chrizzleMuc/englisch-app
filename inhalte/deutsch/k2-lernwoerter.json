@@ -1,0 +1,408 @@
+{
+ "id": "d2-lernwoerter",
+ "type": "schule",
+ "title_de": "Lernwörter",
+ "image": "📝",
+ "color": "#d9822b",
+ "lessons": [
+  {
+   "title": "Richtig geschrieben?",
+   "icon": "📝",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-lw-mutter",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Mutta",
+      "Mutter",
+      "Muter"
+     ],
+     "answer": "Mutter",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-vater",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Vater",
+      "Fater",
+      "Vata"
+     ],
+     "answer": "Vater",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-schule",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Schuhle",
+      "Schule",
+      "Schulle"
+     ],
+     "answer": "Schule",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-spielen",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "spilen",
+      "schpielen",
+      "spielen"
+     ],
+     "answer": "spielen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-freund",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Freund",
+      "Froind",
+      "Freunt"
+     ],
+     "answer": "Freund",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-fahrrad",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Farrad",
+      "Fahrrad",
+      "Fahrad"
+     ],
+     "answer": "Fahrrad",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-hund",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Hunt",
+      "Hund",
+      "Hundt"
+     ],
+     "answer": "Hund",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-kinder",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Kinter",
+      "Kinder",
+      "Kinda"
+     ],
+     "answer": "Kinder",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-schreiben",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "schreipen",
+      "schraiben",
+      "schreiben"
+     ],
+     "answer": "schreiben",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-lesen",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "leesen",
+      "lesen",
+      "lesn"
+     ],
+     "answer": "lesen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-baum",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Baum",
+      "Baumm",
+      "Boum"
+     ],
+     "answer": "Baum",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-wasser",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Waser",
+      "Wassa",
+      "Wasser"
+     ],
+     "answer": "Wasser",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-fenster",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Fänster",
+      "Fenster",
+      "Fenstr"
+     ],
+     "answer": "Fenster",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-tisch",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Tiesch",
+      "Tich",
+      "Tisch"
+     ],
+     "answer": "Tisch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-vogel",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Fogel",
+      "Vogel",
+      "Vogl"
+     ],
+     "answer": "Vogel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-sonne",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Sone",
+      "Zonne",
+      "Sonne"
+     ],
+     "answer": "Sonne",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-strasse",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Schtraße",
+      "Straße",
+      "Strase"
+     ],
+     "answer": "Straße",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-gehen",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "gen",
+      "geen",
+      "gehen"
+     ],
+     "answer": "gehen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-blume",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Bluhme",
+      "Plume",
+      "Blume"
+     ],
+     "answer": "Blume",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-ball",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Ball",
+      "Pall",
+      "Bal"
+     ],
+     "answer": "Ball",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-maedchen",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Mätchen",
+      "Medchen",
+      "Mädchen"
+     ],
+     "answer": "Mädchen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-junge",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Junge",
+      "Junke",
+      "Jungge"
+     ],
+     "answer": "Junge",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-winter",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Winter",
+      "Wintter",
+      "Winta"
+     ],
+     "answer": "Winter",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-sommer",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Somer",
+      "Sommer",
+      "Sommr"
+     ],
+     "answer": "Sommer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-rufen",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "ruffen",
+      "rufen",
+      "rufn"
+     ],
+     "answer": "rufen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-auto",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Outo",
+      "Autto",
+      "Auto"
+     ],
+     "answer": "Auto",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-mittag",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Mittag",
+      "Mitag",
+      "Mittak"
+     ],
+     "answer": "Mittag",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-lw-woche",
+     "task": "Welches Wort ist richtig geschrieben?",
+     "prompt": "",
+     "options": [
+      "Wocke",
+      "Woche",
+      "Wohe"
+     ],
+     "answer": "Woche",
+     "bigOptions": true
+    }
+   ],
+   "draw": 12
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-lw-heft",
+     "task": "Schreib diese Lernwörter schön in dein Heft: Mutter, Vater, Schule, Freund, Fahrrad, Wasser, Straße, Mädchen.",
+     "say": "Schreib diese Lernwörter schön in dein Heft: Mutter, Vater, Schule, Freund, Fahrrad, Wasser, Straße, Mädchen.",
+     "show": [
+      "Mutter",
+      "Vater",
+      "Schule",
+      "Freund",
+      "Fahrrad",
+      "Wasser",
+      "Straße",
+      "Mädchen"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

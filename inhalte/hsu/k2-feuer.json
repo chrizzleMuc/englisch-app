@@ -1,0 +1,189 @@
+{
+ "id": "h2-feuer",
+ "type": "schule",
+ "title_de": "Feuer und Notruf",
+ "image": "🔥",
+ "color": "#e5484d",
+ "lessons": [
+  {
+   "title": "Feuer",
+   "icon": "🔥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-feuer-was-braucht-ein-feuer-zum-br",
+     "task": "Was braucht ein Feuer zum Brennen?",
+     "prompt": "Was braucht ein Feuer zum Brennen?",
+     "options": [
+      "nur Sand",
+      "Holz, Luft und Hitze",
+      "nur Wasser"
+     ],
+     "answer": "Holz, Luft und Hitze",
+     "explain": "Fehlt eines davon, geht das Feuer aus."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-womit-loescht-man-ein-kleine",
+     "task": "Womit löscht man ein kleines Feuer?",
+     "prompt": "Womit löscht man ein kleines Feuer?",
+     "options": [
+      "mit Öl",
+      "mit Wasser oder einer Decke",
+      "mit Papier"
+     ],
+     "answer": "mit Wasser oder einer Decke",
+     "explain": "Die Decke nimmt dem Feuer die Luft."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-kinder-duerfen-allein-mit-st",
+     "task": "Stimmt das? Kinder dürfen allein mit Streichhölzern spielen.",
+     "prompt": "Kinder dürfen allein mit Streichhölzern spielen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Feuer ist gefährlich. Nur mit Erwachsenen!"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-ein-rauchmelder-piept-wenn-e",
+     "task": "Stimmt das? Ein Rauchmelder piept, wenn es brennt.",
+     "prompt": "Ein Rauchmelder piept, wenn es brennt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Der Rauchmelder warnt, auch wenn alle schlafen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-es-brennt-in-der-wohnung-was",
+     "task": "Es brennt in der Wohnung. Was tust du zuerst?",
+     "prompt": "Es brennt in der Wohnung. Was tust du zuerst?",
+     "options": [
+      "Mein Spielzeug suchen",
+      "Mich unter dem Bett verstecken",
+      "Raus aus der Wohnung und Hilfe holen"
+     ],
+     "answer": "Raus aus der Wohnung und Hilfe holen",
+     "explain": "Nie verstecken! Tür zumachen, raus und laut um Hilfe rufen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-was-tust-du-wenn-viel-rauch-",
+     "task": "Was tust du, wenn viel Rauch im Flur ist?",
+     "prompt": "Was tust du, wenn viel Rauch im Flur ist?",
+     "options": [
+      "Aufrecht durch den Rauch rennen",
+      "Mich bücken und am Boden rauskrabbeln",
+      "Die Augen zumachen und warten"
+     ],
+     "answer": "Mich bücken und am Boden rauskrabbeln",
+     "explain": "Unten am Boden ist die Luft besser."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Notruf 112",
+   "icon": "☎️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-feuer-welche-nummer-rufst-du-bei-f",
+     "task": "Welche Nummer rufst du bei Feuer oder einem Unfall an?",
+     "prompt": "Welche Nummer rufst du bei Feuer oder einem Unfall an?",
+     "options": [
+      "112",
+      "110",
+      "123"
+     ],
+     "answer": "112",
+     "keepOrder": true,
+     "explain": "112 ist die Nummer für Feuerwehr und Rettungsdienst."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-welche-nummer-hat-die-polize",
+     "task": "Welche Nummer hat die Polizei?",
+     "prompt": "Welche Nummer hat die Polizei?",
+     "options": [
+      "110",
+      "112",
+      "111"
+     ],
+     "answer": "110",
+     "keepOrder": true
+    },
+    {
+     "kind": "order",
+     "id": "h2-feuer-was-sagst-du-am-telefon-beim",
+     "task": "Was sagst du am Telefon beim Notruf? Bring es in die richtige Reihenfolge.",
+     "tiles": [
+      "Wo ist es passiert?",
+      "Was ist passiert?",
+      "Wie viele sind verletzt?",
+      "Warten auf Fragen"
+     ],
+     "explain": "Bleib ruhig am Telefon, bis die Leitstelle auflegt."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-beim-notruf-legst-du-gleich-",
+     "task": "Stimmt das? Beim Notruf legst du gleich wieder auf.",
+     "prompt": "Beim Notruf legst du gleich wieder auf.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Warte auf Fragen. Die Leitstelle legt auf, nicht du."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-den-notruf-kann-man-auch-ohn",
+     "task": "Stimmt das? Den Notruf kann man auch ohne Geld anrufen.",
+     "prompt": "Den Notruf kann man auch ohne Geld anrufen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "112 ist kostenlos, auch vom Handy."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-feuer-wer-kommt-wenn-es-brennt",
+     "task": "Wer kommt, wenn es brennt?",
+     "prompt": "Wer kommt, wenn es brennt?",
+     "options": [
+      "der Bäcker",
+      "die Feuerwehr",
+      "der Postbote"
+     ],
+     "answer": "die Feuerwehr",
+     "explain": "Die Feuerwehr löscht Brände und rettet Menschen und Tiere."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

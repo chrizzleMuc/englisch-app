@@ -1,0 +1,416 @@
+{
+ "id": "d2-abc",
+ "type": "schule",
+ "title_de": "Das ABC",
+ "image": "📚",
+ "color": "#7a4fd1",
+ "lessons": [
+  {
+   "title": "ABC-Reihe",
+   "icon": "🔤",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-B",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← B",
+     "options": [
+      "A",
+      "Z",
+      "C"
+     ],
+     "answer": "A",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-E",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "E → ?",
+     "options": [
+      "D",
+      "F",
+      "G"
+     ],
+     "answer": "F",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-H",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← H",
+     "options": [
+      "F",
+      "I",
+      "G"
+     ],
+     "answer": "G",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-K",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "K → ?",
+     "options": [
+      "M",
+      "L",
+      "J"
+     ],
+     "answer": "L",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-M",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← M",
+     "options": [
+      "L",
+      "K",
+      "N"
+     ],
+     "answer": "L",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-P",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "P → ?",
+     "options": [
+      "R",
+      "O",
+      "Q"
+     ],
+     "answer": "Q",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-S",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← S",
+     "options": [
+      "R",
+      "T",
+      "Q"
+     ],
+     "answer": "R",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-V",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "V → ?",
+     "options": [
+      "W",
+      "X",
+      "U"
+     ],
+     "answer": "W",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-C",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← C",
+     "options": [
+      "D",
+      "A",
+      "B"
+     ],
+     "answer": "B",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-G",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "G → ?",
+     "options": [
+      "H",
+      "F",
+      "I"
+     ],
+     "answer": "H",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-vor-N",
+     "task": "Welcher Buchstabe kommt davor?",
+     "prompt": "? ← N",
+     "options": [
+      "L",
+      "M",
+      "O"
+     ],
+     "answer": "M",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-nach-T",
+     "task": "Welcher Buchstabe kommt danach?",
+     "prompt": "T → ?",
+     "options": [
+      "S",
+      "U",
+      "V"
+     ],
+     "answer": "U",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-0",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "A B C ? E",
+     "options": [
+      "F",
+      "B",
+      "D"
+     ],
+     "answer": "D",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-1",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "F G ? I J",
+     "options": [
+      "H",
+      "J",
+      "F"
+     ],
+     "answer": "H",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-2",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "K L ? N O",
+     "options": [
+      "K",
+      "O",
+      "M"
+     ],
+     "answer": "M",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-3",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "P Q ? S T",
+     "options": [
+      "R",
+      "T",
+      "P"
+     ],
+     "answer": "R",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-4",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "U V ? X Y",
+     "options": [
+      "Y",
+      "U",
+      "W"
+     ],
+     "answer": "W",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-5",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "D ? F G H",
+     "options": [
+      "C",
+      "E",
+      "G"
+     ],
+     "answer": "E",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-6",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "M ? O P Q",
+     "options": [
+      "L",
+      "P",
+      "N"
+     ],
+     "answer": "N",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-abc-luecke-7",
+     "task": "Welcher Buchstabe fehlt im ABC?",
+     "prompt": "R ? T U V",
+     "options": [
+      "Q",
+      "S",
+      "U"
+     ],
+     "answer": "S",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Nach dem ABC ordnen",
+   "icon": "📚",
+   "tasks": [
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-0",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Affe",
+      "Bär",
+      "Esel"
+     ],
+     "explain": "Affe – Bär – Esel"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-1",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Hund",
+      "Katze",
+      "Maus"
+     ],
+     "explain": "Hund – Katze – Maus"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-2",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Ball",
+      "Puppe",
+      "Teddy"
+     ],
+     "explain": "Ball – Puppe – Teddy"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-3",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Apfel",
+      "Birne",
+      "Kirsche"
+     ],
+     "explain": "Apfel – Birne – Kirsche"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-4",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Dose",
+      "Hose",
+      "Rose"
+     ],
+     "explain": "Dose – Hose – Rose"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-5",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Igel",
+      "Löwe",
+      "Zebra"
+     ],
+     "explain": "Igel – Löwe – Zebra"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-6",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Mond",
+      "Sonne",
+      "Stern"
+     ],
+     "explain": "Mond – Sonne – Stern"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-7",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Buch",
+      "Heft",
+      "Stift"
+     ],
+     "explain": "Buch – Heft – Stift"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-8",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Oma",
+      "Opa",
+      "Tante"
+     ],
+     "explain": "Oma – Opa – Tante"
+    },
+    {
+     "kind": "order",
+     "id": "d2-abc-ord-9",
+     "task": "Ordne die Wörter nach dem ABC. Schau auf den ersten Buchstaben!",
+     "tiles": [
+      "Fisch",
+      "Gans",
+      "Wal"
+     ],
+     "explain": "Fisch – Gans – Wal"
+    }
+   ],
+   "draw": 6
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-abc-heft",
+     "task": "Schreib das ABC in dein Heft, große und kleine Buchstaben: Aa Bb Cc … Zz.",
+     "say": "Schreib das ABC in dein Heft, große und kleine Buchstaben: Aa Bb Cc … Zz.",
+     "show": [
+      "Aa Bb Cc Dd",
+      "…",
+      "Ww Xx Yy Zz"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

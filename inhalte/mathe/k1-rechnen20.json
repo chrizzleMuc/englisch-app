@@ -88,8 +88,89 @@
      "prompt": "6 − 5 = 1\n16 − 5 =",
      "answer": "11",
      "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-0",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "7 + 2 = 9\n17 + 2 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-1",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "3 − 3 = 0\n13 − 3 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-2",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "8 + 1 = 9\n18 + 1 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-3",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "6 − 2 = 4\n16 − 2 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-4",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "2 + 3 = 5\n12 + 3 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-5",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "4 − 1 = 3\n14 − 1 =",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-7",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "8 − 6 = 2\n18 − 6 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-8",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "3 + 1 = 4\n13 + 1 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-9",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "8 − 7 = 1\n18 − 7 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-verwandte-aufgaben-11",
+     "task": "Verwandte Aufgabe: Die kleine Aufgabe hilft.",
+     "prompt": "3 − 1 = 2\n13 − 1 =",
+     "answer": "12",
+     "num": true
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Plus bis 20",
@@ -190,8 +271,105 @@
      "prompt": "15 + 1 =",
      "answer": "16",
      "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-0",
+     "task": "Rechne.",
+     "prompt": "11 + 4 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-1",
+     "task": "Rechne.",
+     "prompt": "15 + 4 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-3",
+     "task": "Rechne.",
+     "prompt": "14 + 4 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-5",
+     "task": "Rechne.",
+     "prompt": "18 + 1 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-6",
+     "task": "Rechne.",
+     "prompt": "17 + 2 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-7",
+     "task": "Rechne.",
+     "prompt": "13 + 2 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-9",
+     "task": "Rechne.",
+     "prompt": "16 + 3 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-10",
+     "task": "Rechne.",
+     "prompt": "12 + 2 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-13",
+     "task": "Rechne.",
+     "prompt": "14 + 5 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-14",
+     "task": "Rechne.",
+     "prompt": "13 + 3 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-16",
+     "task": "Rechne.",
+     "prompt": "11 + 5 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-bis-20-18",
+     "task": "Rechne.",
+     "prompt": "13 + 4 =",
+     "answer": "17",
+     "num": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Minus bis 20",
@@ -292,8 +470,105 @@
      "prompt": "18 − 1 =",
      "answer": "17",
      "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-0",
+     "task": "Rechne minus.",
+     "prompt": "14 − 4 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-3",
+     "task": "Rechne minus.",
+     "prompt": "19 − 1 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-4",
+     "task": "Rechne minus.",
+     "prompt": "19 − 2 =",
+     "answer": "17",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-5",
+     "task": "Rechne minus.",
+     "prompt": "14 − 2 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-6",
+     "task": "Rechne minus.",
+     "prompt": "14 − 1 =",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-8",
+     "task": "Rechne minus.",
+     "prompt": "12 − 1 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-11",
+     "task": "Rechne minus.",
+     "prompt": "14 − 3 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-13",
+     "task": "Rechne minus.",
+     "prompt": "12 − 2 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-14",
+     "task": "Rechne minus.",
+     "prompt": "13 − 2 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-17",
+     "task": "Rechne minus.",
+     "prompt": "15 − 1 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-19",
+     "task": "Rechne minus.",
+     "prompt": "15 − 3 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-bis-20-22",
+     "task": "Rechne minus.",
+     "prompt": "18 − 3 =",
+     "answer": "15",
+     "num": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Plus über die 10",
@@ -400,8 +675,110 @@
      "prompt": "6 + 5 =",
      "answer": "11",
      "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-0",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "6 + 6 =",
+     "answer": "12",
+     "num": true,
+     "vis": "zf:6+6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-1",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "6 + 8 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-2",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "3 + 7 + 1 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-3",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "8 + 6 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-4",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "4 + 9 =",
+     "answer": "13",
+     "num": true,
+     "vis": "zf:4+9"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-5",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "9 + 1 + 6 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-6",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "9 + 7 =",
+     "answer": "16",
+     "num": true,
+     "vis": "zf:9+7"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-7",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "7 + 9 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-8",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "3 + 7 + 2 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-10",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "9 + 9 =",
+     "answer": "18",
+     "num": true,
+     "vis": "zf:9+9"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-12",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "8 + 4 =",
+     "answer": "12",
+     "num": true,
+     "vis": "zf:8+4"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-plus-ueber-die-10-13",
+     "task": "Rechne. Fülle zuerst bis 10 auf.",
+     "prompt": "3 + 9 =",
+     "answer": "12",
+     "num": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Minus über die 10",
@@ -508,8 +885,109 @@
      "prompt": "18 − 9 =",
      "answer": "9",
      "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-0",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "16 − 8 =",
+     "answer": "8",
+     "num": true,
+     "vis": "zf:16"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-1",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "15 − 6 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-2",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "14 − 4 − 1 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-3",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "15 − 9 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-4",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "16 − 9 =",
+     "answer": "7",
+     "num": true,
+     "vis": "zf:16"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-6",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "13 − 6 =",
+     "answer": "7",
+     "num": true,
+     "vis": "zf:13"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-7",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "12 − 9 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-8",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "13 − 3 − 3 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-9",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "11 − 7 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-11",
+     "task": "Rechne in zwei Schritten: erst bis 10, dann weiter.",
+     "prompt": "16 − 6 − 3 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-12",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "14 − 8 =",
+     "answer": "6",
+     "num": true,
+     "vis": "zf:14"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-minus-ueber-die-10-13",
+     "task": "Rechne. Geh zuerst bis 10 zurück.",
+     "prompt": "13 − 5 =",
+     "answer": "8",
+     "num": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Gemischt",
@@ -592,8 +1070,81 @@
      "answer": "16",
      "num": true,
      "vis": "mauer:?;7,9;4,3,6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-0",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "mauer:?;6,10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-1",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "10",
+     "num": true,
+     "vis": "mauer:?;4,6;3,1,5"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-2",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "15",
+     "num": true,
+     "vis": "mauer:?;5,10"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-3",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "mauer:?;7,5;4,3,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-4",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "7",
+     "num": true,
+     "vis": "mauer:?;4,3"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-5",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "mauer:?;6,5;3,3,2"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-6",
+     "task": "Zahlenmauer: Rechne die beiden Steine unten zusammen.",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "mauer:?;10,6"
+    },
+    {
+     "kind": "type",
+     "id": "m1x-rechnen20-zahlenmauern-7",
+     "task": "Zahlenmauer: Welche Zahl steht ganz oben?",
+     "prompt": "",
+     "answer": "8",
+     "num": true,
+     "vis": "mauer:?;4,4;2,2,2"
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Rechengeschichten",
@@ -708,8 +1259,113 @@
      "vis": "menge:🎈*14",
      "prompt": "Es gibt 14 Luftballons. 6 platzen. Wie viele sind noch ganz?",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-0",
+     "task": "Im Garten sind 6 Hühner. 5 kommen dazu. Wie viele Hühner sind es jetzt?",
+     "options": [
+      "11",
+      "12",
+      "14"
+     ],
+     "answer": "11",
+     "prompt": "Im Garten sind 6 Hühner. 5 kommen dazu. Wie viele Hühner sind es jetzt?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-1",
+     "task": "Eleanor hat 13 Perlen. Sie verliert 4. Wie viele hat sie noch?",
+     "options": [
+      "9",
+      "6",
+      "7"
+     ],
+     "answer": "9",
+     "prompt": "Eleanor hat 13 Perlen. Sie verliert 4. Wie viele hat sie noch?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-2",
+     "task": "Auf der Wiese sitzen 9 Hasen. 3 hoppeln weg. Wie viele bleiben?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "6",
+     "prompt": "Auf der Wiese sitzen 9 Hasen. 3 hoppeln weg. Wie viele bleiben?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-3",
+     "task": "Opa backt 8 Brezeln und 8 Semmeln. Wie viele sind es zusammen?",
+     "options": [
+      "16",
+      "18",
+      "13"
+     ],
+     "answer": "16",
+     "prompt": "Opa backt 8 Brezeln und 8 Semmeln. Wie viele sind es zusammen?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-4",
+     "task": "Im Regal stehen 17 Bücher. Mama nimmt 7 heraus. Wie viele stehen noch da?",
+     "options": [
+      "9",
+      "10",
+      "11"
+     ],
+     "answer": "10",
+     "prompt": "Im Regal stehen 17 Bücher. Mama nimmt 7 heraus. Wie viele stehen noch da?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-5",
+     "task": "Nathan hat 7 Autos. Er bekommt 6 dazu. Wie viele Autos hat er jetzt?",
+     "options": [
+      "16",
+      "12",
+      "13"
+     ],
+     "answer": "13",
+     "prompt": "Nathan hat 7 Autos. Er bekommt 6 dazu. Wie viele Autos hat er jetzt?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-6",
+     "task": "In der Dose sind 15 Kekse. Die Kinder essen 8. Wie viele sind noch drin?",
+     "options": [
+      "9",
+      "6",
+      "7"
+     ],
+     "answer": "7",
+     "prompt": "In der Dose sind 15 Kekse. Die Kinder essen 8. Wie viele sind noch drin?",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-rechnen20-rechengeschichten-7",
+     "task": "Am Teich sind 4 Frösche. 9 kommen dazu. Wie viele Frösche sind es?",
+     "options": [
+      "16",
+      "13",
+      "15"
+     ],
+     "answer": "13",
+     "prompt": "Am Teich sind 4 Frösche. 9 kommen dazu. Wie viele Frösche sind es?",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Ins Heft",

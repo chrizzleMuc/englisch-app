@@ -1,0 +1,435 @@
+{
+ "id": "d2-rs-verlaengern",
+ "type": "schule",
+ "title_de": "Rechtschreibung: Verlängern und ä/äu",
+ "image": "🔍",
+ "color": "#0f9d76",
+ "lessons": [
+  {
+   "title": "d oder t? b oder p? g oder k?",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-hund",
+     "task": "Verlängere das Wort, dann hörst du es: Hunde",
+     "prompt": "Hun_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Hund, weil: Hunde"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-wald",
+     "task": "Verlängere das Wort, dann hörst du es: Wälder",
+     "prompt": "Wal_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Wald, weil: Wälder"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-bild",
+     "task": "Verlängere das Wort, dann hörst du es: Bilder",
+     "prompt": "Bil_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bild, weil: Bilder"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-hand",
+     "task": "Verlängere das Wort, dann hörst du es: Hände",
+     "prompt": "Han_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Hand, weil: Hände"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-kind",
+     "task": "Verlängere das Wort, dann hörst du es: Kinder",
+     "prompt": "Kin_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Kind, weil: Kinder"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-brot",
+     "task": "Verlängere das Wort, dann hörst du es: Brote",
+     "prompt": "Bro_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "t",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Brot, weil: Brote"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-zelt",
+     "task": "Verlängere das Wort, dann hörst du es: Zelte",
+     "prompt": "Zel_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "t",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Zelt, weil: Zelte"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-pferd",
+     "task": "Verlängere das Wort, dann hörst du es: Pferde",
+     "prompt": "Pfer_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Pferd, weil: Pferde"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-korb",
+     "task": "Verlängere das Wort, dann hörst du es: Körbe",
+     "prompt": "Kor_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Korb, weil: Körbe"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-dieb",
+     "task": "Verlängere das Wort, dann hörst du es: Diebe",
+     "prompt": "Die_",
+     "options": [
+      "b",
+      "p"
+     ],
+     "answer": "b",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Dieb, weil: Diebe"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-berg",
+     "task": "Verlängere das Wort, dann hörst du es: Berge",
+     "prompt": "Ber_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Berg, weil: Berge"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-zug",
+     "task": "Verlängere das Wort, dann hörst du es: Züge",
+     "prompt": "Zu_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Zug, weil: Züge"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-tag",
+     "task": "Verlängere das Wort, dann hörst du es: Tage",
+     "prompt": "Ta_",
+     "options": [
+      "g",
+      "k"
+     ],
+     "answer": "g",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Tag, weil: Tage"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-mund",
+     "task": "Verlängere das Wort, dann hörst du es: Münder",
+     "prompt": "Mun_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Mund, weil: Münder"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-vl-kleid",
+     "task": "Verlängere das Wort, dann hörst du es: Kleider",
+     "prompt": "Klei_",
+     "options": [
+      "d",
+      "t"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Kleid, weil: Kleider"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "ä und äu",
+   "icon": "🌳",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-baeume",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "B_me",
+     "options": [
+      "äu",
+      "eu"
+     ],
+     "answer": "äu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bäume, weil: Baum"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-maeuse",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "M_se",
+     "options": [
+      "äu",
+      "eu"
+     ],
+     "answer": "äu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Mäuse, weil: Maus"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-haeuser",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "H_ser",
+     "options": [
+      "äu",
+      "eu"
+     ],
+     "answer": "äu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Häuser, weil: Haus"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-aepfel",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "_pfel",
+     "options": [
+      "Ä",
+      "E"
+     ],
+     "answer": "Ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Äpfel, weil: Apfel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-haende",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "H_nde",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Hände, weil: Hand"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-baelle",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "B_lle",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bälle, weil: Ball"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-glaeser",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "Gl_ser",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Gläser, weil: Glas"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-raeder",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "R_der",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Räder, weil: Rad"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-baecker",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "B_cker",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "ä",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bäcker, weil: backen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-traeume",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "Tr_me",
+     "options": [
+      "äu",
+      "eu"
+     ],
+     "answer": "äu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Träume, weil: Traum"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-eule",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "_le",
+     "options": [
+      "Äu",
+      "Eu"
+     ],
+     "answer": "Eu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Eule: Es gibt kein verwandtes Wort mit a oder au."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-feuer",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "F_er",
+     "options": [
+      "äu",
+      "eu"
+     ],
+     "answer": "eu",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Feuer: Es gibt kein verwandtes Wort mit a oder au."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-bett",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "B_tt",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "e",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bett: Es gibt kein verwandtes Wort mit a oder au."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs3-ae-zelt",
+     "task": "ä oder e? äu oder eu? Gibt es ein verwandtes Wort mit a oder au?",
+     "prompt": "Z_lt",
+     "options": [
+      "ä",
+      "e"
+     ],
+     "answer": "e",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Zelt: Es gibt kein verwandtes Wort mit a oder au."
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

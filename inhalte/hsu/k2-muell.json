@@ -1,0 +1,161 @@
+{
+ "id": "h2-muell",
+ "type": "schule",
+ "title_de": "Müll trennen",
+ "image": "🥫",
+ "color": "#4f8a3c",
+ "lessons": [
+  {
+   "title": "In welche Tonne?",
+   "icon": "🥫",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "In welche Tonne gehört der Müll?",
+     "groups": [
+      "🟨 Gelber Sack",
+      "🟦 Papier",
+      "🟫 Bio"
+     ],
+     "items": [
+      {
+       "id": "h2-muell-s1-dose",
+       "pic": "🥫",
+       "text": "Dose",
+       "group": "🟨 Gelber Sack"
+      },
+      {
+       "id": "h2-muell-s1-plastikbecher",
+       "pic": "🥤",
+       "text": "Plastikbecher",
+       "group": "🟨 Gelber Sack"
+      },
+      {
+       "id": "h2-muell-s1-shampooflasche",
+       "pic": "🧴",
+       "text": "Shampooflasche",
+       "group": "🟨 Gelber Sack"
+      },
+      {
+       "id": "h2-muell-s1-karton",
+       "pic": "📦",
+       "text": "Karton",
+       "group": "🟦 Papier"
+      },
+      {
+       "id": "h2-muell-s1-altes-heft",
+       "pic": "📒",
+       "text": "altes Heft",
+       "group": "🟦 Papier"
+      },
+      {
+       "id": "h2-muell-s1-bananenschale",
+       "pic": "🍌",
+       "text": "Bananenschale",
+       "group": "🟫 Bio"
+      },
+      {
+       "id": "h2-muell-s1-apfelrest",
+       "pic": "🍎",
+       "text": "Apfelrest",
+       "group": "🟫 Bio"
+      },
+      {
+       "id": "h2-muell-s1-eierschale",
+       "pic": "🥚",
+       "text": "Eierschale",
+       "group": "🟫 Bio"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-wohin-kommt-eine-leere-glasf",
+     "task": "Wohin kommt eine leere Glasflasche?",
+     "prompt": "Wohin kommt eine leere Glasflasche?",
+     "options": [
+      "in den Biomüll",
+      "in den Glascontainer",
+      "in die Papiertonne"
+     ],
+     "answer": "in den Glascontainer",
+     "explain": "Glas wird nach Farben getrennt: weiß, grün und braun."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-was-gehoert-in-den-restmuell",
+     "task": "Was gehört in den Restmüll?",
+     "prompt": "Was gehört in den Restmüll?",
+     "options": [
+      "eine Zeitung",
+      "ein kaputtes Spielzeug aus vielen Teilen",
+      "eine Apfelschale"
+     ],
+     "answer": "ein kaputtes Spielzeug aus vielen Teilen",
+     "explain": "Restmüll ist alles, was nicht in die anderen Tonnen passt."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-wohin-gehoeren-alte-batterie",
+     "task": "Wohin gehören alte Batterien?",
+     "prompt": "Wohin gehören alte Batterien?",
+     "options": [
+      "in den Biomüll",
+      "in die Batterie-Sammelbox",
+      "in den Gelben Sack"
+     ],
+     "answer": "in die Batterie-Sammelbox",
+     "explain": "Batterien sind giftig. Im Supermarkt gibt es Sammelboxen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-warum-trennen-wir-muell",
+     "task": "Warum trennen wir Müll?",
+     "prompt": "Warum trennen wir Müll?",
+     "options": [
+      "Damit man daraus Neues machen kann.",
+      "Weil es lustig ist.",
+      "Damit die Tonnen bunt sind."
+     ],
+     "answer": "Damit man daraus Neues machen kann.",
+     "explain": "Aus altem Papier wird neues Papier. Das nennt man Recycling."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-wie-macht-man-weniger-muell",
+     "task": "Wie macht man weniger Müll?",
+     "prompt": "Wie macht man weniger Müll?",
+     "options": [
+      "jeden Tag neue Plastiktüten kaufen",
+      "eine Brotdose statt Alufolie nehmen",
+      "alles doppelt einpacken"
+     ],
+     "answer": "eine Brotdose statt Alufolie nehmen",
+     "explain": "Am besten ist Müll, der gar nicht erst entsteht."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-muell-aus-bioabfall-wird-erde-fuer",
+     "task": "Stimmt das? Aus Bioabfall wird Erde für den Garten.",
+     "prompt": "Aus Bioabfall wird Erde für den Garten.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Im Kompost wird Bioabfall zu Erde."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 8
+  }
+ ]
+}

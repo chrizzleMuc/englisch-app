@@ -1,0 +1,760 @@
+{
+ "id": "m2-laengen",
+ "type": "schule",
+ "title_de": "Längen: m und cm",
+ "image": "📏",
+ "color": "#2f8fb0",
+ "lessons": [
+  {
+   "title": "Schätzen",
+   "icon": "🤔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-0",
+     "task": "Wie lang ist ein Bleistift?",
+     "options": [
+      "15 cm",
+      "15 m",
+      "150 cm"
+     ],
+     "answer": "15 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-1",
+     "task": "Wie lang ist eine Tür?",
+     "options": [
+      "2 m",
+      "2 cm",
+      "20 m"
+     ],
+     "answer": "2 m"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-2",
+     "task": "Wie lang ist ein Daumen?",
+     "options": [
+      "5 cm",
+      "5 m",
+      "50 cm"
+     ],
+     "answer": "5 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-3",
+     "task": "Wie lang ist ein Auto?",
+     "options": [
+      "4 m",
+      "4 cm",
+      "40 m"
+     ],
+     "answer": "4 m"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-4",
+     "task": "Wie lang ist ein Heft?",
+     "options": [
+      "30 cm",
+      "30 m",
+      "3 cm"
+     ],
+     "answer": "30 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-5",
+     "task": "Wie lang ist ein Klassenzimmer?",
+     "options": [
+      "8 m",
+      "8 cm",
+      "80 m"
+     ],
+     "answer": "8 m"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-6",
+     "task": "Wie lang ist ein Radiergummi?",
+     "options": [
+      "4 cm",
+      "4 m",
+      "40 cm"
+     ],
+     "answer": "4 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-7",
+     "task": "Wie lang ist ein Bett?",
+     "options": [
+      "2 m",
+      "2 cm",
+      "20 cm"
+     ],
+     "answer": "2 m"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-8",
+     "task": "Wie lang ist ein Kind?",
+     "options": [
+      "130 cm",
+      "13 cm",
+      "13 m"
+     ],
+     "answer": "130 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-9",
+     "task": "Wie lang ist ein Schulbus?",
+     "options": [
+      "12 m",
+      "12 cm",
+      "120 m"
+     ],
+     "answer": "12 m"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-10",
+     "task": "Wie lang ist eine Gabel?",
+     "options": [
+      "20 cm",
+      "2 m",
+      "2 cm"
+     ],
+     "answer": "20 cm"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-sch-11",
+     "task": "Wie lang ist ein Fußballtor?",
+     "options": [
+      "7 m",
+      "7 cm",
+      "70 m"
+     ],
+     "answer": "7 m"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Meter und Zentimeter",
+   "icon": "📏",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-3",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "3 m = ☐ cm",
+     "answer": "300",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-1",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "100 cm = ☐ m",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-80",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "80 cm + ☐ cm = 1 m",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-4",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "4 m = ☐ cm",
+     "answer": "400",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-2",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "200 cm = ☐ m",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-20",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "20 cm + ☐ cm = 1 m",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-1",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "1 m = ☐ cm",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-6",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "600 cm = ☐ m",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-40",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "40 cm + ☐ cm = 1 m",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-3",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "300 cm = ☐ m",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-60",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "60 cm + ☐ cm = 1 m",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-2",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "2 m = ☐ cm",
+     "answer": "200",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-7",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "7 m = ☐ cm",
+     "answer": "700",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-7",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "700 cm = ☐ m",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-50",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "50 cm + ☐ cm = 1 m",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-6",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "6 m = ☐ cm",
+     "answer": "600",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-um-8",
+     "task": "Rechne um. 1 m = 100 cm",
+     "prompt": "8 m = ☐ cm",
+     "answer": "800",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-9",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "900 cm = ☐ m",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-meter-90",
+     "task": "Wie viele Zentimeter fehlen bis zu 1 Meter?",
+     "prompt": "90 cm + ☐ cm = 1 m",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-umr-8",
+     "task": "Rechne um. 100 cm = 1 m",
+     "prompt": "800 cm = ☐ m",
+     "answer": "8",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Am Lineal ablesen",
+   "icon": "📐",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-3",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "2 cm",
+      "3 cm",
+      "4 cm"
+     ],
+     "answer": "3 cm",
+     "vis": "strahl:0:20:3:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-7",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "8 cm",
+      "5 cm",
+      "7 cm"
+     ],
+     "answer": "7 cm",
+     "vis": "strahl:0:20:7:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-9",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "8 cm",
+      "9 cm",
+      "7 cm"
+     ],
+     "answer": "9 cm",
+     "vis": "strahl:0:20:9:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-12",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "11 cm",
+      "12 cm",
+      "14 cm"
+     ],
+     "answer": "12 cm",
+     "vis": "strahl:0:20:12:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-15",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "16 cm",
+      "13 cm",
+      "15 cm"
+     ],
+     "answer": "15 cm",
+     "vis": "strahl:0:20:15:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-6",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "4 cm",
+      "6 cm",
+      "7 cm"
+     ],
+     "answer": "6 cm",
+     "vis": "strahl:0:20:6:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-4",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "3 cm",
+      "4 cm",
+      "5 cm"
+     ],
+     "answer": "4 cm",
+     "vis": "strahl:0:20:4:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-14",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "12 cm",
+      "14 cm",
+      "15 cm"
+     ],
+     "answer": "14 cm",
+     "vis": "strahl:0:20:14:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-13",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "12 cm",
+      "13 cm",
+      "14 cm"
+     ],
+     "answer": "13 cm",
+     "vis": "strahl:0:20:13:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-10",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "8 cm",
+      "9 cm",
+      "10 cm"
+     ],
+     "answer": "10 cm",
+     "vis": "strahl:0:20:10:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-11",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "9 cm",
+      "11 cm",
+      "12 cm"
+     ],
+     "answer": "11 cm",
+     "vis": "strahl:0:20:11:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-18",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "16 cm",
+      "18 cm",
+      "19 cm"
+     ],
+     "answer": "18 cm",
+     "vis": "strahl:0:20:18:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-16",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "16 cm",
+      "14 cm",
+      "15 cm"
+     ],
+     "answer": "16 cm",
+     "vis": "strahl:0:20:16:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-19",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "17 cm",
+      "19 cm",
+      "20 cm"
+     ],
+     "answer": "19 cm",
+     "vis": "strahl:0:20:19:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-8",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "8 cm",
+      "10 cm",
+      "7 cm"
+     ],
+     "answer": "8 cm",
+     "vis": "strahl:0:20:8:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-17",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "16 cm",
+      "17 cm",
+      "18 cm"
+     ],
+     "answer": "17 cm",
+     "vis": "strahl:0:20:17:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-5",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "4 cm",
+      "5 cm",
+      "7 cm"
+     ],
+     "answer": "5 cm",
+     "vis": "strahl:0:20:5:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-1",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "1 cm",
+      "2 cm",
+      "3 cm"
+     ],
+     "answer": "1 cm",
+     "vis": "strahl:0:20:1:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-laenge-lin-2",
+     "task": "Lineal: Wie lang ist das Band? Es beginnt bei 0.",
+     "options": [
+      "2 cm",
+      "3 cm",
+      "4 cm"
+     ],
+     "answer": "2 cm",
+     "vis": "strahl:0:20:2:1",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Rechnen mit Längen",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-46-22",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "46 cm − 22 cm = ☐ cm",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-10-13",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "10 cm + 13 cm = ☐ cm",
+     "answer": "23",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-51-15",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "51 cm − 15 cm = ☐ cm",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-6-32",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "6 cm + 32 cm = ☐ cm",
+     "answer": "38",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-59-15",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "59 cm − 15 cm = ☐ cm",
+     "answer": "44",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-8-16",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "8 cm + 16 cm = ☐ cm",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-47-22",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "47 cm − 22 cm = ☐ cm",
+     "answer": "25",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-56-31",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "56 cm + 31 cm = ☐ cm",
+     "answer": "87",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-27-16",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "27 cm − 16 cm = ☐ cm",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-12-39",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "12 cm + 39 cm = ☐ cm",
+     "answer": "51",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-52-19",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "52 cm − 19 cm = ☐ cm",
+     "answer": "33",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-7-13",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "7 cm + 13 cm = ☐ cm",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-25-18",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "25 cm − 18 cm = ☐ cm",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-20-21",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "20 cm + 21 cm = ☐ cm",
+     "answer": "41",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-55-31",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "55 cm − 31 cm = ☐ cm",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-59-15",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "59 cm + 15 cm = ☐ cm",
+     "answer": "74",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-21-13",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "21 cm − 13 cm = ☐ cm",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-32-15",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "32 cm + 15 cm = ☐ cm",
+     "answer": "47",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-m-26-17",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "26 cm − 17 cm = ☐ cm",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-laenge-p-21-14",
+     "task": "Rechne mit Zentimetern.",
+     "prompt": "21 cm + 14 cm = ☐ cm",
+     "answer": "35",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "m2-laenge-heft",
+     "task": "Miss mit dem Lineal: dein Heft, deinen Bleistift, dein Radiergummi und deine Hand. Schreib die Längen in dein Heft.",
+     "say": "Miss mit dem Lineal: dein Heft, deinen Bleistift, dein Radiergummi und deine Hand. Schreib die Längen in dein Heft.",
+     "show": [
+      "Heft: … cm",
+      "Bleistift: … cm",
+      "Radiergummi: … cm",
+      "Hand: … cm"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

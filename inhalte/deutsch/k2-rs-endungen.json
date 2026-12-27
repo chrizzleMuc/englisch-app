@@ -1,0 +1,525 @@
+{
+ "id": "d2-rs-endungen",
+ "type": "schule",
+ "title_de": "Rechtschreibung: Endungen",
+ "image": "🔚",
+ "color": "#0f9d76",
+ "lessons": [
+  {
+   "title": "-er, -el oder -en?",
+   "icon": "🔚",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-messer",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Mess _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🔪",
+     "showText": true,
+     "explain": "Messer"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-leiter",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Leit _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🪜",
+     "showText": true,
+     "explain": "Leiter"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-tiger",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Tig _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐯",
+     "showText": true,
+     "explain": "Tiger"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-eimer",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Eim _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🪣",
+     "showText": true,
+     "explain": "Eimer"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-feuer",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Feu _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🔥",
+     "showText": true,
+     "explain": "Feuer"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-teller",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Tell _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍽️",
+     "showText": true,
+     "explain": "Teller"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-esel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Es _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🫏",
+     "showText": true,
+     "explain": "Esel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-nadel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Nad _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🪡",
+     "showText": true,
+     "explain": "Nadel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-igel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Ig _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🦔",
+     "showText": true,
+     "explain": "Igel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-apfel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Apf _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍎",
+     "showText": true,
+     "explain": "Apfel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-wuerfel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Würf _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🎲",
+     "showText": true,
+     "explain": "Würfel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-loeffel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Löff _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🥄",
+     "showText": true,
+     "explain": "Löffel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-besen",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Bes _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "en",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🧹",
+     "showText": true,
+     "explain": "Besen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-kuchen",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Kuch _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "en",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍰",
+     "showText": true,
+     "explain": "Kuchen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-regen",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Reg _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "en",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌧️",
+     "showText": true,
+     "explain": "Regen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-schlitten",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Schlitt _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "en",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🛷",
+     "showText": true,
+     "explain": "Schlitten"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-mantel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Mant _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🧥",
+     "showText": true,
+     "explain": "Mantel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-vogel",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Vog _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "el",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐦",
+     "showText": true,
+     "explain": "Vogel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-wasser",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Wass _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "er",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "💧",
+     "showText": true,
+     "explain": "Wasser"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-end-garten",
+     "task": "Welche Endung fehlt? Sprich das Wort deutlich.",
+     "prompt": "Gart _",
+     "options": [
+      "er",
+      "el",
+      "en"
+     ],
+     "answer": "en",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌻",
+     "showText": true,
+     "explain": "Garten"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Mitsprechwörter",
+   "icon": "🗣️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-hose",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Hose",
+      "Hoose",
+      "Hohse"
+     ],
+     "answer": "Hose",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-tomate",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Domate",
+      "Tomatte",
+      "Tomate"
+     ],
+     "answer": "Tomate",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-banane",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Panane",
+      "Banane",
+      "Bannane"
+     ],
+     "answer": "Banane",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-sofa",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Sofah",
+      "Sofa",
+      "Soffa"
+     ],
+     "answer": "Sofa",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-lama",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Lama",
+      "Lamma",
+      "Lahma"
+     ],
+     "answer": "Lama",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-rakete",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Rakehte",
+      "Rackete",
+      "Rakete"
+     ],
+     "answer": "Rakete",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-salat",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Salat",
+      "Sallat",
+      "Salaat"
+     ],
+     "answer": "Salat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-nase",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Nasse",
+      "Nase",
+      "Nahse"
+     ],
+     "answer": "Nase",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-limo",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Limo",
+      "Liemo",
+      "Limmo"
+     ],
+     "answer": "Limo",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-pirat",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Pirat",
+      "Pirrat",
+      "Pierat"
+     ],
+     "answer": "Pirat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-kino",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Kinno",
+      "Kieno",
+      "Kino"
+     ],
+     "answer": "Kino",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs1-mit-hut",
+     "task": "Welches Wort ist richtig geschrieben? Sprich langsam mit.",
+     "prompt": "",
+     "options": [
+      "Hutt",
+      "Hut",
+      "Huht"
+     ],
+     "answer": "Hut",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

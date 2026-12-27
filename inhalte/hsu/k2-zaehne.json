@@ -1,0 +1,188 @@
+{
+ "id": "h2-zaehne",
+ "type": "schule",
+ "title_de": "Zähne",
+ "image": "🦷",
+ "color": "#c2417a",
+ "lessons": [
+  {
+   "title": "Milchzähne und Zahnwechsel",
+   "icon": "🦷",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-wie-heissen-die-ersten-zaehn",
+     "task": "Wie heißen die ersten Zähne eines Kindes?",
+     "prompt": "Wie heißen die ersten Zähne eines Kindes?",
+     "options": [
+      "Milchzähne",
+      "Weisheitszähne",
+      "Goldzähne"
+     ],
+     "answer": "Milchzähne",
+     "explain": "Kinder haben 20 Milchzähne."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-was-passiert-beim-zahnwechse",
+     "task": "Was passiert beim Zahnwechsel?",
+     "prompt": "Was passiert beim Zahnwechsel?",
+     "options": [
+      "Die Zähne werden kleiner.",
+      "Alle Zähne fallen auf einmal aus.",
+      "Ein Milchzahn fällt aus und ein bleibender Zahn wächst nach."
+     ],
+     "answer": "Ein Milchzahn fällt aus und ein bleibender Zahn wächst nach.",
+     "explain": "Der Zahnwechsel beginnt mit etwa 6 Jahren."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-wie-viele-milchzaehne-hat-ei",
+     "task": "Wie viele Milchzähne hat ein Kind?",
+     "prompt": "Wie viele Milchzähne hat ein Kind?",
+     "options": [
+      "20",
+      "10",
+      "50"
+     ],
+     "answer": "20",
+     "keepOrder": true,
+     "explain": "Erwachsene haben bis zu 32 Zähne."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-die-bleibenden-zaehne-bleibe",
+     "task": "Stimmt das? Die bleibenden Zähne bleiben ein ganzes Leben.",
+     "prompt": "Die bleibenden Zähne bleiben ein ganzes Leben.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Darum muss man sie gut pflegen. Neue wachsen nicht nach."
+    },
+    {
+     "kind": "pairs",
+     "task": "Welcher Zahn macht was?",
+     "review": "Welcher Zahn macht was?",
+     "pairs": [
+      {
+       "id": "h2-zaehne-arten-schneidezahn",
+       "a": "Schneidezahn",
+       "b": "beißt ab"
+      },
+      {
+       "id": "h2-zaehne-arten-eckzahn",
+       "a": "Eckzahn",
+       "b": "hält fest"
+      },
+      {
+       "id": "h2-zaehne-arten-backenzahn",
+       "a": "Backenzahn",
+       "b": "zermahlt das Essen"
+      }
+     ]
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Zähne pflegen",
+   "icon": "🪥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-wie-oft-soll-man-zaehne-putz",
+     "task": "Wie oft soll man Zähne putzen?",
+     "prompt": "Wie oft soll man Zähne putzen?",
+     "options": [
+      "nie",
+      "einmal in der Woche",
+      "morgens und abends"
+     ],
+     "answer": "morgens und abends",
+     "pic": "🪥",
+     "explain": "Zwei Minuten lang, mit Zahnpasta."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-was-ist-gut-fuer-die-zaehne",
+     "task": "Was ist gut für die Zähne?",
+     "prompt": "Was ist gut für die Zähne?",
+     "options": [
+      "🍬",
+      "🍭",
+      "🥕"
+     ],
+     "answer": "🥕",
+     "picOptions": true,
+     "explain": "Rohes Gemüse ist gesund. Süßes greift die Zähne an."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-was-schadet-den-zaehnen",
+     "task": "Was schadet den Zähnen?",
+     "prompt": "Was schadet den Zähnen?",
+     "options": [
+      "🍬",
+      "🍎",
+      "🥛"
+     ],
+     "answer": "🍬",
+     "picOptions": true,
+     "explain": "Zucker mögen die Kariesbakterien."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-man-soll-zweimal-im-jahr-zum",
+     "task": "Stimmt das? Man soll zweimal im Jahr zum Zahnarzt gehen.",
+     "prompt": "Man soll zweimal im Jahr zum Zahnarzt gehen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Der Zahnarzt schaut nach, ob die Zähne gesund sind."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zaehne-nach-dem-zaehneputzen-abends",
+     "task": "Stimmt das? Nach dem Zähneputzen abends noch Gummibärchen essen ist gut.",
+     "prompt": "Nach dem Zähneputzen abends noch Gummibärchen essen ist gut.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Nach dem Putzen gibt es nur noch Wasser."
+    },
+    {
+     "kind": "order",
+     "id": "h2-zaehne-wie-putzt-du-deine-zaehne-br",
+     "task": "Wie putzt du deine Zähne? Bring die Schritte in die richtige Reihenfolge.",
+     "tiles": [
+      "Zahnpasta auf die Bürste",
+      "Kauflächen putzen",
+      "Außenflächen putzen",
+      "Innenflächen putzen",
+      "Mund ausspülen"
+     ],
+     "explain": "Merkwort KAI: Kauflächen, Außenflächen, Innenflächen."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

@@ -232,8 +232,234 @@
      "keepOrder": true,
      "answer": "👏👏",
      "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-baum",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Baum",
+     "pic": "🌳",
+     "say": "Baum. Wie viele Silben hat Baum? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-kerze",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Kerze",
+     "pic": "🕯️",
+     "say": "Kerze. Wie viele Silben hat Kerze? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-brot",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Brot",
+     "pic": "🍞",
+     "say": "Brot. Wie viele Silben hat Brot? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-katze",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Katze",
+     "pic": "🐱",
+     "say": "Katze. Wie viele Silben hat Katze? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-schokolade",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Schokolade",
+     "pic": "🍫",
+     "say": "Schokolade. Wie viele Silben hat Schokolade? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏",
+      "👏👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-kuh",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Kuh",
+     "pic": "🐮",
+     "say": "Kuh. Wie viele Silben hat Kuh? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-tasse",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Tasse",
+     "pic": "☕",
+     "say": "Tasse. Wie viele Silben hat Tasse? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-esel",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Esel",
+     "pic": "🫏",
+     "say": "Esel. Wie viele Silben hat Esel? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-laterne",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Laterne",
+     "pic": "🏮",
+     "say": "Laterne. Wie viele Silben hat Laterne? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-bett",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Bett",
+     "pic": "🛏️",
+     "say": "Bett. Wie viele Silben hat Bett? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-kamera",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Kamera",
+     "pic": "📷",
+     "say": "Kamera. Wie viele Silben hat Kamera? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-nuss",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Nuss",
+     "pic": "🥜",
+     "say": "Nuss. Wie viele Silben hat Nuss? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-suppe",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Suppe",
+     "pic": "🥣",
+     "say": "Suppe. Wie viele Silben hat Suppe? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-trompete",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Trompete",
+     "pic": "🎺",
+     "say": "Trompete. Wie viele Silben hat Trompete? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
     }
-   ]
+   ],
+   "draw": 14
   },
   {
    "title": "Klatschen 2",
@@ -494,8 +720,251 @@
      "keepOrder": true,
      "answer": "👏👏",
      "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-biene",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Biene",
+     "pic": "🐝",
+     "say": "Biene. Wie viele Silben hat Biene? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-salz",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Salz",
+     "pic": "🧂",
+     "say": "Salz. Wie viele Silben hat Salz? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-regenbogen",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Regenbogen",
+     "pic": "🌈",
+     "say": "Regenbogen. Wie viele Silben hat Regenbogen? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏",
+      "👏👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-kuerbis",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Kürbis",
+     "pic": "🎃",
+     "say": "Kürbis. Wie viele Silben hat Kürbis? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-boot",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Boot",
+     "pic": "⛵",
+     "say": "Boot. Wie viele Silben hat Boot? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-erdbeere",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Erdbeere",
+     "pic": "🍓",
+     "say": "Erdbeere. Wie viele Silben hat Erdbeere? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-teddy",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Teddy",
+     "pic": "🧸",
+     "say": "Teddy. Wie viele Silben hat Teddy? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-keks",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Keks",
+     "pic": "🍪",
+     "say": "Keks. Wie viele Silben hat Keks? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-brokkoli",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Brokkoli",
+     "pic": "🥦",
+     "say": "Brokkoli. Wie viele Silben hat Brokkoli? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-schwein",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Schwein",
+     "pic": "🐷",
+     "say": "Schwein. Wie viele Silben hat Schwein? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-schmetterling",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Schmetterling",
+     "pic": "🦋",
+     "say": "Schmetterling. Wie viele Silben hat Schmetterling? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-rad",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Rad",
+     "pic": "🚲",
+     "say": "Rad. Wie viele Silben hat Rad? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-mantel",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Mantel",
+     "pic": "🧥",
+     "say": "Mantel. Wie viele Silben hat Mantel? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-sonnenblume",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Sonnenblume",
+     "pic": "🌻",
+     "say": "Sonnenblume. Wie viele Silben hat Sonnenblume? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏",
+      "👏👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏👏👏👏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-kl-hund",
+     "task": "Wie viele Silben? Klatsch mit!",
+     "prompt": "Hund",
+     "pic": "🐶",
+     "say": "Hund. Wie viele Silben hat Hund? Klatsch mit!",
+     "options": [
+      "👏",
+      "👏👏",
+      "👏👏👏"
+     ],
+     "keepOrder": true,
+     "answer": "👏",
+     "picOptions": true
     }
-   ]
+   ],
+   "draw": 16
   },
   {
    "title": "Erste Silbe",
@@ -741,8 +1210,234 @@
      ],
      "answer": "Li",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-tasse",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Tasse",
+     "pic": "☕",
+     "say": "Tasse. Mit welcher Silbe fängt Tasse an?",
+     "options": [
+      "Tos",
+      "Tes",
+      "Tas"
+     ],
+     "answer": "Tas",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-torte",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Torte",
+     "pic": "🎂",
+     "say": "Torte. Mit welcher Silbe fängt Torte an?",
+     "options": [
+      "Tor",
+      "Ter",
+      "Tir"
+     ],
+     "answer": "Tor",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-teddy",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Teddy",
+     "pic": "🧸",
+     "say": "Teddy. Mit welcher Silbe fängt Teddy an?",
+     "options": [
+      "Tid",
+      "Ted",
+      "Tud"
+     ],
+     "answer": "Ted",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-tanne",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Tanne",
+     "pic": "🌲",
+     "say": "Tanne. Mit welcher Silbe fängt Tanne an?",
+     "options": [
+      "Tin",
+      "Tun",
+      "Tan"
+     ],
+     "answer": "Tan",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-radio",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Radio",
+     "pic": "📻",
+     "say": "Radio. Mit welcher Silbe fängt Radio an?",
+     "options": [
+      "Ru",
+      "Ri",
+      "Ra"
+     ],
+     "answer": "Ra",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-raupe",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Raupe",
+     "pic": "🐛",
+     "say": "Raupe. Mit welcher Silbe fängt Raupe an?",
+     "options": [
+      "Rau",
+      "Reu",
+      "Riu"
+     ],
+     "answer": "Rau",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-rucksack",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Rucksack",
+     "pic": "🎒",
+     "say": "Rucksack. Mit welcher Silbe fängt Rucksack an?",
+     "options": [
+      "Rack",
+      "Ruck",
+      "Reck"
+     ],
+     "answer": "Ruck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-suppe",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Suppe",
+     "pic": "🥣",
+     "say": "Suppe. Mit welcher Silbe fängt Suppe an?",
+     "options": [
+      "Sep",
+      "Sap",
+      "Sup"
+     ],
+     "answer": "Sup",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-sonne",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Sonne",
+     "pic": "🌞",
+     "say": "Sonne. Mit welcher Silbe fängt Sonne an?",
+     "options": [
+      "Son",
+      "Sin",
+      "Sun"
+     ],
+     "answer": "Son",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-socke",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Socke",
+     "pic": "🧦",
+     "say": "Socke. Mit welcher Silbe fängt Socke an?",
+     "options": [
+      "Se",
+      "So",
+      "Su"
+     ],
+     "answer": "So",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-mama",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Mama",
+     "pic": "👩",
+     "say": "Mama. Mit welcher Silbe fängt Mama an?",
+     "options": [
+      "Mi",
+      "Me",
+      "Ma"
+     ],
+     "answer": "Ma",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-mantel",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Mantel",
+     "pic": "🧥",
+     "say": "Mantel. Mit welcher Silbe fängt Mantel an?",
+     "options": [
+      "Men",
+      "Mon",
+      "Man"
+     ],
+     "answer": "Man",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-maske",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Maske",
+     "pic": "🎭",
+     "say": "Maske. Mit welcher Silbe fängt Maske an?",
+     "options": [
+      "Mus",
+      "Mas",
+      "Mos"
+     ],
+     "answer": "Mas",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-lolli",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Lolli",
+     "pic": "🍭",
+     "say": "Lolli. Mit welcher Silbe fängt Lolli an?",
+     "options": [
+      "Lol",
+      "Lil",
+      "Lul"
+     ],
+     "answer": "Lol",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-as-laterne",
+     "task": "Mit welcher Silbe fängt das Wort an?",
+     "prompt": "Laterne",
+     "pic": "🏮",
+     "say": "Laterne. Mit welcher Silbe fängt Laterne an?",
+     "options": [
+      "La",
+      "Lo",
+      "Lu"
+     ],
+     "answer": "La",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 16
   },
   {
    "title": "Ins Heft",

@@ -1,0 +1,523 @@
+{
+ "id": "m2-sach",
+ "type": "schule",
+ "title_de": "Sachaufgaben",
+ "image": "💬",
+ "color": "#2a9d8f",
+ "lessons": [
+  {
+   "title": "Frage, Rechnung, Antwort",
+   "icon": "💬",
+   "tasks": [
+    {
+     "kind": "sach",
+     "id": "m2-sach-0",
+     "text": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein.",
+     "rechnung": [
+      [
+       34,
+       "+",
+       12,
+       46
+      ]
+     ],
+     "antwort": "Jetzt sitzen [46] Kinder im Bus.",
+     "frage": "Wie viele Kinder sitzen jetzt im Bus?",
+     "say": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein. Wie viele Kinder sitzen jetzt im Bus?",
+     "prompt": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein.",
+     "answer": "34 + 12 = 46 – Jetzt sitzen 46 Kinder im Bus."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-1",
+     "text": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20.",
+     "rechnung": [
+      [
+       45,
+       "−",
+       20,
+       25
+      ]
+     ],
+     "antwort": "Eleanor hat noch [25] Sticker.",
+     "frage": "Wie viele Sticker hat Eleanor noch?",
+     "say": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20. Wie viele Sticker hat Eleanor noch?",
+     "prompt": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20.",
+     "answer": "45 − 20 = 25 – Eleanor hat noch 25 Sticker."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-2",
+     "text": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen.",
+     "rechnung": [
+      [
+       60,
+       "−",
+       35,
+       25
+      ]
+     ],
+     "antwort": "Mia muss noch [25] Seiten lesen.",
+     "frage": "Wie viele Seiten muss Mia noch lesen?",
+     "say": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen. Wie viele Seiten muss Mia noch lesen?",
+     "prompt": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen.",
+     "answer": "60 − 35 = 25 – Mia muss noch 25 Seiten lesen."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-3",
+     "text": "In der Klasse sind 13 Mädchen und 12 Jungen.",
+     "rechnung": [
+      [
+       13,
+       "+",
+       12,
+       25
+      ]
+     ],
+     "antwort": "In der Klasse sind [25] Kinder.",
+     "frage": "Wie viele Kinder sind in der Klasse?",
+     "say": "In der Klasse sind 13 Mädchen und 12 Jungen. Wie viele Kinder sind in der Klasse?",
+     "prompt": "In der Klasse sind 13 Mädchen und 12 Jungen.",
+     "answer": "13 + 12 = 25 – In der Klasse sind 25 Kinder."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-4",
+     "text": "Oma backt 4 Bleche mit je 5 Brezeln.",
+     "rechnung": [
+      [
+       4,
+       "·",
+       5,
+       20
+      ]
+     ],
+     "antwort": "Es sind [20] Brezeln.",
+     "frage": "Wie viele Brezeln sind es?",
+     "say": "Oma backt 4 Bleche mit je 5 Brezeln. Wie viele Brezeln sind es?",
+     "prompt": "Oma backt 4 Bleche mit je 5 Brezeln.",
+     "answer": "4 · 5 = 20 – Es sind 20 Brezeln."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-5",
+     "text": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €.",
+     "rechnung": [
+      [
+       27,
+       "+",
+       15,
+       42
+      ]
+     ],
+     "antwort": "Er muss [42] € bezahlen.",
+     "frage": "Wie viel muss er bezahlen?",
+     "say": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €. Wie viel muss er bezahlen?",
+     "prompt": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €.",
+     "answer": "27 + 15 = 42 – Er muss 42 € bezahlen."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-6",
+     "text": "Am Baum hängen 52 Äpfel. 18 fallen herunter.",
+     "rechnung": [
+      [
+       52,
+       "−",
+       18,
+       34
+      ]
+     ],
+     "antwort": "Es hängen noch [34] Äpfel am Baum.",
+     "frage": "Wie viele Äpfel hängen noch am Baum?",
+     "say": "Am Baum hängen 52 Äpfel. 18 fallen herunter. Wie viele Äpfel hängen noch am Baum?",
+     "prompt": "Am Baum hängen 52 Äpfel. 18 fallen herunter.",
+     "answer": "52 − 18 = 34 – Es hängen noch 34 Äpfel am Baum."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-7",
+     "text": "3 Kinder teilen sich 15 Murmeln gerecht.",
+     "rechnung": [
+      [
+       15,
+       ":",
+       3,
+       5
+      ]
+     ],
+     "antwort": "Jedes Kind bekommt [5] Murmeln.",
+     "frage": "Wie viele Murmeln bekommt jedes Kind?",
+     "say": "3 Kinder teilen sich 15 Murmeln gerecht. Wie viele Murmeln bekommt jedes Kind?",
+     "prompt": "3 Kinder teilen sich 15 Murmeln gerecht.",
+     "answer": "15 : 3 = 5 – Jedes Kind bekommt 5 Murmeln."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-8",
+     "text": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos.",
+     "rechnung": [
+      [
+       6,
+       "·",
+       4,
+       24
+      ]
+     ],
+     "antwort": "Es sind [24] Räder.",
+     "frage": "Wie viele Räder sind es?",
+     "say": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos. Wie viele Räder sind es?",
+     "prompt": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos.",
+     "answer": "6 · 4 = 24 – Es sind 24 Räder."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-9",
+     "text": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt.",
+     "rechnung": [
+      [
+       38,
+       "+",
+       20,
+       58
+      ]
+     ],
+     "antwort": "Nathan hat jetzt [58] €.",
+     "frage": "Wie viel Geld hat er jetzt?",
+     "say": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt. Wie viel Geld hat er jetzt?",
+     "prompt": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt.",
+     "answer": "38 + 20 = 58 – Nathan hat jetzt 58 €."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-10",
+     "text": "Im Zoo sind 25 Affen. 9 schlafen.",
+     "rechnung": [
+      [
+       25,
+       "−",
+       9,
+       16
+      ]
+     ],
+     "antwort": "[16] Affen sind wach.",
+     "frage": "Wie viele Affen sind wach?",
+     "say": "Im Zoo sind 25 Affen. 9 schlafen. Wie viele Affen sind wach?",
+     "prompt": "Im Zoo sind 25 Affen. 9 schlafen.",
+     "answer": "25 − 9 = 16 – 16 Affen sind wach."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-11",
+     "text": "Lea legt 7 Reihen mit je 3 Plätzchen.",
+     "rechnung": [
+      [
+       7,
+       "·",
+       3,
+       21
+      ]
+     ],
+     "antwort": "Es sind [21] Plätzchen.",
+     "frage": "Wie viele Plätzchen sind es?",
+     "say": "Lea legt 7 Reihen mit je 3 Plätzchen. Wie viele Plätzchen sind es?",
+     "prompt": "Lea legt 7 Reihen mit je 3 Plätzchen.",
+     "answer": "7 · 3 = 21 – Es sind 21 Plätzchen."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-12",
+     "text": "20 Kinder machen Gruppen zu je 5.",
+     "rechnung": [
+      [
+       20,
+       ":",
+       5,
+       4
+      ]
+     ],
+     "antwort": "Es sind [4] Gruppen.",
+     "frage": "Wie viele Gruppen sind es?",
+     "say": "20 Kinder machen Gruppen zu je 5. Wie viele Gruppen sind es?",
+     "prompt": "20 Kinder machen Gruppen zu je 5.",
+     "answer": "20 : 5 = 4 – Es sind 4 Gruppen."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-13",
+     "text": "Ein Zug hat 48 Plätze. 29 sind besetzt.",
+     "rechnung": [
+      [
+       48,
+       "−",
+       29,
+       19
+      ]
+     ],
+     "antwort": "Es sind [19] Plätze frei.",
+     "frage": "Wie viele Plätze sind frei?",
+     "say": "Ein Zug hat 48 Plätze. 29 sind besetzt. Wie viele Plätze sind frei?",
+     "prompt": "Ein Zug hat 48 Plätze. 29 sind besetzt.",
+     "answer": "48 − 29 = 19 – Es sind 19 Plätze frei."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-14",
+     "text": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu.",
+     "rechnung": [
+      [
+       16,
+       "+",
+       17,
+       33
+      ]
+     ],
+     "antwort": "Jetzt sind [33] Enten am Teich.",
+     "frage": "Wie viele Enten sind jetzt am Teich?",
+     "say": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu. Wie viele Enten sind jetzt am Teich?",
+     "prompt": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu.",
+     "answer": "16 + 17 = 33 – Jetzt sind 33 Enten am Teich."
+    },
+    {
+     "kind": "sach",
+     "id": "m2-sach-15",
+     "text": "Ein Eis kostet 2 €. Mama kauft 5 Eis.",
+     "rechnung": [
+      [
+       5,
+       "·",
+       2,
+       10
+      ]
+     ],
+     "antwort": "Mama muss [10] € bezahlen.",
+     "frage": "Wie viel muss Mama bezahlen?",
+     "say": "Ein Eis kostet 2 €. Mama kauft 5 Eis. Wie viel muss Mama bezahlen?",
+     "prompt": "Ein Eis kostet 2 €. Mama kauft 5 Eis.",
+     "answer": "5 · 2 = 10 – Mama muss 10 € bezahlen."
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Welche Rechnung passt?",
+   "icon": "🤔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-0",
+     "task": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein. Wie viele Kinder sitzen jetzt im Bus? Welche Rechnung passt?",
+     "options": [
+      "34 + 12",
+      "34 − 12",
+      "34 · 12"
+     ],
+     "answer": "34 + 12",
+     "prompt": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein. Wie viele Kinder sitzen jetzt im Bus?",
+     "say": "Im Bus sitzen 34 Kinder. An der Haltestelle steigen 12 ein. Wie viele Kinder sitzen jetzt im Bus? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-1",
+     "task": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20. Wie viele Sticker hat Eleanor noch? Welche Rechnung passt?",
+     "options": [
+      "45 − 20",
+      "45 + 20",
+      "45 · 20"
+     ],
+     "answer": "45 − 20",
+     "prompt": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20. Wie viele Sticker hat Eleanor noch?",
+     "say": "Eleanor hat 45 Sticker. Sie schenkt Nathan 20. Wie viele Sticker hat Eleanor noch? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-2",
+     "task": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen. Wie viele Seiten muss Mia noch lesen? Welche Rechnung passt?",
+     "options": [
+      "60 − 35",
+      "60 + 35",
+      "60 · 35"
+     ],
+     "answer": "60 − 35",
+     "prompt": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen. Wie viele Seiten muss Mia noch lesen?",
+     "say": "Ein Buch hat 60 Seiten. Mia hat schon 35 gelesen. Wie viele Seiten muss Mia noch lesen? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-3",
+     "task": "In der Klasse sind 13 Mädchen und 12 Jungen. Wie viele Kinder sind in der Klasse? Welche Rechnung passt?",
+     "options": [
+      "13 + 12",
+      "13 − 12",
+      "13 · 12"
+     ],
+     "answer": "13 + 12",
+     "prompt": "In der Klasse sind 13 Mädchen und 12 Jungen. Wie viele Kinder sind in der Klasse?",
+     "say": "In der Klasse sind 13 Mädchen und 12 Jungen. Wie viele Kinder sind in der Klasse? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-4",
+     "task": "Oma backt 4 Bleche mit je 5 Brezeln. Wie viele Brezeln sind es? Welche Rechnung passt?",
+     "options": [
+      "4 · 5",
+      "4 + 5"
+     ],
+     "answer": "4 · 5",
+     "prompt": "Oma backt 4 Bleche mit je 5 Brezeln. Wie viele Brezeln sind es?",
+     "say": "Oma backt 4 Bleche mit je 5 Brezeln. Wie viele Brezeln sind es? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-5",
+     "task": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €. Wie viel muss er bezahlen? Welche Rechnung passt?",
+     "options": [
+      "27 + 15",
+      "27 − 15",
+      "27 · 15"
+     ],
+     "answer": "27 + 15",
+     "prompt": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €. Wie viel muss er bezahlen?",
+     "say": "Papa kauft ein Spiel für 27 € und ein Buch für 15 €. Wie viel muss er bezahlen? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-6",
+     "task": "Am Baum hängen 52 Äpfel. 18 fallen herunter. Wie viele Äpfel hängen noch am Baum? Welche Rechnung passt?",
+     "options": [
+      "52 − 18",
+      "52 + 18",
+      "52 · 18"
+     ],
+     "answer": "52 − 18",
+     "prompt": "Am Baum hängen 52 Äpfel. 18 fallen herunter. Wie viele Äpfel hängen noch am Baum?",
+     "say": "Am Baum hängen 52 Äpfel. 18 fallen herunter. Wie viele Äpfel hängen noch am Baum? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-7",
+     "task": "3 Kinder teilen sich 15 Murmeln gerecht. Wie viele Murmeln bekommt jedes Kind? Welche Rechnung passt?",
+     "options": [
+      "15 : 3",
+      "15 + 3",
+      "15 − 3"
+     ],
+     "answer": "15 : 3",
+     "prompt": "3 Kinder teilen sich 15 Murmeln gerecht. Wie viele Murmeln bekommt jedes Kind?",
+     "say": "3 Kinder teilen sich 15 Murmeln gerecht. Wie viele Murmeln bekommt jedes Kind? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-8",
+     "task": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos. Wie viele Räder sind es? Welche Rechnung passt?",
+     "options": [
+      "6 · 4",
+      "6 + 4",
+      "6 − 4"
+     ],
+     "answer": "6 · 4",
+     "prompt": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos. Wie viele Räder sind es?",
+     "say": "Ein Auto hat 4 Räder. Auf dem Parkplatz stehen 6 Autos. Wie viele Räder sind es? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-9",
+     "task": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt. Wie viel Geld hat er jetzt? Welche Rechnung passt?",
+     "options": [
+      "38 + 20",
+      "38 − 20",
+      "38 · 20"
+     ],
+     "answer": "38 + 20",
+     "prompt": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt. Wie viel Geld hat er jetzt?",
+     "say": "Nathan hat 38 € gespart. Er bekommt 20 € geschenkt. Wie viel Geld hat er jetzt? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-10",
+     "task": "Im Zoo sind 25 Affen. 9 schlafen. Wie viele Affen sind wach? Welche Rechnung passt?",
+     "options": [
+      "25 − 9",
+      "25 + 9",
+      "25 · 9"
+     ],
+     "answer": "25 − 9",
+     "prompt": "Im Zoo sind 25 Affen. 9 schlafen. Wie viele Affen sind wach?",
+     "say": "Im Zoo sind 25 Affen. 9 schlafen. Wie viele Affen sind wach? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-11",
+     "task": "Lea legt 7 Reihen mit je 3 Plätzchen. Wie viele Plätzchen sind es? Welche Rechnung passt?",
+     "options": [
+      "7 · 3",
+      "7 + 3",
+      "7 − 3"
+     ],
+     "answer": "7 · 3",
+     "prompt": "Lea legt 7 Reihen mit je 3 Plätzchen. Wie viele Plätzchen sind es?",
+     "say": "Lea legt 7 Reihen mit je 3 Plätzchen. Wie viele Plätzchen sind es? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-12",
+     "task": "20 Kinder machen Gruppen zu je 5. Wie viele Gruppen sind es? Welche Rechnung passt?",
+     "options": [
+      "20 : 5",
+      "20 + 5",
+      "20 − 5"
+     ],
+     "answer": "20 : 5",
+     "prompt": "20 Kinder machen Gruppen zu je 5. Wie viele Gruppen sind es?",
+     "say": "20 Kinder machen Gruppen zu je 5. Wie viele Gruppen sind es? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-13",
+     "task": "Ein Zug hat 48 Plätze. 29 sind besetzt. Wie viele Plätze sind frei? Welche Rechnung passt?",
+     "options": [
+      "48 − 29",
+      "48 + 29",
+      "48 · 29"
+     ],
+     "answer": "48 − 29",
+     "prompt": "Ein Zug hat 48 Plätze. 29 sind besetzt. Wie viele Plätze sind frei?",
+     "say": "Ein Zug hat 48 Plätze. 29 sind besetzt. Wie viele Plätze sind frei? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-14",
+     "task": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu. Wie viele Enten sind jetzt am Teich? Welche Rechnung passt?",
+     "options": [
+      "16 + 17",
+      "16 · 17"
+     ],
+     "answer": "16 + 17",
+     "prompt": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu. Wie viele Enten sind jetzt am Teich?",
+     "say": "Am Morgen sind 16 Enten am Teich. Mittags kommen 17 dazu. Wie viele Enten sind jetzt am Teich? Welche Rechnung passt?"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-sach-wahl-15",
+     "task": "Ein Eis kostet 2 €. Mama kauft 5 Eis. Wie viel muss Mama bezahlen? Welche Rechnung passt?",
+     "options": [
+      "5 · 2",
+      "5 + 2",
+      "5 − 2"
+     ],
+     "answer": "5 · 2",
+     "prompt": "Ein Eis kostet 2 €. Mama kauft 5 Eis. Wie viel muss Mama bezahlen?",
+     "say": "Ein Eis kostet 2 €. Mama kauft 5 Eis. Wie viel muss Mama bezahlen? Welche Rechnung passt?"
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 8
+  }
+ ]
+}

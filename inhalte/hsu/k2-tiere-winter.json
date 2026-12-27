@@ -1,0 +1,253 @@
+{
+ "id": "h2-winter",
+ "type": "schule",
+ "title_de": "Tiere im Winter",
+ "image": "🦔",
+ "color": "#a0663a",
+ "lessons": [
+  {
+   "title": "Wer macht was im Winter?",
+   "icon": "❄️",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Wie verbringt das Tier den Winter?",
+     "groups": [
+      "😴 Winterschlaf",
+      "🛏️ Winterruhe",
+      "🏃 aktiv"
+     ],
+     "items": [
+      {
+       "id": "h2-winter-s1-igel",
+       "pic": "🦔",
+       "text": "Igel",
+       "group": "😴 Winterschlaf"
+      },
+      {
+       "id": "h2-winter-s1-fledermaus",
+       "pic": "🦇",
+       "text": "Fledermaus",
+       "group": "😴 Winterschlaf"
+      },
+      {
+       "id": "h2-winter-s1-eichhoernchen",
+       "pic": "🐿️",
+       "text": "Eichhörnchen",
+       "group": "🛏️ Winterruhe"
+      },
+      {
+       "id": "h2-winter-s1-braunbaer",
+       "pic": "🐻",
+       "text": "Braunbär",
+       "group": "🛏️ Winterruhe"
+      },
+      {
+       "id": "h2-winter-s1-fuchs",
+       "pic": "🦊",
+       "text": "Fuchs",
+       "group": "🏃 aktiv"
+      },
+      {
+       "id": "h2-winter-s1-reh",
+       "pic": "🦌",
+       "text": "Reh",
+       "group": "🏃 aktiv"
+      },
+      {
+       "id": "h2-winter-s1-meise",
+       "pic": "🐦",
+       "text": "Meise",
+       "group": "🏃 aktiv"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-was-ist-winterschlaf",
+     "task": "Was ist Winterschlaf?",
+     "prompt": "Was ist Winterschlaf?",
+     "options": [
+      "Das Tier schläft den ganzen Winter fest und frisst nichts.",
+      "Das Tier wacht manchmal auf und frisst.",
+      "Das Tier fliegt in den Süden."
+     ],
+     "answer": "Das Tier schläft den ganzen Winter fest und frisst nichts.",
+     "explain": "Beim Winterschlaf wird das Tier ganz kalt, das Herz schlägt langsam. Es lebt von seinem Fett."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-was-ist-winterruhe",
+     "task": "Was ist Winterruhe?",
+     "prompt": "Was ist Winterruhe?",
+     "options": [
+      "Das Tier friert ein.",
+      "Das Tier schläft nie.",
+      "Das Tier schläft viel, wacht aber auf und frisst von seinem Vorrat."
+     ],
+     "answer": "Das Tier schläft viel, wacht aber auf und frisst von seinem Vorrat.",
+     "explain": "Das Eichhörnchen wacht auf und holt sich Nüsse aus seinem Versteck."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-was-ist-winterstarre",
+     "task": "Was ist Winterstarre?",
+     "prompt": "Was ist Winterstarre?",
+     "options": [
+      "Das Tier rennt herum.",
+      "Das Tier baut ein Nest.",
+      "Das Tier wird ganz steif und kalt, bis es wieder warm wird."
+     ],
+     "answer": "Das Tier wird ganz steif und kalt, bis es wieder warm wird.",
+     "explain": "Frösche, Eidechsen und Insekten fallen in Winterstarre."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-welches-tier-faellt-in-winte",
+     "task": "Welches Tier fällt in Winterstarre?",
+     "prompt": "Welches Tier fällt in Winterstarre?",
+     "options": [
+      "🐦",
+      "🦊",
+      "🐸"
+     ],
+     "answer": "🐸",
+     "picOptions": true,
+     "explain": "Frösche verstecken sich im Schlamm und werden ganz starr."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-wo-haelt-der-igel-winterschl",
+     "task": "Wo hält der Igel Winterschlaf?",
+     "prompt": "Wo hält der Igel Winterschlaf?",
+     "options": [
+      "🍂",
+      "🏠",
+      "🏖️"
+     ],
+     "answer": "🍂",
+     "picOptions": true,
+     "explain": "Der Igel schläft in einem Haufen aus Laub und Zweigen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-was-frisst-sich-der-igel-im-",
+     "task": "Was frisst sich der Igel im Herbst an?",
+     "prompt": "Was frisst sich der Igel im Herbst an?",
+     "options": [
+      "🍕",
+      "🍫",
+      "🐛"
+     ],
+     "answer": "🐛",
+     "picOptions": true,
+     "explain": "Der Igel frisst Käfer, Würmer und Schnecken und wird dick. Von dem Fett lebt er im Winter."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-das-eichhoernchen-versteckt-",
+     "task": "Stimmt das? Das Eichhörnchen versteckt im Herbst Nüsse.",
+     "prompt": "Das Eichhörnchen versteckt im Herbst Nüsse.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Im Winter sucht es seine Verstecke wieder. Manche findet es nicht, daraus wachsen neue Bäume."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-der-fuchs-haelt-winterschlaf",
+     "task": "Stimmt das? Der Fuchs hält Winterschlaf.",
+     "prompt": "Der Fuchs hält Winterschlaf.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Der Fuchs bleibt wach. Er bekommt ein dickes Winterfell."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-viele-voegel-fliegen-im-herb",
+     "task": "Stimmt das? Viele Vögel fliegen im Herbst in den warmen Süden.",
+     "prompt": "Viele Vögel fliegen im Herbst in den warmen Süden.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Zugvögel wie Storch und Schwalbe fliegen nach Afrika. Meisen und Spatzen bleiben hier."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-welcher-vogel-fliegt-im-wint",
+     "task": "Welcher Vogel fliegt im Winter in den Süden?",
+     "prompt": "Welcher Vogel fliegt im Winter in den Süden?",
+     "options": [
+      "🐦",
+      "🐔",
+      "🦉"
+     ],
+     "answer": "🐦",
+     "picOptions": true,
+     "explain": "Die Schwalbe ist ein Zugvogel. Im Frühling kommt sie zurück."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-wie-kann-man-voegeln-im-wint",
+     "task": "Wie kann man Vögeln im Winter helfen?",
+     "prompt": "Wie kann man Vögeln im Winter helfen?",
+     "options": [
+      "Brot ins Wasser werfen",
+      "Futter ins Vogelhaus streuen",
+      "Die Vögel fangen"
+     ],
+     "answer": "Futter ins Vogelhaus streuen",
+     "explain": "Körner und Meisenknödel helfen. Brot ist nicht gut für Vögel."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-man-darf-einen-schlafenden-i",
+     "task": "Stimmt das? Man darf einen schlafenden Igel einfach aufwecken.",
+     "prompt": "Man darf einen schlafenden Igel einfach aufwecken.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Wird der Igel geweckt, verbraucht er zu viel Kraft. Lass ihn schlafen!"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-winter-was-bekommt-das-reh-im-winte",
+     "task": "Was bekommt das Reh im Winter?",
+     "prompt": "Was bekommt das Reh im Winter?",
+     "options": [
+      "Stacheln",
+      "Federn",
+      "ein dickeres, graues Fell"
+     ],
+     "answer": "ein dickeres, graues Fell",
+     "explain": "Das Winterfell hält warm."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

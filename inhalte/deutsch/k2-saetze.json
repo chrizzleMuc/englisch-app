@@ -1,0 +1,542 @@
+{
+ "id": "d2-saetze",
+ "type": "schule",
+ "title_de": "Sätze und Satzzeichen",
+ "image": "❗",
+ "color": "#c2549b",
+ "lessons": [
+  {
+   "title": "Punkt, Fragezeichen, Ausrufezeichen",
+   "icon": "❗",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-sz-wie-heisst-du",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Wie heißt du _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "?",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Fragezeichen: Der Satz fragt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-ich-heisse-lea",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Ich heiße Lea _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": ".",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Punkt: Der Satz erzählt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-pass-auf",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Pass auf _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "!",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ausrufezeichen: Jemand ruft oder will etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-wo-wohnst-du",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Wo wohnst du _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "?",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Fragezeichen: Der Satz fragt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-der-hund-bellt",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Der Hund bellt _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": ".",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Punkt: Der Satz erzählt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-hilfe",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Hilfe _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "!",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ausrufezeichen: Jemand ruft oder will etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-kommst-du-mit",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Kommst du mit _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "?",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Fragezeichen: Der Satz fragt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-heute-ist-montag",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Heute ist Montag _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": ".",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Punkt: Der Satz erzählt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-wann-beginnt-die-schule",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Wann beginnt die Schule _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "?",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Fragezeichen: Der Satz fragt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-das-ist-toll",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Das ist toll _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "!",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ausrufezeichen: Jemand ruft oder will etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-mama-kocht-suppe",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Mama kocht Suppe _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": ".",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Punkt: Der Satz erzählt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-hast-du-hunger",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Hast du Hunger _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "?",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Fragezeichen: Der Satz fragt etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-lauf-schnell",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Lauf schnell _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": "!",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ausrufezeichen: Jemand ruft oder will etwas."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sz-der-ball-ist-rund",
+     "task": "Welches Zeichen gehört ans Ende?",
+     "prompt": "Der Ball ist rund _",
+     "options": [
+      ".",
+      "?",
+      "!"
+     ],
+     "answer": ".",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Punkt: Der Satz erzählt etwas."
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Wo endet der Satz?",
+   "icon": "🔚",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-sg-0",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Der Hund bellt die Katze faucht",
+     "options": [
+      "Hund",
+      "bellt",
+      "die"
+     ],
+     "answer": "bellt",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-1",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Lea malt Tim liest",
+     "options": [
+      "Lea",
+      "malt",
+      "Tim"
+     ],
+     "answer": "malt",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-2",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Es regnet wir bleiben drinnen",
+     "options": [
+      "Es",
+      "regnet",
+      "wir"
+     ],
+     "answer": "regnet",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-3",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Opa kocht Oma deckt den Tisch",
+     "options": [
+      "Opa",
+      "kocht",
+      "Oma"
+     ],
+     "answer": "kocht",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-4",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Die Sonne scheint der Himmel ist blau",
+     "options": [
+      "Sonne",
+      "scheint",
+      "der"
+     ],
+     "answer": "scheint",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-5",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Ich habe Hunger ich esse einen Apfel",
+     "options": [
+      "habe",
+      "Hunger",
+      "ich"
+     ],
+     "answer": "Hunger",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-6",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Wir gehen raus wir spielen Ball",
+     "options": [
+      "gehen",
+      "raus",
+      "wir"
+     ],
+     "answer": "raus",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sg-7",
+     "task": "Hier fehlt ein Punkt. Nach welchem Wort endet der erste Satz?",
+     "prompt": "Der Vogel singt er sitzt im Baum",
+     "options": [
+      "Vogel",
+      "singt",
+      "er"
+     ],
+     "answer": "singt",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Sätze bauen",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "build",
+     "id": "d2-bs-0",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "der Hund",
+      "bellt",
+      "laut"
+     ],
+     "answers": [
+      [
+       "der Hund",
+       "bellt",
+       "laut"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-1",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "Lea",
+      "malt",
+      "ein Bild"
+     ],
+     "answers": [
+      [
+       "Lea",
+       "malt",
+       "ein Bild"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-2",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "die Katze",
+      "schläft",
+      "im Korb"
+     ],
+     "answers": [
+      [
+       "die Katze",
+       "schläft",
+       "im Korb"
+      ],
+      [
+       "im Korb",
+       "schläft",
+       "die Katze"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-3",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "wir",
+      "spielen",
+      "Fußball"
+     ],
+     "answers": [
+      [
+       "wir",
+       "spielen",
+       "Fußball"
+      ],
+      [
+       "Fußball",
+       "spielen",
+       "wir"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-4",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "Opa",
+      "liest",
+      "die Zeitung"
+     ],
+     "answers": [
+      [
+       "Opa",
+       "liest",
+       "die Zeitung"
+      ],
+      [
+       "die Zeitung",
+       "liest",
+       "Opa"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-5",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "im Winter",
+      "schneit",
+      "es"
+     ],
+     "answers": [
+      [
+       "im Winter",
+       "schneit",
+       "es"
+      ],
+      [
+       "es",
+       "schneit",
+       "im Winter"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-6",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "Mama",
+      "kocht",
+      "heute",
+      "Suppe"
+     ],
+     "answers": [
+      [
+       "Mama",
+       "kocht",
+       "heute",
+       "Suppe"
+      ],
+      [
+       "heute",
+       "kocht",
+       "Mama",
+       "Suppe"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    },
+    {
+     "kind": "build",
+     "id": "d2-bs-7",
+     "task": "Bau einen Satz aus den Bausteinen!",
+     "tiles": [
+      "der Vogel",
+      "fliegt",
+      "zum Nest"
+     ],
+     "answers": [
+      [
+       "der Vogel",
+       "fliegt",
+       "zum Nest"
+      ],
+      [
+       "zum Nest",
+       "fliegt",
+       "der Vogel"
+      ]
+     ],
+     "end": ".",
+     "hint": "Lies den Satz noch einmal. Klingt er richtig?"
+    }
+   ],
+   "draw": 5
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

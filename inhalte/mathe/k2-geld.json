@@ -1,0 +1,863 @@
+{
+ "id": "m2-geld",
+ "type": "schule",
+ "title_de": "Geld bis 100 €",
+ "image": "💶",
+ "color": "#f2a33a",
+ "lessons": [
+  {
+   "title": "Geld zählen",
+   "icon": "💶",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-10-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "33",
+     "num": true,
+     "vis": "geld:20,10,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-5-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "26",
+     "num": true,
+     "vis": "geld:20,5,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-5-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "28",
+     "num": true,
+     "vis": "geld:20,5,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "13",
+     "num": true,
+     "vis": "geld:10,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-5-2-1-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "29",
+     "num": true,
+     "vis": "geld:20,5,2,1,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-10-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "23",
+     "num": true,
+     "vis": "geld:10,10,2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-20-10-5",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "55",
+     "num": true,
+     "vis": "geld:20,20,10,5"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "3",
+     "num": true,
+     "vis": "geld:2,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-2",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "12",
+     "num": true,
+     "vis": "geld:10,2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-10-10",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "geld:20,10,10"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-2",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "22",
+     "num": true,
+     "vis": "geld:20,2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-10-5-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "36",
+     "num": true,
+     "vis": "geld:20,10,5,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-50-20-10-2",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "82",
+     "num": true,
+     "vis": "geld:50,20,10,2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-5-2",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "27",
+     "num": true,
+     "vis": "geld:20,5,2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "11",
+     "num": true,
+     "vis": "geld:10,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-5-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "16",
+     "num": true,
+     "vis": "geld:10,5,1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-50-20-10-5-2",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "87",
+     "num": true,
+     "vis": "geld:50,20,10,5,2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-50-20-10-10-5",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "95",
+     "num": true,
+     "vis": "geld:50,20,10,10,5"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-20-10-5-5",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "geld:20,10,5,5"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-z-10-2-2-1",
+     "task": "Wie viel Euro sind das zusammen?",
+     "prompt": "",
+     "answer": "15",
+     "num": true,
+     "vis": "geld:10,2,2,1"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Cent zählen",
+   "icon": "🪙",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-55-2",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "55",
+     "num": true,
+     "vis": "geld:0.5,0.05"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-80-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "80",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-75-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "75",
+     "num": true,
+     "vis": "geld:0.5,0.1,0.1,0.05"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-52-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "52",
+     "num": true,
+     "vis": "geld:0.2,0.2,0.1,0.02"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-46-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "46",
+     "num": true,
+     "vis": "geld:0.2,0.2,0.05,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-56-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "56",
+     "num": true,
+     "vis": "geld:0.5,0.05,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-60-2",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "60",
+     "num": true,
+     "vis": "geld:0.5,0.1"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-72-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "72",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.02"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-82-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "82",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.1,0.02"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-71-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "71",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-57-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "57",
+     "num": true,
+     "vis": "geld:0.5,0.05,0.02"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-61-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "61",
+     "num": true,
+     "vis": "geld:0.5,0.1,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-101-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "101",
+     "num": true,
+     "vis": "geld:0.5,0.5,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-53-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "53",
+     "num": true,
+     "vis": "geld:0.5,0.02,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-6-2",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "6",
+     "num": true,
+     "vis": "geld:0.05,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-31-3",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "31",
+     "num": true,
+     "vis": "geld:0.2,0.1,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-40-2",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "40",
+     "num": true,
+     "vis": "geld:0.2,0.2"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-85-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "85",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.1,0.05"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-76-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "76",
+     "num": true,
+     "vis": "geld:0.5,0.2,0.05,0.01"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-ct-72-4",
+     "task": "Wie viel Cent sind das zusammen?",
+     "prompt": "",
+     "answer": "72",
+     "num": true,
+     "vis": "geld:0.5,0.1,0.1,0.02"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Rückgeld",
+   "icon": "🛒",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-37-50",
+     "task": "Du kaufst etwas für 37 €. Du bezahlst mit 50 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "37 € + ☐ € = 50 €",
+     "answer": "13",
+     "num": true,
+     "vis": "geld:50"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-76-100",
+     "task": "Du kaufst etwas für 76 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "76 € + ☐ € = 100 €",
+     "answer": "24",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-79-100",
+     "task": "Du kaufst etwas für 79 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "79 € + ☐ € = 100 €",
+     "answer": "21",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-75-100",
+     "task": "Du kaufst etwas für 75 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "75 € + ☐ € = 100 €",
+     "answer": "25",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-89-100",
+     "task": "Du kaufst etwas für 89 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "89 € + ☐ € = 100 €",
+     "answer": "11",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-60-100",
+     "task": "Du kaufst etwas für 60 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "60 € + ☐ € = 100 €",
+     "answer": "40",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-78-100",
+     "task": "Du kaufst etwas für 78 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "78 € + ☐ € = 100 €",
+     "answer": "22",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-57-100",
+     "task": "Du kaufst etwas für 57 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "57 € + ☐ € = 100 €",
+     "answer": "43",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-64-100",
+     "task": "Du kaufst etwas für 64 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "64 € + ☐ € = 100 €",
+     "answer": "36",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-18-20",
+     "task": "Du kaufst etwas für 18 €. Du bezahlst mit 20 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "18 € + ☐ € = 20 €",
+     "answer": "2",
+     "num": true,
+     "vis": "geld:20"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-84-100",
+     "task": "Du kaufst etwas für 84 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "84 € + ☐ € = 100 €",
+     "answer": "16",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-17-20",
+     "task": "Du kaufst etwas für 17 €. Du bezahlst mit 20 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "17 € + ☐ € = 20 €",
+     "answer": "3",
+     "num": true,
+     "vis": "geld:20"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-51-100",
+     "task": "Du kaufst etwas für 51 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "51 € + ☐ € = 100 €",
+     "answer": "49",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-87-100",
+     "task": "Du kaufst etwas für 87 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "87 € + ☐ € = 100 €",
+     "answer": "13",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-67-100",
+     "task": "Du kaufst etwas für 67 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "67 € + ☐ € = 100 €",
+     "answer": "33",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-44-50",
+     "task": "Du kaufst etwas für 44 €. Du bezahlst mit 50 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "44 € + ☐ € = 50 €",
+     "answer": "6",
+     "num": true,
+     "vis": "geld:50"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-25-50",
+     "task": "Du kaufst etwas für 25 €. Du bezahlst mit 50 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "25 € + ☐ € = 50 €",
+     "answer": "25",
+     "num": true,
+     "vis": "geld:50"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-11-20",
+     "task": "Du kaufst etwas für 11 €. Du bezahlst mit 20 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "11 € + ☐ € = 20 €",
+     "answer": "9",
+     "num": true,
+     "vis": "geld:20"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-55-100",
+     "task": "Du kaufst etwas für 55 €. Du bezahlst mit 100 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "55 € + ☐ € = 100 €",
+     "answer": "45",
+     "num": true,
+     "vis": "geld:100"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geld-rueck-28-50",
+     "task": "Du kaufst etwas für 28 €. Du bezahlst mit 50 €. Wie viel Euro bekommst du zurück?",
+     "prompt": "28 € + ☐ € = 50 €",
+     "answer": "22",
+     "num": true,
+     "vis": "geld:50"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Einkaufen",
+   "icon": "🛍️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Spiel-Teddy",
+     "task": "Spiel kostet 24 €, Teddy kostet 18 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "41 €",
+      "42 €",
+      "43 €"
+     ],
+     "answer": "42 €",
+     "vis": "menge:🎲*1+🧸*1",
+     "prompt": "Spiel 24 € + Teddy 18 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Buch-Malkasten",
+     "task": "Buch kostet 9 €, Malkasten kostet 8 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "16 €",
+      "17 €",
+      "18 €"
+     ],
+     "answer": "17 €",
+     "vis": "menge:📖*1+🎨*1",
+     "prompt": "Buch 9 € + Malkasten 8 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Ball-Kuchen",
+     "task": "Ball kostet 12 €, Kuchen kostet 15 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "25 €",
+      "27 €",
+      "28 €"
+     ],
+     "answer": "27 €",
+     "vis": "menge:⚽*1+🍰*1",
+     "prompt": "Ball 12 € + Kuchen 15 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Ball-Teddy",
+     "task": "Ball kostet 12 €, Teddy kostet 18 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "20 €",
+      "29 €",
+      "30 €"
+     ],
+     "answer": "30 €",
+     "vis": "menge:⚽*1+🧸*1",
+     "prompt": "Ball 12 € + Teddy 18 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Eis-Buch",
+     "task": "Eis kostet 2 €, Buch kostet 9 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "1 €",
+      "11 €",
+      "12 €"
+     ],
+     "answer": "11 €",
+     "vis": "menge:🍦*1+📖*1",
+     "prompt": "Eis 2 € + Buch 9 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Spiel-Drachen",
+     "task": "Spiel kostet 24 €, Drachen kostet 16 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "40 €",
+      "30 €",
+      "39 €"
+     ],
+     "answer": "40 €",
+     "vis": "menge:🎲*1+🪁*1",
+     "prompt": "Spiel 24 € + Drachen 16 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Eis-Rucksack",
+     "task": "Eis kostet 2 €, Rucksack kostet 35 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "37 €",
+      "38 €",
+      "39 €"
+     ],
+     "answer": "37 €",
+     "vis": "menge:🍦*1+🎒*1",
+     "prompt": "Eis 2 € + Rucksack 35 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Ball-Malkasten",
+     "task": "Ball kostet 12 €, Malkasten kostet 8 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "19 €",
+      "20 €",
+      "21 €"
+     ],
+     "answer": "20 €",
+     "vis": "menge:⚽*1+🎨*1",
+     "prompt": "Ball 12 € + Malkasten 8 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Roller-Eis",
+     "task": "Roller kostet 45 €, Eis kostet 2 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "48 €",
+      "37 €",
+      "47 €"
+     ],
+     "answer": "47 €",
+     "vis": "menge:🛴*1+🍦*1",
+     "prompt": "Roller 45 € + Eis 2 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Buch-Spiel",
+     "task": "Buch kostet 9 €, Spiel kostet 24 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "33 €",
+      "34 €",
+      "43 €"
+     ],
+     "answer": "33 €",
+     "vis": "menge:📖*1+🎲*1",
+     "prompt": "Buch 9 € + Spiel 24 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Buch-Eis",
+     "task": "Buch kostet 9 €, Eis kostet 2 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "9 €",
+      "11 €",
+      "12 €"
+     ],
+     "answer": "11 €",
+     "vis": "menge:📖*1+🍦*1",
+     "prompt": "Buch 9 € + Eis 2 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Ball-Buch",
+     "task": "Ball kostet 12 €, Buch kostet 9 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "19 €",
+      "21 €",
+      "23 €"
+     ],
+     "answer": "21 €",
+     "vis": "menge:⚽*1+📖*1",
+     "prompt": "Ball 12 € + Buch 9 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Drachen-Malkasten",
+     "task": "Drachen kostet 16 €, Malkasten kostet 8 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "24 €",
+      "22 €",
+      "23 €"
+     ],
+     "answer": "24 €",
+     "vis": "menge:🪁*1+🎨*1",
+     "prompt": "Drachen 16 € + Malkasten 8 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Malkasten-Eis",
+     "task": "Malkasten kostet 8 €, Eis kostet 2 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "9 €",
+      "10 €",
+      "11 €"
+     ],
+     "answer": "10 €",
+     "vis": "menge:🎨*1+🍦*1",
+     "prompt": "Malkasten 8 € + Eis 2 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Drachen-Teddy",
+     "task": "Drachen kostet 16 €, Teddy kostet 18 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "34 €",
+      "35 €",
+      "36 €"
+     ],
+     "answer": "34 €",
+     "vis": "menge:🪁*1+🧸*1",
+     "prompt": "Drachen 16 € + Teddy 18 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Roller-Spiel",
+     "task": "Roller kostet 45 €, Spiel kostet 24 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "69 €",
+      "70 €",
+      "71 €"
+     ],
+     "answer": "69 €",
+     "vis": "menge:🛴*1+🎲*1",
+     "prompt": "Roller 45 € + Spiel 24 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Eis-Roller",
+     "task": "Eis kostet 2 €, Roller kostet 45 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "57 €",
+      "46 €",
+      "47 €"
+     ],
+     "answer": "47 €",
+     "vis": "menge:🍦*1+🛴*1",
+     "prompt": "Eis 2 € + Roller 45 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Drachen-Eis",
+     "task": "Drachen kostet 16 €, Eis kostet 2 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "16 €",
+      "18 €",
+      "20 €"
+     ],
+     "answer": "18 €",
+     "vis": "menge:🪁*1+🍦*1",
+     "prompt": "Drachen 16 € + Eis 2 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Teddy-Malkasten",
+     "task": "Teddy kostet 18 €, Malkasten kostet 8 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "26 €",
+      "27 €",
+      "28 €"
+     ],
+     "answer": "26 €",
+     "vis": "menge:🧸*1+🎨*1",
+     "prompt": "Teddy 18 € + Malkasten 8 €",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geld-kauf-Buch-Roller",
+     "task": "Buch kostet 9 €, Roller kostet 45 €. Wie viel kostet beides zusammen?",
+     "options": [
+      "52 €",
+      "53 €",
+      "54 €"
+     ],
+     "answer": "54 €",
+     "vis": "menge:📖*1+🛴*1",
+     "prompt": "Buch 9 € + Roller 45 €",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

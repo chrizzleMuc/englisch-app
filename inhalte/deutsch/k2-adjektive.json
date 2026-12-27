@@ -1,0 +1,487 @@
+{
+ "id": "d2-adjektive",
+ "type": "schule",
+ "title_de": "Adjektive",
+ "image": "🟢",
+ "color": "#1f9d5c",
+ "lessons": [
+  {
+   "title": "Adjektive erkennen",
+   "icon": "🟢",
+   "tasks": [
+    {
+     "kind": "sort",
+     "id": "d2-ad-sort1",
+     "task": "Ist das ein Adjektiv? Adjektive sagen, wie etwas ist.",
+     "review": "Adjektiv oder nicht?",
+     "groups": [
+      "Adjektiv",
+      "kein Adjektiv"
+     ],
+     "items": [
+      {
+       "id": "d2-ad-sort1-gross",
+       "text": "groß",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-klein",
+       "text": "klein",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-rot",
+       "text": "rot",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-schnell",
+       "text": "schnell",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-laut",
+       "text": "laut",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-weich",
+       "text": "weich",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-hund",
+       "text": "Hund",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-laufen",
+       "text": "laufen",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-tisch",
+       "text": "Tisch",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-malen",
+       "text": "malen",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort1-sonne",
+       "text": "Sonne",
+       "group": "kein Adjektiv"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "id": "d2-ad-sort2",
+     "task": "Ist das ein Adjektiv? Adjektive sagen, wie etwas ist.",
+     "review": "Adjektiv oder nicht?",
+     "groups": [
+      "Adjektiv",
+      "kein Adjektiv"
+     ],
+     "items": [
+      {
+       "id": "d2-ad-sort2-kalt",
+       "text": "kalt",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-lustig",
+       "text": "lustig",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-suess",
+       "text": "süß",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-nass",
+       "text": "nass",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-dick",
+       "text": "dick",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-hell",
+       "text": "hell",
+       "group": "Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-lesen",
+       "text": "lesen",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-ball",
+       "text": "Ball",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-singen",
+       "text": "singen",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-haus",
+       "text": "Haus",
+       "group": "kein Adjektiv"
+      },
+      {
+       "id": "d2-ad-sort2-springen",
+       "text": "springen",
+       "group": "kein Adjektiv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gegenteile",
+   "icon": "↔️",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "id": "d2-ad-geg1",
+     "task": "Finde das Gegenteil.",
+     "review": "Gegenteile",
+     "pairs": [
+      {
+       "id": "d2-ad-geg1-gross",
+       "a": "groß",
+       "b": "klein"
+      },
+      {
+       "id": "d2-ad-geg1-heiss",
+       "a": "heiß",
+       "b": "kalt"
+      },
+      {
+       "id": "d2-ad-geg1-laut",
+       "a": "laut",
+       "b": "leise"
+      },
+      {
+       "id": "d2-ad-geg1-schnell",
+       "a": "schnell",
+       "b": "langsam"
+      },
+      {
+       "id": "d2-ad-geg1-hell",
+       "a": "hell",
+       "b": "dunkel"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "id": "d2-ad-geg2",
+     "task": "Finde das Gegenteil.",
+     "review": "Gegenteile",
+     "pairs": [
+      {
+       "id": "d2-ad-geg2-alt",
+       "a": "alt",
+       "b": "neu"
+      },
+      {
+       "id": "d2-ad-geg2-dick",
+       "a": "dick",
+       "b": "dünn"
+      },
+      {
+       "id": "d2-ad-geg2-nass",
+       "a": "nass",
+       "b": "trocken"
+      },
+      {
+       "id": "d2-ad-geg2-hart",
+       "a": "hart",
+       "b": "weich"
+      },
+      {
+       "id": "d2-ad-geg2-lang",
+       "a": "lang",
+       "b": "kurz"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "id": "d2-ad-geg3",
+     "task": "Finde das Gegenteil.",
+     "review": "Gegenteile",
+     "pairs": [
+      {
+       "id": "d2-ad-geg3-voll",
+       "a": "voll",
+       "b": "leer"
+      },
+      {
+       "id": "d2-ad-geg3-froehlich",
+       "a": "fröhlich",
+       "b": "traurig"
+      },
+      {
+       "id": "d2-ad-geg3-schwer",
+       "a": "schwer",
+       "b": "leicht"
+      },
+      {
+       "id": "d2-ad-geg3-sauber",
+       "a": "sauber",
+       "b": "schmutzig"
+      },
+      {
+       "id": "d2-ad-geg3-suess",
+       "a": "süß",
+       "b": "sauer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Wie ist es?",
+   "icon": "🤔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-0",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Die Zitrone ist ___.",
+     "options": [
+      "sauer",
+      "laut",
+      "süß"
+     ],
+     "answer": "sauer",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-1",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Der Schnee ist ___.",
+     "options": [
+      "heiß",
+      "kalt",
+      "rot"
+     ],
+     "answer": "kalt",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-2",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Das Feuer ist ___.",
+     "options": [
+      "weich",
+      "heiß",
+      "nass"
+     ],
+     "answer": "heiß",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-3",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Die Maus ist ___.",
+     "options": [
+      "klein",
+      "riesig",
+      "laut"
+     ],
+     "answer": "klein",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-4",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Der Elefant ist ___.",
+     "options": [
+      "groß",
+      "winzig",
+      "leicht"
+     ],
+     "answer": "groß",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-5",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Die Schnecke ist ___.",
+     "options": [
+      "laut",
+      "schnell",
+      "langsam"
+     ],
+     "answer": "langsam",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-6",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Das Kissen ist ___.",
+     "options": [
+      "hart",
+      "weich",
+      "spitz"
+     ],
+     "answer": "weich",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-7",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Der Clown ist ___.",
+     "options": [
+      "leise",
+      "lustig",
+      "traurig"
+     ],
+     "answer": "lustig",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-8",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Die Erdbeere ist ___.",
+     "options": [
+      "blau",
+      "rot",
+      "schwarz"
+     ],
+     "answer": "rot",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-ad-wie-9",
+     "task": "Welches Adjektiv passt?",
+     "prompt": "Die Nacht ist ___.",
+     "options": [
+      "hell",
+      "bunt",
+      "dunkel"
+     ],
+     "answer": "dunkel",
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Adjektive grün anmalen",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-0",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Der [kleine|Adjektiv] Hund ist [frech|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektive: kleine, frech"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-1",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Die Sonne ist [warm|Adjektiv] und [hell|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektive: warm, hell"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-2",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Lea hat ein [rotes|Adjektiv] Kleid.",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektiv: rotes"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-3",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Der Tee ist [heiß|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektiv: heiß"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-4",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Die [dicke|Adjektiv] Katze schläft.",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektiv: dicke"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-ad-mk-5",
+     "task": "Male alle Adjektive grün an!",
+     "text": "Der Zug ist [lang|Adjektiv] und [schnell|Adjektiv].",
+     "colors": [
+      {
+       "key": "Adjektiv",
+       "label": "Adjektiv",
+       "color": "#1f9d5c"
+      }
+     ],
+     "explain": "Adjektive: lang, schnell"
+    }
+   ],
+   "draw": 4
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

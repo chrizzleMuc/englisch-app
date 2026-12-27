@@ -1,0 +1,636 @@
+{
+ "id": "m2-verdoppeln",
+ "type": "schule",
+ "title_de": "Verdoppeln und Halbieren",
+ "image": "✖️",
+ "color": "#7b3fe4",
+ "lessons": [
+  {
+   "title": "Verdoppeln",
+   "icon": "✖️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-20",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 20 ist",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-30",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 30 ist",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-43",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 43 ist",
+     "answer": "86",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-7",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 7 ist",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-11",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 11 ist",
+     "answer": "22",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-15",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 15 ist",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-44",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 44 ist",
+     "answer": "88",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-1",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 1 ist",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-2",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 2 ist",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-14",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 14 ist",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-21",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 21 ist",
+     "answer": "42",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-24",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 24 ist",
+     "answer": "48",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-9",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 9 ist",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-33",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 33 ist",
+     "answer": "66",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-41",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 41 ist",
+     "answer": "82",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-50",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 50 ist",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-40",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 40 ist",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-25",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 25 ist",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-13",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 13 ist",
+     "answer": "26",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-dop-4",
+     "task": "Verdopple die Zahl.",
+     "prompt": "Das Doppelte von 4 ist",
+     "answer": "8",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Halbieren",
+   "icon": "➗",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-20",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 20 ist",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-4",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 4 ist",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-2",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 2 ist",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-80",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 80 ist",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-48",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 48 ist",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-42",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 42 ist",
+     "answer": "21",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-64",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 64 ist",
+     "answer": "32",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-10",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 10 ist",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-18",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 18 ist",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-16",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 16 ist",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-8",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 8 ist",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-50",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 50 ist",
+     "answer": "25",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-44",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 44 ist",
+     "answer": "22",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-66",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 66 ist",
+     "answer": "33",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-28",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 28 ist",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-100",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 100 ist",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-12",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 12 ist",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-46",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 46 ist",
+     "answer": "23",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-60",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 60 ist",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-dh-hal-86",
+     "task": "Halbiere die Zahl.",
+     "prompt": "Die Hälfte von 86 ist",
+     "answer": "43",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Gerade und ungerade",
+   "icon": "⚪",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-82",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "82",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-2",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "2",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "feld:2"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-65",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "65",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-19",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "19",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:19"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-35",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "35",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-13",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "13",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:13"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-21",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "21",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-16",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "16",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:16"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-42",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "42",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-3",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "3",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "feld:3"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-92",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "92",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-14",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "14",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:14"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-93",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "93",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-20",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "20",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:20"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-88",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "88",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-11",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "11",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:11"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-12",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "12",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "zf:12"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-48",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "gerade",
+     "prompt": "48",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-9",
+     "task": "Gerade oder ungerade?",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "9",
+     "showText": true,
+     "keepOrder": true,
+     "vis": "feld:9"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-dh-gu-45",
+     "task": "Gerade oder ungerade? Schau auf die Einer.",
+     "options": [
+      "gerade",
+      "ungerade"
+     ],
+     "answer": "ungerade",
+     "prompt": "45",
+     "showText": true,
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

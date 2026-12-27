@@ -1,0 +1,219 @@
+{
+ "id": "h2-blumen",
+ "type": "schule",
+ "title_de": "Frühblüher und Pflanzen",
+ "image": "🌷",
+ "color": "#d0558a",
+ "lessons": [
+  {
+   "title": "Frühblüher",
+   "icon": "🌷",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-blumen-was-sind-fruehblueher",
+     "task": "Was sind Frühblüher?",
+     "prompt": "Was sind Frühblüher?",
+     "options": [
+      "Blumen, die im Frühling als Erste blühen",
+      "Bäume im Winter",
+      "Blumen, die nur im Herbst blühen"
+     ],
+     "answer": "Blumen, die im Frühling als Erste blühen",
+     "explain": "Schneeglöckchen, Krokus, Tulpe und Osterglocke blühen schon im März."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-woher-haben-fruehblueher-so-",
+     "task": "Woher haben Frühblüher so früh ihre Kraft?",
+     "prompt": "Woher haben Frühblüher so früh ihre Kraft?",
+     "options": [
+      "aus dem Schnee",
+      "aus der Zwiebel oder Knolle in der Erde",
+      "aus den Blättern der Bäume"
+     ],
+     "answer": "aus der Zwiebel oder Knolle in der Erde",
+     "explain": "In der Zwiebel ist Nahrung gespeichert. Damit kann die Blume schnell wachsen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-welche-blume-blueht-oft-soga",
+     "task": "Welche Blume blüht oft sogar im Schnee?",
+     "prompt": "Welche Blume blüht oft sogar im Schnee?",
+     "options": [
+      "die Rose",
+      "das Schneeglöckchen",
+      "die Sonnenblume"
+     ],
+     "answer": "das Schneeglöckchen",
+     "explain": "Das Schneeglöckchen hat weiße Blüten, die wie Glöckchen hängen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-welche-blume-ist-eine-tulpe",
+     "task": "Welche Blume ist eine Tulpe?",
+     "prompt": "Welche Blume ist eine Tulpe?",
+     "options": [
+      "🌷",
+      "🌹",
+      "🌻"
+     ],
+     "answer": "🌷",
+     "picOptions": true,
+     "explain": "Die Tulpe wächst aus einer Zwiebel."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-die-sonnenblume-ist-ein-frue",
+     "task": "Stimmt das? Die Sonnenblume ist ein Frühblüher.",
+     "prompt": "Die Sonnenblume ist ein Frühblüher.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Die Sonnenblume blüht im Sommer."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-die-tulpe-waechst-aus-einer-",
+     "task": "Stimmt das? Die Tulpe wächst aus einer Zwiebel.",
+     "prompt": "Die Tulpe wächst aus einer Zwiebel.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Auch Osterglocke und Krokus wachsen aus Zwiebeln oder Knollen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-warum-bluehen-fruehblueher-s",
+     "task": "Warum blühen Frühblüher so früh?",
+     "prompt": "Warum blühen Frühblüher so früh?",
+     "options": [
+      "Weil sie Schnee mögen.",
+      "Weil sie im Sommer schlafen.",
+      "Die Bäume haben noch keine Blätter, so bekommen die Blumen viel Licht."
+     ],
+     "answer": "Die Bäume haben noch keine Blätter, so bekommen die Blumen viel Licht.",
+     "explain": "Später machen die Blätter der Bäume Schatten auf dem Boden."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Was Pflanzen brauchen",
+   "icon": "🌱",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-blumen-was-braucht-eine-pflanze-zum",
+     "task": "Was braucht eine Pflanze zum Wachsen?",
+     "prompt": "Was braucht eine Pflanze zum Wachsen?",
+     "options": [
+      "📺",
+      "🍫",
+      "💧"
+     ],
+     "answer": "💧",
+     "picOptions": true,
+     "explain": "Pflanzen brauchen Wasser, Licht, Luft, Erde und Wärme."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-was-braucht-eine-pflanze-noc",
+     "task": "Was braucht eine Pflanze noch?",
+     "prompt": "Was braucht eine Pflanze noch?",
+     "options": [
+      "🧸",
+      "🎈",
+      "☀️"
+     ],
+     "answer": "☀️",
+     "picOptions": true,
+     "explain": "Ohne Licht werden Pflanzen gelb und schwach."
+    },
+    {
+     "kind": "order",
+     "id": "h2-blumen-wie-waechst-eine-bohne-bring",
+     "task": "Wie wächst eine Bohne? Bring die Bilder in die richtige Reihenfolge.",
+     "tiles": [
+      "🥜",
+      "🌱",
+      "🌿",
+      "🪴"
+     ],
+     "pics": true,
+     "explain": "Erst der Samen, dann der Keimling, dann wächst die Pflanze."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-eine-pflanze-im-dunklen-schr",
+     "task": "Stimmt das? Eine Pflanze im dunklen Schrank wächst gut.",
+     "prompt": "Eine Pflanze im dunklen Schrank wächst gut.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Ohne Licht wird die Pflanze blass und schwach."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-blumen-die-wurzeln-holen-wasser-aus",
+     "task": "Stimmt das? Die Wurzeln holen Wasser aus der Erde.",
+     "prompt": "Die Wurzeln holen Wasser aus der Erde.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Die Wurzeln halten die Pflanze fest und trinken Wasser."
+    },
+    {
+     "kind": "pairs",
+     "task": "Welcher Pflanzenteil macht was?",
+     "review": "Welcher Pflanzenteil macht was?",
+     "pairs": [
+      {
+       "id": "h2-blumen-teile-wurzel",
+       "a": "Wurzel",
+       "b": "hält fest und holt Wasser"
+      },
+      {
+       "id": "h2-blumen-teile-staengel",
+       "a": "Stängel",
+       "b": "trägt die Blätter und Blüte"
+      },
+      {
+       "id": "h2-blumen-teile-blatt",
+       "a": "Blatt",
+       "b": "fängt Sonnenlicht"
+      },
+      {
+       "id": "h2-blumen-teile-bluete",
+       "a": "Blüte",
+       "b": "lockt Bienen an"
+      }
+     ]
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

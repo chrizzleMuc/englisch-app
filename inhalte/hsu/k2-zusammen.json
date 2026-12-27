@@ -1,0 +1,203 @@
+{
+ "id": "h2-zusammen",
+ "type": "schule",
+ "title_de": "Zusammenleben",
+ "image": "🤝",
+ "color": "#5b3fa6",
+ "lessons": [
+  {
+   "title": "Regeln in der Klasse",
+   "icon": "🙋",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-du-willst-etwas-sagen-was-ma",
+     "task": "Du willst etwas sagen. Was machst du in der Klasse?",
+     "prompt": "Du willst etwas sagen. Was machst du in der Klasse?",
+     "options": [
+      "aufstehen und rumlaufen",
+      "mich melden und warten",
+      "laut dazwischenrufen"
+     ],
+     "answer": "mich melden und warten",
+     "pic": "🙋"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-ein-kind-ist-traurig-was-kan",
+     "task": "Ein Kind ist traurig. Was kannst du tun?",
+     "prompt": "Ein Kind ist traurig. Was kannst du tun?",
+     "options": [
+      "weggehen",
+      "es auslachen",
+      "fragen, was los ist, und trösten"
+     ],
+     "answer": "fragen, was los ist, und trösten"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-zwei-kinder-streiten-um-eine",
+     "task": "Zwei Kinder streiten um einen Ball. Was hilft?",
+     "prompt": "Zwei Kinder streiten um einen Ball. Was hilft?",
+     "options": [
+      "den Ball wegwerfen",
+      "lauter schreien",
+      "abwechseln oder zusammen spielen"
+     ],
+     "answer": "abwechseln oder zusammen spielen"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-regeln-helfen-dass-sich-alle",
+     "task": "Stimmt das? Regeln helfen, dass sich alle wohlfühlen.",
+     "prompt": "Regeln helfen, dass sich alle wohlfühlen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-wenn-jemand-redet-hoeren-die",
+     "task": "Stimmt das? Wenn jemand redet, hören die anderen zu.",
+     "prompt": "Wenn jemand redet, hören die anderen zu.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-wer-staerker-ist-darf-bestim",
+     "task": "Stimmt das? Wer stärker ist, darf bestimmen.",
+     "prompt": "Wer stärker ist, darf bestimmen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Alle sind gleich viel wert. Man redet miteinander und findet eine Lösung."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Einkaufen und Taschengeld",
+   "icon": "🛒",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-was-ist-taschengeld",
+     "task": "Was ist Taschengeld?",
+     "prompt": "Was ist Taschengeld?",
+     "options": [
+      "Geld, das Kinder selbst einteilen dürfen",
+      "Geld für die Miete",
+      "Geld nur für die Schule"
+     ],
+     "answer": "Geld, das Kinder selbst einteilen dürfen"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-du-moechtest-ein-spiel-das-2",
+     "task": "Du möchtest ein Spiel, das 20 € kostet. Du hast 8 €. Was kannst du tun?",
+     "prompt": "Du möchtest ein Spiel, das 20 € kostet. Du hast 8 €. Was kannst du tun?",
+     "options": [
+      "es einfach mitnehmen",
+      "weiter sparen",
+      "traurig sein und aufgeben"
+     ],
+     "answer": "weiter sparen",
+     "explain": "Wer spart, kann sich später etwas Größeres kaufen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-was-ist-eine-einkaufsliste",
+     "task": "Was ist eine Einkaufsliste?",
+     "prompt": "Was ist eine Einkaufsliste?",
+     "options": [
+      "Ein Spiel",
+      "Ein Zettel, auf dem steht, was man kaufen will",
+      "Eine Rechnung"
+     ],
+     "answer": "Ein Zettel, auf dem steht, was man kaufen will",
+     "explain": "Mit Liste vergisst man nichts und kauft nicht zu viel."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-werbung-will-dass-wir-etwas-",
+     "task": "Stimmt das? Werbung will, dass wir etwas kaufen.",
+     "prompt": "Werbung will, dass wir etwas kaufen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Überleg gut, ob du das wirklich brauchst."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Medien",
+   "icon": "📺",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-was-ist-gut-beim-fernsehen-o",
+     "task": "Was ist gut beim Fernsehen oder Tablet?",
+     "prompt": "Was ist gut beim Fernsehen oder Tablet?",
+     "options": [
+      "mit den Eltern eine Zeit ausmachen",
+      "so lange schauen, wie man will",
+      "ganz allein im Internet surfen"
+     ],
+     "answer": "mit den Eltern eine Zeit ausmachen",
+     "pic": "📺"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-jemand-fremdes-schreibt-dir-",
+     "task": "Jemand Fremdes schreibt dir im Internet. Was tust du?",
+     "prompt": "Jemand Fremdes schreibt dir im Internet. Was tust du?",
+     "options": [
+      "mich mit der Person treffen",
+      "Mama oder Papa Bescheid sagen",
+      "meinen Namen und meine Adresse schicken"
+     ],
+     "answer": "Mama oder Papa Bescheid sagen"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-zusammen-nach-langem-spielen-am-table",
+     "task": "Stimmt das? Nach langem Spielen am Tablet tut eine Pause draußen gut.",
+     "prompt": "Nach langem Spielen am Tablet tut eine Pause draußen gut.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 8
+  }
+ ]
+}
