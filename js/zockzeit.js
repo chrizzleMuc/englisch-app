@@ -708,6 +708,9 @@ export function parentsHtml() {
       const r = store.zzRate(p.id);
       return `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-rd" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${r.dia}"> <span class="small">💎 =</span> <input class="input zz-num zz-rm" data-p="${p.id}" inputmode="numeric" maxlength="3" value="${r.min}"> <span class="small">Min.</span></div>`;
     }).join("")}
+    <p class="small">Jetzt eintauschbar: ${ctx.profiles.map((p) => `${ctx.esc(ctx.pname(p))} ${store.zzDiamonds(p.id)} 💎`).join(" · ")}</p>
+    <button class="wide-btn" id="zzdia0">💎 Eintauschbare Diamanten auf 0 setzen</button>
+    <p class="small">Am besten erst, wenn alle Geräte abgeglichen sind (Online-Speicherung ✅). Die Diamanten der Lektionen bleiben gespeichert, nur fürs Zockzeit-Konto zählt ab jetzt neu.</p>
     <h4>Anton: richtige Antworten</h4>
     <p class="small">Im Anton-Verlauf steht bei jeder Übung die Zahl der richtigen Antworten (grün ✓). Zusammenzählen und im Buchen unter „+ Anton“ eintragen. Die Zeit taugt nicht, weil sie auch läuft, wenn das Tablet nur herumliegt. Sehr leichte, oft wiederholte Übungen kannst du weglassen.</p>
     ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-an" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${store.zzAnton(p.id)}"> <span class="small">✓ = 1 Min.</span></div>`).join("")}
@@ -726,6 +729,12 @@ export function wireParents() {
   const b = document.getElementById("zzbook");
   if (!b) return;
   b.onclick = () => showBook([], () => ctx.showParents());
+  ctx.$("zzdia0").onclick = () => {
+    if (!confirm("Eintauschbare Diamanten für beide Kinder auf 0 setzen?")) return;
+    for (const p of ctx.profiles) store.zzDiaReset(p.id);
+    store.save();
+    ctx.showParents("✅ Eintauschbare Diamanten stehen jetzt bei 0.");
+  };
   ctx.$("zzsave").onclick = () => {
     for (const p of ctx.profiles) {
       const d = parseInt(document.querySelector(`.zz-rd[data-p="${p.id}"]`).value, 10);
