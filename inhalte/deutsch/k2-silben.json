@@ -1,0 +1,654 @@
+{
+ "id": "d2-silben",
+ "type": "schule",
+ "title_de": "Silben",
+ "image": "👏",
+ "color": "#7a4fd1",
+ "lessons": [
+  {
+   "title": "Silben trennen",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ta-fel",
+     "word": "Tafel",
+     "answer": "Ta-fel"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-na-se",
+     "word": "Nase",
+     "answer": "Na-se"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-kat-ze",
+     "word": "Katze",
+     "answer": "Kat-ze"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-son-ne",
+     "word": "Sonne",
+     "answer": "Son-ne"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-blu-me",
+     "word": "Blume",
+     "answer": "Blu-me"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-bae-cker",
+     "word": "Bäcker",
+     "answer": "Bä-cker"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ham-mer",
+     "word": "Hammer",
+     "answer": "Ham-mer"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-loe-we",
+     "word": "Löwe",
+     "answer": "Lö-we"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ba-na-ne",
+     "word": "Banane",
+     "answer": "Ba-na-ne"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-scho-ko-la-de",
+     "word": "Schokolade",
+     "answer": "Scho-ko-la-de"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-fens-ter",
+     "word": "Fenster",
+     "answer": "Fens-ter"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-gar-ten",
+     "word": "Garten",
+     "answer": "Gar-ten"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-mon-tag",
+     "word": "Montag",
+     "answer": "Mon-tag"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ze-bra",
+     "word": "Zebra",
+     "answer": "Ze-bra"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-kro-ko-dil",
+     "word": "Krokodil",
+     "answer": "Kro-ko-dil"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-pin-sel",
+     "word": "Pinsel",
+     "answer": "Pin-sel"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ap-fel",
+     "word": "Apfel",
+     "answer": "Ap-fel"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-bir-ne",
+     "word": "Birne",
+     "answer": "Bir-ne"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-schu-le",
+     "word": "Schule",
+     "answer": "Schu-le"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-tel-ler",
+     "word": "Teller",
+     "answer": "Tel-ler"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-kin-der",
+     "word": "Kinder",
+     "answer": "Kin-der"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-lam-pe",
+     "word": "Lampe",
+     "answer": "Lam-pe"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ra-sen",
+     "word": "Rasen",
+     "answer": "Ra-sen"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-pup-pe",
+     "word": "Puppe",
+     "answer": "Pup-pe"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-wol-ke",
+     "word": "Wolke",
+     "answer": "Wol-ke"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-fe-der",
+     "word": "Feder",
+     "answer": "Fe-der"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ha-se",
+     "word": "Hase",
+     "answer": "Ha-se"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-ka-rot-te",
+     "word": "Karotte",
+     "answer": "Ka-rot-te"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-to-ma-te",
+     "word": "Tomate",
+     "answer": "To-ma-te"
+    },
+    {
+     "kind": "syllables",
+     "id": "d2-sy-e-le-fant",
+     "word": "Elefant",
+     "answer": "E-le-fant"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Wie viele Silben?",
+   "icon": "👏",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-hund",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Hund",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-ma-ma",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Mama",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "2",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-ba-na-ne",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Banane",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-tisch",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Tisch",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-scho-ko-la-de",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Schokolade",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-fens-ter",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Fenster",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "2",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-kro-ko-dil",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Krokodil",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-baum",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Baum",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-pa-pa-gei",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Papagei",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-ha-se",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Hase",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "2",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-re-gen-bo-gen",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Regenbogen",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-brot",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Brot",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-lo-ko-mo-ti-ve",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Lokomotive",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "5",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-kin-der-gar-ten",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Kindergarten",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-ka-rot-te",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Karotte",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-anz-schaf",
+     "task": "Wie viele Silben hat das Wort? Sprich und schwing mit!",
+     "prompt": "Schaf",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "1",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Der Selbstlaut in der Silbe",
+   "icon": "🔴",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ma",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Ma",
+     "options": [
+      "a",
+      "e",
+      "i"
+     ],
+     "answer": "a",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-bo",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Bo",
+     "options": [
+      "a",
+      "o",
+      "e"
+     ],
+     "answer": "o",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ti",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Ti",
+     "options": [
+      "i",
+      "o",
+      "e"
+     ],
+     "answer": "i",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ke",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Ke",
+     "options": [
+      "a",
+      "e",
+      "i"
+     ],
+     "answer": "e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-su",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Su",
+     "options": [
+      "o",
+      "u",
+      "e"
+     ],
+     "answer": "u",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ro",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Ro",
+     "options": [
+      "i",
+      "o",
+      "u"
+     ],
+     "answer": "o",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-le",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Le",
+     "options": [
+      "u",
+      "e",
+      "o"
+     ],
+     "answer": "e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-wa",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Wa",
+     "options": [
+      "i",
+      "a",
+      "o"
+     ],
+     "answer": "a",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-fi",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Fi",
+     "options": [
+      "i",
+      "o",
+      "a"
+     ],
+     "answer": "i",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-hu",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "Hu",
+     "options": [
+      "u",
+      "i",
+      "e"
+     ],
+     "answer": "u",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-mel",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "mel",
+     "options": [
+      "e",
+      "u",
+      "o"
+     ],
+     "answer": "e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ter",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "ter",
+     "options": [
+      "e",
+      "u",
+      "i"
+     ],
+     "answer": "e",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-ling",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "ling",
+     "options": [
+      "e",
+      "a",
+      "i"
+     ],
+     "answer": "i",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-sy-kern-sen",
+     "task": "In jeder Silbe steckt ein Selbstlaut (a, e, i, o, u). Welcher ist es?",
+     "prompt": "sen",
+     "options": [
+      "i",
+      "o",
+      "e"
+     ],
+     "answer": "e",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

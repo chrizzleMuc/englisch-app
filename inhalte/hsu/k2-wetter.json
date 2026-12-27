@@ -1,0 +1,192 @@
+{
+ "id": "h2-wetter",
+ "type": "schule",
+ "title_de": "Wetter",
+ "image": "🌦️",
+ "color": "#3b6fd8",
+ "lessons": [
+  {
+   "title": "Wetterzeichen",
+   "icon": "🌈",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-wetter-welches-zeichen-bedeutet-reg",
+     "task": "Welches Zeichen bedeutet Regen?",
+     "prompt": "Welches Zeichen bedeutet Regen?",
+     "options": [
+      "☀️",
+      "❄️",
+      "🌧️"
+     ],
+     "answer": "🌧️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-welches-zeichen-bedeutet-sch",
+     "task": "Welches Zeichen bedeutet Schnee?",
+     "prompt": "Welches Zeichen bedeutet Schnee?",
+     "options": [
+      "🌩️",
+      "🌧️",
+      "❄️"
+     ],
+     "answer": "❄️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-welches-zeichen-bedeutet-gew",
+     "task": "Welches Zeichen bedeutet Gewitter?",
+     "prompt": "Welches Zeichen bedeutet Gewitter?",
+     "options": [
+      "☀️",
+      "🌦️",
+      "🌩️"
+     ],
+     "answer": "🌩️",
+     "picOptions": true,
+     "explain": "Bei Gewitter gibt es Blitz und Donner."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-welches-zeichen-bedeutet-win",
+     "task": "Welches Zeichen bedeutet Wind?",
+     "prompt": "Welches Zeichen bedeutet Wind?",
+     "options": [
+      "❄️",
+      "☀️",
+      "🌬️"
+     ],
+     "answer": "🌬️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-siehst-du-wenn-sonne-und",
+     "task": "Was siehst du, wenn Sonne und Regen zusammenkommen?",
+     "prompt": "Was siehst du, wenn Sonne und Regen zusammenkommen?",
+     "options": [
+      "🌙",
+      "⛄",
+      "🌈"
+     ],
+     "answer": "🌈",
+     "picOptions": true,
+     "explain": "Der Regenbogen entsteht, wenn die Sonne durch Regentropfen scheint."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-womit-misst-man-wie-warm-es-",
+     "task": "Womit misst man, wie warm es ist?",
+     "prompt": "Womit misst man, wie warm es ist?",
+     "options": [
+      "mit dem Lineal",
+      "mit der Uhr",
+      "mit dem Thermometer"
+     ],
+     "answer": "mit dem Thermometer",
+     "pic": "🌡️",
+     "explain": "Die Temperatur misst man in Grad Celsius."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-bedeutet-es-hat-minus-5-",
+     "task": "Was bedeutet: Es hat minus 5 Grad?",
+     "prompt": "Was bedeutet: Es hat minus 5 Grad?",
+     "options": [
+      "Es ist heiß.",
+      "Es ist kalt, Wasser gefriert.",
+      "Es regnet sicher."
+     ],
+     "answer": "Es ist kalt, Wasser gefriert.",
+     "explain": "Unter 0 Grad ist es frostig."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Kleidung zum Wetter",
+   "icon": "🧥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-ziehst-du-bei-regen-an",
+     "task": "Was ziehst du bei Regen an?",
+     "prompt": "Was ziehst du bei Regen an?",
+     "options": [
+      "🩴",
+      "🧥",
+      "🩳"
+     ],
+     "answer": "🧥",
+     "picOptions": true,
+     "explain": "Bei Regen helfen Regenjacke, Gummistiefel und Schirm."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-brauchst-du-bei-schnee",
+     "task": "Was brauchst du bei Schnee?",
+     "prompt": "Was brauchst du bei Schnee?",
+     "options": [
+      "🕶️",
+      "🧤",
+      "🩳"
+     ],
+     "answer": "🧤",
+     "picOptions": true,
+     "explain": "Handschuhe, Mütze und Schal halten warm."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-hilft-bei-viel-sonne",
+     "task": "Was hilft bei viel Sonne?",
+     "prompt": "Was hilft bei viel Sonne?",
+     "options": [
+      "🧤",
+      "🧣",
+      "🧢"
+     ],
+     "answer": "🧢",
+     "picOptions": true,
+     "explain": "Eine Kappe schützt vor Sonnenbrand. Sonnencreme auch!"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-was-nimmst-du-mit-wenn-es-re",
+     "task": "Was nimmst du mit, wenn es regnet?",
+     "prompt": "Was nimmst du mit, wenn es regnet?",
+     "options": [
+      "🏐",
+      "☂️",
+      "🛷"
+     ],
+     "answer": "☂️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wetter-bei-gewitter-sollte-man-unte",
+     "task": "Stimmt das? Bei Gewitter sollte man unter einem einzelnen Baum stehen.",
+     "prompt": "Bei Gewitter sollte man unter einem einzelnen Baum stehen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Blitze schlagen oft in hohe Bäume ein. Geh lieber in ein Haus."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

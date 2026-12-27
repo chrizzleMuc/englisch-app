@@ -1,0 +1,746 @@
+{
+ "id": "m2-uhr",
+ "type": "schule",
+ "title_de": "Uhr und Zeit",
+ "image": "⏰",
+ "color": "#e5484d",
+ "lessons": [
+  {
+   "title": "Viertel und halb",
+   "icon": "⏰",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-11-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 11",
+      "Viertel nach 12",
+      "halb 12"
+     ],
+     "answer": "Viertel nach 11",
+     "vis": "uhr:11:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-2-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "2 Uhr",
+      "halb 2",
+      "Viertel vor 3"
+     ],
+     "answer": "2 Uhr",
+     "vis": "uhr:2:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-9-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "9 Uhr",
+      "halb 9",
+      "Viertel nach 10"
+     ],
+     "answer": "9 Uhr",
+     "vis": "uhr:9:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-2-30",
+     "task": "Wie spät ist es?",
+     "options": [
+      "halb 3",
+      "halb 2",
+      "Viertel nach 2"
+     ],
+     "answer": "halb 3",
+     "vis": "uhr:2:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-6-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "6 Uhr",
+      "Viertel vor 7",
+      "Viertel nach 6"
+     ],
+     "answer": "6 Uhr",
+     "vis": "uhr:6:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-5-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "5 Uhr",
+      "Viertel nach 6",
+      "Viertel vor 6"
+     ],
+     "answer": "5 Uhr",
+     "vis": "uhr:5:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-10-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "10 Uhr",
+      "Viertel nach 10",
+      "Viertel nach 11"
+     ],
+     "answer": "10 Uhr",
+     "vis": "uhr:10:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-1-30",
+     "task": "Wie spät ist es?",
+     "options": [
+      "halb 2",
+      "Viertel vor 2",
+      "Viertel nach 2"
+     ],
+     "answer": "halb 2",
+     "vis": "uhr:1:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-5-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 5",
+      "halb 5",
+      "5 Uhr"
+     ],
+     "answer": "Viertel nach 5",
+     "vis": "uhr:5:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-4-45",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel vor 5",
+      "4 Uhr",
+      "Viertel nach 5"
+     ],
+     "answer": "Viertel vor 5",
+     "vis": "uhr:4:45"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-1-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 1",
+      "halb 2",
+      "1 Uhr"
+     ],
+     "answer": "Viertel nach 1",
+     "vis": "uhr:1:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-4-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 4",
+      "Viertel vor 5",
+      "4 Uhr"
+     ],
+     "answer": "Viertel nach 4",
+     "vis": "uhr:4:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-8-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "8 Uhr",
+      "Viertel nach 9",
+      "halb 9"
+     ],
+     "answer": "8 Uhr",
+     "vis": "uhr:8:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-7-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 7",
+      "Viertel vor 8",
+      "7 Uhr"
+     ],
+     "answer": "Viertel nach 7",
+     "vis": "uhr:7:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-10-15",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel nach 10",
+      "Viertel vor 11",
+      "halb 11"
+     ],
+     "answer": "Viertel nach 10",
+     "vis": "uhr:10:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-12-30",
+     "task": "Wie spät ist es?",
+     "options": [
+      "halb 1",
+      "Viertel nach 12",
+      "Viertel nach 1"
+     ],
+     "answer": "halb 1",
+     "vis": "uhr:12:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-6-45",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel vor 7",
+      "6 Uhr",
+      "Viertel nach 7"
+     ],
+     "answer": "Viertel vor 7",
+     "vis": "uhr:6:45"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-12-45",
+     "task": "Wie spät ist es?",
+     "options": [
+      "Viertel vor 1",
+      "halb 12",
+      "halb 1"
+     ],
+     "answer": "Viertel vor 1",
+     "vis": "uhr:12:45"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-3-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "3 Uhr",
+      "Viertel vor 4",
+      "halb 4"
+     ],
+     "answer": "3 Uhr",
+     "vis": "uhr:3:0"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-v-7-0",
+     "task": "Wie spät ist es?",
+     "options": [
+      "7 Uhr",
+      "halb 8",
+      "Viertel vor 8"
+     ],
+     "answer": "7 Uhr",
+     "vis": "uhr:7:0"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Minuten lesen",
+   "icon": "⏱️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-12-5",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "12:45 Uhr",
+      "12:05 Uhr",
+      "1:30 Uhr"
+     ],
+     "answer": "12:05 Uhr",
+     "vis": "uhr:12:5"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-8-20",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:20 Uhr",
+      "9:05 Uhr",
+      "9:45 Uhr"
+     ],
+     "answer": "8:20 Uhr",
+     "vis": "uhr:8:20"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-5-35",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "5:45 Uhr",
+      "6:35 Uhr",
+      "5:35 Uhr"
+     ],
+     "answer": "5:35 Uhr",
+     "vis": "uhr:5:35"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-8-45",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:45 Uhr",
+      "9:40 Uhr",
+      "8:20 Uhr"
+     ],
+     "answer": "8:45 Uhr",
+     "vis": "uhr:8:45"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-2-35",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "3:20 Uhr",
+      "2:35 Uhr",
+      "3:55 Uhr"
+     ],
+     "answer": "2:35 Uhr",
+     "vis": "uhr:2:35"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-11-30",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "11:40 Uhr",
+      "12:55 Uhr",
+      "11:30 Uhr"
+     ],
+     "answer": "11:30 Uhr",
+     "vis": "uhr:11:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-4-25",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "5:45 Uhr",
+      "5:05 Uhr",
+      "4:25 Uhr"
+     ],
+     "answer": "4:25 Uhr",
+     "vis": "uhr:4:25"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-12-55",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "12:55 Uhr",
+      "1:00 Uhr",
+      "12:40 Uhr"
+     ],
+     "answer": "12:55 Uhr",
+     "vis": "uhr:12:55"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-7-15",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:30 Uhr",
+      "8:25 Uhr",
+      "7:15 Uhr"
+     ],
+     "answer": "7:15 Uhr",
+     "vis": "uhr:7:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-12-50",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "12:15 Uhr",
+      "12:05 Uhr",
+      "12:50 Uhr"
+     ],
+     "answer": "12:50 Uhr",
+     "vis": "uhr:12:50"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-4-10",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "5:25 Uhr",
+      "4:10 Uhr",
+      "4:05 Uhr"
+     ],
+     "answer": "4:10 Uhr",
+     "vis": "uhr:4:10"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-8-55",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:50 Uhr",
+      "9:00 Uhr",
+      "8:55 Uhr"
+     ],
+     "answer": "8:55 Uhr",
+     "vis": "uhr:8:55"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-6-10",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "7:50 Uhr",
+      "7:15 Uhr",
+      "6:10 Uhr"
+     ],
+     "answer": "6:10 Uhr",
+     "vis": "uhr:6:10"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-10-55",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "11:55 Uhr",
+      "11:00 Uhr",
+      "10:55 Uhr"
+     ],
+     "answer": "10:55 Uhr",
+     "vis": "uhr:10:55"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-4-35",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "4:35 Uhr",
+      "5:05 Uhr",
+      "4:55 Uhr"
+     ],
+     "answer": "4:35 Uhr",
+     "vis": "uhr:4:35"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-4-15",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "5:25 Uhr",
+      "4:15 Uhr",
+      "5:20 Uhr"
+     ],
+     "answer": "4:15 Uhr",
+     "vis": "uhr:4:15"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-3-20",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "3:20 Uhr",
+      "4:10 Uhr",
+      "3:25 Uhr"
+     ],
+     "answer": "3:20 Uhr",
+     "vis": "uhr:3:20"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-8-30",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:10 Uhr",
+      "8:30 Uhr",
+      "8:20 Uhr"
+     ],
+     "answer": "8:30 Uhr",
+     "vis": "uhr:8:30"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-7-40",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "8:00 Uhr",
+      "7:40 Uhr",
+      "8:15 Uhr"
+     ],
+     "answer": "7:40 Uhr",
+     "vis": "uhr:7:40"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-uhr-min-11-10",
+     "task": "Wie spät ist es? Der lange blaue Zeiger zeigt die Minuten. Von Zahl zu Zahl sind es 5 Minuten.",
+     "options": [
+      "11:50 Uhr",
+      "12:45 Uhr",
+      "11:10 Uhr"
+     ],
+     "answer": "11:10 Uhr",
+     "vis": "uhr:11:10"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Wie lange dauert es?",
+   "icon": "⏳",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-14-15-15",
+     "task": "Der Film beginnt um 14:15 Uhr und endet um 14:30 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-10-1",
+     "task": "Die Schule beginnt um 10 Uhr und dauert 1 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-11-0-15",
+     "task": "Der Film beginnt um 11:00 Uhr und endet um 11:15 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-18-1",
+     "task": "Die Schule beginnt um 18 Uhr und dauert 1 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-15-15-15",
+     "task": "Der Film beginnt um 15:15 Uhr und endet um 15:30 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-6-2",
+     "task": "Die Schule beginnt um 6 Uhr und dauert 2 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-10-30-15",
+     "task": "Der Film beginnt um 10:30 Uhr und endet um 10:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-13-1",
+     "task": "Die Schule beginnt um 13 Uhr und dauert 1 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-12-15-30",
+     "task": "Der Film beginnt um 12:15 Uhr und endet um 12:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-8-1",
+     "task": "Die Schule beginnt um 8 Uhr und dauert 1 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-7-15-30",
+     "task": "Der Film beginnt um 7:15 Uhr und endet um 7:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-12-1",
+     "task": "Die Schule beginnt um 12 Uhr und dauert 1 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-9-15-45",
+     "task": "Der Film beginnt um 9:15 Uhr und endet um 10:00 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "45",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-7-3",
+     "task": "Die Schule beginnt um 7 Uhr und dauert 3 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-6-30-15",
+     "task": "Der Film beginnt um 6:30 Uhr und endet um 6:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-18-2",
+     "task": "Die Schule beginnt um 18 Uhr und dauert 2 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-10-15-30",
+     "task": "Der Film beginnt um 10:15 Uhr und endet um 10:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-11-30-15",
+     "task": "Der Film beginnt um 11:30 Uhr und endet um 11:45 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-dauer-11-3",
+     "task": "Die Schule beginnt um 11 Uhr und dauert 3 Stunden. Wann ist sie aus?",
+     "prompt": "um ☐ Uhr",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-min-d-11-15-45",
+     "task": "Der Film beginnt um 11:15 Uhr und endet um 12:00 Uhr.",
+     "prompt": "Er dauert ☐ Minuten.",
+     "answer": "45",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zeit-Wissen",
+   "icon": "📅",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-15-Wie viele Mi",
+     "task": "Wie viele Minuten sind eine Viertelstunde?",
+     "prompt": "",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-31-Wie viele Ta",
+     "task": "Wie viele Tage hat der Januar?",
+     "prompt": "",
+     "answer": "31",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-28-Wie viele Ta",
+     "task": "Wie viele Tage hat der Februar meistens?",
+     "prompt": "",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-24-Wie viele St",
+     "task": "Wie viele Stunden hat ein Tag?",
+     "prompt": "",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-60-Wie viele Mi",
+     "task": "Wie viele Minuten hat eine Stunde?",
+     "prompt": "",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-7-Wie viele Ta",
+     "task": "Wie viele Tage hat eine Woche?",
+     "prompt": "",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-30-Wie viele Mi",
+     "task": "Wie viele Minuten sind eine halbe Stunde?",
+     "prompt": "",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-uhr-wissen-12-Wie viele Mo",
+     "task": "Wie viele Monate hat ein Jahr?",
+     "prompt": "",
+     "answer": "12",
+     "num": true
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

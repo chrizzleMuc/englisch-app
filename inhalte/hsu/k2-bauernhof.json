@@ -1,0 +1,336 @@
+{
+ "id": "h2-hof",
+ "type": "schule",
+ "title_de": "Tiere auf dem Bauernhof",
+ "image": "🐮",
+ "color": "#6b8e23",
+ "lessons": [
+  {
+   "title": "Was gibt uns das Tier?",
+   "icon": "🥛",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-hof-von-welchem-tier-bekommen-wi",
+     "task": "Von welchem Tier bekommen wir Milch?",
+     "prompt": "Von welchem Tier bekommen wir Milch?",
+     "options": [
+      "🐔",
+      "🐷",
+      "🐮"
+     ],
+     "answer": "🐮",
+     "picOptions": true,
+     "explain": "Die Kuh gibt Milch. Daraus macht man auch Käse, Butter und Joghurt."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-von-welchem-tier-bekommen-wi-2",
+     "task": "Von welchem Tier bekommen wir Eier?",
+     "prompt": "Von welchem Tier bekommen wir Eier?",
+     "options": [
+      "🐑",
+      "🐔",
+      "🐴"
+     ],
+     "answer": "🐔",
+     "picOptions": true,
+     "explain": "Das Huhn legt fast jeden Tag ein Ei."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-von-welchem-tier-bekommen-wi-3",
+     "task": "Von welchem Tier bekommen wir Wolle?",
+     "prompt": "Von welchem Tier bekommen wir Wolle?",
+     "options": [
+      "🐑",
+      "🐮",
+      "🦆"
+     ],
+     "answer": "🐑",
+     "picOptions": true,
+     "explain": "Das Schaf wird im Frühling geschoren. Aus der Wolle strickt man Pullover."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-was-macht-man-aus-milch",
+     "task": "Was macht man aus Milch?",
+     "prompt": "Was macht man aus Milch?",
+     "options": [
+      "🍯",
+      "🍞",
+      "🧀"
+     ],
+     "answer": "🧀",
+     "picOptions": true,
+     "explain": "Käse wird aus Milch gemacht."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-was-kommt-von-der-biene",
+     "task": "Was kommt von der Biene?",
+     "prompt": "Was kommt von der Biene?",
+     "options": [
+      "🥛",
+      "🍯",
+      "🥚"
+     ],
+     "answer": "🍯",
+     "picOptions": true,
+     "explain": "Bienen machen Honig aus dem süßen Saft der Blüten."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-butter-wird-aus-milch-gemach",
+     "task": "Stimmt das? Butter wird aus Milch gemacht.",
+     "prompt": "Butter wird aus Milch gemacht.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Butter macht man aus der Sahne der Milch."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-wolle-kommt-vom-schwein",
+     "task": "Stimmt das? Wolle kommt vom Schwein.",
+     "prompt": "Wolle kommt vom Schwein.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Wolle kommt vom Schaf."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Tiermutter und Tierkind",
+   "icon": "🐣",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Wie heißt das Tierkind?",
+     "review": "Wie heißt das Tierkind?",
+     "pairs": [
+      {
+       "id": "h2-hof-kind-kuh",
+       "a": "Kuh",
+       "b": "Kalb"
+      },
+      {
+       "id": "h2-hof-kind-pferd",
+       "a": "Pferd",
+       "b": "Fohlen"
+      },
+      {
+       "id": "h2-hof-kind-schaf",
+       "a": "Schaf",
+       "b": "Lamm"
+      },
+      {
+       "id": "h2-hof-kind-schwein",
+       "a": "Schwein",
+       "b": "Ferkel"
+      },
+      {
+       "id": "h2-hof-kind-huhn",
+       "a": "Huhn",
+       "b": "Küken"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Wie heißt das Männchen?",
+     "review": "Wie heißt das Männchen?",
+     "pairs": [
+      {
+       "id": "h2-hof-mann-kuh",
+       "a": "Kuh",
+       "b": "Stier"
+      },
+      {
+       "id": "h2-hof-mann-huhn",
+       "a": "Huhn",
+       "b": "Hahn"
+      },
+      {
+       "id": "h2-hof-mann-schwein",
+       "a": "Schwein",
+       "b": "Eber"
+      },
+      {
+       "id": "h2-hof-mann-schaf",
+       "a": "Schaf",
+       "b": "Schafbock"
+      },
+      {
+       "id": "h2-hof-mann-ziege",
+       "a": "Ziege",
+       "b": "Ziegenbock"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-welches-tier-ist-ein-kueken",
+     "task": "Welches Tier ist ein Küken?",
+     "prompt": "Welches Tier ist ein Küken?",
+     "options": [
+      "🐷",
+      "🐥",
+      "🐮"
+     ],
+     "answer": "🐥",
+     "picOptions": true,
+     "explain": "Das Küken schlüpft aus dem Ei."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-welches-tier-ist-das-fohlen",
+     "task": "Welches Tier ist das Fohlen?",
+     "prompt": "Welches Tier ist das Fohlen?",
+     "options": [
+      "🐑",
+      "🐴",
+      "🐔"
+     ],
+     "answer": "🐴",
+     "picOptions": true,
+     "explain": "Das Fohlen ist ein Pferdekind."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Was fressen sie?",
+   "icon": "🌾",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-hof-was-frisst-die-kuh",
+     "task": "Was frisst die Kuh?",
+     "prompt": "Was frisst die Kuh?",
+     "options": [
+      "🌿",
+      "🐟",
+      "🍖"
+     ],
+     "answer": "🌿",
+     "picOptions": true,
+     "explain": "Kühe fressen Gras und Heu. Sie kauen das Futter zweimal: Sie sind Wiederkäuer."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-was-frisst-das-huhn-gern",
+     "task": "Was frisst das Huhn gern?",
+     "prompt": "Was frisst das Huhn gern?",
+     "options": [
+      "🍰",
+      "🍖",
+      "🌽"
+     ],
+     "answer": "🌽",
+     "picOptions": true,
+     "explain": "Hühner picken Körner und Würmer."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-kuehe-kauen-ihr-futter-zweim",
+     "task": "Stimmt das? Kühe kauen ihr Futter zweimal.",
+     "prompt": "Kühe kauen ihr Futter zweimal.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Kühe sind Wiederkäuer: Das Futter kommt aus dem Magen wieder ins Maul."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-hof-schweine-schwitzen-gern-in-d",
+     "task": "Stimmt das? Schweine schwitzen gern in der Sonne.",
+     "prompt": "Schweine schwitzen gern in der Sonne.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Schweine können kaum schwitzen. Darum suhlen sie sich im Schlamm, das kühlt."
+    },
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Wo wohnt das Tier auf dem Hof?",
+     "groups": [
+      "🐄 Stall",
+      "🐔 Hühnerstall",
+      "🏠 im Haus"
+     ],
+     "items": [
+      {
+       "id": "h2-hof-ort-kuh",
+       "pic": "🐮",
+       "text": "Kuh",
+       "group": "🐄 Stall"
+      },
+      {
+       "id": "h2-hof-ort-pferd",
+       "pic": "🐴",
+       "text": "Pferd",
+       "group": "🐄 Stall"
+      },
+      {
+       "id": "h2-hof-ort-schwein",
+       "pic": "🐷",
+       "text": "Schwein",
+       "group": "🐄 Stall"
+      },
+      {
+       "id": "h2-hof-ort-huhn",
+       "pic": "🐔",
+       "text": "Huhn",
+       "group": "🐔 Hühnerstall"
+      },
+      {
+       "id": "h2-hof-ort-kueken",
+       "pic": "🐥",
+       "text": "Küken",
+       "group": "🐔 Hühnerstall"
+      },
+      {
+       "id": "h2-hof-ort-katze",
+       "pic": "🐱",
+       "text": "Katze",
+       "group": "🏠 im Haus"
+      },
+      {
+       "id": "h2-hof-ort-hund",
+       "pic": "🐶",
+       "text": "Hund",
+       "group": "🏠 im Haus"
+      }
+     ]
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

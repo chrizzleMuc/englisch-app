@@ -222,8 +222,113 @@
      "answer": "1",
      "vis": "formen:quadrat,dreieck,dreieck,rechteck,dreieck,quadrat",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-0",
+     "task": "Wie viele Dreiecke siehst du?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:rechteck,rechteck,kreis,dreieck,rechteck,kreis,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-1",
+     "task": "Wie viele Quadrate siehst du?",
+     "options": [
+      "0",
+      "1",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:kreis,dreieck,dreieck,quadrat,kreis,dreieck,kreis",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-2",
+     "task": "Wie viele Rechtecke siehst du?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "1",
+     "vis": "formen:dreieck,dreieck,dreieck,kreis,kreis,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-3",
+     "task": "Wie viele Kreise siehst du?",
+     "options": [
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": "1",
+     "vis": "formen:kreis,dreieck,rechteck,dreieck,rechteck,rechteck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-4",
+     "task": "Wie viele Dreiecke siehst du?",
+     "options": [
+      "3",
+      "5",
+      "6"
+     ],
+     "answer": "3",
+     "vis": "formen:kreis,dreieck,kreis,dreieck,dreieck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-5",
+     "task": "Wie viele Quadrate siehst du?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:quadrat,kreis,rechteck,dreieck,rechteck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-6",
+     "task": "Wie viele Rechtecke siehst du?",
+     "options": [
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": "3",
+     "vis": "formen:rechteck,quadrat,rechteck,rechteck,quadrat,dreieck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-formen-zaehlen-7",
+     "task": "Wie viele Kreise siehst du?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "1",
+     "vis": "formen:quadrat,quadrat,quadrat,dreieck,dreieck,kreis",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Links, rechts, oben, unten",
@@ -358,8 +463,139 @@
      "answer": "lage:🐰:oben:📦",
      "visOptions": true,
      "prompt": "Der Hase ist auf der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-0",
+     "task": "Der Hund ist rechts von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐶:rechts:📦",
+      "lage:🐶:links:📦",
+      "lage:🐶:oben:📦"
+     ],
+     "answer": "lage:🐶:rechts:📦",
+     "visOptions": true,
+     "prompt": "Der Hund ist rechts von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-3",
+     "task": "Die Katze ist auf der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐱:oben:📦",
+      "lage:🐱:unten:📦",
+      "lage:🐱:links:📦"
+     ],
+     "answer": "lage:🐱:oben:📦",
+     "visOptions": true,
+     "prompt": "Die Katze ist auf der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-4",
+     "task": "Die Maus ist rechts von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐭:rechts:📦",
+      "lage:🐭:oben:📦",
+      "lage:🐭:unten:📦"
+     ],
+     "answer": "lage:🐭:rechts:📦",
+     "visOptions": true,
+     "prompt": "Die Maus ist rechts von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-5",
+     "task": "Der Hund ist links von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐶:links:📦",
+      "lage:🐶:oben:📦",
+      "lage:🐶:unten:📦"
+     ],
+     "answer": "lage:🐶:links:📦",
+     "visOptions": true,
+     "prompt": "Der Hund ist links von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-6",
+     "task": "Der Hase ist unter der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐰:unten:📦",
+      "lage:🐰:oben:📦",
+      "lage:🐰:rechts:📦"
+     ],
+     "answer": "lage:🐰:unten:📦",
+     "visOptions": true,
+     "prompt": "Der Hase ist unter der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-7",
+     "task": "Der Frosch ist auf der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐸:oben:📦",
+      "lage:🐸:unten:📦",
+      "lage:🐸:links:📦"
+     ],
+     "answer": "lage:🐸:oben:📦",
+     "visOptions": true,
+     "prompt": "Der Frosch ist auf der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-8",
+     "task": "Die Katze ist rechts von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐱:rechts:📦",
+      "lage:🐱:unten:📦",
+      "lage:🐱:links:📦"
+     ],
+     "answer": "lage:🐱:rechts:📦",
+     "visOptions": true,
+     "prompt": "Die Katze ist rechts von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-16",
+     "task": "Der Hase ist rechts von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐰:rechts:📦",
+      "lage:🐰:links:📦",
+      "lage:🐰:oben:📦"
+     ],
+     "answer": "lage:🐰:rechts:📦",
+     "visOptions": true,
+     "prompt": "Der Hase ist rechts von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-17",
+     "task": "Der Frosch ist links von der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐸:links:📦",
+      "lage:🐸:unten:📦",
+      "lage:🐸:oben:📦"
+     ],
+     "answer": "lage:🐸:links:📦",
+     "visOptions": true,
+     "prompt": "Der Frosch ist links von der Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-links-rechts-oben-unten-19",
+     "task": "Die Maus ist auf der Kiste. Welches Bild passt?",
+     "options": [
+      "lage:🐭:oben:📦",
+      "lage:🐭:unten:📦",
+      "lage:🐭:links:📦"
+     ],
+     "answer": "lage:🐭:oben:📦",
+     "visOptions": true,
+     "prompt": "Die Maus ist auf der Kiste"
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Muster fortsetzen",
@@ -504,8 +740,149 @@
      "vis": "reihe:🌙⭐🌙⭐🌙?",
      "picOptions": true,
      "prompt": "🌙⭐🌙⭐🌙"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-0",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🔴",
+      "🟦",
+      "⭐"
+     ],
+     "answer": "🔴",
+     "vis": "reihe:🔴🟦🟦🔴🟦🟦?",
+     "picOptions": true,
+     "prompt": "🔴🟦🟦🔴🟦🟦"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-1",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🍎",
+      "🍌",
+      "⭐"
+     ],
+     "answer": "🍎",
+     "vis": "reihe:🍎🍎🍌🍎🍎🍌🍎?",
+     "picOptions": true,
+     "prompt": "🍎🍎🍌🍎🍎🍌🍎"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-2",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🐸",
+      "🦆",
+      "⭐"
+     ],
+     "answer": "⭐",
+     "vis": "reihe:🐸🦆⭐🐸🦆⭐🐸🦆?",
+     "picOptions": true,
+     "prompt": "🐸🦆⭐🐸🦆⭐🐸🦆"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-3",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟨",
+      "🟩",
+      "⭐"
+     ],
+     "answer": "🟩",
+     "vis": "reihe:🟨🟩🟨🟩🟨?",
+     "picOptions": true,
+     "prompt": "🟨🟩🟨🟩🟨"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-4",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "⭐",
+      "🌙",
+      "🍌"
+     ],
+     "answer": "🌙",
+     "vis": "reihe:⭐🌙🌙⭐🌙🌙⭐?",
+     "picOptions": true,
+     "prompt": "⭐🌙🌙⭐🌙🌙⭐"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-5",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🍓",
+      "🍌",
+      "⭐"
+     ],
+     "answer": "🍌",
+     "vis": "reihe:🍓🍌🍓🍌🍓?",
+     "picOptions": true,
+     "prompt": "🍓🍌🍓🍌🍓"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-6",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟦",
+      "🔴",
+      "🟨"
+     ],
+     "answer": "🟦",
+     "vis": "reihe:🟦🔴🟨🟦🔴🟨?",
+     "picOptions": true,
+     "prompt": "🟦🔴🟨🟦🔴🟨"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-7",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "⚽",
+      "🎈",
+      "⭐"
+     ],
+     "answer": "⚽",
+     "vis": "reihe:⚽⚽🎈⚽⚽🎈⚽?",
+     "picOptions": true,
+     "prompt": "⚽⚽🎈⚽⚽🎈⚽"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-8",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🐟",
+      "🦆",
+      "⭐"
+     ],
+     "answer": "🐟",
+     "vis": "reihe:🐟🦆🐟🦆?",
+     "picOptions": true,
+     "prompt": "🐟🦆🐟🦆"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-muster-fortsetzen-9",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟩",
+      "🟨",
+      "🔴"
+     ],
+     "answer": "🟨",
+     "vis": "reihe:🟩🟨🟨🔴🟩🟨🟨🔴🟩?",
+     "picOptions": true,
+     "prompt": "🟩🟨🟨🔴🟩🟨🟨🔴🟩"
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Symmetrie",
@@ -765,8 +1142,145 @@
      "answer": "12",
      "vis": "strich:12",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-0",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🐶",
+      "⚽",
+      "🍓"
+     ],
+     "answer": "🐶",
+     "vis": "balken:🐶=6,⚽=2,🍓=1",
+     "picOptions": true,
+     "prompt": "🐶=6,⚽=2,🍓=1"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-1",
+     "task": "Strichliste: Wie viele Striche sind es? Fünf Striche sind ein Bündel.",
+     "options": [
+      "4",
+      "6",
+      "7"
+     ],
+     "answer": "6",
+     "vis": "strich:6",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-2",
+     "task": "Wovon gibt es am wenigsten?",
+     "options": [
+      "🐰",
+      "🎈",
+      "🍓"
+     ],
+     "answer": "🐰",
+     "vis": "balken:🐰=3,🎈=6,🍓=4",
+     "picOptions": true,
+     "prompt": "🐰=3,🎈=6,🍓=4"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-3",
+     "task": "Strichliste: Wie viele Striche sind es? Fünf Striche sind ein Bündel.",
+     "options": [
+      "12",
+      "13",
+      "14"
+     ],
+     "answer": "14",
+     "vis": "strich:14",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-4",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🍌",
+      "🐶",
+      "🍎"
+     ],
+     "answer": "🐶",
+     "vis": "balken:🍌=1,🐶=4,🍎=2",
+     "picOptions": true,
+     "prompt": "🍌=1,🐶=4,🍎=2"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-5",
+     "task": "Strichliste: Wie viele Striche sind es? Fünf Striche sind ein Bündel.",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "strich:5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-6",
+     "task": "Wovon gibt es am wenigsten?",
+     "options": [
+      "🐶",
+      "🎈",
+      "🍓"
+     ],
+     "answer": "🐶",
+     "vis": "balken:🐶=1,🎈=4,🍓=5",
+     "picOptions": true,
+     "prompt": "🐶=1,🎈=4,🍓=5"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-7",
+     "task": "Strichliste: Wie viele Striche sind es? Fünf Striche sind ein Bündel.",
+     "options": [
+      "17",
+      "13",
+      "15"
+     ],
+     "answer": "15",
+     "vis": "strich:15",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-8",
+     "task": "Wovon gibt es am meisten?",
+     "options": [
+      "🍌",
+      "🐱",
+      "🚗"
+     ],
+     "answer": "🍌",
+     "vis": "balken:🍌=7,🐱=2,🚗=4",
+     "picOptions": true,
+     "prompt": "🍌=7,🐱=2,🚗=4"
+    },
+    {
+     "kind": "choice",
+     "id": "m1x-formen-daten-und-strichlisten-10",
+     "task": "Wovon gibt es am wenigsten?",
+     "options": [
+      "🚗",
+      "🍎",
+      "⚽"
+     ],
+     "answer": "⚽",
+     "vis": "balken:🚗=5,🍎=7,⚽=1",
+     "picOptions": true,
+     "prompt": "🚗=5,🍎=7,⚽=1"
     }
-   ]
+   ],
+   "draw": 10
   },
   {
    "title": "Test",

@@ -1,0 +1,235 @@
+{
+ "id": "h2-weg",
+ "type": "schule",
+ "title_de": "Mein Schulweg",
+ "image": "🚸",
+ "color": "#f2a33a",
+ "lessons": [
+  {
+   "title": "Verkehrszeichen",
+   "icon": "🚸",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-weg-welches-zeichen-heisst-halt-",
+     "task": "Welches Zeichen heißt: Halt! Anhalten!",
+     "prompt": "Welches Zeichen heißt: Halt! Anhalten!",
+     "options": [
+      "🛑",
+      "⛔",
+      "🚸"
+     ],
+     "answer": "🛑",
+     "picOptions": true,
+     "explain": "Am Stoppschild muss jedes Auto anhalten."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-welches-zeichen-warnt-autofa",
+     "task": "Welches Zeichen warnt Autofahrer vor Kindern?",
+     "prompt": "Welches Zeichen warnt Autofahrer vor Kindern?",
+     "options": [
+      "🚸",
+      "🚲",
+      "🛑"
+     ],
+     "answer": "🚸",
+     "picOptions": true,
+     "explain": "Hier sind oft Kinder unterwegs. Autos fahren langsam."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-welches-zeichen-heisst-einfa",
+     "task": "Welches Zeichen heißt: Einfahrt verboten?",
+     "prompt": "Welches Zeichen heißt: Einfahrt verboten?",
+     "options": [
+      "🚸",
+      "⛔",
+      "🚦"
+     ],
+     "answer": "⛔",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-was-bedeutet-das-rote-maennc",
+     "task": "Was bedeutet das rote Männchen an der Ampel?",
+     "prompt": "Was bedeutet das rote Männchen an der Ampel?",
+     "options": [
+      "Rennen!",
+      "Stehen bleiben!",
+      "Gehen!"
+     ],
+     "answer": "Stehen bleiben!",
+     "pic": "🚦"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-was-bedeutet-das-gruene-maen",
+     "task": "Was bedeutet das grüne Männchen an der Ampel?",
+     "prompt": "Was bedeutet das grüne Männchen an der Ampel?",
+     "options": [
+      "Stehen bleiben!",
+      "Auf die Straße springen!",
+      "Gehen, aber vorher schauen!"
+     ],
+     "answer": "Gehen, aber vorher schauen!",
+     "pic": "🚦",
+     "explain": "Auch bei Grün kurz nach links und rechts schauen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-was-ist-ein-zebrastreifen",
+     "task": "Was ist ein Zebrastreifen?",
+     "prompt": "Was ist ein Zebrastreifen?",
+     "options": [
+      "ein sicherer Weg über die Straße",
+      "ein Spielplatz",
+      "ein Parkplatz"
+     ],
+     "answer": "ein sicherer Weg über die Straße",
+     "pic": "🦓",
+     "explain": "Autos müssen anhalten, wenn jemand über den Zebrastreifen gehen will."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Sicher über die Straße",
+   "icon": "🚶",
+   "tasks": [
+    {
+     "kind": "order",
+     "id": "h2-weg-wie-gehst-du-sicher-ueber-di",
+     "task": "Wie gehst du sicher über die Straße? Bring es in die richtige Reihenfolge.",
+     "tiles": [
+      "Am Bordstein stehen bleiben",
+      "Nach links schauen",
+      "Nach rechts schauen",
+      "Noch einmal links schauen",
+      "Zügig gehen"
+     ],
+     "explain": "Links, rechts, links: Dann ist die Straße frei."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-zwischen-parkenden-autos-kan",
+     "task": "Stimmt das? Zwischen parkenden Autos kann man gut über die Straße gehen.",
+     "prompt": "Zwischen parkenden Autos kann man gut über die Straße gehen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Dort sehen dich die Autofahrer nicht. Geh lieber an eine Ampel oder einen Zebrastreifen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-helle-kleidung-und-reflektor",
+     "task": "Stimmt das? Helle Kleidung und Reflektoren helfen im Dunkeln.",
+     "prompt": "Helle Kleidung und Reflektoren helfen im Dunkeln.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🦺",
+     "explain": "So sehen dich die Autofahrer viel früher."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-wo-gehst-du-auf-dem-gehweg-a",
+     "task": "Wo gehst du auf dem Gehweg am sichersten?",
+     "prompt": "Wo gehst du auf dem Gehweg am sichersten?",
+     "options": [
+      "ganz am Rand zur Straße",
+      "auf der Straße",
+      "auf der Seite weg von der Straße"
+     ],
+     "answer": "auf der Seite weg von der Straße"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-ein-ball-rollt-auf-die-stras",
+     "task": "Ein Ball rollt auf die Straße. Was tust du?",
+     "prompt": "Ein Ball rollt auf die Straße. Was tust du?",
+     "options": [
+      "Schnell hinterherrennen",
+      "Die Augen zumachen",
+      "Stehen bleiben und einen Erwachsenen holen"
+     ],
+     "answer": "Stehen bleiben und einen Erwachsenen holen"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Pläne lesen",
+   "icon": "🗺️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-weg-ein-plan-zeigt-etwas",
+     "task": "Ein Plan zeigt etwas …",
+     "prompt": "Ein Plan zeigt etwas …",
+     "options": [
+      "von oben",
+      "von unten",
+      "von der Seite"
+     ],
+     "answer": "von oben",
+     "keepOrder": true,
+     "explain": "Auf einem Plan sieht man alles so, als würde man wie ein Vogel von oben schauen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-wie-sieht-ein-tisch-von-oben",
+     "task": "Wie sieht ein Tisch von oben aus?",
+     "prompt": "Wie sieht ein Tisch von oben aus?",
+     "options": [
+      "wie ein Dreieck",
+      "wie ein Kreis mit Beinen",
+      "wie ein Rechteck"
+     ],
+     "answer": "wie ein Rechteck",
+     "explain": "Von oben sieht man die Beine nicht."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-wie-sieht-ein-ball-von-oben-",
+     "task": "Wie sieht ein Ball von oben aus?",
+     "prompt": "Wie sieht ein Ball von oben aus?",
+     "options": [
+      "wie ein Quadrat",
+      "wie ein Kreis",
+      "wie ein Dreieck"
+     ],
+     "answer": "wie ein Kreis"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-weg-wozu-braucht-man-eine-legend",
+     "task": "Wozu braucht man eine Legende auf einem Plan?",
+     "prompt": "Wozu braucht man eine Legende auf einem Plan?",
+     "options": [
+      "Sie zeigt die Uhrzeit.",
+      "Sie erklärt, was die Zeichen bedeuten.",
+      "Sie erzählt eine Geschichte."
+     ],
+     "answer": "Sie erklärt, was die Zeichen bedeuten."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

@@ -136,8 +136,137 @@
      ],
      "answer": "ne",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-esel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "E _",
+     "pic": "🫏",
+     "showText": true,
+     "say": "Esel. Welche Silbe fehlt?",
+     "options": [
+      "te",
+      "ze",
+      "sel"
+     ],
+     "answer": "sel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-tulpe",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Tul _",
+     "pic": "🌷",
+     "showText": true,
+     "say": "Tulpe. Welche Silbe fehlt?",
+     "options": [
+      "be",
+      "se",
+      "pe"
+     ],
+     "answer": "pe",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-kerze",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Ker _",
+     "pic": "🕯️",
+     "showText": true,
+     "say": "Kerze. Welche Silbe fehlt?",
+     "options": [
+      "fe",
+      "pe",
+      "ze"
+     ],
+     "answer": "ze",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-birne",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Bir _",
+     "pic": "🍐",
+     "showText": true,
+     "say": "Birne. Welche Silbe fehlt?",
+     "options": [
+      "ne",
+      "le",
+      "ma"
+     ],
+     "answer": "ne",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-tasse",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Tas _",
+     "pic": "☕",
+     "showText": true,
+     "say": "Tasse. Welche Silbe fehlt?",
+     "options": [
+      "se",
+      "fe",
+      "ra"
+     ],
+     "answer": "se",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-kaese",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Kä _",
+     "pic": "🧀",
+     "showText": true,
+     "say": "Käse. Welche Silbe fehlt?",
+     "options": [
+      "le",
+      "se",
+      "re"
+     ],
+     "answer": "se",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-nadel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Na _",
+     "pic": "🪡",
+     "showText": true,
+     "say": "Nadel. Welche Silbe fehlt?",
+     "options": [
+      "be",
+      "del",
+      "se"
+     ],
+     "answer": "del",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-lolli",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Lol _",
+     "pic": "🍭",
+     "showText": true,
+     "say": "Lolli. Welche Silbe fehlt?",
+     "options": [
+      "le",
+      "li",
+      "pe"
+     ],
+     "answer": "li",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Welche Silbe fehlt? 2",
@@ -270,8 +399,137 @@
      ],
      "answer": "se",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-besen",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Be _",
+     "pic": "🧹",
+     "showText": true,
+     "say": "Besen. Welche Silbe fehlt?",
+     "options": [
+      "sen",
+      "be",
+      "ze"
+     ],
+     "answer": "sen",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-kamera",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Kame _",
+     "pic": "📷",
+     "showText": true,
+     "say": "Kamera. Welche Silbe fehlt?",
+     "options": [
+      "ma",
+      "ra",
+      "re"
+     ],
+     "answer": "ra",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-mantel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Man _",
+     "pic": "🧥",
+     "showText": true,
+     "say": "Mantel. Welche Silbe fehlt?",
+     "options": [
+      "tel",
+      "fe",
+      "pe"
+     ],
+     "answer": "tel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-trommel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Trom _",
+     "pic": "🥁",
+     "showText": true,
+     "say": "Trommel. Welche Silbe fehlt?",
+     "options": [
+      "te",
+      "mel",
+      "pe"
+     ],
+     "answer": "mel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-brezel",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Bre _",
+     "pic": "🥨",
+     "showText": true,
+     "say": "Brezel. Welche Silbe fehlt?",
+     "options": [
+      "fe",
+      "zel",
+      "ne"
+     ],
+     "answer": "zel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-laterne",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Later _",
+     "pic": "🏮",
+     "showText": true,
+     "say": "Laterne. Welche Silbe fehlt?",
+     "options": [
+      "ne",
+      "ra",
+      "le"
+     ],
+     "answer": "ne",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-kuerbis",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Kür _",
+     "pic": "🎃",
+     "showText": true,
+     "say": "Kürbis. Welche Silbe fehlt?",
+     "options": [
+      "bis",
+      "de",
+      "ze"
+     ],
+     "answer": "bis",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-end-suppe",
+     "task": "Welche Silbe fehlt?",
+     "prompt": "Sup _",
+     "pic": "🥣",
+     "showText": true,
+     "say": "Suppe. Welche Silbe fehlt?",
+     "options": [
+      "ra",
+      "pe",
+      "fe"
+     ],
+     "answer": "pe",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 8
   },
   {
    "title": "Wörter lesen",
@@ -444,8 +702,177 @@
      ],
      "answer": "📖",
      "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-baum",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Baum",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🌻",
+      "🌲",
+      "🌳"
+     ],
+     "answer": "🌳",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-biene",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Biene",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🥜",
+      "🌈",
+      "🐝"
+     ],
+     "answer": "🐝",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-brot",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Brot",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🍞",
+      "🍄",
+      "🧥"
+     ],
+     "answer": "🍞",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-boot",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Boot",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🎺",
+      "🍌",
+      "⛵"
+     ],
+     "answer": "⛵",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-bett",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Bett",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🛏️",
+      "🐯",
+      "🌳"
+     ],
+     "answer": "🛏️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-bein",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Bein",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🦵",
+      "🍄",
+      "🪁"
+     ],
+     "answer": "🦵",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-besen",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Besen",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "👩",
+      "🧹",
+      "🥦"
+     ],
+     "answer": "🧹",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-kuh",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Kuh",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🏮",
+      "🧲",
+      "🐮"
+     ],
+     "answer": "🐮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-katze",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Katze",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "☎️",
+      "🐱",
+      "🍂"
+     ],
+     "answer": "🐱",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-kaese",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Käse",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🥁",
+      "🧀",
+      "🧦"
+     ],
+     "answer": "🧀",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-kerze",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Kerze",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐱",
+      "🕯️",
+      "🎺"
+     ],
+     "answer": "🕯️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-keks",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Keks",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🍪",
+      "🤖",
+      "🦉"
+     ],
+     "answer": "🍪",
+     "picOptions": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Wörter lesen 2",
@@ -618,8 +1045,177 @@
      ],
      "answer": "✂️",
      "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-kirsche",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Kirsche",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "👂",
+      "🎺",
+      "🍒"
+     ],
+     "answer": "🍒",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-schwein",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Schwein",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🍂",
+      "🐷",
+      "🌲"
+     ],
+     "answer": "🐷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-schule",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Schule",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🍓",
+      "🦌",
+      "🏫"
+     ],
+     "answer": "🏫",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-schneemann",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Schneemann",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🚀",
+      "⛄",
+      "💧"
+     ],
+     "answer": "⛄",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-schlitten",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Schlitten",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐱",
+      "🍐",
+      "🛷"
+     ],
+     "answer": "🛷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-nuss",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Nuss",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🚲",
+      "🥜",
+      "🐝"
+     ],
+     "answer": "🥜",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-nadel",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Nadel",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🪡",
+      "👄",
+      "👧"
+     ],
+     "answer": "🪡",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-waage",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Waage",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "☎️",
+      "🧥",
+      "⚖️"
+     ],
+     "answer": "⚖️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-wasser",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Wasser",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🌈",
+      "💧",
+      "🐰"
+     ],
+     "answer": "💧",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-drachen",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Drachen",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🪡",
+      "🪁",
+      "🔍"
+     ],
+     "answer": "🪁",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-eichhoernchen",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Eichhörnchen",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🐿️",
+      "🚜",
+      "🦔"
+     ],
+     "answer": "🐿️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-les-schmetterling",
+     "task": "Lies das Wort. Welches Bild passt?",
+     "prompt": "Schmetterling",
+     "say": "Lies das Wort. Welches Bild passt?",
+     "options": [
+      "🤖",
+      "🦋",
+      "🫏"
+     ],
+     "answer": "🦋",
+     "picOptions": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Reimwörter",
@@ -800,8 +1396,185 @@
      ],
      "answer": "Stall",
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-baum",
+     "task": "Was reimt sich?",
+     "prompt": "Baum",
+     "pic": "🌳",
+     "showText": true,
+     "say": "Was reimt sich auf Baum?",
+     "options": [
+      "Bett",
+      "Kuh",
+      "Traum"
+     ],
+     "answer": "Traum",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-kuh",
+     "task": "Was reimt sich?",
+     "prompt": "Kuh",
+     "pic": "🐮",
+     "showText": true,
+     "say": "Was reimt sich auf Kuh?",
+     "options": [
+      "Brot",
+      "Schuh",
+      "Kerze"
+     ],
+     "answer": "Schuh",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-nuss",
+     "task": "Was reimt sich?",
+     "prompt": "Nuss",
+     "pic": "🥜",
+     "showText": true,
+     "say": "Was reimt sich auf Nuss?",
+     "options": [
+      "Bus",
+      "Tisch",
+      "Nase"
+     ],
+     "answer": "Bus",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-tasse",
+     "task": "Was reimt sich?",
+     "prompt": "Tasse",
+     "pic": "☕",
+     "showText": true,
+     "say": "Was reimt sich auf Tasse?",
+     "options": [
+      "Kasse",
+      "Torte",
+      "Tanne"
+     ],
+     "answer": "Kasse",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-katze",
+     "task": "Was reimt sich?",
+     "prompt": "Katze",
+     "pic": "🐱",
+     "showText": true,
+     "say": "Was reimt sich auf Katze?",
+     "options": [
+      "Käse",
+      "Tatze",
+      "Kette"
+     ],
+     "answer": "Tatze",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-igel",
+     "task": "Was reimt sich?",
+     "prompt": "Igel",
+     "pic": "🦔",
+     "showText": true,
+     "say": "Was reimt sich auf Igel?",
+     "options": [
+      "Spiegel",
+      "Esel",
+      "Insel"
+     ],
+     "answer": "Spiegel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-sonne",
+     "task": "Was reimt sich?",
+     "prompt": "Sonne",
+     "pic": "🌞",
+     "showText": true,
+     "say": "Was reimt sich auf Sonne?",
+     "options": [
+      "Suppe",
+      "Sand",
+      "Tonne"
+     ],
+     "answer": "Tonne",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-hund",
+     "task": "Was reimt sich?",
+     "prompt": "Hund",
+     "pic": "🐶",
+     "showText": true,
+     "say": "Was reimt sich auf Hund?",
+     "options": [
+      "Hut",
+      "Mund",
+      "Hand"
+     ],
+     "answer": "Mund",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-fisch",
+     "task": "Was reimt sich?",
+     "prompt": "Fisch",
+     "pic": "🐟",
+     "showText": true,
+     "say": "Was reimt sich auf Fisch?",
+     "options": [
+      "Fuß",
+      "Fass",
+      "Tisch"
+     ],
+     "answer": "Tisch",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-socke",
+     "task": "Was reimt sich?",
+     "prompt": "Socke",
+     "pic": "🧦",
+     "showText": true,
+     "say": "Was reimt sich auf Socke?",
+     "options": [
+      "Glocke",
+      "Suppe",
+      "Sack"
+     ],
+     "answer": "Glocke",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-reim-brot",
+     "task": "Was reimt sich?",
+     "prompt": "Brot",
+     "pic": "🍞",
+     "showText": true,
+     "say": "Was reimt sich auf Brot?",
+     "options": [
+      "braun",
+      "Bett",
+      "rot"
+     ],
+     "answer": "rot",
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 11
   },
   {
    "title": "ein oder eine?",
@@ -1062,8 +1835,265 @@
      "answer": "ein",
      "keepOrder": true,
      "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-kuh",
+     "task": "ein oder eine?",
+     "prompt": "_ Kuh",
+     "pic": "🐮",
+     "showText": true,
+     "say": "Kuh. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-brot",
+     "task": "ein oder eine?",
+     "prompt": "_ Brot",
+     "pic": "🍞",
+     "showText": true,
+     "say": "Brot. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-katze",
+     "task": "ein oder eine?",
+     "prompt": "_ Katze",
+     "pic": "🐱",
+     "showText": true,
+     "say": "Katze. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-bett",
+     "task": "ein oder eine?",
+     "prompt": "_ Bett",
+     "pic": "🛏️",
+     "showText": true,
+     "say": "Bett. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-biene",
+     "task": "ein oder eine?",
+     "prompt": "_ Biene",
+     "pic": "🐝",
+     "showText": true,
+     "say": "Biene. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-boot",
+     "task": "ein oder eine?",
+     "prompt": "_ Boot",
+     "pic": "⛵",
+     "showText": true,
+     "say": "Boot. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-kerze",
+     "task": "ein oder eine?",
+     "prompt": "_ Kerze",
+     "pic": "🕯️",
+     "showText": true,
+     "say": "Kerze. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-schwein",
+     "task": "ein oder eine?",
+     "prompt": "_ Schwein",
+     "pic": "🐷",
+     "showText": true,
+     "say": "Schwein. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-birne",
+     "task": "ein oder eine?",
+     "prompt": "_ Birne",
+     "pic": "🍐",
+     "showText": true,
+     "say": "Birne. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-bein",
+     "task": "ein oder eine?",
+     "prompt": "_ Bein",
+     "pic": "🦵",
+     "showText": true,
+     "say": "Bein. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-tomate",
+     "task": "ein oder eine?",
+     "prompt": "_ Tomate",
+     "pic": "🍅",
+     "showText": true,
+     "say": "Tomate. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-telefon",
+     "task": "ein oder eine?",
+     "prompt": "_ Telefon",
+     "pic": "☎️",
+     "showText": true,
+     "say": "Telefon. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-brezel",
+     "task": "ein oder eine?",
+     "prompt": "_ Brezel",
+     "pic": "🥨",
+     "showText": true,
+     "say": "Brezel. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-kaese",
+     "task": "ein oder eine?",
+     "prompt": "_ Käse",
+     "pic": "🧀",
+     "showText": true,
+     "say": "Käse. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-kirsche",
+     "task": "ein oder eine?",
+     "prompt": "_ Kirsche",
+     "pic": "🍒",
+     "showText": true,
+     "say": "Kirsche. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "eine",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-ein-keks",
+     "task": "ein oder eine?",
+     "prompt": "_ Keks",
+     "pic": "🍪",
+     "showText": true,
+     "say": "Keks. Heißt es ein oder eine?",
+     "options": [
+      "ein",
+      "eine"
+     ],
+     "answer": "ein",
+     "keepOrder": true,
+     "bigOptions": true
     }
-   ]
+   ],
+   "draw": 16
   },
   {
    "title": "Lang oder kurz?",
@@ -1306,8 +2336,247 @@
      "keepOrder": true,
      "bigOptions": true,
      "explain": "Tin-te: Das i klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-biene",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Biene",
+     "pic": "🐝",
+     "showText": true,
+     "say": "Biene. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bie-ne: Das i klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-tasse",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Tasse",
+     "pic": "☕",
+     "showText": true,
+     "say": "Tasse. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Tas-se: Das a klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-besen",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Besen",
+     "pic": "🧹",
+     "showText": true,
+     "say": "Besen. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Be-sen: Das e klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-kaese",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Käse",
+     "pic": "🧀",
+     "showText": true,
+     "say": "Käse. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Kä-se: Das ä klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-brezel",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Brezel",
+     "pic": "🥨",
+     "showText": true,
+     "say": "Brezel. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bre-zel: Das e klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-teddy",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Teddy",
+     "pic": "🧸",
+     "showText": true,
+     "say": "Teddy. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ted-dy: Das e klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-igel",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Igel",
+     "pic": "🦔",
+     "showText": true,
+     "say": "Igel. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "I-gel: Das i klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-esel",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Esel",
+     "pic": "🫏",
+     "showText": true,
+     "say": "Esel. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "E-sel: Das e klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-kerze",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Kerze",
+     "pic": "🕯️",
+     "showText": true,
+     "say": "Kerze. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ker-ze: Das e klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-lolli",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Lolli",
+     "pic": "🍭",
+     "showText": true,
+     "say": "Lolli. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Lol-li: Das o klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-kuerbis",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Kürbis",
+     "pic": "🎃",
+     "showText": true,
+     "say": "Kürbis. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Kür-bis: Das ü klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-hase",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Hase",
+     "pic": "🐰",
+     "showText": true,
+     "say": "Hase. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "lang",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Ha-se: Das a klingt lang."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-sonne",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Sonne",
+     "pic": "🌞",
+     "showText": true,
+     "say": "Sonne. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Son-ne: Das o klingt kurz."
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-lk-pilz",
+     "task": "Sprich das Wort langsam. Klingt der erste Selbstlaut lang oder kurz?",
+     "prompt": "Pilz",
+     "pic": "🍄",
+     "showText": true,
+     "say": "Pilz. Klingt der erste Selbstlaut lang oder kurz?",
+     "options": [
+      "lang",
+      "kurz"
+     ],
+     "answer": "kurz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Pilz: Das i klingt kurz."
     }
-   ]
+   ],
+   "draw": 14
   },
   {
    "title": "Sätze lesen",
@@ -1480,8 +2749,177 @@
      ],
      "answer": "🪺",
      "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-die-kuh-frisst-gras",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Die Kuh frisst Gras.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🐮",
+      "🎺",
+      "🍇"
+     ],
+     "answer": "🐮",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-das-boot-ist-auf-dem-see",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Das Boot ist auf dem See.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "⛵",
+      "🧂",
+      "🎺"
+     ],
+     "answer": "⛵",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-die-katze-schlaeft",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Die Katze schläft.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🌈",
+      "🍞",
+      "🐱"
+     ],
+     "answer": "🐱",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-der-schneemann-hat-eine-nase",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Der Schneemann hat eine Nase.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "📷",
+      "🧂",
+      "⛄"
+     ],
+     "answer": "⛄",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-das-brot-ist-frisch",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Das Brot ist frisch.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🥜",
+      "🌻",
+      "🍞"
+     ],
+     "answer": "🍞",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-die-biene-fliegt-zur-blume",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Die Biene fliegt zur Blume.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🐷",
+      "🚜",
+      "🐝"
+     ],
+     "answer": "🐝",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-wir-fahren-schlitten",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Wir fahren Schlitten.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🛷",
+      "🐝",
+      "👧"
+     ],
+     "answer": "🛷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-der-kuerbis-ist-dick",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Der Kürbis ist dick.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🎃",
+      "🐶",
+      "🧲"
+     ],
+     "answer": "🎃",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-das-schwein-ist-im-stall",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Das Schwein ist im Stall.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🐷",
+      "🍓",
+      "🐱"
+     ],
+     "answer": "🐷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-die-kerze-brennt",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Die Kerze brennt.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🥣",
+      "🦋",
+      "🕯️"
+     ],
+     "answer": "🕯️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-der-drachen-fliegt-hoch",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Der Drachen fliegt hoch.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🦋",
+      "🍄",
+      "🪁"
+     ],
+     "answer": "🪁",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "k1x-l2-satz-das-eichhoernchen-sammelt-nues",
+     "task": "Lies den Satz. Welches Bild passt?",
+     "prompt": "Das Eichhörnchen sammelt Nüsse.",
+     "say": "Lies den Satz. Welches Bild passt?",
+     "options": [
+      "🐿️",
+      "🚀",
+      "🦋"
+     ],
+     "answer": "🐿️",
+     "picOptions": true
     }
-   ]
+   ],
+   "draw": 12
   },
   {
    "title": "Ins Heft",

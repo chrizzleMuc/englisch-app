@@ -1,0 +1,1527 @@
+{
+ "id": "m2-zahlen100",
+ "type": "schule",
+ "title_de": "Zahlen bis 100",
+ "image": "💯",
+ "color": "#3b6fd8",
+ "lessons": [
+  {
+   "title": "Zehner und Einer",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-68",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "68",
+      "86",
+      "78"
+     ],
+     "answer": "68",
+     "vis": "hze:68",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-47",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "4 Zehner und 7 Einer =",
+     "answer": "47",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-17",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "17",
+      "71",
+      "27"
+     ],
+     "answer": "17",
+     "vis": "hze:17",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-75",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "7 Zehner und 5 Einer =",
+     "answer": "75",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-60",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "60",
+      "61",
+      "70"
+     ],
+     "answer": "60",
+     "vis": "hze:60",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-18",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "1 Zehner und 8 Einer =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-77",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "77",
+      "78",
+      "87"
+     ],
+     "answer": "77",
+     "vis": "hze:77",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-23",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "2 Zehner und 3 Einer =",
+     "answer": "23",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-41",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "41",
+      "14",
+      "51"
+     ],
+     "answer": "41",
+     "vis": "hze:41",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-19",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "1 Zehner und 9 Einer =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-33",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "33",
+      "34",
+      "43"
+     ],
+     "answer": "33",
+     "vis": "hze:33",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-94",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "9 Zehner und 4 Einer =",
+     "answer": "94",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-55",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "55",
+      "56",
+      "65"
+     ],
+     "answer": "55",
+     "vis": "hze:55",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-82",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "8 Zehner und 2 Einer =",
+     "answer": "82",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-26",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "26",
+      "62",
+      "36"
+     ],
+     "answer": "26",
+     "vis": "hze:26",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-36",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "3 Zehner und 6 Einer =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-42",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "42",
+      "24",
+      "52"
+     ],
+     "answer": "42",
+     "vis": "hze:42",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-73",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "7 Zehner und 3 Einer =",
+     "answer": "73",
+     "num": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-hze-49",
+     "task": "Welche Zahl ist das? Eine Stange ist ein Zehner, ein Würfel ist ein Einer.",
+     "options": [
+      "49",
+      "94",
+      "59"
+     ],
+     "answer": "49",
+     "vis": "hze:49",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-ze-26",
+     "task": "Wie viele Zehner und Einer? Schreib die Zahl.",
+     "prompt": "2 Zehner und 6 Einer =",
+     "answer": "26",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zahlen zerlegen",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-86",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "86 hat ☐ Zehner",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-74",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "74 = 70 + ☐",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-30",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "30 hat ☐ Zehner",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-86",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "86 = 80 + ☐",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-75",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "75 hat ☐ Zehner",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-81",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "81 = 80 + ☐",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-69",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "69 hat ☐ Zehner",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-47",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "47 = 40 + ☐",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-70",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "70 hat ☐ Zehner",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-67",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "67 = 60 + ☐",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-25",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "25 hat ☐ Zehner",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-52",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "52 = 50 + ☐",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-35",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "35 hat ☐ Zehner",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-79",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "79 = 70 + ☐",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-27",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "27 hat ☐ Zehner",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-31",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "31 = 30 + ☐",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-52",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "52 hat ☐ Zehner",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-98",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "98 = 90 + ☐",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zahlw-67",
+     "task": "Wie viele Zehner hat die Zahl?",
+     "prompt": "67 hat ☐ Zehner",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zer-39",
+     "task": "Zerlege in Zehner und Einer.",
+     "prompt": "39 = 30 + ☐",
+     "answer": "9",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Hundertertafel",
+   "icon": "🔢",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-71-95",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "95",
+     "num": true,
+     "vis": "tafel:71:95"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-4-26",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "26",
+     "num": true,
+     "vis": "tafel:4:26"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-12-14",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "14",
+     "num": true,
+     "vis": "tafel:12:14"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-33-56",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "56",
+     "num": true,
+     "vis": "tafel:33:56"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-33-47",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "47",
+     "num": true,
+     "vis": "tafel:33:47"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-54-77",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "77",
+     "num": true,
+     "vis": "tafel:54:77"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-31-51",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "51",
+     "num": true,
+     "vis": "tafel:31:51"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-45-65",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "65",
+     "num": true,
+     "vis": "tafel:45:65"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-51-65",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "65",
+     "num": true,
+     "vis": "tafel:51:65"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-33-57",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "57",
+     "num": true,
+     "vis": "tafel:33:57"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-51-53",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "53",
+     "num": true,
+     "vis": "tafel:51:53"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-11-34",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "34",
+     "num": true,
+     "vis": "tafel:11:34"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-23-47",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "47",
+     "num": true,
+     "vis": "tafel:23:47"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-15-38",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "38",
+     "num": true,
+     "vis": "tafel:15:38"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-61-62",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "62",
+     "num": true,
+     "vis": "tafel:61:62"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-15-39",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "39",
+     "num": true,
+     "vis": "tafel:15:39"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-52-53",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "53",
+     "num": true,
+     "vis": "tafel:52:53"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-64-88",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "88",
+     "num": true,
+     "vis": "tafel:64:88"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-63-77",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "77",
+     "num": true,
+     "vis": "tafel:63:77"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-tafel-31-52",
+     "task": "Hundertertafel: Welche Zahl gehört in das gelbe Feld? Nach rechts: 1 mehr. Nach unten: 10 mehr.",
+     "prompt": "",
+     "answer": "52",
+     "num": true,
+     "vis": "tafel:31:52"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zahlenstrahl",
+   "icon": "📏",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-60-79",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "80",
+      "78",
+      "79"
+     ],
+     "answer": "79",
+     "vis": "strahl:60:80:79:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-30",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "40",
+      "25",
+      "30"
+     ],
+     "answer": "30",
+     "vis": "strahl:0:100:30",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-70-89",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "88",
+      "89",
+      "90"
+     ],
+     "answer": "89",
+     "vis": "strahl:70:90:89:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-5",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "0",
+      "5",
+      "15"
+     ],
+     "answer": "5",
+     "vis": "strahl:0:100:5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-60-75",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "75",
+      "76",
+      "77"
+     ],
+     "answer": "75",
+     "vis": "strahl:60:80:75:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-70",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "80",
+      "65",
+      "70"
+     ],
+     "answer": "70",
+     "vis": "strahl:0:100:70",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-70-74",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "73",
+      "74",
+      "76"
+     ],
+     "answer": "74",
+     "vis": "strahl:70:90:74:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-45",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "40",
+      "45",
+      "55"
+     ],
+     "answer": "45",
+     "vis": "strahl:0:100:45",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-80-82",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "81",
+      "82",
+      "83"
+     ],
+     "answer": "82",
+     "vis": "strahl:80:100:82:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-20",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "25",
+      "20",
+      "30"
+     ],
+     "answer": "20",
+     "vis": "strahl:0:100:20",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-40-54",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "53",
+      "54",
+      "55"
+     ],
+     "answer": "54",
+     "vis": "strahl:40:60:54:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-40-49",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "49",
+      "50",
+      "47"
+     ],
+     "answer": "49",
+     "vis": "strahl:40:60:49:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-60-78",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "80",
+      "77",
+      "78"
+     ],
+     "answer": "78",
+     "vis": "strahl:60:80:78:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-85",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "80",
+      "75",
+      "85"
+     ],
+     "answer": "85",
+     "vis": "strahl:0:100:85",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-60-62",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "60",
+      "62",
+      "63"
+     ],
+     "answer": "62",
+     "vis": "strahl:60:80:62:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl-50",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil?",
+     "options": [
+      "40",
+      "50",
+      "45"
+     ],
+     "answer": "50",
+     "vis": "strahl:0:100:50",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-30-36",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "36",
+      "37",
+      "38"
+     ],
+     "answer": "36",
+     "vis": "strahl:30:50:36:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-70-72",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "72",
+      "74",
+      "71"
+     ],
+     "answer": "72",
+     "vis": "strahl:70:90:72:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-40-44",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "42",
+      "44",
+      "45"
+     ],
+     "answer": "44",
+     "vis": "strahl:40:60:44:1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-strahl2-70-79",
+     "task": "Zahlenstrahl: Auf welche Zahl zeigt der Pfeil? Jeder kleine Strich ist 1.",
+     "options": [
+      "80",
+      "78",
+      "79"
+     ],
+     "answer": "79",
+     "vis": "strahl:70:90:79:1",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Nachbarzahlen",
+   "icon": "🚂",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-82",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "83",
+     "num": true,
+     "vis": "zug:82,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-4",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "3",
+     "num": true,
+     "vis": "zug:?,4"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zn-16",
+     "task": "Zehnernachbarn: Welcher Zehner kommt nach der Zahl?",
+     "prompt": "10 < 16 < ☐",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-40",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "41",
+     "num": true,
+     "vis": "zug:40,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-52",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "51",
+     "num": true,
+     "vis": "zug:?,52"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zn-31",
+     "task": "Zehnernachbarn: Welcher Zehner kommt nach der Zahl?",
+     "prompt": "30 < 31 < ☐",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-98",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "99",
+     "num": true,
+     "vis": "zug:98,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-78",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "77",
+     "num": true,
+     "vis": "zug:?,78"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-72",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "73",
+     "num": true,
+     "vis": "zug:72,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-48",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "47",
+     "num": true,
+     "vis": "zug:?,48"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zn-61",
+     "task": "Zehnernachbarn: Welcher Zehner kommt nach der Zahl?",
+     "prompt": "60 < 61 < ☐",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-50",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "51",
+     "num": true,
+     "vis": "zug:50,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-45",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "44",
+     "num": true,
+     "vis": "zug:?,45"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zn-36",
+     "task": "Zehnernachbarn: Welcher Zehner kommt nach der Zahl?",
+     "prompt": "30 < 36 < ☐",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-17",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "18",
+     "num": true,
+     "vis": "zug:17,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-26",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "25",
+     "num": true,
+     "vis": "zug:?,26"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-65",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "66",
+     "num": true,
+     "vis": "zug:65,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-vor-51",
+     "task": "Welche Zahl kommt davor?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:?,51"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-zn-32",
+     "task": "Zehnernachbarn: Welcher Zehner kommt nach der Zahl?",
+     "prompt": "30 < 32 < ☐",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-nach-16",
+     "task": "Welche Zahl kommt danach?",
+     "prompt": "",
+     "answer": "17",
+     "num": true,
+     "vis": "zug:16,?"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Vergleichen",
+   "icon": "⚖️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-54-54",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "54 ☐ 54",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-49-44",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "49 ☐ 44",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-96-91",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "96 ☐ 91",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-99-91",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "99 ☐ 91",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-31-13",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "31 ☐ 13",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-51-51",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "51 ☐ 51",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-50-55",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "50 ☐ 55",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-97-95",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "97 ☐ 95",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-53-62",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "53 ☐ 62",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-17-16",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "17 ☐ 16",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-95-95",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "95 ☐ 95",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-79-77",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "79 ☐ 77",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-21-12",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "21 ☐ 12",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-55-57",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "55 ☐ 57",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-72-76",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "72 ☐ 76",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-84-84",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "=",
+     "prompt": "84 ☐ 84",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-91-19",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "91 ☐ 19",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-76-67",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "76 ☐ 67",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-29-37",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": "<",
+     "prompt": "29 ☐ 37",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-z100-vgl-50-49",
+     "task": "Was passt? Kleiner, größer oder gleich?",
+     "options": [
+      "<",
+      ">",
+      "="
+     ],
+     "answer": ">",
+     "prompt": "50 ☐ 49",
+     "keepOrder": true,
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zahlenfolgen",
+   "icon": "🔢",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-72--10-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "32",
+     "num": true,
+     "vis": "zug:72,62,52,42,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-38-3-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "50",
+     "num": true,
+     "vis": "zug:38,41,44,47,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-32-10-2",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "52",
+     "num": true,
+     "vis": "zug:32,42,?,62,72"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-46-2-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "52",
+     "num": true,
+     "vis": "zug:46,48,50,?,54"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-58-2-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "64",
+     "num": true,
+     "vis": "zug:58,60,62,?,66"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-22-3-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "31",
+     "num": true,
+     "vis": "zug:22,25,28,?,34"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-18-3-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "30",
+     "num": true,
+     "vis": "zug:18,21,24,27,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-30-10-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "70",
+     "num": true,
+     "vis": "zug:30,40,50,60,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-57-10-2",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "77",
+     "num": true,
+     "vis": "zug:57,67,?,87,97"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-28-4-2",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "36",
+     "num": true,
+     "vis": "zug:28,32,?,40,44"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-24-3-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "36",
+     "num": true,
+     "vis": "zug:24,27,30,33,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-61--10-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "31",
+     "num": true,
+     "vis": "zug:61,51,41,?,21"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-51-4-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "63",
+     "num": true,
+     "vis": "zug:51,55,59,?,67"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-98--10-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "68",
+     "num": true,
+     "vis": "zug:98,88,78,?,58"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-67--10-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "27",
+     "num": true,
+     "vis": "zug:67,57,47,37,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-52-5-2",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "62",
+     "num": true,
+     "vis": "zug:52,57,?,67,72"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-31-4-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "43",
+     "num": true,
+     "vis": "zug:31,35,39,?,47"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-38-4-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "54",
+     "num": true,
+     "vis": "zug:38,42,46,50,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-56-3-4",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "68",
+     "num": true,
+     "vis": "zug:56,59,62,65,?"
+    },
+    {
+     "kind": "type",
+     "id": "m2-z100-folge-26-5-3",
+     "task": "Wie geht die Zahlenfolge weiter? Welche Zahl fehlt?",
+     "prompt": "",
+     "answer": "41",
+     "num": true,
+     "vis": "zug:26,31,36,?,46"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "m2-z100-heft",
+     "task": "Schreib die Zahlen von 1 bis 100 als Hundertertafel in dein Heft: 10 Zahlen in jede Reihe.",
+     "say": "Schreib die Zahlen von 1 bis 100 als Hundertertafel in dein Heft: 10 Zahlen in jede Reihe.",
+     "show": [
+      "1 2 3 … 10",
+      "11 12 … 20",
+      "…",
+      "91 … 100"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

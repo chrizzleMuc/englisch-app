@@ -1,5 +1,8 @@
-// Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen.
-const VERSION = "learnino-52";
+// Offline-Speicher: Bei jeder Änderung an der App VERSION erhöhen und danach
+// `python3 werkzeug/sw-hashes.py` ausführen (Prüfsummen in sw-hashes.js), damit ein Update
+// nur die geänderten Dateien lädt.
+importScripts("sw-hashes.js");
+const VERSION = "learnino-55";
 const FILES = [
   "./",
   "index.html",
@@ -287,6 +290,48 @@ const FILES = [
   "img/emoji/38-20e3.webp",
   "img/emoji/39-20e3.webp",
   "inhalte/regeln.json",
+  "inhalte/deutsch/k2-abc.json",
+  "inhalte/deutsch/k2-adjektive.json",
+  "inhalte/deutsch/k2-buchstaben.json",
+  "inhalte/deutsch/k2-gross.json",
+  "inhalte/deutsch/k2-lernwoerter.json",
+  "inhalte/deutsch/k2-lesen.json",
+  "inhalte/deutsch/k2-nomen.json",
+  "inhalte/deutsch/k2-rs-endungen.json",
+  "inhalte/deutsch/k2-rs-mitlaute.json",
+  "inhalte/deutsch/k2-rs-verlaengern.json",
+  "inhalte/deutsch/k2-saetze.json",
+  "inhalte/deutsch/k2-silben.json",
+  "inhalte/deutsch/k2-verben.json",
+  "inhalte/deutsch/k2-woerter.json",
+  "inhalte/hsu/k2-bauernhof.json",
+  "inhalte/hsu/k2-berufe.json",
+  "inhalte/hsu/k2-feuer.json",
+  "inhalte/hsu/k2-fruehblueher.json",
+  "inhalte/hsu/k2-muell.json",
+  "inhalte/hsu/k2-schulweg.json",
+  "inhalte/hsu/k2-tiere-winter.json",
+  "inhalte/hsu/k2-wasser-luft.json",
+  "inhalte/hsu/k2-wetter.json",
+  "inhalte/hsu/k2-zaehne.json",
+  "inhalte/hsu/k2-zeit.json",
+  "inhalte/hsu/k2-zusammen.json",
+  "inhalte/mathe/k2-1x1-kern.json",
+  "inhalte/mathe/k2-1x1-reihen.json",
+  "inhalte/mathe/k2-daten.json",
+  "inhalte/mathe/k2-formen.json",
+  "inhalte/mathe/k2-geld.json",
+  "inhalte/mathe/k2-laengen.json",
+  "inhalte/mathe/k2-mal.json",
+  "inhalte/mathe/k2-raetsel.json",
+  "inhalte/mathe/k2-rechnen100a.json",
+  "inhalte/mathe/k2-rechnen100b.json",
+  "inhalte/mathe/k2-sach.json",
+  "inhalte/mathe/k2-teilen.json",
+  "inhalte/mathe/k2-uhr.json",
+  "inhalte/mathe/k2-verdoppeln.json",
+  "inhalte/mathe/k2-wdh20.json",
+  "inhalte/mathe/k2-zahlen100.json",
   "inhalte/deutsch/k3-dehnungs-h.json",
   "inhalte/deutsch/k3-lernwoerter2.json",
   "inhalte/deutsch/k3-probe-wiederholen.json",
@@ -646,8 +691,57 @@ const FILES = [
   "inhalte/wissen-hsu.json"
 ];
 
+// Prüfsummen aus sw-hashes.js (Datei → Inhalt). Fehlt eine, wird die Datei immer neu geladen.
+// Passt sw-hashes.js nicht zur VERSION (Skript vergessen), wird zur Sicherheit alles neu geladen.
+const HASHES = self.HASHES_VERSION === VERSION ? self.HASHES || {} : {};
+const META = "__hashes";
+
+// Update: unveränderte Dateien aus dem alten Speicher übernehmen, nur Geändertes laden (8 gleichzeitig)
+async function fill() {
+  const keys = (await caches.keys()).filter((k) => k !== VERSION && k.startsWith("learnino-"));
+  let old = null;
+  let oldHashes = {};
+  for (const k of keys.reverse()) {
+    const c = await caches.open(k);
+    const m = await c.match(META);
+    if (m) {
+      old = c;
+      oldHashes = await m.json().catch(() => ({}));
+      break;
+    }
+  }
+  const cache = await caches.open(VERSION);
+  const done = (await cache.match(META)) ? await (await cache.match(META)).json().catch(() => ({})) : {};
+  const got = {};
+  const queue = FILES.slice();
+  async function worker() {
+    while (queue.length) {
+      const f = queue.shift();
+      const h = HASHES[f];
+      if (h && done[f] === h && (await cache.match(f))) {
+        got[f] = h;
+        continue;
+      }
+      if (h && old && oldHashes[f] === h) {
+        const hit = await old.match(f);
+        if (hit) {
+          await cache.put(f, hit);
+          got[f] = h;
+          continue;
+        }
+      }
+      const res = await fetch(new Request(f, { cache: "reload" }));
+      if (!res.ok) throw new Error(f + ": " + res.status);
+      await cache.put(f, res);
+      if (h) got[f] = h;
+    }
+  }
+  await Promise.all(Array.from({ length: 8 }, worker));
+  await cache.put(META, new Response(JSON.stringify(got), { headers: { "Content-Type": "application/json" } }));
+}
+
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
+  e.waitUntil(fill().then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (e) => {
@@ -656,25 +750,27 @@ self.addEventListener("activate", (e) => {
   );
 });
 
-// Erst aus dem Speicher, im Hintergrund aktualisieren
+// Aus dem Offline-Speicher antworten. Neue Inhalte kommen über ein Update (neue VERSION),
+// nicht bei jedem Start, sonst würde jede Datei bei jedem Öffnen noch einmal geladen.
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
   // Online-Speicher (Supabase) und andere fremde Adressen nie zwischenspeichern
   if (new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then((hit) => {
-      // Am Browser-Zwischenspeicher vorbei, damit Updates sofort ankommen
-      const same = new URL(e.request.url).origin === location.origin;
-      const net = fetch(same ? new Request(e.request.url, { cache: "no-cache" }) : e.request)
-        .then((res) => {
-          if (res.status === 200 && same) {
-            const copy = res.clone();
-            caches.open(VERSION).then((c) => c.put(e.request, copy));
-          }
-          return res;
-        })
-        .catch(() => hit);
-      return hit || net;
-    })
+    caches.match(e.request, { ignoreSearch: true, cacheName: VERSION }).then(
+      (hit) =>
+        hit ||
+        caches.match(e.request, { ignoreSearch: true }).then(
+          (any) =>
+            any ||
+            fetch(new Request(e.request.url, { cache: "no-cache" })).then((res) => {
+              if (res.status === 200) {
+                const copy = res.clone();
+                caches.open(VERSION).then((c) => c.put(e.request, copy));
+              }
+              return res;
+            })
+        )
+    )
   );
 });

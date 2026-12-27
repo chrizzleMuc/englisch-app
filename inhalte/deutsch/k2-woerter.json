@@ -1,0 +1,703 @@
+{
+ "id": "d2-woerter",
+ "type": "schule",
+ "title_de": "Wörter bauen",
+ "image": "🧩",
+ "color": "#2a9d8f",
+ "lessons": [
+  {
+   "title": "Zusammengesetzte Nomen",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-haustuer",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Haus + Tür",
+     "options": [
+      "Haustür",
+      "haustür",
+      "Türhaus"
+     ],
+     "answer": "Haustür",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-schneemann",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Schnee + Mann",
+     "options": [
+      "Schneemann",
+      "schneemann",
+      "Mannschnee"
+     ],
+     "answer": "Schneemann",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-apfelbaum",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Apfel + Baum",
+     "options": [
+      "Apfelbaum",
+      "Baumapfel",
+      "apfelbaum"
+     ],
+     "answer": "Apfelbaum",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-fussball",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Fuß + Ball",
+     "options": [
+      "fußball",
+      "Fußball",
+      "Ballfuß"
+     ],
+     "answer": "Fußball",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-handschuh",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Hand + Schuh",
+     "options": [
+      "Schuhhand",
+      "handschuh",
+      "Handschuh"
+     ],
+     "answer": "Handschuh",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-sonnenblume",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Sonne + Blume",
+     "options": [
+      "sonnenblume",
+      "Sonnenblume",
+      "Blumesonne"
+     ],
+     "answer": "Sonnenblume",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-schultasche",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Schul + Tasche",
+     "options": [
+      "Tascheschul",
+      "Schultasche",
+      "schultasche"
+     ],
+     "answer": "Schultasche",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-zahnbuerste",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Zahn + Bürste",
+     "options": [
+      "Bürstezahn",
+      "Zahnbürste",
+      "zahnbürste"
+     ],
+     "answer": "Zahnbürste",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-regenschirm",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Regen + Schirm",
+     "options": [
+      "Regenschirm",
+      "regenschirm",
+      "Schirmregen"
+     ],
+     "answer": "Regenschirm",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-feuerwehr",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Feuer + Wehr",
+     "options": [
+      "Feuerwehr",
+      "Wehrfeuer",
+      "feuerwehr"
+     ],
+     "answer": "Feuerwehr",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-kindergarten",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Kinder + Garten",
+     "options": [
+      "Kindergarten",
+      "kindergarten",
+      "Gartenkinder"
+     ],
+     "answer": "Kindergarten",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-baumhaus",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Baum + Haus",
+     "options": [
+      "Hausbaum",
+      "Baumhaus",
+      "baumhaus"
+     ],
+     "answer": "Baumhaus",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-vogelnest",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Vogel + Nest",
+     "options": [
+      "Nestvogel",
+      "vogelnest",
+      "Vogelnest"
+     ],
+     "answer": "Vogelnest",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-zus-blumentopf",
+     "task": "Bau ein neues Wort zusammen!",
+     "prompt": "Blumen + Topf",
+     "options": [
+      "blumentopf",
+      "Topfblumen",
+      "Blumentopf"
+     ],
+     "answer": "Blumentopf",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Der Artikel",
+   "icon": "🟡",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-die-haustuer",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Haustür",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "die Haustür"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-schneemann",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Schneemann",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Schneemann"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-apfelbaum",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Apfelbaum",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Apfelbaum"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-fussball",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Fußball",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Fußball"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-handschuh",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Handschuh",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Handschuh"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-die-sonnenblume",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Sonnenblume",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "die Sonnenblume"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-die-schultasche",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Schultasche",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "die Schultasche"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-die-zahnbuerste",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Zahnbürste",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "die Zahnbürste"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-regenschirm",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Regenschirm",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Regenschirm"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-die-feuerwehr",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Feuerwehr",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "die Feuerwehr"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-kindergarten",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Kindergarten",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Kindergarten"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-das-baumhaus",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Baumhaus",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "das Baumhaus"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-das-vogelnest",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Vogelnest",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "das Vogelnest"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-art-der-blumentopf",
+     "task": "Welcher Artikel passt? Das letzte Wort bestimmt den Artikel.",
+     "prompt": "_ Blumentopf",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "der Blumentopf"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Wortfamilien",
+   "icon": "👨‍👩‍👧",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-spielen",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "spielen",
+     "options": [
+      "Spiegel",
+      "Spinne",
+      "Spielplatz"
+     ],
+     "answer": "Spielplatz",
+     "bigOptions": true,
+     "explain": "Spielplatz gehört zu spielen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-fahren",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "fahren",
+     "options": [
+      "Fahrrad",
+      "Feder",
+      "Farbe"
+     ],
+     "answer": "Fahrrad",
+     "bigOptions": true,
+     "explain": "Fahrrad gehört zu fahren."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-backen",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "backen",
+     "options": [
+      "Bagger",
+      "Bäcker",
+      "Becher"
+     ],
+     "answer": "Bäcker",
+     "bigOptions": true,
+     "explain": "Bäcker gehört zu backen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-malen",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "malen",
+     "options": [
+      "Mantel",
+      "Mehl",
+      "Malstift"
+     ],
+     "answer": "Malstift",
+     "bigOptions": true,
+     "explain": "Malstift gehört zu malen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-lesen",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "lesen",
+     "options": [
+      "Lesebuch",
+      "Lehrer",
+      "Leiter"
+     ],
+     "answer": "Lesebuch",
+     "bigOptions": true,
+     "explain": "Lesebuch gehört zu lesen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-schwimmen",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "schwimmen",
+     "options": [
+      "Schwein",
+      "Schwan",
+      "Schwimmbad"
+     ],
+     "answer": "Schwimmbad",
+     "bigOptions": true,
+     "explain": "Schwimmbad gehört zu schwimmen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-schule",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "Schule",
+     "options": [
+      "Schaukel",
+      "Schüler",
+      "Schuh"
+     ],
+     "answer": "Schüler",
+     "bigOptions": true,
+     "explain": "Schüler gehört zu Schule."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-hund",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "Hund",
+     "options": [
+      "Hummel",
+      "Hunger",
+      "Hundehütte"
+     ],
+     "answer": "Hundehütte",
+     "bigOptions": true,
+     "explain": "Hundehütte gehört zu Hund."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-sonne",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "Sonne",
+     "options": [
+      "Sommer",
+      "Sohn",
+      "sonnig"
+     ],
+     "answer": "sonnig",
+     "bigOptions": true,
+     "explain": "sonnig gehört zu Sonne."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-wf-wasser",
+     "task": "Welches Wort gehört zur Wortfamilie?",
+     "prompt": "Wasser",
+     "options": [
+      "wässrig",
+      "Wagen",
+      "warten"
+     ],
+     "answer": "wässrig",
+     "bigOptions": true,
+     "explain": "wässrig gehört zu Wasser."
+    }
+   ]
+  },
+  {
+   "title": "Reimwörter",
+   "icon": "🎵",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-haus",
+     "task": "Was reimt sich?",
+     "prompt": "Haus",
+     "options": [
+      "Maus",
+      "Hund",
+      "Hut"
+     ],
+     "answer": "Maus",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-kanne",
+     "task": "Was reimt sich?",
+     "prompt": "Kanne",
+     "options": [
+      "Tanne",
+      "Kuh",
+      "Kamm"
+     ],
+     "answer": "Tanne",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-bett",
+     "task": "Was reimt sich?",
+     "prompt": "Bett",
+     "options": [
+      "Ball",
+      "nett",
+      "Bus"
+     ],
+     "answer": "nett",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-hose",
+     "task": "Was reimt sich?",
+     "prompt": "Hose",
+     "options": [
+      "Hase",
+      "Hand",
+      "Dose"
+     ],
+     "answer": "Dose",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-nacht",
+     "task": "Was reimt sich?",
+     "prompt": "Nacht",
+     "options": [
+      "nass",
+      "Nase",
+      "lacht"
+     ],
+     "answer": "lacht",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-stein",
+     "task": "Was reimt sich?",
+     "prompt": "Stein",
+     "options": [
+      "Stern",
+      "Bein",
+      "Stuhl"
+     ],
+     "answer": "Bein",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-wand",
+     "task": "Was reimt sich?",
+     "prompt": "Wand",
+     "options": [
+      "Wind",
+      "Hand",
+      "Wurm"
+     ],
+     "answer": "Hand",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-topf",
+     "task": "Was reimt sich?",
+     "prompt": "Topf",
+     "options": [
+      "Tisch",
+      "Tor",
+      "Kopf"
+     ],
+     "answer": "Kopf",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-rabe",
+     "task": "Was reimt sich?",
+     "prompt": "Rabe",
+     "options": [
+      "Rose",
+      "Rad",
+      "habe"
+     ],
+     "answer": "habe",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-wb-reim-kuchen",
+     "task": "Was reimt sich?",
+     "prompt": "Kuchen",
+     "options": [
+      "Kinder",
+      "suchen",
+      "Kerze"
+     ],
+     "answer": "suchen",
+     "bigOptions": true
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

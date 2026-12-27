@@ -1,0 +1,1225 @@
+{
+ "id": "m2-rechnen100b",
+ "type": "schule",
+ "title_de": "Rechnen bis 100 mit Zehnerübergang",
+ "image": "🚀",
+ "color": "#e5484d",
+ "lessons": [
+  {
+   "title": "Bis zum Zehner",
+   "icon": "🎯",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-82",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "82 + ☐ = 90",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-30",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "30 + ☐ = 40",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-25",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "25 + ☐ = 30",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-74",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "74 + ☐ = 80",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-38",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "38 + ☐ = 40",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-86",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "86 + ☐ = 90",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-88",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "88 + ☐ = 90",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-26",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "26 + ☐ = 30",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-65",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "65 + ☐ = 70",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-41",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "41 + ☐ = 50",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-35",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "35 + ☐ = 40",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-42",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "42 + ☐ = 50",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-37",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "37 + ☐ = 40",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-58",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "58 + ☐ = 60",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-80",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "80 + ☐ = 90",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-73",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "73 + ☐ = 80",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-53",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "53 + ☐ = 60",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-52",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "52 + ☐ = 60",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-23",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "23 + ☐ = 30",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-voll-57",
+     "task": "Ergänze bis zum nächsten Zehner.",
+     "prompt": "57 + ☐ = 60",
+     "answer": "3",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Plus über den Zehner",
+   "icon": "🚀",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-78p7",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "78 + 7",
+      "78 + [2] = [80]",
+      "[80] + [5] = [85]"
+     ],
+     "prompt": "78 + 7",
+     "answer": "78 + 7 = 85"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-64p8",
+     "task": "Rechne über den Zehner.",
+     "prompt": "64 + 8 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-46p4",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "46 + 4",
+      "46 + [4] = [50]",
+      "[50] + [0] = [50]"
+     ],
+     "prompt": "46 + 4",
+     "answer": "46 + 4 = 50"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-41p9",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "41 + 9",
+      "41 + [9] = [50]",
+      "[50] + [0] = [50]"
+     ],
+     "prompt": "41 + 9",
+     "answer": "41 + 9 = 50"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-73p9",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "73 + 9",
+      "73 + [7] = [80]",
+      "[80] + [2] = [82]"
+     ],
+     "prompt": "73 + 9",
+     "answer": "73 + 9 = 82"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-16p6",
+     "task": "Rechne über den Zehner.",
+     "prompt": "16 + 6 =",
+     "answer": "22",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-29p5",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "29 + 5",
+      "29 + [1] = [30]",
+      "[30] + [4] = [34]"
+     ],
+     "prompt": "29 + 5",
+     "answer": "29 + 5 = 34"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-18p5",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "18 + 5",
+      "18 + [2] = [20]",
+      "[20] + [3] = [23]"
+     ],
+     "prompt": "18 + 5",
+     "answer": "18 + 5 = 23"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-69p8",
+     "task": "Rechne über den Zehner.",
+     "prompt": "69 + 8 =",
+     "answer": "77",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-25p6",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "25 + 6",
+      "25 + [5] = [30]",
+      "[30] + [1] = [31]"
+     ],
+     "prompt": "25 + 6",
+     "answer": "25 + 6 = 31"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-67p5",
+     "task": "Rechne über den Zehner.",
+     "prompt": "67 + 5 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-33p8",
+     "task": "Rechne über den Zehner.",
+     "prompt": "33 + 8 =",
+     "answer": "41",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-21p9",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "21 + 9",
+      "21 + [9] = [30]",
+      "[30] + [0] = [30]"
+     ],
+     "prompt": "21 + 9",
+     "answer": "21 + 9 = 30"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-43p8",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "43 + 8",
+      "43 + [7] = [50]",
+      "[50] + [1] = [51]"
+     ],
+     "prompt": "43 + 8",
+     "answer": "43 + 8 = 51"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-21p9",
+     "task": "Rechne über den Zehner.",
+     "prompt": "21 + 9 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-47p7",
+     "task": "Rechne über den Zehner.",
+     "prompt": "47 + 7 =",
+     "answer": "54",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-27p8",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "27 + 8",
+      "27 + [3] = [30]",
+      "[30] + [5] = [35]"
+     ],
+     "prompt": "27 + 8",
+     "answer": "27 + 8 = 35"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-79p4",
+     "task": "Rechne über den Zehner.",
+     "prompt": "79 + 4 =",
+     "answer": "83",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-86p7",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "86 + 7",
+      "86 + [4] = [90]",
+      "[90] + [3] = [93]"
+     ],
+     "prompt": "86 + 7",
+     "answer": "86 + 7 = 93"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-79p3",
+     "task": "Rechne in zwei Schritten: erst bis zum Zehner, dann weiter.",
+     "lines": [
+      "79 + 3",
+      "79 + [1] = [80]",
+      "[80] + [2] = [82]"
+     ],
+     "prompt": "79 + 3",
+     "answer": "79 + 3 = 82"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Minus über den Zehner",
+   "icon": "🛝",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-83m8",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "83 − 8",
+      "83 − [3] = [80]",
+      "[80] − [5] = [75]"
+     ],
+     "prompt": "83 − 8",
+     "answer": "83 − 8 = 75"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-41m7",
+     "task": "Rechne über den Zehner.",
+     "prompt": "41 − 7 =",
+     "answer": "34",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-61m8",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "61 − 8",
+      "61 − [1] = [60]",
+      "[60] − [7] = [53]"
+     ],
+     "prompt": "61 − 8",
+     "answer": "61 − 8 = 53"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-27m9",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "27 − 9",
+      "27 − [7] = [20]",
+      "[20] − [2] = [18]"
+     ],
+     "prompt": "27 − 9",
+     "answer": "27 − 9 = 18"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-82m4",
+     "task": "Rechne über den Zehner.",
+     "prompt": "82 − 4 =",
+     "answer": "78",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-91m2",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "91 − 2",
+      "91 − [1] = [90]",
+      "[90] − [1] = [89]"
+     ],
+     "prompt": "91 − 2",
+     "answer": "91 − 2 = 89"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-62m4",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "62 − 4",
+      "62 − [2] = [60]",
+      "[60] − [2] = [58]"
+     ],
+     "prompt": "62 − 4",
+     "answer": "62 − 4 = 58"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-65m8",
+     "task": "Rechne über den Zehner.",
+     "prompt": "65 − 8 =",
+     "answer": "57",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-35m6",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "35 − 6",
+      "35 − [5] = [30]",
+      "[30] − [1] = [29]"
+     ],
+     "prompt": "35 − 6",
+     "answer": "35 − 6 = 29"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-92m9",
+     "task": "Rechne über den Zehner.",
+     "prompt": "92 − 9 =",
+     "answer": "83",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-31m6",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "31 − 6",
+      "31 − [1] = [30]",
+      "[30] − [5] = [25]"
+     ],
+     "prompt": "31 − 6",
+     "answer": "31 − 6 = 25"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-81m7",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "81 − 7",
+      "81 − [1] = [80]",
+      "[80] − [6] = [74]"
+     ],
+     "prompt": "81 − 7",
+     "answer": "81 − 7 = 74"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-96m8",
+     "task": "Rechne über den Zehner.",
+     "prompt": "96 − 8 =",
+     "answer": "88",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-33m9",
+     "task": "Rechne über den Zehner.",
+     "prompt": "33 − 9 =",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-24m9",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "24 − 9",
+      "24 − [4] = [20]",
+      "[20] − [5] = [15]"
+     ],
+     "prompt": "24 − 9",
+     "answer": "24 − 9 = 15"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-48m9",
+     "task": "Rechne über den Zehner.",
+     "prompt": "48 − 9 =",
+     "answer": "39",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-26m9",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "26 − 9",
+      "26 − [6] = [20]",
+      "[20] − [3] = [17]"
+     ],
+     "prompt": "26 − 9",
+     "answer": "26 − 9 = 17"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-53m9",
+     "task": "Rechne über den Zehner.",
+     "prompt": "53 − 9 =",
+     "answer": "44",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-ef-45m8",
+     "task": "Rechne in zwei Schritten: erst zurück zum Zehner, dann weiter.",
+     "lines": [
+      "45 − 8",
+      "45 − [5] = [40]",
+      "[40] − [3] = [37]"
+     ],
+     "prompt": "45 − 8",
+     "answer": "45 − 8 = 37"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-e-81m2",
+     "task": "Rechne über den Zehner.",
+     "prompt": "81 − 2 =",
+     "answer": "79",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zweistellig plus",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-49p35",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "49 + 35",
+      "49 + 30 = [79]",
+      "[79] + 5 = [84]"
+     ],
+     "prompt": "49 + 35",
+     "answer": "49 + 35 = 84"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-27p16",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "27 + 16",
+      "27 + 10 = [37]",
+      "[37] + 6 = [43]"
+     ],
+     "prompt": "27 + 16",
+     "answer": "27 + 16 = 43"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-18p33",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "18 + 33 =",
+     "answer": "51",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-18p14",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "18 + 14",
+      "18 + 10 = [28]",
+      "[28] + 4 = [32]"
+     ],
+     "prompt": "18 + 14",
+     "answer": "18 + 14 = 32"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-46p29",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "46 + 29",
+      "46 + 20 = [66]",
+      "[66] + 9 = [75]"
+     ],
+     "prompt": "46 + 29",
+     "answer": "46 + 29 = 75"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-39p13",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "39 + 13 =",
+     "answer": "52",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-48p15",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "48 + 15",
+      "48 + 10 = [58]",
+      "[58] + 5 = [63]"
+     ],
+     "prompt": "48 + 15",
+     "answer": "48 + 15 = 63"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-57p33",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "57 + 33",
+      "57 + 30 = [87]",
+      "[87] + 3 = [90]"
+     ],
+     "prompt": "57 + 33",
+     "answer": "57 + 33 = 90"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-49p23",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "49 + 23",
+      "49 + 20 = [69]",
+      "[69] + 3 = [72]"
+     ],
+     "prompt": "49 + 23",
+     "answer": "49 + 23 = 72"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-39p34",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "39 + 34 =",
+     "answer": "73",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-68p23",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "68 + 23 =",
+     "answer": "91",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-18p39",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "18 + 39 =",
+     "answer": "57",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-15p29",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "15 + 29",
+      "15 + 20 = [35]",
+      "[35] + 9 = [44]"
+     ],
+     "prompt": "15 + 29",
+     "answer": "15 + 29 = 44"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-48p37",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "48 + 37",
+      "48 + 30 = [78]",
+      "[78] + 7 = [85]"
+     ],
+     "prompt": "48 + 37",
+     "answer": "48 + 37 = 85"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-68p28",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "68 + 28 =",
+     "answer": "96",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-22p39",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "22 + 39 =",
+     "answer": "61",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-67p26",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "67 + 26 =",
+     "answer": "93",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-46p36",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "46 + 36",
+      "46 + 30 = [76]",
+      "[76] + 6 = [82]"
+     ],
+     "prompt": "46 + 36",
+     "answer": "46 + 36 = 82"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-27p29",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "27 + 29 =",
+     "answer": "56",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-29p13",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "29 + 13",
+      "29 + 10 = [39]",
+      "[39] + 3 = [42]"
+     ],
+     "prompt": "29 + 13",
+     "answer": "29 + 13 = 42"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zweistellig minus",
+   "icon": "➖",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-45m18",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "45 − 18",
+      "45 − 10 = [35]",
+      "[35] − 8 = [27]"
+     ],
+     "prompt": "45 − 18",
+     "answer": "45 − 18 = 27"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-72m48",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "72 − 48",
+      "72 − 40 = [32]",
+      "[32] − 8 = [24]"
+     ],
+     "prompt": "72 − 48",
+     "answer": "72 − 48 = 24"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-62m36",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "62 − 36 =",
+     "answer": "26",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-54m37",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "54 − 37",
+      "54 − 30 = [24]",
+      "[24] − 7 = [17]"
+     ],
+     "prompt": "54 − 37",
+     "answer": "54 − 37 = 17"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-94m75",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "94 − 75 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-31m12",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "31 − 12",
+      "31 − 10 = [21]",
+      "[21] − 2 = [19]"
+     ],
+     "prompt": "31 − 12",
+     "answer": "31 − 12 = 19"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-40m24",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "40 − 24",
+      "40 − 20 = [20]",
+      "[20] − 4 = [16]"
+     ],
+     "prompt": "40 − 24",
+     "answer": "40 − 24 = 16"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-35m16",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "35 − 16 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-51m15",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "51 − 15 =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-91m77",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "91 − 77",
+      "91 − 70 = [21]",
+      "[21] − 7 = [14]"
+     ],
+     "prompt": "91 − 77",
+     "answer": "91 − 77 = 14"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-91m27",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "91 − 27 =",
+     "answer": "64",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-40m13",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "40 − 13",
+      "40 − 10 = [30]",
+      "[30] − 3 = [27]"
+     ],
+     "prompt": "40 − 13",
+     "answer": "40 − 13 = 27"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-70m54",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "70 − 54",
+      "70 − 50 = [20]",
+      "[20] − 4 = [16]"
+     ],
+     "prompt": "70 − 54",
+     "answer": "70 − 54 = 16"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-94m57",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "94 − 57",
+      "94 − 50 = [44]",
+      "[44] − 7 = [37]"
+     ],
+     "prompt": "94 − 57",
+     "answer": "94 − 57 = 37"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-54m35",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "54 − 35 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-43m27",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "43 − 27",
+      "43 − 20 = [23]",
+      "[23] − 7 = [16]"
+     ],
+     "prompt": "43 − 27",
+     "answer": "43 − 27 = 16"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-63m44",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "63 − 44 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-41m29",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "41 − 29",
+      "41 − 20 = [21]",
+      "[21] − 9 = [12]"
+     ],
+     "prompt": "41 − 29",
+     "answer": "41 − 29 = 12"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-zw-43m15",
+     "task": "Rechne. Zuerst die Zehner, dann die Einer.",
+     "prompt": "43 − 15 =",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100b-zwf-84m68",
+     "task": "Rechne in Schritten: zuerst die Zehner weg, dann die Einer.",
+     "lines": [
+      "84 − 68",
+      "84 − 60 = [24]",
+      "[24] − 8 = [16]"
+     ],
+     "prompt": "84 − 68",
+     "answer": "84 − 68 = 16"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ergänzen bis 100",
+   "icon": "❓",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-19-40",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "19 + ☐ = 40",
+     "answer": "21",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-45-90",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "45 + ☐ = 90",
+     "answer": "45",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-17-30",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "17 + ☐ = 30",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-74-90",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "74 + ☐ = 90",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-50-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "50 + ☐ = 100",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-54-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "54 + ☐ = 100",
+     "answer": "46",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-80-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "80 + ☐ = 100",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-13-50",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "13 + ☐ = 50",
+     "answer": "37",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-13-60",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "13 + ☐ = 60",
+     "answer": "47",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-17-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "17 + ☐ = 100",
+     "answer": "83",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-77-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "77 + ☐ = 100",
+     "answer": "23",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-83-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "83 + ☐ = 100",
+     "answer": "17",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-29-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "29 + ☐ = 100",
+     "answer": "71",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-69-80",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "69 + ☐ = 80",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-22-40",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "22 + ☐ = 40",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-59-100",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "59 + ☐ = 100",
+     "answer": "41",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-68-80",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "68 + ☐ = 80",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-31-60",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "31 + ☐ = 60",
+     "answer": "29",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-30-80",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "30 + ☐ = 80",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100b-erg-14-50",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "14 + ☐ = 50",
+     "answer": "36",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Gemischt",
+   "icon": "🔁",
+   "pick": "m2-r100b-",
+   "count": 12
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "m2-r100b-heft",
+     "task": "Rechne im Heft mit Rechenweg: 37 + 25, 48 + 36, 63 − 27, 82 − 45.",
+     "say": "Rechne im Heft mit Rechenweg: 37 + 25, 48 + 36, 63 − 27, 82 − 45.",
+     "show": [
+      "37 + 25",
+      "48 + 36",
+      "63 − 27",
+      "82 − 45"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 14
+  }
+ ]
+}

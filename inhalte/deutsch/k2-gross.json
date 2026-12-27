@@ -1,0 +1,269 @@
+{
+ "id": "d2-gross",
+ "type": "schule",
+ "title_de": "Großschreibung",
+ "image": "🔠",
+ "color": "#d9822b",
+ "lessons": [
+  {
+   "title": "Nomen schreibt man groß",
+   "icon": "🔠",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-0",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "der hund bellt.",
+     "options": [
+      "der",
+      "hund",
+      "bellt"
+     ],
+     "answer": "hund",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-1",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "die katze schläft.",
+     "options": [
+      "schläft",
+      "die",
+      "katze"
+     ],
+     "answer": "katze",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-2",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "ich esse einen apfel.",
+     "options": [
+      "apfel",
+      "esse",
+      "einen"
+     ],
+     "answer": "apfel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-3",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "wir gehen in die schule.",
+     "options": [
+      "gehen",
+      "in",
+      "schule"
+     ],
+     "answer": "schule",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-4",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "mama liest.",
+     "options": [
+      "liest",
+      "mama"
+     ],
+     "answer": "mama",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-5",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "das auto ist rot.",
+     "options": [
+      "auto",
+      "rot",
+      "das"
+     ],
+     "answer": "auto",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-6",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "lea spielt mit dem ball.",
+     "options": [
+      "mit",
+      "ball",
+      "spielt"
+     ],
+     "answer": "ball",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-7",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "der vogel singt laut.",
+     "options": [
+      "singt",
+      "laut",
+      "vogel"
+     ],
+     "answer": "vogel",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-8",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "im garten wächst eine blume.",
+     "options": [
+      "blume",
+      "eine",
+      "wächst"
+     ],
+     "answer": "blume",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-nom-9",
+     "task": "Welches Wort ist ein Nomen und wird großgeschrieben?",
+     "prompt": "opa trinkt kaffee.",
+     "options": [
+      "kaffee",
+      "trinkt"
+     ],
+     "answer": "kaffee",
+     "bigOptions": true
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Richtig geschrieben?",
+   "icon": "✅",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-0",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "der Hund spielt im Garten.",
+      "Der hund spielt im garten.",
+      "Der Hund spielt im Garten."
+     ],
+     "answer": "Der Hund spielt im Garten."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-1",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "Mia malt eine sonne.",
+      "mia malt eine Sonne.",
+      "Mia malt eine Sonne."
+     ],
+     "answer": "Mia malt eine Sonne."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-2",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "die Kinder lachen.",
+      "Die kinder lachen.",
+      "Die Kinder lachen."
+     ],
+     "answer": "Die Kinder lachen."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-3",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "Wir Essen pizza.",
+      "Wir essen Pizza.",
+      "wir essen Pizza."
+     ],
+     "answer": "Wir essen Pizza."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-4",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "opa hat einen Hut.",
+      "Opa hat einen hut.",
+      "Opa hat einen Hut."
+     ],
+     "answer": "Opa hat einen Hut."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-5",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "Am morgen scheint die sonne.",
+      "Am Morgen scheint die Sonne.",
+      "am Morgen scheint die Sonne."
+     ],
+     "answer": "Am Morgen scheint die Sonne."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-6",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "tim und Ben fahren Rad.",
+      "Tim und ben fahren rad.",
+      "Tim und Ben fahren Rad."
+     ],
+     "answer": "Tim und Ben fahren Rad."
+    },
+    {
+     "kind": "choice",
+     "id": "d2-gr-rs-7",
+     "task": "Welcher Satz ist richtig geschrieben? Achte auf den Satzanfang, Namen und Nomen.",
+     "prompt": "",
+     "options": [
+      "Die Katze fängt eine Maus.",
+      "Die Katze fängt eine maus.",
+      "die Katze fängt eine Maus."
+     ],
+     "answer": "Die Katze fängt eine Maus."
+    }
+   ]
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-gr-heft",
+     "task": "Schreib die Sätze richtig in dein Heft: der hund bellt. mia hat eine katze. wir spielen im garten.",
+     "say": "Schreib die Sätze richtig in dein Heft: der hund bellt. mia hat eine katze. wir spielen im garten.",
+     "show": [
+      "Der Hund bellt.",
+      "Mia hat eine Katze.",
+      "Wir spielen im Garten."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

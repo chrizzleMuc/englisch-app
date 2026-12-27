@@ -1,0 +1,933 @@
+{
+ "id": "m2-formen",
+ "type": "schule",
+ "title_de": "Formen und Körper",
+ "image": "🧊",
+ "color": "#c2417a",
+ "lessons": [
+  {
+   "title": "Körper erkennen",
+   "icon": "🧊",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-koern-wuerfel-0",
+     "task": "Wie heißt der Körper?",
+     "options": [
+      "Würfel",
+      "Quader",
+      "Kegel"
+     ],
+     "answer": "Würfel",
+     "vis": "koerper:wuerfel"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-koer-quader-1",
+     "task": "Tipp auf: Quader",
+     "options": [
+      "koerper:quader",
+      "koerper:kugel",
+      "koerper:wuerfel"
+     ],
+     "answer": "koerper:quader",
+     "visOptions": true,
+     "prompt": "Quader"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-koern-kugel-2",
+     "task": "Wie heißt der Körper?",
+     "options": [
+      "Kugel",
+      "Zylinder",
+      "Würfel"
+     ],
+     "answer": "Kugel",
+     "vis": "koerper:kugel"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-koer-zylinder-3",
+     "task": "Tipp auf: Zylinder",
+     "options": [
+      "koerper:zylinder",
+      "koerper:wuerfel",
+      "koerper:kegel"
+     ],
+     "answer": "koerper:zylinder",
+     "visOptions": true,
+     "prompt": "Zylinder"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-koern-kegel-4",
+     "task": "Wie heißt der Körper?",
+     "options": [
+      "Kegel",
+      "Kugel",
+      "Pyramide"
+     ],
+     "answer": "Kegel",
+     "vis": "koerper:kegel"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-koer-pyramide-5",
+     "task": "Tipp auf: Pyramide",
+     "options": [
+      "koerper:pyramide",
+      "koerper:kugel",
+      "koerper:quader"
+     ],
+     "answer": "koerper:pyramide",
+     "visOptions": true,
+     "prompt": "Pyramide"
+    }
+   ]
+  },
+  {
+   "title": "Körper im Alltag",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-all-0",
+     "task": "Welcher Körper ist das?",
+     "options": [
+      "Würfel",
+      "Kegel",
+      "Quader"
+     ],
+     "answer": "Würfel",
+     "pic": "🎲"
+    }
+   ]
+  },
+  {
+   "title": "Würfelgebäude",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,2,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "6",
+      "7"
+     ],
+     "answer": "6",
+     "vis": "bau:3,2,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,1,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "4",
+     "vis": "bau:2,1,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,3,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "6",
+     "vis": "bau:2,3,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,3;2,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "9",
+      "10"
+     ],
+     "answer": "8",
+     "vis": "bau:2,3;2,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,3;3,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "9",
+      "11",
+      "12"
+     ],
+     "answer": "11",
+     "vis": "bau:3,3;3,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,2;1,3",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "9",
+      "11",
+      "7"
+     ],
+     "answer": "9",
+     "vis": "bau:3,2;1,3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,3,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "10",
+      "6"
+     ],
+     "answer": "8",
+     "vis": "bau:3,3,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,1,3",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "9",
+      "5",
+      "7"
+     ],
+     "answer": "7",
+     "vis": "bau:3,1,3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,3,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "5",
+      "7"
+     ],
+     "answer": "7",
+     "vis": "bau:2,3,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,2,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "9",
+      "5",
+      "7"
+     ],
+     "answer": "7",
+     "vis": "bau:3,2,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,1;3,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "9",
+      "6"
+     ],
+     "answer": "8",
+     "vis": "bau:3,1;3,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "bau:3,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,3,3",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "9",
+      "10",
+      "11"
+     ],
+     "answer": "9",
+     "vis": "bau:3,3,3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,1,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "bau:2,1,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-1,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "bau:1,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-1,2,3",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "4",
+      "6",
+      "7"
+     ],
+     "answer": "6",
+     "vis": "bau:1,2,3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-2,2,1",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "bau:2,2,1",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-1,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "bau:1,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,3;2,2",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "10",
+      "11"
+     ],
+     "answer": "10",
+     "vis": "bau:3,3;2,2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-bau-3,3",
+     "task": "Würfelgebäude: Aus wie vielen Würfeln ist es gebaut?",
+     "options": [
+      "8",
+      "5",
+      "6"
+     ],
+     "answer": "6",
+     "vis": "bau:3,3",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Spiegeln",
+   "icon": "🦋",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-herz",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "vis": "sym:herz",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "herz"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-haus",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "vis": "sym:haus",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "haus"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-stern",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "vis": "sym:stern",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "stern"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-blatt",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "vis": "sym:blatt",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "blatt"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-schief",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "vis": "sym:schief",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "schief"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-welle",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "vis": "sym:welle",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "welle"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-fahne",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "vis": "sym:fahne",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "fahne"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-sym-stiefel",
+     "task": "Ist die Figur symmetrisch? Kann man sie in der Mitte falten, sodass beide Hälften genau aufeinander passen?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "vis": "sym:stiefel",
+     "picOptions": true,
+     "keepOrder": true,
+     "prompt": "stiefel"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Flächen",
+   "icon": "🔺",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-ddqqrk",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "0",
+      "1",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:dreieck,dreieck,quadrat,quadrat,rechteck,kreis",
+     "bigOptions": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-geo-ecken-dreieck",
+     "task": "Wie viele Ecken hat die Form?",
+     "prompt": "Dreieck",
+     "answer": "3",
+     "num": true,
+     "vis": "form:dreieck"
+    },
+    {
+     "kind": "type",
+     "id": "m2-geo-ecken-rechteck",
+     "task": "Wie viele Ecken hat die Form?",
+     "prompt": "Rechteck",
+     "answer": "4",
+     "num": true,
+     "vis": "form:rechteck"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-dkrdrk",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "formen:dreieck,kreis,rechteck,dreieck,rechteck,kreis",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-rrkqrr",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "0",
+      "1",
+      "2"
+     ],
+     "answer": "1",
+     "vis": "formen:rechteck,rechteck,kreis,quadrat,rechteck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-ddkqkd",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "formen:dreieck,dreieck,kreis,quadrat,kreis,dreieck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-rddrkq",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:rechteck,dreieck,dreieck,rechteck,kreis,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-rkkqqq",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "formen:rechteck,kreis,kreis,quadrat,quadrat,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-rkqrrr",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "0",
+      "1",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:rechteck,kreis,quadrat,rechteck,rechteck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-kkrkkq",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "0",
+      "1",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:kreis,kreis,rechteck,kreis,kreis,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-kkqrdr",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "formen:kreis,kreis,quadrat,rechteck,dreieck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-qkqddr",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "0",
+      "1",
+      "2"
+     ],
+     "answer": "1",
+     "vis": "formen:quadrat,kreis,quadrat,dreieck,dreieck,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-krdqdq",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "formen:kreis,rechteck,dreieck,quadrat,dreieck,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-qrkdkr",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "formen:quadrat,rechteck,kreis,dreieck,kreis,rechteck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-krdrqd",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:kreis,rechteck,dreieck,rechteck,quadrat,dreieck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-kdrkqq",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "formen:kreis,dreieck,rechteck,kreis,quadrat,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-ddkrkd",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "formen:dreieck,dreieck,kreis,rechteck,kreis,dreieck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-quadrat-rqddqq",
+     "task": "Wie viele Formen sind ein Quadrat?",
+     "options": [
+      "2",
+      "3",
+      "5"
+     ],
+     "answer": "3",
+     "vis": "formen:rechteck,quadrat,dreieck,dreieck,quadrat,quadrat",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-rddkrd",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:rechteck,dreieck,dreieck,kreis,rechteck,dreieck",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-fz-kreis-qkdqrr",
+     "task": "Wie viele Formen sind ein Kreis?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "1",
+     "vis": "formen:quadrat,kreis,dreieck,quadrat,rechteck,rechteck",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Muster fortsetzen",
+   "icon": "🧩",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-0",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🔴",
+      "🟦",
+      "🟨"
+     ],
+     "answer": "🟨",
+     "vis": "reihe:🔴🟦🟨🔴🟦🟨🔴🟦?",
+     "picOptions": true,
+     "prompt": "🔴🟦🟨🔴🟦🟨🔴🟦"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-1",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟦",
+      "🔴",
+      "⭐"
+     ],
+     "answer": "🔴",
+     "vis": "reihe:🟦🟦🔴🟦🟦🔴🟦🟦?",
+     "picOptions": true,
+     "prompt": "🟦🟦🔴🟦🟦🔴🟦🟦"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-2",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "⭐",
+      "🌙",
+      "🟦"
+     ],
+     "answer": "🌙",
+     "vis": "reihe:⭐🌙🌙⭐⭐🌙🌙⭐⭐🌙?",
+     "picOptions": true,
+     "prompt": "⭐🌙🌙⭐⭐🌙🌙⭐⭐🌙"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-3",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟩",
+      "🔴",
+      "🟨"
+     ],
+     "answer": "🔴",
+     "vis": "reihe:🟩🔴🔴🟨🟩🔴🔴🟨🟩🔴?",
+     "picOptions": true,
+     "prompt": "🟩🔴🔴🟨🟩🔴🔴🟨🟩🔴"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-4",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🍎",
+      "🍌",
+      "🍓"
+     ],
+     "answer": "🍓",
+     "vis": "reihe:🍎🍌🍓🍎🍌🍓🍎🍌?",
+     "picOptions": true,
+     "prompt": "🍎🍌🍓🍎🍌🍓🍎🍌"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-5",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟪",
+      "🟨",
+      "⭐"
+     ],
+     "answer": "🟨",
+     "vis": "reihe:🟪🟨🟪🟨🟪?",
+     "picOptions": true,
+     "prompt": "🟪🟨🟪🟨🟪"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-6",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🔴",
+      "🟦",
+      "🟨"
+     ],
+     "answer": "🟦",
+     "vis": "reihe:🔴🟦🟨🔴🟦🟨🔴?",
+     "picOptions": true,
+     "prompt": "🔴🟦🟨🔴🟦🟨🔴"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-8",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "⭐",
+      "🌙",
+      "🟦"
+     ],
+     "answer": "⭐",
+     "vis": "reihe:⭐🌙🌙⭐⭐🌙🌙⭐⭐🌙🌙?",
+     "picOptions": true,
+     "prompt": "⭐🌙🌙⭐⭐🌙🌙⭐⭐🌙🌙"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-9",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟩",
+      "🔴",
+      "🟨"
+     ],
+     "answer": "🟨",
+     "vis": "reihe:🟩🔴🔴🟨🟩🔴🔴🟨🟩🔴🔴?",
+     "picOptions": true,
+     "prompt": "🟩🔴🔴🟨🟩🔴🔴🟨🟩🔴🔴"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-10",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🍎",
+      "🍌",
+      "🍓"
+     ],
+     "answer": "🍎",
+     "vis": "reihe:🍎🍌🍓🍎🍌🍓?",
+     "picOptions": true,
+     "prompt": "🍎🍌🍓🍎🍌🍓"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-13",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟦",
+      "🔴",
+      "⭐"
+     ],
+     "answer": "🟦",
+     "vis": "reihe:🟦🟦🔴🟦🟦🔴?",
+     "picOptions": true,
+     "prompt": "🟦🟦🔴🟦🟦🔴"
+    },
+    {
+     "kind": "choice",
+     "id": "m2-geo-mus-15",
+     "task": "Was kommt als Nächstes?",
+     "options": [
+      "🟩",
+      "🔴",
+      "🟨"
+     ],
+     "answer": "🟩",
+     "vis": "reihe:🟩🔴🔴🟨🟩🔴🔴🟨?",
+     "picOptions": true,
+     "prompt": "🟩🔴🔴🟨🟩🔴🔴🟨"
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

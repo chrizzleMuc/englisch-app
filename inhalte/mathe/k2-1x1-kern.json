@@ -1,0 +1,893 @@
+{
+ "id": "m2-1x1-kern",
+ "type": "schule",
+ "title_de": "Einmaleins: 1, 2, 5, 10",
+ "image": "✖️",
+ "color": "#f2a33a",
+ "lessons": [
+  {
+   "title": "1er-Reihe",
+   "icon": "1️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-8",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "8 · 1 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-10",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "1 · 10 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-6",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "6 · 1 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-1",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "1 · 1 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-7",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "1 · 7 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-2",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "2 · 1 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-9",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "1 · 9 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-5",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "5 · 1 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-3",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "3 · 1 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-eins-4",
+     "task": "Rechne. Mal 1 bleibt gleich.",
+     "prompt": "1 · 4 =",
+     "answer": "4",
+     "num": true
+    }
+   ]
+  },
+  {
+   "title": "2er-Reihe",
+   "icon": "2️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-0",
+     "task": "Rechne.",
+     "prompt": "2 · 0 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-7",
+     "task": "Rechne.",
+     "prompt": "7 · 2 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 8",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-6",
+     "task": "Rechne.",
+     "prompt": "6 · 2 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 2",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-5",
+     "task": "Rechne.",
+     "prompt": "5 · 2 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 14",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-10",
+     "task": "Rechne.",
+     "prompt": "10 · 2 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 10",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-3",
+     "task": "Rechne.",
+     "prompt": "2 · 3 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-4",
+     "task": "Rechne.",
+     "prompt": "4 · 2 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-1",
+     "task": "Rechne.",
+     "prompt": "1 · 2 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 6",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-9",
+     "task": "Rechne.",
+     "prompt": "2 · 9 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 18",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-8",
+     "task": "Rechne.",
+     "prompt": "8 · 2 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 4",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 16",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 2 = 12",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-2-2",
+     "task": "Rechne.",
+     "prompt": "2 · 2 =",
+     "answer": "4",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "10er-Reihe",
+   "icon": "🔟",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-4",
+     "task": "Rechne.",
+     "prompt": "10 · 4 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 60",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-3",
+     "task": "Rechne.",
+     "prompt": "3 · 10 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-2",
+     "task": "Rechne.",
+     "prompt": "10 · 2 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-7",
+     "task": "Rechne.",
+     "prompt": "10 · 7 =",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 10",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-8",
+     "task": "Rechne.",
+     "prompt": "8 · 10 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 50",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-5",
+     "task": "Rechne.",
+     "prompt": "10 · 5 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-9",
+     "task": "Rechne.",
+     "prompt": "9 · 10 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 80",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-1",
+     "task": "Rechne.",
+     "prompt": "10 · 1 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-0",
+     "task": "Rechne.",
+     "prompt": "0 · 10 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-6",
+     "task": "Rechne.",
+     "prompt": "10 · 6 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-10",
+     "task": "Rechne.",
+     "prompt": "10 · 10 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 40",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 30",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 70",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 20",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-10-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 10 = 90",
+     "answer": "9",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "5er-Reihe",
+   "icon": "5️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-9",
+     "task": "Rechne.",
+     "prompt": "5 · 9 =",
+     "answer": "45",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-1",
+     "task": "Rechne.",
+     "prompt": "1 · 5 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 35",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-0",
+     "task": "Rechne.",
+     "prompt": "0 · 5 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-10",
+     "task": "Rechne.",
+     "prompt": "5 · 10 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 15",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-4",
+     "task": "Rechne.",
+     "prompt": "5 · 4 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-2",
+     "task": "Rechne.",
+     "prompt": "2 · 5 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 10",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-3",
+     "task": "Rechne.",
+     "prompt": "3 · 5 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-8",
+     "task": "Rechne.",
+     "prompt": "5 · 8 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 40",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 45",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-5",
+     "task": "Rechne.",
+     "prompt": "5 · 5 =",
+     "answer": "25",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 50",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 25",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-7",
+     "task": "Rechne.",
+     "prompt": "5 · 7 =",
+     "answer": "35",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 20",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-6",
+     "task": "Rechne.",
+     "prompt": "6 · 5 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1a-5-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 5 = 30",
+     "answer": "6",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Welche Reihe?",
+   "icon": "🤔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-10",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "101",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-10-1",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "10",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-4",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "41",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-10-10",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "100",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-5-8",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "41",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-10-6",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "60",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-3",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "31",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-10-2",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "20",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-5-3",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "16",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-2-3",
+     "task": "Gehört die Zahl zur 2er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "6",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-8",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "81",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-2-4",
+     "task": "Gehört die Zahl zur 2er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "8",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-7",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "71",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-2-10",
+     "task": "Gehört die Zahl zur 2er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "20",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-5-9",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "46",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-2-8",
+     "task": "Gehört die Zahl zur 2er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "16",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-5-6",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "31",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-5-5",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "25",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reiheN-10-1",
+     "task": "Gehört die Zahl zur 10er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "prompt": "11",
+     "picOptions": true,
+     "keepOrder": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-1x1a-reihe-5-8",
+     "task": "Gehört die Zahl zur 5er-Reihe?",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "prompt": "40",
+     "picOptions": true,
+     "keepOrder": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Gemischt",
+   "icon": "🔁",
+   "pick": "m2-1x1a-",
+   "count": 12
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "m2-1x1a-heft",
+     "task": "Schreib die 2er-, 5er- und 10er-Reihe in dein Heft: 1 · 2 = 2 bis 10 · 2 = 20.",
+     "say": "Schreib die 2er-, 5er- und 10er-Reihe in dein Heft: 1 · 2 = 2 bis 10 · 2 = 20.",
+     "show": [
+      "1 · 2 = 2",
+      "2 · 2 = 4",
+      "…",
+      "10 · 10 = 100"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 14
+  }
+ ]
+}

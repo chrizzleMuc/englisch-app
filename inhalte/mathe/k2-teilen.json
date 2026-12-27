@@ -1,0 +1,644 @@
+{
+ "id": "m2-teilen",
+ "type": "schule",
+ "title_de": "Teilen verstehen",
+ "image": "➗",
+ "color": "#2a9d8f",
+ "lessons": [
+  {
+   "title": "Aufteilen",
+   "icon": "📦",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-4-2",
+     "task": "Aufteilen: 4 Kekse kommen in Tüten zu je 2. Wie viele Tüten sind es?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "pack:4:2",
+     "prompt": "4 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-12-3",
+     "task": "Aufteilen: 12 Kekse kommen in Tüten zu je 3. Wie viele Tüten sind es?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "pack:12:3",
+     "prompt": "12 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-9-3",
+     "task": "Aufteilen: 9 Kekse kommen in Tüten zu je 3. Wie viele Tüten sind es?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "pack:9:3",
+     "prompt": "9 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-8-2",
+     "task": "Aufteilen: 8 Kekse kommen in Tüten zu je 2. Wie viele Tüten sind es?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "pack:8:2",
+     "prompt": "8 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-12-4",
+     "task": "Aufteilen: 12 Kekse kommen in Tüten zu je 4. Wie viele Tüten sind es?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "pack:12:4",
+     "prompt": "12 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-16-4",
+     "task": "Aufteilen: 16 Kekse kommen in Tüten zu je 4. Wie viele Tüten sind es?",
+     "options": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "4",
+     "vis": "pack:16:4",
+     "prompt": "16 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-10-5",
+     "task": "Aufteilen: 10 Kekse kommen in Tüten zu je 5. Wie viele Tüten sind es?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "pack:10:5",
+     "prompt": "10 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-15-5",
+     "task": "Aufteilen: 15 Kekse kommen in Tüten zu je 5. Wie viele Tüten sind es?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "pack:15:5",
+     "prompt": "15 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-15-3",
+     "task": "Aufteilen: 15 Kekse kommen in Tüten zu je 3. Wie viele Tüten sind es?",
+     "options": [
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "pack:15:3",
+     "prompt": "15 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-10-2",
+     "task": "Aufteilen: 10 Kekse kommen in Tüten zu je 2. Wie viele Tüten sind es?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "pack:10:2",
+     "prompt": "10 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-25-5",
+     "task": "Aufteilen: 25 Kekse kommen in Tüten zu je 5. Wie viele Tüten sind es?",
+     "options": [
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "5",
+     "vis": "pack:25:5",
+     "prompt": "25 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-8-4",
+     "task": "Aufteilen: 8 Kekse kommen in Tüten zu je 4. Wie viele Tüten sind es?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "pack:8:4",
+     "prompt": "8 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-20-4",
+     "task": "Aufteilen: 20 Kekse kommen in Tüten zu je 4. Wie viele Tüten sind es?",
+     "options": [
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "pack:20:4",
+     "prompt": "20 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-6-2",
+     "task": "Aufteilen: 6 Kekse kommen in Tüten zu je 2. Wie viele Tüten sind es?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "pack:6:2",
+     "prompt": "6 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-20-5",
+     "task": "Aufteilen: 20 Kekse kommen in Tüten zu je 5. Wie viele Tüten sind es?",
+     "options": [
+      "4",
+      "5",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "pack:20:5",
+     "prompt": "20 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-pack-6-3",
+     "task": "Aufteilen: 6 Kekse kommen in Tüten zu je 3. Wie viele Tüten sind es?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "pack:6:3",
+     "prompt": "6 : 3",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Verteilen",
+   "icon": "🍎",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-4-2",
+     "task": "Verteilen: 4 Äpfel werden gerecht an 2 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "1",
+      "2",
+      "3"
+     ],
+     "answer": "2",
+     "vis": "menge:🍎*4",
+     "prompt": "4 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-15-5",
+     "task": "Verteilen: 15 Äpfel werden gerecht an 5 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "menge:🍎*15",
+     "prompt": "15 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-8-4",
+     "task": "Verteilen: 8 Äpfel werden gerecht an 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "menge:🍎*8",
+     "prompt": "8 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-8-2",
+     "task": "Verteilen: 8 Äpfel werden gerecht an 2 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "menge:🍎*8",
+     "prompt": "8 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-16-4",
+     "task": "Verteilen: 16 Äpfel werden gerecht an 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "menge:🍎*16",
+     "prompt": "16 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-10-5",
+     "task": "Verteilen: 10 Äpfel werden gerecht an 5 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "1",
+      "2",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "menge:🍎*10",
+     "prompt": "10 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-6-3",
+     "task": "Verteilen: 6 Äpfel werden gerecht an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "2",
+     "vis": "menge:🍎*6",
+     "prompt": "6 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-9-3",
+     "task": "Verteilen: 9 Äpfel werden gerecht an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "menge:🍎*9",
+     "prompt": "9 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-25-5",
+     "task": "Verteilen: 25 Äpfel werden gerecht an 5 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "menge:🍎*25",
+     "prompt": "25 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-20-5",
+     "task": "Verteilen: 20 Äpfel werden gerecht an 5 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "menge:🍎*20",
+     "prompt": "20 : 5",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-12-4",
+     "task": "Verteilen: 12 Äpfel werden gerecht an 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "2",
+      "3",
+      "4"
+     ],
+     "answer": "3",
+     "vis": "menge:🍎*12",
+     "prompt": "12 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-6-2",
+     "task": "Verteilen: 6 Äpfel werden gerecht an 2 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "3",
+      "4",
+      "5"
+     ],
+     "answer": "3",
+     "vis": "menge:🍎*6",
+     "prompt": "6 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-10-2",
+     "task": "Verteilen: 10 Äpfel werden gerecht an 2 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "menge:🍎*10",
+     "prompt": "10 : 2",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-20-4",
+     "task": "Verteilen: 20 Äpfel werden gerecht an 4 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "4",
+      "5",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "menge:🍎*20",
+     "prompt": "20 : 4",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-15-3",
+     "task": "Verteilen: 15 Äpfel werden gerecht an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "5",
+      "6",
+      "7"
+     ],
+     "answer": "5",
+     "vis": "menge:🍎*15",
+     "prompt": "15 : 3",
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "m2-teil-vert-12-3",
+     "task": "Verteilen: 12 Äpfel werden gerecht an 3 Kinder verteilt. Wie viele bekommt jedes Kind?",
+     "options": [
+      "3",
+      "4",
+      "6"
+     ],
+     "answer": "4",
+     "vis": "menge:🍎*12",
+     "prompt": "12 : 3",
+     "bigOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Geteilt rechnen",
+   "icon": "➗",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-teil-o-20d2",
+     "task": "Rechne geteilt.",
+     "prompt": "20 : 2 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-4d2",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "2 · 2 = 4\n4 : 2 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-15d5",
+     "task": "Rechne geteilt.",
+     "prompt": "15 : 5 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-2d2",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "1 · 2 = 2\n2 : 2 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-6d2",
+     "task": "Rechne geteilt.",
+     "prompt": "6 : 2 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-30d3",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "10 · 3 = 30\n30 : 3 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-80d10",
+     "task": "Rechne geteilt.",
+     "prompt": "80 : 10 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-40d5",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "8 · 5 = 40\n40 : 5 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-8d2",
+     "task": "Rechne geteilt.",
+     "prompt": "8 : 2 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-24d3",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "8 · 3 = 24\n24 : 3 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-40d10",
+     "task": "Rechne geteilt.",
+     "prompt": "40 : 10 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-8d4",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "2 · 4 = 8\n8 : 4 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-32d4",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "8 · 4 = 32\n32 : 4 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-18d2",
+     "task": "Rechne geteilt.",
+     "prompt": "18 : 2 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-80d10",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "8 · 10 = 80\n80 : 10 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-27d3",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "9 · 3 = 27\n27 : 3 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-4d2",
+     "task": "Rechne geteilt.",
+     "prompt": "4 : 2 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-100d10",
+     "task": "Rechne geteilt. Denk an die Malaufgabe.",
+     "prompt": "10 · 10 = 100\n100 : 10 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-70d10",
+     "task": "Rechne geteilt.",
+     "prompt": "70 : 10 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-teil-o-36d4",
+     "task": "Rechne geteilt.",
+     "prompt": "36 : 4 =",
+     "answer": "9",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

@@ -20,6 +20,8 @@ html, body {
   color: var(--ink);
   user-select: none;
   -webkit-user-select: none;
+  /* Kein versehentliches Neuladen beim Herunterwischen */
+  overscroll-behavior-y: none;
 }
 
 input { user-select: text; -webkit-user-select: text; }
@@ -1170,3 +1172,6 @@ html:has(body.zz-theme), body.zz-theme {
 .zz-card .link-btn, .zz-undo { color: var(--brand); font-weight: 800; white-space: nowrap; }
 .zz [hidden] { display: none !important; }
 .zz .zz-line .zz-num { width: 80px; flex: none; }
+
+/* Längere Lesetexte (Deutsch 2. Klasse): gut lesbar, linksbündig */
+.long-card .prompt-text { font-size: clamp(20px, 4.6vw, 28px); line-height: 1.5; text-align: left; font-weight: 600; }

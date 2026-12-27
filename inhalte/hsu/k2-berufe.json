@@ -1,0 +1,205 @@
+{
+ "id": "h2-berufe",
+ "type": "schule",
+ "title_de": "Berufe und Werkzeuge",
+ "image": "🧑‍🏫",
+ "color": "#2a9d8f",
+ "lessons": [
+  {
+   "title": "Wer arbeitet wo?",
+   "icon": "🏫",
+   "tasks": [
+    {
+     "kind": "pairs",
+     "task": "Wer arbeitet wo?",
+     "review": "Wer arbeitet wo?",
+     "pairs": [
+      {
+       "id": "h2-berufe-ort-lehrerin",
+       "a": "Lehrerin",
+       "b": "Schule"
+      },
+      {
+       "id": "h2-berufe-ort-baecker",
+       "a": "Bäcker",
+       "b": "Backstube"
+      },
+      {
+       "id": "h2-berufe-ort-aerztin",
+       "a": "Ärztin",
+       "b": "Praxis"
+      },
+      {
+       "id": "h2-berufe-ort-bauer",
+       "a": "Bauer",
+       "b": "Bauernhof"
+      },
+      {
+       "id": "h2-berufe-ort-feuerwehrmann",
+       "a": "Feuerwehrmann",
+       "b": "Feuerwache"
+      }
+     ]
+    },
+    {
+     "kind": "pairs",
+     "task": "Was braucht wer?",
+     "review": "Was braucht wer?",
+     "pairs": [
+      {
+       "id": "h2-berufe-ding-friseurin",
+       "a": "Friseurin",
+       "b": "Schere"
+      },
+      {
+       "id": "h2-berufe-ding-koch",
+       "a": "Koch",
+       "b": "Kochtopf"
+      },
+      {
+       "id": "h2-berufe-ding-maler",
+       "a": "Maler",
+       "b": "Pinsel"
+      },
+      {
+       "id": "h2-berufe-ding-gaertnerin",
+       "a": "Gärtnerin",
+       "b": "Gießkanne"
+      },
+      {
+       "id": "h2-berufe-ding-zahnarzt",
+       "a": "Zahnarzt",
+       "b": "Bohrer"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-wer-bringt-briefe-und-pakete",
+     "task": "Wer bringt Briefe und Pakete?",
+     "prompt": "Wer bringt Briefe und Pakete?",
+     "options": [
+      "die Ärztin",
+      "die Postbotin",
+      "der Bäcker"
+     ],
+     "answer": "die Postbotin"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-wer-hilft-kranken-tieren",
+     "task": "Wer hilft kranken Tieren?",
+     "prompt": "Wer hilft kranken Tieren?",
+     "options": [
+      "die Tierärztin",
+      "die Lehrerin",
+      "der Koch"
+     ],
+     "answer": "die Tierärztin"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-wer-baut-haeuser",
+     "task": "Wer baut Häuser?",
+     "prompt": "Wer baut Häuser?",
+     "options": [
+      "die Maurerin",
+      "die Postbotin",
+      "der Friseur"
+     ],
+     "answer": "die Maurerin"
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Werkzeuge",
+   "icon": "✂️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-berufe-womit-schlaegt-man-einen-nag",
+     "task": "Womit schlägt man einen Nagel in die Wand?",
+     "prompt": "Womit schlägt man einen Nagel in die Wand?",
+     "options": [
+      "mit dem Hammer",
+      "mit der Schere",
+      "mit dem Pinsel"
+     ],
+     "answer": "mit dem Hammer"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-womit-schneidet-man-papier",
+     "task": "Womit schneidet man Papier?",
+     "prompt": "Womit schneidet man Papier?",
+     "options": [
+      "mit dem Löffel",
+      "mit der Schere",
+      "mit dem Hammer"
+     ],
+     "answer": "mit der Schere",
+     "pic": "✂️"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-womit-dreht-man-eine-schraub",
+     "task": "Womit dreht man eine Schraube hinein?",
+     "prompt": "Womit dreht man eine Schraube hinein?",
+     "options": [
+      "mit der Zange",
+      "mit dem Schraubenzieher",
+      "mit dem Lineal"
+     ],
+     "answer": "mit dem Schraubenzieher",
+     "pic": "🔩"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-womit-saegt-man-ein-brett-du",
+     "task": "Womit sägt man ein Brett durch?",
+     "prompt": "Womit sägt man ein Brett durch?",
+     "options": [
+      "mit der Säge",
+      "mit dem Pinsel",
+      "mit dem Kamm"
+     ],
+     "answer": "mit der Säge"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-womit-zieht-man-eine-gerade-",
+     "task": "Womit zieht man eine gerade Linie?",
+     "prompt": "Womit zieht man eine gerade Linie?",
+     "options": [
+      "mit dem Lineal",
+      "mit der Säge",
+      "mit dem Hammer"
+     ],
+     "answer": "mit dem Lineal",
+     "pic": "📏"
+    },
+    {
+     "kind": "choice",
+     "id": "h2-berufe-mit-werkzeug-arbeitet-man-vo",
+     "task": "Stimmt das? Mit Werkzeug arbeitet man vorsichtig und räumt es danach weg.",
+     "prompt": "Mit Werkzeug arbeitet man vorsichtig und räumt es danach weg.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 8
+  }
+ ]
+}

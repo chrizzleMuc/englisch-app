@@ -1,0 +1,683 @@
+{
+ "id": "m2-wdh20",
+ "type": "schule",
+ "title_de": "Fit aus Klasse 1",
+ "image": "🔁",
+ "color": "#2a9d8f",
+ "lessons": [
+  {
+   "title": "Plus und minus bis 20",
+   "icon": "🔁",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-wdh-p4-8",
+     "task": "Rechne.",
+     "prompt": "4 + 8 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m18-9",
+     "task": "Rechne minus.",
+     "prompt": "18 − 9 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p9-3",
+     "task": "Rechne.",
+     "prompt": "9 + 3 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p8-4",
+     "task": "Rechne.",
+     "prompt": "8 + 4 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m15-9",
+     "task": "Rechne minus.",
+     "prompt": "15 − 9 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m13-5",
+     "task": "Rechne minus.",
+     "prompt": "13 − 5 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p6-5",
+     "task": "Rechne.",
+     "prompt": "6 + 5 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m16-9",
+     "task": "Rechne minus.",
+     "prompt": "16 − 9 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p9-2",
+     "task": "Rechne.",
+     "prompt": "9 + 2 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p2-9",
+     "task": "Rechne.",
+     "prompt": "2 + 9 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m15-8",
+     "task": "Rechne minus.",
+     "prompt": "15 − 8 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p7-9",
+     "task": "Rechne.",
+     "prompt": "7 + 9 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p4-9",
+     "task": "Rechne.",
+     "prompt": "4 + 9 =",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m13-7",
+     "task": "Rechne minus.",
+     "prompt": "13 − 7 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p6-8",
+     "task": "Rechne.",
+     "prompt": "6 + 8 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p4-7",
+     "task": "Rechne.",
+     "prompt": "4 + 7 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m17-8",
+     "task": "Rechne minus.",
+     "prompt": "17 − 8 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p3-8",
+     "task": "Rechne.",
+     "prompt": "3 + 8 =",
+     "answer": "11",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-p3-9",
+     "task": "Rechne.",
+     "prompt": "3 + 9 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-m11-7",
+     "task": "Rechne minus.",
+     "prompt": "11 − 7 =",
+     "answer": "4",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Tausch- und Umkehraufgaben",
+   "icon": "↔️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-9-4",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "9 + 4 = 13\n13 − 4 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-6-7",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "6 + 7 = 13\n7 + 6 =",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-9-5",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "9 + 5 = 14\n14 − 5 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-4-8",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "4 + 8 = 12\n8 + 4 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-7-8",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "7 + 8 = 15\n15 − 8 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-6-3",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "6 + 3 = 9\n3 + 6 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-8-9",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "8 + 9 = 17\n17 − 9 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-4-3",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "4 + 3 = 7\n3 + 4 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-6-7",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "6 + 7 = 13\n13 − 7 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-7-6",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "7 + 6 = 13\n6 + 7 =",
+     "answer": "13",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-5-5",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "5 + 5 = 10\n10 − 5 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-3-4",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "3 + 4 = 7\n4 + 3 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-9-6",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "9 + 6 = 15\n15 − 6 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-5-4",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "5 + 4 = 9\n4 + 5 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-5-7",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "5 + 7 = 12\n12 − 7 =",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-3-3",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "3 + 3 = 6\n3 + 3 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-umk-3-3",
+     "task": "Umkehraufgabe: Rechne zurück.",
+     "prompt": "3 + 3 = 6\n6 − 3 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-8-9",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "8 + 9 = 17\n9 + 8 =",
+     "answer": "17",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-6-4",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "6 + 4 = 10\n4 + 6 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-tausch-6-5",
+     "task": "Tauschaufgabe: Die Zahlen tauschen den Platz.",
+     "prompt": "6 + 5 = 11\n5 + 6 =",
+     "answer": "11",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ergänzen bis 20",
+   "icon": "❓",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-6-13",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "6 + ☐ = 13",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-9-18",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 + ☐ = 18",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-7-14",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 + ☐ = 14",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-7-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 + ☐ = 12",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-9-17",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 + ☐ = 17",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-8-11",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "8 + ☐ = 11",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-7-13",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 + ☐ = 13",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-9-14",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 + ☐ = 14",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-8-17",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "8 + ☐ = 17",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-5-14",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "5 + ☐ = 14",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-7-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "7 + ☐ = 15",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-9-13",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 + ☐ = 13",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-8-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "8 + ☐ = 15",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-2-11",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "2 + ☐ = 11",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-6-11",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "6 + ☐ = 11",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-4-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "4 + ☐ = 12",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-6-14",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "6 + ☐ = 14",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-3-11",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "3 + ☐ = 11",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-9-15",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "9 + ☐ = 15",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-erg-8-12",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "8 + ☐ = 12",
+     "answer": "4",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Verdoppeln und halbieren",
+   "icon": "✖️",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-9",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 18 ist",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-10",
+     "task": "Verdopple.",
+     "prompt": "10 + 10 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-10",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 20 ist",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-3",
+     "task": "Verdopple.",
+     "prompt": "3 + 3 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-4",
+     "task": "Verdopple.",
+     "prompt": "4 + 4 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-4",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 8 ist",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-6",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 12 ist",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-7",
+     "task": "Verdopple.",
+     "prompt": "7 + 7 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-5",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 10 ist",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-6",
+     "task": "Verdopple.",
+     "prompt": "6 + 6 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-5",
+     "task": "Verdopple.",
+     "prompt": "5 + 5 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-7",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 14 ist",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-8",
+     "task": "Verdopple.",
+     "prompt": "8 + 8 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-1",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 2 ist",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-8",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 16 ist",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-9",
+     "task": "Verdopple.",
+     "prompt": "9 + 9 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-2",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 4 ist",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-2",
+     "task": "Verdopple.",
+     "prompt": "2 + 2 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-dop-1",
+     "task": "Verdopple.",
+     "prompt": "1 + 1 =",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-wdh-hal-3",
+     "task": "Halbiere. Was ist die Hälfte?",
+     "prompt": "Die Hälfte von 6 ist",
+     "answer": "3",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

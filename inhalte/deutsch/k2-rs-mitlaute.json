@@ -1,0 +1,780 @@
+{
+ "id": "d2-rs-mitlaute",
+ "type": "schule",
+ "title_de": "Rechtschreibung: ll, ie, ck, tz",
+ "image": "👯",
+ "color": "#0f9d76",
+ "lessons": [
+  {
+   "title": "Doppelte Mitlaute",
+   "icon": "👯",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-ball",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ba_",
+     "options": [
+      "l",
+      "ll"
+     ],
+     "answer": "ll",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "⚽",
+     "showText": true,
+     "explain": "Ball"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-sonne",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "So_e",
+     "options": [
+      "n",
+      "nn"
+     ],
+     "answer": "nn",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌞",
+     "showText": true,
+     "explain": "Sonne"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-tasse",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ta_e",
+     "options": [
+      "s",
+      "ss"
+     ],
+     "answer": "ss",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "☕",
+     "showText": true,
+     "explain": "Tasse"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-puppe",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Pu_e",
+     "options": [
+      "p",
+      "pp"
+     ],
+     "answer": "pp",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Puppe"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-teller",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Te_er",
+     "options": [
+      "l",
+      "ll"
+     ],
+     "answer": "ll",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍽️",
+     "showText": true,
+     "explain": "Teller"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-schiff",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Schi_",
+     "options": [
+      "f",
+      "ff"
+     ],
+     "answer": "ff",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "⛵",
+     "showText": true,
+     "explain": "Schiff"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-kamm",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ka_",
+     "options": [
+      "m",
+      "mm"
+     ],
+     "answer": "mm",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Kamm"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-tanne",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ta_e",
+     "options": [
+      "n",
+      "nn"
+     ],
+     "answer": "nn",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌲",
+     "showText": true,
+     "explain": "Tanne"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-wolle",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Wo_e",
+     "options": [
+      "l",
+      "ll"
+     ],
+     "answer": "ll",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🧶",
+     "showText": true,
+     "explain": "Wolle"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-brille",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Bri_e",
+     "options": [
+      "l",
+      "ll"
+     ],
+     "answer": "ll",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🕶️",
+     "showText": true,
+     "explain": "Brille"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-himmel",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Hi_el",
+     "options": [
+      "m",
+      "mm"
+     ],
+     "answer": "mm",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Himmel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-schluessel",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Schlü_el",
+     "options": [
+      "s",
+      "ss"
+     ],
+     "answer": "ss",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🔑",
+     "showText": true,
+     "explain": "Schlüssel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-hase",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ha_e",
+     "options": [
+      "s",
+      "ss"
+     ],
+     "answer": "s",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐰",
+     "showText": true,
+     "explain": "Hase"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-rose",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Ro_e",
+     "options": [
+      "s",
+      "ss"
+     ],
+     "answer": "s",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌹",
+     "showText": true,
+     "explain": "Rose"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-nudel",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "Nu_el",
+     "options": [
+      "d",
+      "dd"
+     ],
+     "answer": "d",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍝",
+     "showText": true,
+     "explain": "Nudel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-dm-igel",
+     "task": "Ein Mitlaut oder zwei? Kurzer Selbstlaut: oft doppelter Mitlaut.",
+     "prompt": "I_el",
+     "options": [
+      "g",
+      "gg"
+     ],
+     "answer": "g",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🦔",
+     "showText": true,
+     "explain": "Igel"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "i oder ie?",
+   "icon": "🐝",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-biene",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "B_ne",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐝",
+     "showText": true,
+     "explain": "Biene"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-brief",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "Br_f",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Brief"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-spiegel",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "Sp_gel",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Spiegel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-tier",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "T_r",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Tier"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-wiese",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "W_se",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Wiese"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-fliege",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "Fl_ge",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Fliege"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-ziege",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "Z_ge",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Ziege"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-stiefel",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "St_fel",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Stiefel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-fisch",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "F_sch",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐟",
+     "showText": true,
+     "explain": "Fisch"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-kind",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "K_nd",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Kind"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-tisch",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "T_sch",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Tisch"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-milch",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "M_lch",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🥛",
+     "showText": true,
+     "explain": "Milch"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-ring",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "R_ng",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "💍",
+     "showText": true,
+     "explain": "Ring"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-pilz",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "P_lz",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍄",
+     "showText": true,
+     "explain": "Pilz"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-kiste",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "K_ste",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "i",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Kiste"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ie-riese",
+     "task": "i oder ie? Langes i schreibt man meistens ie.",
+     "prompt": "R_se",
+     "options": [
+      "i",
+      "ie"
+     ],
+     "answer": "ie",
+     "keepOrder": true,
+     "bigOptions": true,
+     "showText": true,
+     "explain": "Riese"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "ck und tz",
+   "icon": "🐱",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-zucker",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Zu_er",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Zucker"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-socke",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "So_e",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Socke"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-jacke",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Ja_e",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Jacke"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-decke",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "De_e",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Decke"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-schnecke",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Schne_e",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Schnecke"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-baecker",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Bä_er",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "ck",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Bäcker"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-katze",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Ka_e",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Katze"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-muetze",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Mü_e",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Mütze"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-tatze",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Ta_e",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Tatze"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-spatz",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Spa_",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Spatz"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-pfuetze",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Pfü_e",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Pfütze"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-blitz",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Bli_",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "tz",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Blitz"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-haken",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Ha_en",
+     "options": [
+      "ck",
+      "k"
+     ],
+     "answer": "k",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Haken"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-kerze",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Ker_e",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "z",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Kerze"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-salz",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Sal_",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "z",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Salz"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-rs2-ck-pilz",
+     "task": "ck oder k? tz oder z? Nach kurzem Selbstlaut: ck und tz.",
+     "prompt": "Pil_",
+     "options": [
+      "tz",
+      "z"
+     ],
+     "answer": "z",
+     "keepOrder": true,
+     "bigOptions": true,
+     "explain": "Pilz"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-rs2-heft",
+     "task": "Schreib die Wörter in dein Heft und male den kurzen Selbstlaut rot an: Ball, Sonne, Tasse, Zucker, Katze. Den langen Selbstlaut grün: Biene, Tier, Wiese.",
+     "say": "Schreib die Wörter in dein Heft und male den kurzen Selbstlaut rot an: Ball, Sonne, Tasse, Zucker, Katze. Den langen Selbstlaut grün: Biene, Tier, Wiese.",
+     "show": [
+      "Ball",
+      "Sonne",
+      "Tasse",
+      "Zucker",
+      "Katze",
+      "Biene",
+      "Tier",
+      "Wiese"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

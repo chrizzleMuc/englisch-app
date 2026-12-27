@@ -1,0 +1,1060 @@
+{
+ "id": "m2-raetsel",
+ "type": "schule",
+ "title_de": "Rechenrätsel",
+ "image": "🧩",
+ "color": "#5b3fa6",
+ "lessons": [
+  {
+   "title": "Zahlenmauern",
+   "icon": "🧱",
+   "tasks": [
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-9-6-8-0",
+     "rows": [
+      [
+       "29"
+      ],
+      [
+       "?15",
+       "14"
+      ],
+      [
+       "9",
+       "?6",
+       "8"
+      ]
+     ],
+     "prompt": "Zahlenmauer 9 6 8",
+     "answer": "29 / 15 14 / 9 6 8",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-10-4-8-1",
+     "rows": [
+      [
+       "?26"
+      ],
+      [
+       "?14",
+       "?12"
+      ],
+      [
+       "10",
+       "4",
+       "8"
+      ]
+     ],
+     "prompt": "Zahlenmauer 10 4 8",
+     "answer": "26 / 14 12 / 10 4 8",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-13-3-15-0",
+     "rows": [
+      [
+       "34"
+      ],
+      [
+       "?16",
+       "18"
+      ],
+      [
+       "13",
+       "?3",
+       "15"
+      ]
+     ],
+     "prompt": "Zahlenmauer 13 3 15",
+     "answer": "34 / 16 18 / 13 3 15",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-9-5-7-1",
+     "rows": [
+      [
+       "?26"
+      ],
+      [
+       "?14",
+       "?12"
+      ],
+      [
+       "9",
+       "5",
+       "7"
+      ]
+     ],
+     "prompt": "Zahlenmauer 9 5 7",
+     "answer": "26 / 14 12 / 9 5 7",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-2-12-5-0",
+     "rows": [
+      [
+       "31"
+      ],
+      [
+       "?14",
+       "17"
+      ],
+      [
+       "2",
+       "?12",
+       "5"
+      ]
+     ],
+     "prompt": "Zahlenmauer 2 12 5",
+     "answer": "31 / 14 17 / 2 12 5",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-6-6-3-1",
+     "rows": [
+      [
+       "?21"
+      ],
+      [
+       "?12",
+       "?9"
+      ],
+      [
+       "6",
+       "6",
+       "3"
+      ]
+     ],
+     "prompt": "Zahlenmauer 6 6 3",
+     "answer": "21 / 12 9 / 6 6 3",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-6-12-4-0",
+     "rows": [
+      [
+       "34"
+      ],
+      [
+       "?18",
+       "16"
+      ],
+      [
+       "6",
+       "?12",
+       "4"
+      ]
+     ],
+     "prompt": "Zahlenmauer 6 12 4",
+     "answer": "34 / 18 16 / 6 12 4",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-8-5-11-1",
+     "rows": [
+      [
+       "?29"
+      ],
+      [
+       "?13",
+       "?16"
+      ],
+      [
+       "8",
+       "5",
+       "11"
+      ]
+     ],
+     "prompt": "Zahlenmauer 8 5 11",
+     "answer": "29 / 13 16 / 8 5 11",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-15-15-5-0",
+     "rows": [
+      [
+       "50"
+      ],
+      [
+       "?30",
+       "20"
+      ],
+      [
+       "15",
+       "?15",
+       "5"
+      ]
+     ],
+     "prompt": "Zahlenmauer 15 15 5",
+     "answer": "50 / 30 20 / 15 15 5",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-11-4-5-1",
+     "rows": [
+      [
+       "?24"
+      ],
+      [
+       "?15",
+       "?9"
+      ],
+      [
+       "11",
+       "4",
+       "5"
+      ]
+     ],
+     "prompt": "Zahlenmauer 11 4 5",
+     "answer": "24 / 15 9 / 11 4 5",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-13-13-8-0",
+     "rows": [
+      [
+       "47"
+      ],
+      [
+       "?26",
+       "21"
+      ],
+      [
+       "13",
+       "?13",
+       "8"
+      ]
+     ],
+     "prompt": "Zahlenmauer 13 13 8",
+     "answer": "47 / 26 21 / 13 13 8",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-13-6-6-1",
+     "rows": [
+      [
+       "?31"
+      ],
+      [
+       "?19",
+       "?12"
+      ],
+      [
+       "13",
+       "6",
+       "6"
+      ]
+     ],
+     "prompt": "Zahlenmauer 13 6 6",
+     "answer": "31 / 19 12 / 13 6 6",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-7-10-11-0",
+     "rows": [
+      [
+       "38"
+      ],
+      [
+       "?17",
+       "21"
+      ],
+      [
+       "7",
+       "?10",
+       "11"
+      ]
+     ],
+     "prompt": "Zahlenmauer 7 10 11",
+     "answer": "38 / 17 21 / 7 10 11",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-14-7-4-1",
+     "rows": [
+      [
+       "?32"
+      ],
+      [
+       "?21",
+       "?11"
+      ],
+      [
+       "14",
+       "7",
+       "4"
+      ]
+     ],
+     "prompt": "Zahlenmauer 14 7 4",
+     "answer": "32 / 21 11 / 14 7 4",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-11-3-5-0",
+     "rows": [
+      [
+       "22"
+      ],
+      [
+       "?14",
+       "8"
+      ],
+      [
+       "11",
+       "?3",
+       "5"
+      ]
+     ],
+     "prompt": "Zahlenmauer 11 3 5",
+     "answer": "22 / 14 8 / 11 3 5",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    },
+    {
+     "kind": "mauer",
+     "id": "m2-rr-mauer-3-7-9-1",
+     "rows": [
+      [
+       "?26"
+      ],
+      [
+       "?10",
+       "?16"
+      ],
+      [
+       "3",
+       "7",
+       "9"
+      ]
+     ],
+     "prompt": "Zahlenmauer 3 7 9",
+     "answer": "26 / 10 16 / 3 7 9",
+     "task": "Zahlenmauer: Zwei Steine nebeneinander ergeben zusammen den Stein darüber."
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Rechendreiecke",
+   "icon": "🔺",
+   "tasks": [
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-9-5-1",
+     "op": "+",
+     "inner": [
+      "9",
+      "5",
+      "1"
+     ],
+     "outer": [
+      "?14",
+      "?6",
+      "?10"
+     ],
+     "prompt": "Rechendreieck + (9, 5, 1)",
+     "answer": "9, 5, 1, 14, 6, 10"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-17-4-3",
+     "op": "+",
+     "inner": [
+      "17",
+      "4",
+      "3"
+     ],
+     "outer": [
+      "?21",
+      "?7",
+      "?20"
+     ],
+     "prompt": "Rechendreieck + (17, 4, 3)",
+     "answer": "17, 4, 3, 21, 7, 20"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-1-10-2",
+     "op": "+",
+     "inner": [
+      "1",
+      "10",
+      "2"
+     ],
+     "outer": [
+      "?11",
+      "?12",
+      "?3"
+     ],
+     "prompt": "Rechendreieck + (1, 10, 2)",
+     "answer": "1, 10, 2, 11, 12, 3"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-17-4-12",
+     "op": "+",
+     "inner": [
+      "17",
+      "4",
+      "12"
+     ],
+     "outer": [
+      "?21",
+      "?16",
+      "?29"
+     ],
+     "prompt": "Rechendreieck + (17, 4, 12)",
+     "answer": "17, 4, 12, 21, 16, 29"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-6-9-13",
+     "op": "+",
+     "inner": [
+      "6",
+      "9",
+      "13"
+     ],
+     "outer": [
+      "?15",
+      "?22",
+      "?19"
+     ],
+     "prompt": "Rechendreieck + (6, 9, 13)",
+     "answer": "6, 9, 13, 15, 22, 19"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-9-15-17",
+     "op": "+",
+     "inner": [
+      "9",
+      "15",
+      "17"
+     ],
+     "outer": [
+      "?24",
+      "?32",
+      "?26"
+     ],
+     "prompt": "Rechendreieck + (9, 15, 17)",
+     "answer": "9, 15, 17, 24, 32, 26"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-17-10-7",
+     "op": "+",
+     "inner": [
+      "17",
+      "10",
+      "7"
+     ],
+     "outer": [
+      "?27",
+      "?17",
+      "?24"
+     ],
+     "prompt": "Rechendreieck + (17, 10, 7)",
+     "answer": "17, 10, 7, 27, 17, 24"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-10-18-15",
+     "op": "+",
+     "inner": [
+      "10",
+      "18",
+      "15"
+     ],
+     "outer": [
+      "?28",
+      "?33",
+      "?25"
+     ],
+     "prompt": "Rechendreieck + (10, 18, 15)",
+     "answer": "10, 18, 15, 28, 33, 25"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-2-13-12",
+     "op": "+",
+     "inner": [
+      "2",
+      "13",
+      "12"
+     ],
+     "outer": [
+      "?15",
+      "?25",
+      "?14"
+     ],
+     "prompt": "Rechendreieck + (2, 13, 12)",
+     "answer": "2, 13, 12, 15, 25, 14"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-12-16-13",
+     "op": "+",
+     "inner": [
+      "12",
+      "16",
+      "13"
+     ],
+     "outer": [
+      "?28",
+      "?29",
+      "?25"
+     ],
+     "prompt": "Rechendreieck + (12, 16, 13)",
+     "answer": "12, 16, 13, 28, 29, 25"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-17-12-10",
+     "op": "+",
+     "inner": [
+      "17",
+      "12",
+      "10"
+     ],
+     "outer": [
+      "?29",
+      "?22",
+      "?27"
+     ],
+     "prompt": "Rechendreieck + (17, 12, 10)",
+     "answer": "17, 12, 10, 29, 22, 27"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-6-5-2",
+     "op": "+",
+     "inner": [
+      "6",
+      "5",
+      "2"
+     ],
+     "outer": [
+      "?11",
+      "?7",
+      "?8"
+     ],
+     "prompt": "Rechendreieck + (6, 5, 2)",
+     "answer": "6, 5, 2, 11, 7, 8"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-9-18-17",
+     "op": "+",
+     "inner": [
+      "9",
+      "18",
+      "17"
+     ],
+     "outer": [
+      "?27",
+      "?35",
+      "?26"
+     ],
+     "prompt": "Rechendreieck + (9, 18, 17)",
+     "answer": "9, 18, 17, 27, 35, 26"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-5-6-19",
+     "op": "+",
+     "inner": [
+      "5",
+      "6",
+      "19"
+     ],
+     "outer": [
+      "?11",
+      "?25",
+      "?24"
+     ],
+     "prompt": "Rechendreieck + (5, 6, 19)",
+     "answer": "5, 6, 19, 11, 25, 24"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-19-2-2",
+     "op": "+",
+     "inner": [
+      "19",
+      "2",
+      "2"
+     ],
+     "outer": [
+      "?21",
+      "?4",
+      "?21"
+     ],
+     "prompt": "Rechendreieck + (19, 2, 2)",
+     "answer": "19, 2, 2, 21, 4, 21"
+    },
+    {
+     "kind": "dreieck",
+     "id": "m2-rr-dr-15-8-4",
+     "op": "+",
+     "inner": [
+      "15",
+      "8",
+      "4"
+     ],
+     "outer": [
+      "?23",
+      "?12",
+      "?19"
+     ],
+     "prompt": "Rechendreieck + (15, 8, 4)",
+     "answer": "15, 8, 4, 23, 12, 19"
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Zahlenhäuser",
+   "icon": "🏠",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-90-0",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 90.",
+     "haus": "90",
+     "table": [
+      [
+       "26",
+       "?64"
+      ],
+      [
+       "34",
+       "?56"
+      ],
+      [
+       "64",
+       "?26"
+      ],
+      [
+       "?80",
+       "10"
+      ]
+     ],
+     "prompt": "Zahlenhaus 90",
+     "answer": "26 + 64, 34 + 56, 64 + 26, 80 + 10"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-12-1",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 12.",
+     "haus": "12",
+     "table": [
+      [
+       "2",
+       "?10"
+      ],
+      [
+       "?3",
+       "9"
+      ],
+      [
+       "?4",
+       "8"
+      ],
+      [
+       "?11",
+       "1"
+      ]
+     ],
+     "prompt": "Zahlenhaus 12",
+     "answer": "2 + 10, 3 + 9, 4 + 8, 11 + 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-50-2",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 50.",
+     "haus": "50",
+     "table": [
+      [
+       "1",
+       "?49"
+      ],
+      [
+       "?3",
+       "47"
+      ],
+      [
+       "?32",
+       "18"
+      ],
+      [
+       "?41",
+       "9"
+      ]
+     ],
+     "prompt": "Zahlenhaus 50",
+     "answer": "1 + 49, 3 + 47, 32 + 18, 41 + 9"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-15-3",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 15.",
+     "haus": "15",
+     "table": [
+      [
+       "?2",
+       "13"
+      ],
+      [
+       "?5",
+       "10"
+      ],
+      [
+       "8",
+       "?7"
+      ],
+      [
+       "?9",
+       "6"
+      ]
+     ],
+     "prompt": "Zahlenhaus 15",
+     "answer": "2 + 13, 5 + 10, 8 + 7, 9 + 6"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-20-4",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 20.",
+     "haus": "20",
+     "table": [
+      [
+       "?6",
+       "14"
+      ],
+      [
+       "?9",
+       "11"
+      ],
+      [
+       "?16",
+       "4"
+      ],
+      [
+       "17",
+       "?3"
+      ]
+     ],
+     "prompt": "Zahlenhaus 20",
+     "answer": "6 + 14, 9 + 11, 16 + 4, 17 + 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-18-5",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 18.",
+     "haus": "18",
+     "table": [
+      [
+       "2",
+       "?16"
+      ],
+      [
+       "4",
+       "?14"
+      ],
+      [
+       "?13",
+       "5"
+      ],
+      [
+       "?16",
+       "2"
+      ]
+     ],
+     "prompt": "Zahlenhaus 18",
+     "answer": "2 + 16, 4 + 14, 13 + 5, 16 + 2"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-13-7",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 13.",
+     "haus": "13",
+     "table": [
+      [
+       "1",
+       "?12"
+      ],
+      [
+       "?10",
+       "3"
+      ],
+      [
+       "11",
+       "?2"
+      ],
+      [
+       "12",
+       "?1"
+      ]
+     ],
+     "prompt": "Zahlenhaus 13",
+     "answer": "1 + 12, 10 + 3, 11 + 2, 12 + 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-100-8",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 100.",
+     "haus": "100",
+     "table": [
+      [
+       "45",
+       "?55"
+      ],
+      [
+       "?55",
+       "45"
+      ],
+      [
+       "56",
+       "?44"
+      ],
+      [
+       "90",
+       "?10"
+      ]
+     ],
+     "prompt": "Zahlenhaus 100",
+     "answer": "45 + 55, 55 + 45, 56 + 44, 90 + 10"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-10-11",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 10.",
+     "haus": "10",
+     "table": [
+      [
+       "?1",
+       "9"
+      ],
+      [
+       "4",
+       "?6"
+      ],
+      [
+       "5",
+       "?5"
+      ],
+      [
+       "7",
+       "?3"
+      ]
+     ],
+     "prompt": "Zahlenhaus 10",
+     "answer": "1 + 9, 4 + 6, 5 + 5, 7 + 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-17-15",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 17.",
+     "haus": "17",
+     "table": [
+      [
+       "2",
+       "?15"
+      ],
+      [
+       "8",
+       "?9"
+      ],
+      [
+       "?11",
+       "6"
+      ],
+      [
+       "14",
+       "?3"
+      ]
+     ],
+     "prompt": "Zahlenhaus 17",
+     "answer": "2 + 15, 8 + 9, 11 + 6, 14 + 3"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-70-20",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 70.",
+     "haus": "70",
+     "table": [
+      [
+       "?17",
+       "53"
+      ],
+      [
+       "?22",
+       "48"
+      ],
+      [
+       "?44",
+       "26"
+      ],
+      [
+       "?64",
+       "6"
+      ]
+     ],
+     "prompt": "Zahlenhaus 70",
+     "answer": "17 + 53, 22 + 48, 44 + 26, 64 + 6"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-14-21",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 14.",
+     "haus": "14",
+     "table": [
+      [
+       "1",
+       "?13"
+      ],
+      [
+       "5",
+       "?9"
+      ],
+      [
+       "?10",
+       "4"
+      ],
+      [
+       "12",
+       "?2"
+      ]
+     ],
+     "prompt": "Zahlenhaus 14",
+     "answer": "1 + 13, 5 + 9, 10 + 4, 12 + 2"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-80-22",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 80.",
+     "haus": "80",
+     "table": [
+      [
+       "?33",
+       "47"
+      ],
+      [
+       "?49",
+       "31"
+      ],
+      [
+       "54",
+       "?26"
+      ],
+      [
+       "?59",
+       "21"
+      ]
+     ],
+     "prompt": "Zahlenhaus 80",
+     "answer": "33 + 47, 49 + 31, 54 + 26, 59 + 21"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-40-24",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 40.",
+     "haus": "40",
+     "table": [
+      [
+       "18",
+       "?22"
+      ],
+      [
+       "22",
+       "?18"
+      ],
+      [
+       "25",
+       "?15"
+      ],
+      [
+       "36",
+       "?4"
+      ]
+     ],
+     "prompt": "Zahlenhaus 40",
+     "answer": "18 + 22, 22 + 18, 25 + 15, 36 + 4"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-11-25",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 11.",
+     "haus": "11",
+     "table": [
+      [
+       "1",
+       "?10"
+      ],
+      [
+       "3",
+       "?8"
+      ],
+      [
+       "5",
+       "?6"
+      ],
+      [
+       "10",
+       "?1"
+      ]
+     ],
+     "prompt": "Zahlenhaus 11",
+     "answer": "1 + 10, 3 + 8, 5 + 6, 10 + 1"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-rr-haus-30-28",
+     "task": "Zahlenhaus: In jedem Stockwerk sind es zusammen 30.",
+     "haus": "30",
+     "table": [
+      [
+       "?5",
+       "25"
+      ],
+      [
+       "6",
+       "?24"
+      ],
+      [
+       "21",
+       "?9"
+      ],
+      [
+       "24",
+       "?6"
+      ]
+     ],
+     "prompt": "Zahlenhaus 30",
+     "answer": "5 + 25, 6 + 24, 21 + 9, 24 + 6"
+    }
+   ],
+   "draw": 8
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 8
+  }
+ ]
+}

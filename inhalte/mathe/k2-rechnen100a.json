@@ -1,0 +1,942 @@
+{
+ "id": "m2-rechnen100a",
+ "type": "schule",
+ "title_de": "Rechnen bis 100 ohne Zehnerübergang",
+ "image": "➕",
+ "color": "#2f8fb0",
+ "lessons": [
+  {
+   "title": "Zehnerzahlen plus und minus",
+   "icon": "🔟",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-70m50",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "70 − 50 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-10p20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "10 + 20 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-40p20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "40 + 20 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-50m30",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "50 − 30 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-60m50",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "60 − 50 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-70m60",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "70 − 60 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-60p30",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "60 + 30 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-80m70",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "80 − 70 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-70p30",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "70 + 30 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-60m20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "60 − 20 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-10p70",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "10 + 70 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-80m40",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "80 − 40 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-30p30",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "30 + 30 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-90m60",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "90 − 60 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-90m80",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "90 − 80 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-70m20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "70 − 20 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-90m50",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "90 − 50 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-30m20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "30 − 20 =",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-80p20",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "80 + 20 =",
+     "answer": "100",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zz-70m10",
+     "task": "Rechne mit Zehnern. Die kleine Aufgabe hilft.",
+     "prompt": "70 − 10 =",
+     "answer": "60",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Einer dazu und weg",
+   "icon": "1️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-19m4",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "19 − 4 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-74p3",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "74 + 3 =",
+     "answer": "77",
+     "num": true,
+     "vis": "hze:74"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-78m6",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "78 − 6 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-86m4",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "86 − 4 =",
+     "answer": "82",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-53m3",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "53 − 3 =",
+     "answer": "50",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-12p7",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "12 + 7 =",
+     "answer": "19",
+     "num": true,
+     "vis": "hze:12"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-73m1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "73 − 1 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-60p1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "60 + 1 =",
+     "answer": "61",
+     "num": true,
+     "vis": "hze:60"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-86m1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "86 − 1 =",
+     "answer": "85",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-35p3",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "35 + 3 =",
+     "answer": "38",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-38m1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "38 − 1 =",
+     "answer": "37",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-30p7",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "30 + 7 =",
+     "answer": "37",
+     "num": true,
+     "vis": "hze:30"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-74m3",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "74 − 3 =",
+     "answer": "71",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-60p3",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "60 + 3 =",
+     "answer": "63",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-23m1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "23 − 1 =",
+     "answer": "22",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-66m1",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "66 − 1 =",
+     "answer": "65",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-62p2",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "62 + 2 =",
+     "answer": "64",
+     "num": true,
+     "vis": "hze:62"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-30p8",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "30 + 8 =",
+     "answer": "38",
+     "num": true,
+     "vis": "hze:30"
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-43p4",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "43 + 4 =",
+     "answer": "47",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-e-47m7",
+     "task": "Rechne. Nur die Einer ändern sich.",
+     "prompt": "47 − 7 =",
+     "answer": "40",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zehner dazu und weg",
+   "icon": "🔟",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-76m70",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "76 − 70 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-45p10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "45 + 10 =",
+     "answer": "55",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-69m30",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "69 − 30 =",
+     "answer": "39",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-31m10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "31 − 10 =",
+     "answer": "21",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-35p40",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "35 + 40 =",
+     "answer": "75",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-15p10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "15 + 10 =",
+     "answer": "25",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-49m20",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "49 − 20 =",
+     "answer": "29",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-30p10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "30 + 10 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-14m10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "14 − 10 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-15p20",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "15 + 20 =",
+     "answer": "35",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-84m80",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "84 − 80 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-38p60",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "38 + 60 =",
+     "answer": "98",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-60m40",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "60 − 40 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-45p30",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "45 + 30 =",
+     "answer": "75",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-73m20",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "73 − 20 =",
+     "answer": "53",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-86m70",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "86 − 70 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-29m10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "29 − 10 =",
+     "answer": "19",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-63p20",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "63 + 20 =",
+     "answer": "83",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-45p40",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "45 + 40 =",
+     "answer": "85",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-z-74m10",
+     "task": "Rechne. Nur die Zehner ändern sich.",
+     "prompt": "74 − 10 =",
+     "answer": "64",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Zweistellig plus und minus",
+   "icon": "➕",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-48m18",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "48 − 18 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-57m35",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "57 − 35 =",
+     "answer": "22",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-59m31",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "59 − 31 =",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-46p33",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "46 + 33 =",
+     "answer": "79",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-46m13",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "46 − 13 =",
+     "answer": "33",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-13p34",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "13 + 34 =",
+     "answer": "47",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-71m11",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "71 − 11 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-54p41",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "54 + 41 =",
+     "answer": "95",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-48m11",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "48 − 11 =",
+     "answer": "37",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-65m20",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "65 − 20 =",
+     "answer": "45",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-62p14",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "62 + 14 =",
+     "answer": "76",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-74m43",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "74 − 43 =",
+     "answer": "31",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-34p42",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "34 + 42 =",
+     "answer": "76",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-59m47",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "59 − 47 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-44p55",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "44 + 55 =",
+     "answer": "99",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-48p50",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "48 + 50 =",
+     "answer": "98",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-20p36",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "20 + 36 =",
+     "answer": "56",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-79m11",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "79 − 11 =",
+     "answer": "68",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-77m36",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "77 − 36 =",
+     "answer": "41",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-r100a-zw-14p30",
+     "task": "Rechne: erst die Zehner, dann die Einer.",
+     "prompt": "14 + 30 =",
+     "answer": "44",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Schritt für Schritt",
+   "icon": "👣",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-42p12",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "42 + 12",
+      "42 + 10 = [52]",
+      "[52] + 2 = [54]"
+     ],
+     "prompt": "42 + 12",
+     "answer": "42 + 12 = 54"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-63p13",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "63 + 13",
+      "63 + 10 = [73]",
+      "[73] + 3 = [76]"
+     ],
+     "prompt": "63 + 13",
+     "answer": "63 + 13 = 76"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-32p13",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "32 + 13",
+      "32 + 10 = [42]",
+      "[42] + 3 = [45]"
+     ],
+     "prompt": "32 + 13",
+     "answer": "32 + 13 = 45"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-71p16",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "71 + 16",
+      "71 + 10 = [81]",
+      "[81] + 6 = [87]"
+     ],
+     "prompt": "71 + 16",
+     "answer": "71 + 16 = 87"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-55p13",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "55 + 13",
+      "55 + 10 = [65]",
+      "[65] + 3 = [68]"
+     ],
+     "prompt": "55 + 13",
+     "answer": "55 + 13 = 68"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-70p19",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "70 + 19",
+      "70 + 10 = [80]",
+      "[80] + 9 = [89]"
+     ],
+     "prompt": "70 + 19",
+     "answer": "70 + 19 = 89"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-70p14",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "70 + 14",
+      "70 + 10 = [80]",
+      "[80] + 4 = [84]"
+     ],
+     "prompt": "70 + 14",
+     "answer": "70 + 14 = 84"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-61p11",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "61 + 11",
+      "61 + 10 = [71]",
+      "[71] + 1 = [72]"
+     ],
+     "prompt": "61 + 11",
+     "answer": "61 + 11 = 72"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-62p16",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "62 + 16",
+      "62 + 10 = [72]",
+      "[72] + 6 = [78]"
+     ],
+     "prompt": "62 + 16",
+     "answer": "62 + 16 = 78"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-24p15",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "24 + 15",
+      "24 + 10 = [34]",
+      "[34] + 5 = [39]"
+     ],
+     "prompt": "24 + 15",
+     "answer": "24 + 15 = 39"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-37p12",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "37 + 12",
+      "37 + 10 = [47]",
+      "[47] + 2 = [49]"
+     ],
+     "prompt": "37 + 12",
+     "answer": "37 + 12 = 49"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-63p12",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "63 + 12",
+      "63 + 10 = [73]",
+      "[73] + 2 = [75]"
+     ],
+     "prompt": "63 + 12",
+     "answer": "63 + 12 = 75"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-44p15",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "44 + 15",
+      "44 + 10 = [54]",
+      "[54] + 5 = [59]"
+     ],
+     "prompt": "44 + 15",
+     "answer": "44 + 15 = 59"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-76p11",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "76 + 11",
+      "76 + 10 = [86]",
+      "[86] + 1 = [87]"
+     ],
+     "prompt": "76 + 11",
+     "answer": "76 + 11 = 87"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-61p12",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "61 + 12",
+      "61 + 10 = [71]",
+      "[71] + 2 = [73]"
+     ],
+     "prompt": "61 + 12",
+     "answer": "61 + 12 = 73"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-70p16",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "70 + 16",
+      "70 + 10 = [80]",
+      "[80] + 6 = [86]"
+     ],
+     "prompt": "70 + 16",
+     "answer": "70 + 16 = 86"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-22p15",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "22 + 15",
+      "22 + 10 = [32]",
+      "[32] + 5 = [37]"
+     ],
+     "prompt": "22 + 15",
+     "answer": "22 + 15 = 37"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-74p12",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "74 + 12",
+      "74 + 10 = [84]",
+      "[84] + 2 = [86]"
+     ],
+     "prompt": "74 + 12",
+     "answer": "74 + 12 = 86"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-36p13",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "36 + 13",
+      "36 + 10 = [46]",
+      "[46] + 3 = [49]"
+     ],
+     "prompt": "36 + 13",
+     "answer": "36 + 13 = 49"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-r100a-sch-60p18",
+     "task": "Rechne in Schritten: zuerst die Zehner, dann die Einer.",
+     "lines": [
+      "60 + 18",
+      "60 + 10 = [70]",
+      "[70] + 8 = [78]"
+     ],
+     "prompt": "60 + 18",
+     "answer": "60 + 18 = 78"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Gemischt",
+   "icon": "🔁",
+   "pick": "m2-r100a-",
+   "count": 12
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

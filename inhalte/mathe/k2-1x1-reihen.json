@@ -1,0 +1,1336 @@
+{
+ "id": "m2-1x1-reihen",
+ "type": "schule",
+ "title_de": "Einmaleins: alle Reihen",
+ "image": "🧮",
+ "color": "#5b3fa6",
+ "lessons": [
+  {
+   "title": "3er-Reihe",
+   "icon": "3️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-8",
+     "task": "Rechne.",
+     "prompt": "3 · 8 =",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-6",
+     "task": "Rechne.",
+     "prompt": "6 · 3 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 3",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-0",
+     "task": "Rechne.",
+     "prompt": "0 · 3 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-7",
+     "task": "Rechne.",
+     "prompt": "3 · 7 =",
+     "answer": "21",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 24",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-1",
+     "task": "Rechne.",
+     "prompt": "3 · 1 =",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-9",
+     "task": "Rechne.",
+     "prompt": "9 · 3 =",
+     "answer": "27",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 18",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-5",
+     "task": "Rechne.",
+     "prompt": "5 · 3 =",
+     "answer": "15",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-2",
+     "task": "Rechne.",
+     "prompt": "3 · 2 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 27",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-4",
+     "task": "Rechne.",
+     "prompt": "4 · 3 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-3",
+     "task": "Rechne.",
+     "prompt": "3 · 3 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 12",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 15",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 6",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 9",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 3 = 30",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-3-10",
+     "task": "Rechne.",
+     "prompt": "10 · 3 =",
+     "answer": "30",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "4er-Reihe",
+   "icon": "4️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-5",
+     "task": "Rechne.",
+     "prompt": "4 · 5 =",
+     "answer": "20",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-1",
+     "task": "Rechne.",
+     "prompt": "1 · 4 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 32",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-3",
+     "task": "Rechne.",
+     "prompt": "3 · 4 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-0",
+     "task": "Rechne.",
+     "prompt": "4 · 0 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 4",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-4",
+     "task": "Rechne.",
+     "prompt": "4 · 4 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-9",
+     "task": "Rechne.",
+     "prompt": "9 · 4 =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-8",
+     "task": "Rechne.",
+     "prompt": "4 · 8 =",
+     "answer": "32",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 36",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-7",
+     "task": "Rechne.",
+     "prompt": "4 · 7 =",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 40",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 16",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 28",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 24",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 8",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-6",
+     "task": "Rechne.",
+     "prompt": "6 · 4 =",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 4 = 12",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-10",
+     "task": "Rechne.",
+     "prompt": "10 · 4 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-4-2",
+     "task": "Rechne.",
+     "prompt": "2 · 4 =",
+     "answer": "8",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "6er-Reihe",
+   "icon": "6️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-8",
+     "task": "Rechne.",
+     "prompt": "6 · 8 =",
+     "answer": "48",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-2",
+     "task": "Rechne.",
+     "prompt": "2 · 6 =",
+     "answer": "12",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 48",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-6",
+     "task": "Rechne.",
+     "prompt": "6 · 6 =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-10",
+     "task": "Rechne.",
+     "prompt": "6 · 10 =",
+     "answer": "60",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 24",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-4",
+     "task": "Rechne.",
+     "prompt": "6 · 4 =",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-7",
+     "task": "Rechne.",
+     "prompt": "7 · 6 =",
+     "answer": "42",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-0",
+     "task": "Rechne.",
+     "prompt": "0 · 6 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 12",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-1",
+     "task": "Rechne.",
+     "prompt": "1 · 6 =",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-9",
+     "task": "Rechne.",
+     "prompt": "9 · 6 =",
+     "answer": "54",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-3",
+     "task": "Rechne.",
+     "prompt": "3 · 6 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 30",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 18",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 6",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 42",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-5",
+     "task": "Rechne.",
+     "prompt": "5 · 6 =",
+     "answer": "30",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 54",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-6-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 6 = 60",
+     "answer": "10",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "7er-Reihe",
+   "icon": "7️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-2",
+     "task": "Rechne.",
+     "prompt": "7 · 2 =",
+     "answer": "14",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-4",
+     "task": "Rechne.",
+     "prompt": "4 · 7 =",
+     "answer": "28",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 63",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-8",
+     "task": "Rechne.",
+     "prompt": "8 · 7 =",
+     "answer": "56",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-1",
+     "task": "Rechne.",
+     "prompt": "7 · 1 =",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 35",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-6",
+     "task": "Rechne.",
+     "prompt": "7 · 6 =",
+     "answer": "42",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-3",
+     "task": "Rechne.",
+     "prompt": "3 · 7 =",
+     "answer": "21",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 7",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 70",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 56",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 42",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-0",
+     "task": "Rechne.",
+     "prompt": "0 · 7 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-9",
+     "task": "Rechne.",
+     "prompt": "9 · 7 =",
+     "answer": "63",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-10",
+     "task": "Rechne.",
+     "prompt": "7 · 10 =",
+     "answer": "70",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-7",
+     "task": "Rechne.",
+     "prompt": "7 · 7 =",
+     "answer": "49",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 14",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 28",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 7 = 49",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-7-5",
+     "task": "Rechne.",
+     "prompt": "7 · 5 =",
+     "answer": "35",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "8er-Reihe",
+   "icon": "8️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-10",
+     "task": "Rechne.",
+     "prompt": "8 · 10 =",
+     "answer": "80",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-1",
+     "task": "Rechne.",
+     "prompt": "1 · 8 =",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 16",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-6",
+     "task": "Rechne.",
+     "prompt": "8 · 6 =",
+     "answer": "48",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-9",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 72",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-3",
+     "task": "Rechne.",
+     "prompt": "8 · 3 =",
+     "answer": "24",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-9",
+     "task": "Rechne.",
+     "prompt": "9 · 8 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 80",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-8",
+     "task": "Rechne.",
+     "prompt": "8 · 8 =",
+     "answer": "64",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 8",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-0",
+     "task": "Rechne.",
+     "prompt": "0 · 8 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 40",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-4",
+     "task": "Rechne.",
+     "prompt": "8 · 4 =",
+     "answer": "32",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 56",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 32",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-5",
+     "task": "Rechne.",
+     "prompt": "5 · 8 =",
+     "answer": "40",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 64",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-7",
+     "task": "Rechne.",
+     "prompt": "7 · 8 =",
+     "answer": "56",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 8 = 24",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-8-2",
+     "task": "Rechne.",
+     "prompt": "2 · 8 =",
+     "answer": "16",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "9er-Reihe",
+   "icon": "9️⃣",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-5",
+     "task": "Rechne.",
+     "prompt": "9 · 5 =",
+     "answer": "45",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-7",
+     "task": "Rechne.",
+     "prompt": "7 · 9 =",
+     "answer": "63",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-3",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 27",
+     "answer": "3",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-10",
+     "task": "Rechne.",
+     "prompt": "10 · 9 =",
+     "answer": "90",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-2",
+     "task": "Rechne.",
+     "prompt": "9 · 2 =",
+     "answer": "18",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-1",
+     "task": "Rechne.",
+     "prompt": "9 · 1 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-4",
+     "task": "Rechne.",
+     "prompt": "4 · 9 =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-8",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 72",
+     "answer": "8",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-9",
+     "task": "Rechne.",
+     "prompt": "9 · 9 =",
+     "answer": "81",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-1",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 9",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-3",
+     "task": "Rechne.",
+     "prompt": "9 · 3 =",
+     "answer": "27",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-2",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 18",
+     "answer": "2",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-6",
+     "task": "Rechne.",
+     "prompt": "6 · 9 =",
+     "answer": "54",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-5",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 45",
+     "answer": "5",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-7",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 63",
+     "answer": "7",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-8",
+     "task": "Rechne.",
+     "prompt": "9 · 8 =",
+     "answer": "72",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-10",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 90",
+     "answer": "10",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-0",
+     "task": "Rechne.",
+     "prompt": "0 · 9 =",
+     "answer": "0",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-6",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 54",
+     "answer": "6",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-9-luecke-4",
+     "task": "Welche Zahl fehlt?",
+     "prompt": "☐ · 9 = 36",
+     "answer": "4",
+     "num": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Quadratzahlen",
+   "icon": "🟪",
+   "tasks": [
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-9",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "9 · 9 =",
+     "answer": "81",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-4",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "4 · 4 =",
+     "answer": "16",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-6",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "6 · 6 =",
+     "answer": "36",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-7",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "7 · 7 =",
+     "answer": "49",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-3",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "3 · 3 =",
+     "answer": "9",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-8",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "8 · 8 =",
+     "answer": "64",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-5",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "5 · 5 =",
+     "answer": "25",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-1",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "1 · 1 =",
+     "answer": "1",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-2",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "2 · 2 =",
+     "answer": "4",
+     "num": true
+    },
+    {
+     "kind": "type",
+     "id": "m2-1x1b-q-10",
+     "task": "Quadratzahl: Die Zahl mal sich selbst.",
+     "prompt": "10 · 10 =",
+     "answer": "100",
+     "num": true
+    }
+   ]
+  },
+  {
+   "title": "Mit Kernaufgaben rechnen",
+   "icon": "🧠",
+   "tasks": [
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-8-6",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 8 = [40]",
+      "6 · 8 = [48]"
+     ],
+     "prompt": "6 · 8",
+     "answer": "6 · 8 = 48"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-6",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 3 = [15]",
+      "6 · 3 = [18]"
+     ],
+     "prompt": "6 · 3",
+     "answer": "6 · 3 = 18"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-7",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 3 = [15]",
+      "7 · 3 = [21]"
+     ],
+     "prompt": "7 · 3",
+     "answer": "7 · 3 = 21"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-6-6",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 6 = [30]",
+      "6 · 6 = [36]"
+     ],
+     "prompt": "6 · 6",
+     "answer": "6 · 6 = 36"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-8",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 3 = [15]",
+      "8 · 3 = [24]"
+     ],
+     "prompt": "8 · 3",
+     "answer": "8 · 3 = 24"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-8-4",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 8 = [40]",
+      "4 · 8 = [32]"
+     ],
+     "prompt": "4 · 8",
+     "answer": "4 · 8 = 32"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-9",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "10 · 3 = [30]",
+      "9 · 3 = [27]"
+     ],
+     "prompt": "9 · 3",
+     "answer": "9 · 3 = 27"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-7-5",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 7 = [35]",
+      "5 · 7 = [35]"
+     ],
+     "prompt": "5 · 7",
+     "answer": "5 · 7 = 35"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-4-5",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 4 = [20]",
+      "5 · 4 = [20]"
+     ],
+     "prompt": "5 · 4",
+     "answer": "5 · 4 = 20"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-5",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 3 = [15]",
+      "5 · 3 = [15]"
+     ],
+     "prompt": "5 · 3",
+     "answer": "5 · 3 = 15"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-6-7",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 6 = [30]",
+      "7 · 6 = [42]"
+     ],
+     "prompt": "7 · 6",
+     "answer": "7 · 6 = 42"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-6-8",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 6 = [30]",
+      "8 · 6 = [48]"
+     ],
+     "prompt": "8 · 6",
+     "answer": "8 · 6 = 48"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-6-3",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "2 · 6 = [12]",
+      "3 · 6 = [18]"
+     ],
+     "prompt": "3 · 6",
+     "answer": "3 · 6 = 18"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-4-6",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 4 = [20]",
+      "6 · 4 = [24]"
+     ],
+     "prompt": "6 · 4",
+     "answer": "6 · 4 = 24"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-9-5",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 9 = [45]",
+      "5 · 9 = [45]"
+     ],
+     "prompt": "5 · 9",
+     "answer": "5 · 9 = 45"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-4-3",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "2 · 4 = [8]",
+      "3 · 4 = [12]"
+     ],
+     "prompt": "3 · 4",
+     "answer": "3 · 4 = 12"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-7-8",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 7 = [35]",
+      "8 · 7 = [56]"
+     ],
+     "prompt": "8 · 7",
+     "answer": "8 · 7 = 56"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-8-7",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 8 = [40]",
+      "7 · 8 = [56]"
+     ],
+     "prompt": "7 · 8",
+     "answer": "7 · 8 = 56"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-3-3",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "2 · 3 = [6]",
+      "3 · 3 = [9]"
+     ],
+     "prompt": "3 · 3",
+     "answer": "3 · 3 = 9"
+    },
+    {
+     "kind": "felder",
+     "id": "m2-1x1b-kern-9-8",
+     "task": "Kernaufgaben helfen: Rechne erst die leichte Aufgabe.",
+     "lines": [
+      "5 · 9 = [45]",
+      "8 · 9 = [72]"
+     ],
+     "prompt": "8 · 9",
+     "answer": "8 · 9 = 72"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Gemischt",
+   "icon": "🔁",
+   "pick": "m2-1x1b-",
+   "count": 14
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 15
+  }
+ ]
+}

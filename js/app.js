@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 52;
+const APP_VERSION = 55;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -64,6 +64,12 @@ const pname = (p) => (p.test ? p.title : store.profile(p.id).name || p.title);
 
 // ---------- Profilauswahl ----------
 function showProfiles() {
+  // Ein Update kam während einer Lektion: jetzt neu laden
+  if (updateWaiting) {
+    updateWaiting = false;
+    location.reload();
+    return;
+  }
   current.profile = null;
   current.subject = null;
   render(`
@@ -775,7 +781,13 @@ function buildSchoolLesson(u, n) {
   const l = u.lessons[n];
   if (l.test) return shuffle(u.singles.filter((q) => !PUZZLE_KINDS.includes(q.kind))).slice(0, l.count || 12).map((q) => ({ ...singleStep(q), unit: u.id }));
   if (l.pick) return shuffle(u.singles.filter((q) => q.id.startsWith(l.pick))).slice(0, l.count || 10).map((q) => ({ ...singleStep(q), unit: u.id }));
-  let steps = l.tasks.map((t) => (["pairs", "sort", "photo", "paint", "lesen"].includes(t.kind) ? { kind: t.kind, t } : singleStep(t)));
+  // draw: Lektion mit größerem Aufgabenvorrat, jedes Mal eine andere Auswahl (Reihenfolge bleibt)
+  let tasks = l.tasks;
+  if (l.draw && tasks.length > l.draw) {
+    const keep = new Set(shuffle(tasks.map((_, i) => i)).slice(0, l.draw));
+    tasks = tasks.filter((_, i) => keep.has(i));
+  }
+  let steps = tasks.map((t) => (["pairs", "sort", "photo", "paint", "lesen"].includes(t.kind) ? { kind: t.kind, t } : singleStep(t)));
   if (l.mix) steps = shuffle(steps);
   return steps.map((s) => ({ unit: u.id, ...s }));
 }
@@ -889,7 +901,8 @@ document.addEventListener("click", (e) => {
 }, true);
 
 function promptCard(text, letter = false) {
-  return `<div class="prompt-card${letter ? " letter-card" : ""}"><span class="prompt-text">${esc(text)}</span></div>`;
+  const long = !letter && String(text).length > 70 ? " long-card" : "";
+  return `<div class="prompt-card${letter ? " letter-card" : ""}${long}"><span class="prompt-text">${esc(text)}</span></div>`;
 }
 
 // ================= Regeln =================
@@ -3625,15 +3638,18 @@ function wireCloud(note = "") {
 }
 
 // ---------- Start ----------
+let updateWaiting = false;
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;
   // Sobald ein Update installiert ist, einmal neu laden, damit es sofort sichtbar ist
+  // Nicht mitten in einer Lektion: dann erst beim nächsten Wechsel zur Profilauswahl
   navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (hadController && !reloaded) {
+    if (!hadController || reloaded) return;
+    if (!current.view || ["profiles", "home", "subjects"].includes(current.view)) {
       reloaded = true;
       location.reload();
-    }
+    } else updateWaiting = true;
   });
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => reg.update()).catch(() => {});
 }
@@ -3645,8 +3661,16 @@ if (cloud.configured()) {
   loginNote = cloud.handleRedirect();
   cloud.start();
 }
+// Startseite sofort zeigen und im Hintergrund abgleichen. Nur auf einem Gerät ohne Zockzeit-Konto
+// (erster Start) auf den Abgleich warten: sonst würde das Konto mit dem leeren Gerätestand angelegt
+// und überschriebe den richtigen Diamantenstand der anderen Geräte.
+const needsCloud = () => PROFILES.some((p) => !store.zz(p.id).diaFrom);
 loadContent()
-  .then(() => (cloud.loggedIn() ? Promise.race([cloud.sync(), wait(4000)]) : null))
+  .then(() => {
+    if (!cloud.loggedIn()) return null;
+    const sync = cloud.sync();
+    return needsCloud() ? Promise.race([sync, wait(4000)]) : null;
+  })
   .then(() => {
     // Zockzeit-Konto starten: bisherige Diamanten zählen als eingetauscht (Start bei 0)
     let fresh = false;

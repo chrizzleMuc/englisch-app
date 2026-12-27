@@ -1,0 +1,887 @@
+{
+ "id": "d2-nomen",
+ "type": "schule",
+ "title_de": "Nomen",
+ "image": "🔵",
+ "color": "#3b6fd8",
+ "lessons": [
+  {
+   "title": "Nomen erkennen",
+   "icon": "🔵",
+   "tasks": [
+    {
+     "kind": "sort",
+     "id": "d2-no-sort1",
+     "task": "Ist das ein Nomen? Nomen sind Namen für Menschen, Tiere, Pflanzen und Dinge.",
+     "review": "Nomen oder nicht?",
+     "groups": [
+      "Nomen",
+      "kein Nomen"
+     ],
+     "items": [
+      {
+       "id": "d2-no-sort1-hund",
+       "text": "Hund",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-tisch",
+       "text": "Tisch",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-mama",
+       "text": "Mama",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-blume",
+       "text": "Blume",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-auto",
+       "text": "Auto",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-schule",
+       "text": "Schule",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-baum",
+       "text": "Baum",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort1-laufen",
+       "text": "laufen",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort1-schoen",
+       "text": "schön",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort1-spielen",
+       "text": "spielen",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort1-gross",
+       "text": "groß",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort1-lachen",
+       "text": "lachen",
+       "group": "kein Nomen"
+      }
+     ]
+    },
+    {
+     "kind": "sort",
+     "id": "d2-no-sort2",
+     "task": "Ist das ein Nomen? Nomen sind Namen für Menschen, Tiere, Pflanzen und Dinge.",
+     "review": "Nomen oder nicht?",
+     "groups": [
+      "Nomen",
+      "kein Nomen"
+     ],
+     "items": [
+      {
+       "id": "d2-no-sort2-apfel",
+       "text": "Apfel",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-lehrerin",
+       "text": "Lehrerin",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-haus",
+       "text": "Haus",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-ball",
+       "text": "Ball",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-sonne",
+       "text": "Sonne",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-katze",
+       "text": "Katze",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-buch",
+       "text": "Buch",
+       "group": "Nomen"
+      },
+      {
+       "id": "d2-no-sort2-klein",
+       "text": "klein",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort2-essen",
+       "text": "essen",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort2-rot",
+       "text": "rot",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort2-schnell",
+       "text": "schnell",
+       "group": "kein Nomen"
+      },
+      {
+       "id": "d2-no-sort2-malen",
+       "text": "malen",
+       "group": "kein Nomen"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "der, die oder das?",
+   "icon": "🟡",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-no-art-hund",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Hund",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐶"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-katze",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Katze",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐱"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-haus",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Haus",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🏠"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-baum",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Baum",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌳"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-blume",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Blume",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌷"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-auto",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Auto",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🚗"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-tisch",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Tisch",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-schule",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Schule",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🏫"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-buch",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Buch",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "📖"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-apfel",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Apfel",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🍎"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-sonne",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Sonne",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌞"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-bett",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Bett",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🛏️"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-ball",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Ball",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "⚽"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-tasse",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Tasse",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "☕"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-fenster",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Fenster",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-stuhl",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Stuhl",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🪑"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-lampe",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Lampe",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-schaf",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Schaf",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐑"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-mond",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Mond",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🌙"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-nase",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Nase",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "👃"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-ei",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Ei",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🥚"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-fisch",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Fisch",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "der",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐟"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-maus",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Maus",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "die",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "🐭"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-art-heft",
+     "task": "Welcher Artikel passt?",
+     "prompt": "_ Heft",
+     "options": [
+      "der",
+      "die",
+      "das"
+     ],
+     "answer": "das",
+     "keepOrder": true,
+     "bigOptions": true,
+     "pic": "📒"
+    }
+   ],
+   "draw": 12
+  },
+  {
+   "title": "Einzahl und Mehrzahl",
+   "icon": "👥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-hund",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Hund",
+     "options": [
+      "die Hunden",
+      "die Hunde",
+      "die Hunds"
+     ],
+     "answer": "die Hunde"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-die-katze",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "die Katze",
+     "options": [
+      "die Katzes",
+      "die Katzene",
+      "die Katzen"
+     ],
+     "answer": "die Katzen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-haus",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Haus",
+     "options": [
+      "die Häuser",
+      "die Hausen",
+      "die Hause"
+     ],
+     "answer": "die Häuser"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-baum",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Baum",
+     "options": [
+      "die Baums",
+      "die Baumen",
+      "die Bäume"
+     ],
+     "answer": "die Bäume"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-die-blume",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "die Blume",
+     "options": [
+      "die Blumen",
+      "die Blumene",
+      "die Blumes"
+     ],
+     "answer": "die Blumen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-auto",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Auto",
+     "options": [
+      "die Autoen",
+      "die Autos"
+     ],
+     "answer": "die Autos"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-tisch",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Tisch",
+     "options": [
+      "die Tische",
+      "die Tischs",
+      "die Tischen"
+     ],
+     "answer": "die Tische"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-buch",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Buch",
+     "options": [
+      "die Bücher",
+      "die Buchen",
+      "die Buchs"
+     ],
+     "answer": "die Bücher"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-apfel",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Apfel",
+     "options": [
+      "die Apfels",
+      "die Apfelen",
+      "die Äpfel"
+     ],
+     "answer": "die Äpfel"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-die-maus",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "die Maus",
+     "options": [
+      "die Mause",
+      "die Mausen",
+      "die Mäuse"
+     ],
+     "answer": "die Mäuse"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-kind",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Kind",
+     "options": [
+      "die Kinden",
+      "die Kinder",
+      "die Kinds"
+     ],
+     "answer": "die Kinder"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-ball",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Ball",
+     "options": [
+      "die Ballen",
+      "die Bälle",
+      "die Balls"
+     ],
+     "answer": "die Bälle"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-die-tasse",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "die Tasse",
+     "options": [
+      "die Tassene",
+      "die Tasses",
+      "die Tassen"
+     ],
+     "answer": "die Tassen"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-ei",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Ei",
+     "options": [
+      "die Eis",
+      "die Eier",
+      "die Eien"
+     ],
+     "answer": "die Eier"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-stuhl",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Stuhl",
+     "options": [
+      "die Stuhls",
+      "die Stuhlen",
+      "die Stühle"
+     ],
+     "answer": "die Stühle"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-die-hand",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "die Hand",
+     "options": [
+      "die Hands",
+      "die Hände",
+      "die Handen"
+     ],
+     "answer": "die Hände"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-das-bett",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "das Bett",
+     "options": [
+      "die Betts",
+      "die Betten"
+     ],
+     "answer": "die Betten"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-no-mz-der-vogel",
+     "task": "Einzahl und Mehrzahl: Wie heißt die Mehrzahl?",
+     "prompt": "der Vogel",
+     "options": [
+      "die Vogels",
+      "die Vogelen",
+      "die Vögel"
+     ],
+     "answer": "die Vögel"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Nomen blau anmalen",
+   "icon": "🖍️",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-0",
+     "task": "Male alle Nomen blau an!",
+     "text": "Der [Hund|Nomen] spielt mit dem [Ball|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Hund, Ball"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-1",
+     "task": "Male alle Nomen blau an!",
+     "text": "Die [Katze|Nomen] trinkt [Milch|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Katze, Milch"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-2",
+     "task": "Male alle Nomen blau an!",
+     "text": "[Mama|Nomen] kauft [Äpfel|Nomen] und [Brot|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Mama, Äpfel, Brot"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-3",
+     "task": "Male alle Nomen blau an!",
+     "text": "Im [Garten|Nomen] blühen bunte [Blumen|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Garten, Blumen"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-4",
+     "task": "Male alle Nomen blau an!",
+     "text": "Der [Vogel|Nomen] sitzt auf dem [Dach|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Vogel, Dach"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-5",
+     "task": "Male alle Nomen blau an!",
+     "text": "[Lea|Nomen] packt ihr [Heft|Nomen] in die [Tasche|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Lea, Heft, Tasche"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-6",
+     "task": "Male alle Nomen blau an!",
+     "text": "Am [Himmel|Nomen] sind viele [Wolken|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Himmel, Wolken"
+    },
+    {
+     "kind": "mark",
+     "id": "d2-no-mk-7",
+     "task": "Male alle Nomen blau an!",
+     "text": "[Opa|Nomen] liest ein [Buch|Nomen] auf dem [Sofa|Nomen].",
+     "colors": [
+      {
+       "key": "Nomen",
+       "label": "Nomen",
+       "color": "#3b6fd8"
+      }
+     ],
+     "explain": "Nomen: Opa, Buch, Sofa"
+    }
+   ],
+   "draw": 4
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-no-heft",
+     "task": "Schreib fünf Nomen mit Artikel in dein Heft und male die Nomen blau an. Zum Beispiel: der Hund.",
+     "say": "Schreib fünf Nomen mit Artikel in dein Heft und male die Nomen blau an. Zum Beispiel: der Hund.",
+     "show": [
+      "der Hund",
+      "die Katze",
+      "das Haus",
+      "…"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}

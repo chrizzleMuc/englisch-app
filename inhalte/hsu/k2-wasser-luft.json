@@ -1,0 +1,286 @@
+{
+ "id": "h2-wasser",
+ "type": "schule",
+ "title_de": "Wasser und Luft",
+ "image": "💧",
+ "color": "#2f8fb0",
+ "lessons": [
+  {
+   "title": "Eis, Wasser, Dampf",
+   "icon": "🧊",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Ist das Wasser fest, flüssig oder gasförmig?",
+     "groups": [
+      "🧊 fest",
+      "💧 flüssig",
+      "☁️ gasförmig"
+     ],
+     "items": [
+      {
+       "id": "h2-wasser-z-eiswuerfel",
+       "pic": "🧊",
+       "text": "Eiswürfel",
+       "group": "🧊 fest"
+      },
+      {
+       "id": "h2-wasser-z-schneemann",
+       "pic": "⛄",
+       "text": "Schneemann",
+       "group": "🧊 fest"
+      },
+      {
+       "id": "h2-wasser-z-tropfen",
+       "pic": "💧",
+       "text": "Tropfen",
+       "group": "💧 flüssig"
+      },
+      {
+       "id": "h2-wasser-z-regen",
+       "pic": "🌧️",
+       "text": "Regen",
+       "group": "💧 flüssig"
+      },
+      {
+       "id": "h2-wasser-z-dampf-ueber-dem-tee",
+       "pic": "☕",
+       "text": "Dampf über dem Tee",
+       "group": "☁️ gasförmig"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-passiert-wenn-eis-warm-w",
+     "task": "Was passiert, wenn Eis warm wird?",
+     "prompt": "Was passiert, wenn Eis warm wird?",
+     "options": [
+      "Es wird härter.",
+      "Es wird zu Sand.",
+      "Es schmilzt und wird zu Wasser."
+     ],
+     "answer": "Es schmilzt und wird zu Wasser.",
+     "explain": "Ab 0 Grad schmilzt Eis."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-passiert-wenn-wasser-seh",
+     "task": "Was passiert, wenn Wasser sehr kalt wird?",
+     "prompt": "Was passiert, wenn Wasser sehr kalt wird?",
+     "options": [
+      "Es gefriert zu Eis.",
+      "Es verschwindet.",
+      "Es wird heiß."
+     ],
+     "answer": "Es gefriert zu Eis.",
+     "explain": "Unter 0 Grad wird Wasser zu Eis."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-passiert-wenn-man-wasser",
+     "task": "Was passiert, wenn man Wasser kocht?",
+     "prompt": "Was passiert, wenn man Wasser kocht?",
+     "options": [
+      "Es wird zu Dampf.",
+      "Es wird blau.",
+      "Es wird zu Eis."
+     ],
+     "answer": "Es wird zu Dampf.",
+     "explain": "Bei 100 Grad kocht Wasser. Der Dampf steigt auf."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-eine-pfuetze-trocknet-in-der",
+     "task": "Stimmt das? Eine Pfütze trocknet in der Sonne aus.",
+     "prompt": "Eine Pfütze trocknet in der Sonne aus.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Das Wasser verdunstet und steigt als Wasserdampf in die Luft."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Schwimmt oder sinkt?",
+   "icon": "⛵",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Schwimmt es oder sinkt es?",
+     "groups": [
+      "🏊 schwimmt",
+      "⚓ sinkt"
+     ],
+     "items": [
+      {
+       "id": "h2-wasser-ss-holz",
+       "pic": "🪵",
+       "text": "Holz",
+       "group": "🏊 schwimmt"
+      },
+      {
+       "id": "h2-wasser-ss-gummiente",
+       "pic": "🦆",
+       "text": "Gummiente",
+       "group": "🏊 schwimmt"
+      },
+      {
+       "id": "h2-wasser-ss-apfel",
+       "pic": "🍎",
+       "text": "Apfel",
+       "group": "🏊 schwimmt"
+      },
+      {
+       "id": "h2-wasser-ss-luftballon",
+       "pic": "🎈",
+       "text": "Luftballon",
+       "group": "🏊 schwimmt"
+      },
+      {
+       "id": "h2-wasser-ss-stein",
+       "pic": "🪨",
+       "text": "Stein",
+       "group": "⚓ sinkt"
+      },
+      {
+       "id": "h2-wasser-ss-schluessel",
+       "pic": "🔑",
+       "text": "Schlüssel",
+       "group": "⚓ sinkt"
+      },
+      {
+       "id": "h2-wasser-ss-schraube",
+       "pic": "🔩",
+       "text": "Schraube",
+       "group": "⚓ sinkt"
+      },
+      {
+       "id": "h2-wasser-ss-muenze",
+       "pic": "🪙",
+       "text": "Münze",
+       "group": "⚓ sinkt"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-ein-schweres-schiff-aus-eise",
+     "task": "Stimmt das? Ein schweres Schiff aus Eisen kann schwimmen.",
+     "prompt": "Ein schweres Schiff aus Eisen kann schwimmen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Weil im Schiff viel Luft ist und es eine große Form hat."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-ein-kleiner-stein-schwimmt",
+     "task": "Stimmt das? Ein kleiner Stein schwimmt.",
+     "prompt": "Ein kleiner Stein schwimmt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Ein Stein ist schwerer als das Wasser, das er verdrängt. Er sinkt."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Luft",
+   "icon": "🌬️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h2-wasser-kann-man-luft-sehen",
+     "task": "Kann man Luft sehen?",
+     "prompt": "Kann man Luft sehen?",
+     "options": [
+      "Ja, sie ist blau.",
+      "Ja, sie ist grün.",
+      "Nein, aber man kann sie spüren."
+     ],
+     "answer": "Nein, aber man kann sie spüren.",
+     "explain": "Wenn der Wind weht, spürst du die Luft auf der Haut."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-in-einem-leeren-glas-ist-luf",
+     "task": "Stimmt das? In einem leeren Glas ist Luft.",
+     "prompt": "In einem leeren Glas ist Luft.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "explain": "Drück ein Glas mit der Öffnung nach unten ins Wasser: Das Wasser kommt nicht hinein, weil Luft drin ist."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-wird-mit-luft-gefuellt",
+     "task": "Was wird mit Luft gefüllt?",
+     "prompt": "Was wird mit Luft gefüllt?",
+     "options": [
+      "🍎",
+      "📖",
+      "🎈"
+     ],
+     "answer": "🎈",
+     "picOptions": true,
+     "explain": "Ein Luftballon ist mit Luft gefüllt."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-ist-wind",
+     "task": "Was ist Wind?",
+     "prompt": "Was ist Wind?",
+     "options": [
+      "Licht von der Sonne",
+      "Wasser, das fällt",
+      "Luft, die sich bewegt"
+     ],
+     "answer": "Luft, die sich bewegt",
+     "explain": "Wind kann einen Drachen steigen lassen oder ein Windrad drehen."
+    },
+    {
+     "kind": "choice",
+     "id": "h2-wasser-was-braucht-wind-damit-es-ge",
+     "task": "Was braucht Wind, damit es geht?",
+     "prompt": "Was braucht Wind, damit es geht?",
+     "options": [
+      "🪁",
+      "🧸",
+      "🚲"
+     ],
+     "answer": "🪁",
+     "picOptions": true,
+     "explain": "Der Drachen steigt nur, wenn Wind weht."
+    }
+   ],
+   "mix": true
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 10
+  }
+ ]
+}

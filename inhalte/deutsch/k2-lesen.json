@@ -1,0 +1,908 @@
+{
+ "id": "d2-lesen",
+ "type": "schule",
+ "title_de": "Lesen üben und verstehen",
+ "image": "📖",
+ "color": "#2f8fb0",
+ "lessons": [
+  {
+   "title": "Blitzlesen",
+   "icon": "⚡",
+   "tasks": [
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-hund",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Hund",
+     "stay": true,
+     "options": [
+      "Hund",
+      "Mund",
+      "Hand"
+     ],
+     "answer": "Hund"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-haus",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Haus",
+     "stay": true,
+     "options": [
+      "Hase",
+      "Haus",
+      "Maus"
+     ],
+     "answer": "Haus"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-ball",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Ball",
+     "stay": true,
+     "options": [
+      "Ball",
+      "Bell",
+      "Bild"
+     ],
+     "answer": "Ball"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-tisch",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Tisch",
+     "stay": true,
+     "options": [
+      "Tasche",
+      "Tisch",
+      "Fisch"
+     ],
+     "answer": "Tisch"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-rose",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Rose",
+     "stay": true,
+     "options": [
+      "Hose",
+      "Rasen",
+      "Rose"
+     ],
+     "answer": "Rose"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-wolke",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Wolke",
+     "stay": true,
+     "options": [
+      "Wolke",
+      "Welle",
+      "Wolle"
+     ],
+     "answer": "Wolke"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-kerze",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Kerze",
+     "stay": true,
+     "options": [
+      "Katze",
+      "Kerze",
+      "Kasse"
+     ],
+     "answer": "Kerze"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-lampe",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Lampe",
+     "stay": true,
+     "options": [
+      "Lappen",
+      "Puppe",
+      "Lampe"
+     ],
+     "answer": "Lampe"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-blume",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Blume",
+     "stay": true,
+     "options": [
+      "Biene",
+      "Blume",
+      "Blatt"
+     ],
+     "answer": "Blume"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-schule",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Schule",
+     "stay": true,
+     "options": [
+      "Schule",
+      "Schale",
+      "Schuhe"
+     ],
+     "answer": "Schule"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-nase",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Nase",
+     "stay": true,
+     "options": [
+      "Vase",
+      "Nase",
+      "Nadel"
+     ],
+     "answer": "Nase"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-sonne",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Sonne",
+     "stay": true,
+     "options": [
+      "Sahne",
+      "Sonne",
+      "Tonne"
+     ],
+     "answer": "Sonne"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-brot",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Brot",
+     "stay": true,
+     "options": [
+      "Brot",
+      "Boot",
+      "Brett"
+     ],
+     "answer": "Brot"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-regen",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Regen",
+     "stay": true,
+     "options": [
+      "Regen",
+      "Rasen",
+      "Rücken"
+     ],
+     "answer": "Regen"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-fenster",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Fenster",
+     "stay": true,
+     "options": [
+      "Finger",
+      "Feder",
+      "Fenster"
+     ],
+     "answer": "Fenster"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-garten",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Garten",
+     "stay": true,
+     "options": [
+      "Karten",
+      "Garten",
+      "Gabel"
+     ],
+     "answer": "Garten"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-mantel",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Mantel",
+     "stay": true,
+     "options": [
+      "Nadel",
+      "Mandel",
+      "Mantel"
+     ],
+     "answer": "Mantel"
+    },
+    {
+     "kind": "flash",
+     "id": "d2-le-bl-winter",
+     "task": "Lies das Wort genau. Tipp auf „Gelesen“. Was stand da? Lass dir Zeit!",
+     "word": "Winter",
+     "stay": true,
+     "options": [
+      "Wunder",
+      "Winter",
+      "Wiese"
+     ],
+     "answer": "Winter"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Welcher Satz passt zum Bild?",
+   "icon": "🖼️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-0",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Der Hund spielt mit dem Ball.",
+     "options": [
+      "Die Katze schläft im Korb.",
+      "Der Hund frisst einen Knochen.",
+      "Der Hund spielt mit dem Ball."
+     ],
+     "answer": "Der Hund spielt mit dem Ball.",
+     "pic": "🐶"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-1",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Die Katze schläft im Korb.",
+     "options": [
+      "Die Maus läuft weg.",
+      "Die Katze schläft im Korb.",
+      "Der Hund spielt mit dem Ball."
+     ],
+     "answer": "Die Katze schläft im Korb.",
+     "pic": "🐱"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-2",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Im Winter baut Lea einen Schneemann.",
+     "options": [
+      "Im Sommer geht Lea baden.",
+      "Im Winter baut Lea einen Schneemann.",
+      "Lea malt eine Sonne."
+     ],
+     "answer": "Im Winter baut Lea einen Schneemann.",
+     "pic": "⛄"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-3",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Opa liest die Zeitung.",
+     "options": [
+      "Opa liest die Zeitung.",
+      "Oma backt einen Kuchen.",
+      "Opa schläft auf dem Sofa."
+     ],
+     "answer": "Opa liest die Zeitung.",
+     "pic": "👴"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-4",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Die Biene fliegt zur Blume.",
+     "options": [
+      "Die Ameise trägt ein Blatt.",
+      "Die Biene fliegt zur Blume.",
+      "Der Schmetterling sitzt auf dem Blatt."
+     ],
+     "answer": "Die Biene fliegt zur Blume.",
+     "pic": "🐝"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-5",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Tim fährt mit dem Fahrrad.",
+     "options": [
+      "Tim fährt mit dem Bus.",
+      "Tim fährt mit dem Fahrrad.",
+      "Tim läuft zur Schule."
+     ],
+     "answer": "Tim fährt mit dem Fahrrad.",
+     "pic": "🚲"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-6",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Es regnet. Mia nimmt den Schirm.",
+     "options": [
+      "Es regnet. Mia nimmt den Schirm.",
+      "Es schneit. Mia hat eine Mütze.",
+      "Die Sonne scheint. Mia hat eine Brille."
+     ],
+     "answer": "Es regnet. Mia nimmt den Schirm.",
+     "pic": "☂️"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-7",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Der Frosch sitzt am Teich.",
+     "options": [
+      "Der Fisch springt aus dem Wasser.",
+      "Der Frosch sitzt am Teich.",
+      "Die Ente schwimmt im Teich."
+     ],
+     "answer": "Der Frosch sitzt am Teich.",
+     "pic": "🐸"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-8",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Mama schneidet eine Melone.",
+     "options": [
+      "Mama schält einen Apfel.",
+      "Mama kauft Bananen.",
+      "Mama schneidet eine Melone."
+     ],
+     "answer": "Mama schneidet eine Melone.",
+     "pic": "🍉"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-9",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Der Igel sucht Futter im Laub.",
+     "options": [
+      "Der Hase hoppelt über die Wiese.",
+      "Der Igel sucht Futter im Laub.",
+      "Das Eichhörnchen klettert auf den Baum."
+     ],
+     "answer": "Der Igel sucht Futter im Laub.",
+     "pic": "🦔"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-10",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Die Rakete fliegt zum Mond.",
+     "options": [
+      "Das Flugzeug landet.",
+      "Der Ballon fliegt weg.",
+      "Die Rakete fliegt zum Mond."
+     ],
+     "answer": "Die Rakete fliegt zum Mond.",
+     "pic": "🚀"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-11",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Nathan spielt Trompete.",
+     "options": [
+      "Nathan spielt Trompete.",
+      "Nathan spielt Trommel.",
+      "Nathan singt ein Lied."
+     ],
+     "answer": "Nathan spielt Trompete.",
+     "pic": "🎺"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-12",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Die Kuh steht auf der Weide.",
+     "options": [
+      "Das Pferd steht im Stall.",
+      "Das Schaf frisst Gras.",
+      "Die Kuh steht auf der Weide."
+     ],
+     "answer": "Die Kuh steht auf der Weide.",
+     "pic": "🐮"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-sb-13",
+     "task": "Lies genau. Welcher Satz passt zum Bild?",
+     "prompt": "Eleanor isst ein Eis.",
+     "options": [
+      "Eleanor isst ein Eis.",
+      "Eleanor trinkt Saft.",
+      "Eleanor isst eine Brezel."
+     ],
+     "answer": "Eleanor isst ein Eis.",
+     "pic": "🍦"
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Texte lesen und verstehen",
+   "icon": "📖",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-le-text-0-0",
+     "task": "Lies den Text. Wie heißt der Hund?",
+     "prompt": "Lea hat einen Hund. Er heißt Bello. Bello ist braun und hat lange Ohren. Jeden Morgen geht Lea mit Bello in den Park.",
+     "options": [
+      "Bello",
+      "Lea",
+      "Bruno"
+     ],
+     "answer": "Bello",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wie heißt der Hund?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-0-1",
+     "task": "Lies den Text. Welche Farbe hat Bello?",
+     "prompt": "Lea hat einen Hund. Er heißt Bello. Bello ist braun und hat lange Ohren. Jeden Morgen geht Lea mit Bello in den Park.",
+     "options": [
+      "braun",
+      "schwarz",
+      "weiß"
+     ],
+     "answer": "braun",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Welche Farbe hat Bello?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-0-2",
+     "task": "Lies den Text. Wohin geht Lea mit Bello?",
+     "prompt": "Lea hat einen Hund. Er heißt Bello. Bello ist braun und hat lange Ohren. Jeden Morgen geht Lea mit Bello in den Park.",
+     "options": [
+      "in den Park",
+      "in die Schule",
+      "zum See"
+     ],
+     "answer": "in den Park",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wohin geht Lea mit Bello?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-1-0",
+     "task": "Lies den Text. Wie alt wird Tim?",
+     "prompt": "Heute ist Tims Geburtstag. Er wird acht Jahre alt. Mama hat einen Schokoladenkuchen gebacken. Am Nachmittag kommen fünf Freunde.",
+     "options": [
+      "sieben",
+      "acht",
+      "neun"
+     ],
+     "answer": "acht",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wie alt wird Tim?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-1-1",
+     "task": "Lies den Text. Was hat Mama gebacken?",
+     "prompt": "Heute ist Tims Geburtstag. Er wird acht Jahre alt. Mama hat einen Schokoladenkuchen gebacken. Am Nachmittag kommen fünf Freunde.",
+     "options": [
+      "einen Schokoladenkuchen",
+      "Plätzchen",
+      "einen Apfelkuchen"
+     ],
+     "answer": "einen Schokoladenkuchen",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was hat Mama gebacken?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-1-2",
+     "task": "Lies den Text. Wie viele Freunde kommen?",
+     "prompt": "Heute ist Tims Geburtstag. Er wird acht Jahre alt. Mama hat einen Schokoladenkuchen gebacken. Am Nachmittag kommen fünf Freunde.",
+     "options": [
+      "drei",
+      "fünf",
+      "acht"
+     ],
+     "answer": "fünf",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wie viele Freunde kommen?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-2-0",
+     "task": "Lies den Text. Wann fallen die Blätter?",
+     "prompt": "Im Herbst fallen die Blätter von den Bäumen. Der Igel sammelt Laub für sein Nest. Dort schläft er den ganzen Winter.",
+     "options": [
+      "im Frühling",
+      "im Sommer",
+      "im Herbst"
+     ],
+     "answer": "im Herbst",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wann fallen die Blätter?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-2-1",
+     "task": "Lies den Text. Was sammelt der Igel?",
+     "prompt": "Im Herbst fallen die Blätter von den Bäumen. Der Igel sammelt Laub für sein Nest. Dort schläft er den ganzen Winter.",
+     "options": [
+      "Laub",
+      "Nüsse",
+      "Steine"
+     ],
+     "answer": "Laub",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was sammelt der Igel?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-2-2",
+     "task": "Lies den Text. Was macht der Igel im Winter?",
+     "prompt": "Im Herbst fallen die Blätter von den Bäumen. Der Igel sammelt Laub für sein Nest. Dort schläft er den ganzen Winter.",
+     "options": [
+      "Er schläft.",
+      "Er spielt.",
+      "Er schwimmt."
+     ],
+     "answer": "Er schläft.",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was macht der Igel im Winter?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-3-0",
+     "task": "Lies den Text. Wohin gehen Mia und Ben?",
+     "prompt": "Mia und Ben gehen in den Zoo. Zuerst sehen sie die Affen. Dann füttern sie die Ziegen. Am Ende essen sie ein Eis.",
+     "options": [
+      "in den Zoo",
+      "ins Kino",
+      "in den Wald"
+     ],
+     "answer": "in den Zoo",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wohin gehen Mia und Ben?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-3-1",
+     "task": "Lies den Text. Was sehen sie zuerst?",
+     "prompt": "Mia und Ben gehen in den Zoo. Zuerst sehen sie die Affen. Dann füttern sie die Ziegen. Am Ende essen sie ein Eis.",
+     "options": [
+      "die Löwen",
+      "die Affen",
+      "die Ziegen"
+     ],
+     "answer": "die Affen",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was sehen sie zuerst?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-3-2",
+     "task": "Lies den Text. Was machen sie am Ende?",
+     "prompt": "Mia und Ben gehen in den Zoo. Zuerst sehen sie die Affen. Dann füttern sie die Ziegen. Am Ende essen sie ein Eis.",
+     "options": [
+      "Sie essen ein Eis.",
+      "Sie fahren Bus.",
+      "Sie füttern Enten."
+     ],
+     "answer": "Sie essen ein Eis.",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was machen sie am Ende?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-4-0",
+     "task": "Lies den Text. Wie ist das Wetter?",
+     "prompt": "Es schneit. Paul zieht seine dicke Jacke an. Er holt den Schlitten aus dem Keller und fährt mit seiner Schwester den Berg hinunter.",
+     "options": [
+      "Es regnet.",
+      "Es schneit.",
+      "Die Sonne scheint."
+     ],
+     "answer": "Es schneit.",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Wie ist das Wetter?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-4-1",
+     "task": "Lies den Text. Was holt Paul aus dem Keller?",
+     "prompt": "Es schneit. Paul zieht seine dicke Jacke an. Er holt den Schlitten aus dem Keller und fährt mit seiner Schwester den Berg hinunter.",
+     "options": [
+      "den Ball",
+      "den Schlitten",
+      "das Fahrrad"
+     ],
+     "answer": "den Schlitten",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was holt Paul aus dem Keller?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-4-2",
+     "task": "Lies den Text. Mit wem fährt Paul?",
+     "prompt": "Es schneit. Paul zieht seine dicke Jacke an. Er holt den Schlitten aus dem Keller und fährt mit seiner Schwester den Berg hinunter.",
+     "options": [
+      "mit seiner Schwester",
+      "mit Opa",
+      "allein"
+     ],
+     "answer": "mit seiner Schwester",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Mit wem fährt Paul?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-5-0",
+     "task": "Lies den Text. Was macht die Raupe zuerst?",
+     "prompt": "Die kleine Raupe frisst und frisst. Sie wird immer dicker. Dann baut sie einen Kokon. Nach ein paar Wochen kommt ein bunter Schmetterling heraus.",
+     "options": [
+      "Sie fliegt.",
+      "Sie frisst.",
+      "Sie schläft."
+     ],
+     "answer": "Sie frisst.",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was macht die Raupe zuerst?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-5-1",
+     "task": "Lies den Text. Was baut die Raupe?",
+     "prompt": "Die kleine Raupe frisst und frisst. Sie wird immer dicker. Dann baut sie einen Kokon. Nach ein paar Wochen kommt ein bunter Schmetterling heraus.",
+     "options": [
+      "ein Nest",
+      "einen Kokon",
+      "eine Höhle"
+     ],
+     "answer": "einen Kokon",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was baut die Raupe?"
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-text-5-2",
+     "task": "Lies den Text. Was kommt heraus?",
+     "prompt": "Die kleine Raupe frisst und frisst. Sie wird immer dicker. Dann baut sie einen Kokon. Nach ein paar Wochen kommt ein bunter Schmetterling heraus.",
+     "options": [
+      "ein Käfer",
+      "eine Biene",
+      "ein Schmetterling"
+     ],
+     "answer": "ein Schmetterling",
+     "keepOrder": true,
+     "say": "Lies den Text. Dann beantworte die Frage: Was kommt heraus?"
+    }
+   ],
+   "draw": 9
+  },
+  {
+   "title": "Stimmt das?",
+   "icon": "🤔",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "d2-le-st-0",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Fisch kann schwimmen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-1",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Eine Kuh kann fliegen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-2",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Im Winter ist es kalt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-3",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Die Sonne scheint in der Nacht.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-4",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Hund hat vier Beine.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-5",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Bananen sind blau.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-6",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Mit dem Schirm bleibt man trocken.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-7",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Baum hat Blätter.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-8",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Eis ist heiß.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-9",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Eine Woche hat sieben Tage.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-10",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Auto hat Flügel.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-11",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Schnee ist weiß.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-12",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Huhn legt Eier.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "keepOrder": true,
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "d2-le-st-13",
+     "task": "Lies den Satz. Stimmt das?",
+     "prompt": "Ein Stein kann sprechen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "keepOrder": true,
+     "picOptions": true
+    }
+   ],
+   "draw": 10
+  },
+  {
+   "title": "Ins Heft",
+   "icon": "✏️",
+   "tasks": [
+    {
+     "kind": "photo",
+     "id": "d2-le-heft",
+     "task": "Lies einen kurzen Text aus deinem Lesebuch. Schreib einen Satz in dein Heft: Was ist passiert? Male ein Bild dazu.",
+     "say": "Lies einen kurzen Text aus deinem Lesebuch. Schreib einen Satz in dein Heft: Was ist passiert? Male ein Bild dazu.",
+     "show": [
+      "Das ist passiert: …"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "icon": "⭐",
+   "test": true,
+   "count": 12
+  }
+ ]
+}
