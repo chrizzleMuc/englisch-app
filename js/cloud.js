@@ -185,6 +185,9 @@ function mergeProfile(a = {}, b = {}) {
     for (const [d, v] of Object.entries(src.rev || {})) rev[d] = Math.max(num(rev[d]), num(v));
   }
   out.rev = rev;
+  const dlog = new Map();
+  for (const src of [a, b].filter(fresh)) for (const d of src.dlog || []) if (d && d.id) dlog.set(d.id, d);
+  out.dlog = [...dlog.values()].sort((x, y) => x.at - y.at).slice(-3000);
   const rewardsGot = {};
   for (const src of [a, b].filter(fresh)) Object.assign(rewardsGot, src.rewardsGot || {});
   out.rewardsGot = rewardsGot;

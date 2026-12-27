@@ -133,7 +133,10 @@ export function grade(pid, id, correct) {
     if (c.run >= 3) c.wrong = 0;
     if (c.due <= t && c.last !== t) {
       // Fällige Wiederholung richtig: 1 Diamant, höchstens REV_MAX pro Tag (Version 50)
-      if (p.cards[id] && c.last) p.rev[t] = Math.min(REV_MAX, (Number(p.rev[t]) || 0) + 1);
+      if (p.cards[id] && c.last && (Number(p.rev[t]) || 0) < REV_MAX) {
+        p.rev[t] = (Number(p.rev[t]) || 0) + 1;
+        logDia(p, 1);
+      }
       c.box = Math.min(isTrouble(c) ? 2 : 5, c.box + 1);
       c.due = addDays(t, BOX_DAYS[c.box]);
     }
@@ -192,12 +195,22 @@ export function awardLesson(pid, unitId, n, diamonds) {
   p.best[unitId] = p.best[unitId] || {};
   const before = Number(p.best[unitId][n]) || 0;
   if (diamonds > before) p.best[unitId][n] = diamonds;
-  return Math.max(0, diamonds - before);
+  const gain = Math.max(0, diamonds - before);
+  logDia(p, gain);
+  return gain;
+}
+// Jeder neu verdiente Diamant wird mit Zeitpunkt notiert (Version 53). Das Zockzeit-Konto zählt
+// nur Diamanten ab seinem Start. So stimmt es auf allen Geräten, auch wenn sie vorher nicht abgeglichen waren.
+function logDia(p, n) {
+  if (!(n > 0)) return;
+  p.dlog = p.dlog || [];
+  p.dlog.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), at: Date.now(), n });
 }
 export function awardDailyBonus(pid) {
   const p = profile(pid);
   if (p.bonus[today()]) return 0;
   p.bonus[today()] = 1;
+  logDia(p, 1);
   return 1;
 }
 export function diamonds(pid) {
@@ -316,13 +329,15 @@ export function zzInit(pid) {
 export function zzDiaReset(pid) {
   const z = zz(pid);
   z.diaFrom = Date.now();
-  z.diaStart = diamonds(pid);
+  z.diaStart = 0;
 }
 export function zzDiamonds(pid) {
+  const p = profile(pid);
   const z = zz(pid);
   if (!z.diaFrom) return 0;
+  const earned = (p.dlog || []).filter((d) => d.at >= z.diaFrom).reduce((n, d) => n + (Number(d.n) || 0), 0);
   const traded = zzEntries(pid).filter((b) => b.kind === "dia" && b.at >= z.diaFrom).reduce((n, b) => n + (Number(b.dias) || 0), 0);
-  return Math.max(0, diamonds(pid) - (Number(z.diaStart) || 0) - traded);
+  return Math.max(0, earned - traded);
 }
 // Wie oft der Kurs voll ist (z. B. 2 × 50 💎)
 export function zzTradeable(pid) {
