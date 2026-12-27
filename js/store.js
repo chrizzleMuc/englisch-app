@@ -77,6 +77,7 @@ export function profile(id) {
   p.streak = p.streak || { count: 0, last: null, jokerWeek: null };
   p.best = p.best || {};
   p.bonus = p.bonus || {};
+  p.rev = p.rev || {};
   p.log = p.log || [];
   p.rewards = p.rewards || [];
   p.rewardsGot = p.rewardsGot || {};
@@ -115,6 +116,7 @@ export function introduce(pid, id) {
 // Richtig: einen Kasten weiter (höchstens einmal pro Tag). Falsch: zurück in Kasten 1.
 // Wer mindestens zweimal falsch war, gilt als "Sorgenkind": Es bleibt höchstens in Kasten 2
 // (kommt also spätestens alle 2 Tage), bis es dreimal hintereinander richtig war.
+export const REV_MAX = 10;
 export function grade(pid, id, correct) {
   const p = profile(pid);
   const c = p.cards[id] || { box: 1, due: today(), last: null };
@@ -130,6 +132,8 @@ export function grade(pid, id, correct) {
     c.run++;
     if (c.run >= 3) c.wrong = 0;
     if (c.due <= t && c.last !== t) {
+      // Fällige Wiederholung richtig: 1 Diamant, höchstens REV_MAX pro Tag (Version 50)
+      if (p.cards[id] && c.last) p.rev[t] = Math.min(REV_MAX, (Number(p.rev[t]) || 0) + 1);
       c.box = Math.min(isTrouble(c) ? 2 : 5, c.box + 1);
       c.due = addDays(t, BOX_DAYS[c.box]);
     }
@@ -180,7 +184,8 @@ export function setPassMark(pid, v) {
   p.prefsAt = Date.now();
 }
 
-// Diamanten: pro Lektion zählt das beste Ergebnis (höchstens einmal), dazu Tagesboni.
+// Diamanten: pro Lektion zählt das beste Ergebnis (höchstens einmal), dazu Tagesboni
+// und fällige Wiederholungen aus der Lernkartei (1 pro richtiger Antwort, höchstens 10 am Tag).
 // Gibt zurück, wie viele Diamanten neu dazukommen.
 export function awardLesson(pid, unitId, n, diamonds) {
   const p = profile(pid);
@@ -198,6 +203,7 @@ export function awardDailyBonus(pid) {
 export function diamonds(pid) {
   const p = profile(pid);
   let n = Object.keys(p.bonus).length;
+  for (const v of Object.values(p.rev)) n += Number(v) || 0;
   for (const u of Object.values(p.best)) for (const v of Object.values(u)) n += Number(v) || 0;
   return n;
 }
@@ -242,6 +248,10 @@ export function zz(pid) {
 }
 export function zzRate(pid) {
   return zz(pid).rate || ZZ_RATE_DEFAULT[pid] || { dia: 30, min: 15 };
+}
+export function zzAnton(pid) {
+  const v = Number(zz(pid).anton);
+  return v >= 1 ? Math.round(v) : 20; // Voreinstellung: 20 richtige Antworten bei Anton = 1 Minute Zockzeit
 }
 export function zzInterest(pid) {
   const v = zz(pid).interest;

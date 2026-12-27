@@ -175,13 +175,16 @@ function mergeProfile(a = {}, b = {}) {
   // Diamanten: bestes Ergebnis pro Lektion, Tagesboni vereinigen (nur nach dem letzten Zurücksetzen)
   const best = {};
   const bonus = {};
+  const rev = {};
   for (const src of [a, b].filter(fresh)) {
     for (const [u, m] of Object.entries(src.best || {})) {
       best[u] = best[u] || {};
       for (const [n, v] of Object.entries(m || {})) best[u][n] = Math.max(num(best[u][n]), num(v));
     }
     Object.assign(bonus, src.bonus || {});
+    for (const [d, v] of Object.entries(src.rev || {})) rev[d] = Math.max(num(rev[d]), num(v));
   }
+  out.rev = rev;
   const rewardsGot = {};
   for (const src of [a, b].filter(fresh)) Object.assign(rewardsGot, src.rewardsGot || {});
   out.rewardsGot = rewardsGot;
@@ -215,7 +218,7 @@ function mergeZz(a, b) {
   }
   const songs = new Map();
   for (const s of [...(a.songs || []), ...(b.songs || [])]) if (s && s.id) songs.set(s.id, s);
-  const out = { ...a, ...b, rate: set.rate, interest: set.interest, mic: set.mic, setAt: set.setAt, diaFrom: dia.diaFrom, diaStart: dia.diaStart };
+  const out = { ...a, ...b, rate: set.rate, interest: set.interest, anton: set.anton, mic: set.mic, setAt: set.setAt, diaFrom: dia.diaFrom, diaStart: dia.diaStart };
   out.book = [...book.values()].sort((x, y) => x.at - y.at);
   out.songs = [...songs.values()];
   for (const k of Object.keys(out)) if (out[k] === undefined) delete out[k];

@@ -48,6 +48,12 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 50
+
+- Diamanten auch für Wiederholungen: Jede richtig gelöste fällige Aufgabe aus der Lernkartei gibt 1 💎, höchstens 10 am Tag. So können Kinder weiter Diamanten verdienen, wenn alle Lektionen geschafft sind.
+- Neu beim Buchen: **+ Anton**. Eltern zählen die richtigen Antworten (✓) aus dem Anton-Verlauf zusammen und tragen sie ein; die App rechnet nach Kurs um (Voreinstellung 20 ✓ = 1 Minute Zockzeit, je Kind im Elternbereich einstellbar). Die Zeit zählt nicht, weil sie auch bei Untätigkeit weiterläuft.
+- Oben im Profil stehen nur noch die Diamanten, die man ins Zockzeit-Konto tauschen kann (nicht mehr die Gesamtzahl).
+
 ## Version 49
 
 - Neu auf der Startseite: **Belohnungen**, ein Zockzeit-Konto je Kind mit eigener Farbwelt (Nachtblau-Türkis).

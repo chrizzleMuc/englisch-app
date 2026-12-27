@@ -17,6 +17,7 @@ const KIND = {
   vorlesen: { icon: "📖", title: "Vorlesen", short: "Vorgelesen" },
   dia: { icon: "💎", title: "Learnino", short: "Learnino" },
   gift: { icon: "🎁", title: "Geschenkt", short: "Geschenkt" },
+  anton: { icon: "📚", title: "Anton", short: "Anton" },
   spiel: { icon: "🎮", title: "Gezockt", short: "Gezockt" },
   deal: { icon: "🤝", title: "Vorschuss-Deal", short: "Deal" }
 };
@@ -143,6 +144,7 @@ function histText(b) {
   if (b.kind === "lied") return `Komponiert: ${b.song || "Lied"}`;
   if (b.kind === "vorlesen") return `Vorgelesen${b.text ? ": " + b.text : ""}`;
   if (b.kind === "gift") return `${b.text || "Geschenkt"}`;
+  if (b.kind === "anton") return `Anton: ${b.n} ✓ richtig${b.text ? " · " + b.text : ""}`;
   if (b.kind === "spiel") return `Gezockt${b.text ? " · " + b.text : ""}`;
   return b.text || k.short;
 }
@@ -546,23 +548,29 @@ function showBookGate(pid) {
   ctx.$("zzpin").focus();
 }
 
+const antonMin = (pid, n) => Math.round(n / store.zzAnton(pid));
+const antonToday = (pid) => store.zzEntries(pid).filter((b) => b.kind === "anton" && new Date(b.at).toDateString() === new Date().toDateString()).reduce((x, b) => x + (Number(b.n) || 0), 0);
+
 // Wird erst nach dem Eltern-Code aufgerufen (Konto oder Elternbereich)
 export function showBook(pre = [], back = () => ctx.showParents(), msg = "", startMode = "spiel") {
   let who = new Set(pre.length ? pre : ctx.profiles.map((p) => p.id));
   let mode = startMode;
   let amount = 30;
-  const last = ctx.profiles.flatMap((p) => store.zz(p.id).book.filter((b) => !b.undone && !b.pending && (b.kind === "spiel" || b.kind === "gift")).map((b) => ({ ...b, pid: p.id }))).sort((a, b) => b.at - a.at)[0];
+  let minEdited = false;
+  const last = ctx.profiles.flatMap((p) => store.zz(p.id).book.filter((b) => !b.undone && !b.pending && (b.kind === "spiel" || b.kind === "gift" || b.kind === "anton")).map((b) => ({ ...b, pid: p.id }))).sort((a, b) => b.at - a.at)[0];
   page(`
     <div class="screen zz">
       <header class="bar"><button class="icon-btn back-btn" id="back" aria-label="Zurück"><span class="back-arrow">←</span></button><span class="who">🔒 Zockzeit buchen</span></header>
       ${msg ? `<p class="notice">${msg}</p>` : ""}
-      <div class="zz-chips zz-tabs"><button class="zz-chip" data-m="spiel">− Gezockt</button><button class="zz-chip" data-m="gift">+ Schenken</button></div>
+      <div class="zz-chips zz-tabs"><button class="zz-chip" data-m="spiel">− Gezockt</button><button class="zz-chip" data-m="gift">+ Schenken</button><button class="zz-chip" data-m="anton">+ Anton</button></div>
       <section class="zz-card">
         <h3>Wer?</h3>
         <div class="zz-chips" id="who">${ctx.profiles.map((p) => `<button class="zz-chip" data-p="${p.id}">${ctx.esc(ctx.pname(p))} <small>${signed(store.zzStatus(p.id).balance)}</small></button>`).join("")}</div>
-        <h3>Wie viele Minuten?</h3>
+        <h3 id="amth">Wie viele Minuten?</h3>
+        <p class="small" id="antoninfo" hidden></p>
         <div class="zz-chips" id="amt">${[5, 10, 15, 30, 45, 60].map((v) => `<button class="zz-chip" data-v="${v}">${v}</button>`).join("")}</div>
-        <input class="input" id="own" inputmode="numeric" maxlength="3" placeholder="oder eigene Zahl">
+        <input class="input" id="own" inputmode="numeric" maxlength="4" placeholder="oder eigene Zahl">
+        <div class="zz-line" id="antonmin" hidden><span>Gutschreiben:</span><input class="input zz-num" id="amin" inputmode="numeric" maxlength="3"><span class="small">Min. (zum Auf- oder Abrunden änderbar)</span></div>
         <input class="input" id="why" maxlength="60" autocomplete="off">
         <p class="small pin-msg" id="msg"></p>
       </section>
@@ -574,18 +582,34 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
     app.querySelectorAll(".zz-tabs .zz-chip").forEach((c) => c.classList.toggle("on", c.dataset.m === mode));
     app.querySelectorAll("#who .zz-chip").forEach((c) => c.classList.toggle("on", who.has(c.dataset.p)));
     app.querySelectorAll("#amt .zz-chip").forEach((c) => c.classList.toggle("on", !ctx.$("own").value && Number(c.dataset.v) === amount));
-    ctx.$("why").placeholder = mode === "gift" ? "Wofür? (Pflicht) z. B. Zeugnis, Deal, besondere Hilfe" : "Notiz (freiwillig) z. B. Switch mit Ben";
+    ctx.$("why").placeholder = mode === "gift" ? "Wofür? (Pflicht) z. B. Zeugnis, Deal, besondere Hilfe" : mode === "anton" ? "Notiz (freiwillig) z. B. Mathe Uhrzeit" : "Notiz (freiwillig) z. B. Switch mit Ben";
     const n = who.size === ctx.profiles.length && who.size > 1 ? "beide" : [...who].map(kidName).join(", ") || "…";
-    ctx.$("ok").textContent = `${mode === "gift" ? "+" : "−"}${amount} Min. für ${n} buchen`;
+    const isA = mode === "anton";
+    ctx.$("amth").textContent = isA ? "Wie viele richtige Antworten (✓) bei Anton? (grüne Zahlen im Anton-Verlauf zusammenzählen)" : "Wie viele Minuten?";
+    const info = ctx.$("antoninfo");
+    info.hidden = !isA;
+    ctx.$("amt").hidden = isA;
+    ctx.$("antonmin").hidden = !isA;
+    if (isA && who.size > 1) who = new Set([[...who][0]]);
+    if (isA && !minEdited) ctx.$("amin").value = who.size ? antonMin([...who][0], amount) : "";
+    app.querySelectorAll("#who .zz-chip").forEach((c) => c.classList.toggle("on", who.has(c.dataset.p)));
+    if (isA) info.textContent = [...who].map((p) => `${kidName(p)}: ${store.zzAnton(p)} ✓ = 1 Min. Zockzeit · heute schon ${antonToday(p)} ✓ eingetragen`).join(" · ");
+    ctx.$("ok").textContent = isA
+      ? `Anton ${amount} ✓ → +${parseInt(ctx.$("amin").value, 10) || 0} Min. für ${kidName([...who][0] || "")} buchen`
+      : `${mode === "gift" ? "+" : "−"}${amount} Min. für ${n} buchen`;
   };
   draw();
   ctx.on(".zz-tabs .zz-chip", "click", (e) => {
     mode = e.currentTarget.dataset.m;
+    minEdited = false;
     draw();
   });
   ctx.on("#who .zz-chip", "click", (e) => {
     const p = e.currentTarget.dataset.p;
-    who.has(p) ? who.delete(p) : who.add(p);
+    if (mode === "anton") {
+      who = new Set([p]);
+      minEdited = false;
+    } else who.has(p) ? who.delete(p) : who.add(p);
     draw();
   });
   ctx.on("#amt .zz-chip", "click", (e) => {
@@ -596,13 +620,18 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
   ctx.$("own").addEventListener("input", () => {
     const v = parseInt(ctx.$("own").value, 10);
     if (v > 0) amount = v;
+    minEdited = false;
+    draw();
+  });
+  ctx.$("amin").addEventListener("input", () => {
+    minEdited = true;
     draw();
   });
   ctx.$("back").onclick = back;
   ctx.$("ok").onclick = () => {
     const why = ctx.$("why").value.trim();
     if (!who.size) return (ctx.$("msg").textContent = "Bitte ein Kind wählen.");
-    if (!(amount > 0 && amount <= 600)) return (ctx.$("msg").textContent = "Bitte eine Minutenzahl eingeben.");
+    if (!(amount > 0 && amount <= (mode === "anton" ? 5000 : 600))) return (ctx.$("msg").textContent = "Bitte eine Zahl eingeben.");
     if (mode === "gift" && !why) return (ctx.$("msg").textContent = "Bitte eintragen, wofür die Minuten sind.");
     if (mode === "spiel") {
       const short = [...who].filter((p) => store.zzStatus(p).balance - amount < store.zzFloor(p));
@@ -612,10 +641,12 @@ export function showBook(pre = [], back = () => ctx.showParents(), msg = "", sta
         return `${kidName(p)} hat ${signed(st.balance)} Min. ` + (st.deal ? `Mit dem offenen Deal gehen höchstens noch ${max} Min.` : max ? `Ohne Vorschuss gehen höchstens ${max} Min.` : "Erst einen Vorschuss-Deal machen.");
       }).join(" "));
     }
-    for (const p of who) store.zzAdd(p, { kind: mode, min: mode === "gift" ? amount : -amount, text: why || undefined });
+    const am = parseInt(ctx.$("amin").value, 10);
+    if (mode === "anton" && !(am >= 0 && am <= 300)) return (ctx.$("msg").textContent = "Bitte die Minuten als Zahl eingeben.");
+    for (const p of who) store.zzAdd(p, mode === "anton" ? { kind: "anton", n: amount, min: am, text: why || undefined } : { kind: mode, min: mode === "gift" ? amount : -amount, text: why || undefined });
     store.save();
     ctx.chime("pop");
-    showBook([...who], back, `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
+    showBook([...who], back, mode === "anton" ? `✅ Gebucht: Anton ${amount} ✓ = +${am} Min. für ${[...who].map(kidName).join(" und ")}.` : `✅ Gebucht: ${mode === "gift" ? "+" : "−"}${amount} Min. für ${[...who].map(kidName).join(" und ")}.`, mode);
   };
   if (ctx.$("undo")) ctx.$("undo").onclick = () => {
     if (!confirm("Letzte Buchung rückgängig machen?")) return;
@@ -670,9 +701,12 @@ export function parentsHtml() {
       const r = store.zzRate(p.id);
       return `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-rd" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${r.dia}"> <span class="small">💎 =</span> <input class="input zz-num zz-rm" data-p="${p.id}" inputmode="numeric" maxlength="3" value="${r.min}"> <span class="small">Min.</span></div>`;
     }).join("")}
+    <h4>Anton: richtige Antworten</h4>
+    <p class="small">Im Anton-Verlauf steht bei jeder Übung die Zahl der richtigen Antworten (grün ✓). Zusammenzählen und im Buchen unter „+ Anton“ eintragen. Die Zeit taugt nicht, weil sie auch läuft, wenn das Tablet nur herumliegt. Sehr leichte, oft wiederholte Übungen kannst du weglassen.</p>
+    ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><input class="input zz-num zz-an" data-p="${p.id}" inputmode="numeric" maxlength="4" value="${store.zzAnton(p.id)}"> <span class="small">✓ = 1 Min.</span></div>`).join("")}
     <h4>Zinsen beim Vorschuss (Voreinstellung)</h4>
     ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><select class="input zz-int" data-p="${p.id}">${[0, 25, 50, 100].map((v) => `<option value="${v}" ${store.zzInterest(p.id) === v ? "selected" : ""}>${v} %</option>`).join("")}</select></div>`).join("")}
-    <button class="wide-btn" id="zzsave">Kurs und Zinsen speichern</button>
+    <button class="wide-btn" id="zzsave">Kurse und Zinsen speichern</button>
     <h4>Mikrofon am Klavier</h4>
     <p class="small">Die App zählt Klavierzeit nur, solange sie Töne hört. Hier testen: Klavier spielen, dann still sein. Der Balken soll beim Spielen über die Linie gehen und bei Stille darunter bleiben. Sonst Empfindlichkeit ändern. Reden kann die App leider nicht sicher von Klavier unterscheiden.</p>
     <div class="voice-row"><span>Empfindlichkeit</span><input type="range" id="zzsens" min="0" max="100" value="${store.zz("pirat").mic ?? 50}"></div>
@@ -691,6 +725,9 @@ export function wireParents() {
       const m = parseInt(document.querySelector(`.zz-rm[data-p="${p.id}"]`).value, 10);
       if (!(d > 0 && m > 0)) return alert("Bitte bei Diamanten und Minuten Zahlen über 0 eintragen.");
       store.zzSet(p.id, "rate", { dia: d, min: m });
+      const an = parseInt(document.querySelector(`.zz-an[data-p="${p.id}"]`).value, 10);
+      if (!(an > 0)) return alert("Bitte bei Anton eine Zahl über 0 eintragen.");
+      store.zzSet(p.id, "anton", an);
       store.zzSet(p.id, "interest", Number(document.querySelector(`.zz-int[data-p="${p.id}"]`).value));
     }
     store.save();
