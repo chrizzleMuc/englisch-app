@@ -274,13 +274,29 @@ export async function loadContent() {
     content.errors.push(e.message);
     return content;
   }
-  for (const sub of overview.subjects || []) {
+  // Alle Dateien gleichzeitig anfordern (nicht nacheinander), Reihenfolge bleibt wie in uebersicht.json
+  const load = (path) =>
+    getJson(path).then(
+      (data) => ({ data }),
+      (e) => ({ error: e.message })
+    );
+  const subjects = (overview.subjects || []).map((sub) => ({
+    sub,
+    stages: (sub.stages || []).map((st) => ({ st, units: (st.units || []).map((path) => [path, load(path)]) }))
+  }));
+  const extras = { fotos: load("fotos.json"), rules: ["regeln.json", "wissen-hsu.json"].map(load) };
+  for (const { sub, stages } of subjects) {
     const s = { ...sub, stages: [] };
-    for (const st of sub.stages || []) {
+    for (const { st, units } of stages) {
       const stage = { ...st, units: [] };
-      for (const path of st.units || []) {
+      for (const [path, pending] of units) {
+        const r = await pending;
+        if (r.error) {
+          content.errors.push(r.error);
+          continue;
+        }
         try {
-          const unit = await getJson(path);
+          const unit = r.data;
           check(unit, path);
           unit.subject = s.id;
           unit.stageId = stage.id;
@@ -295,16 +311,18 @@ export async function loadContent() {
     content.subjects.push(s);
   }
   // Freie Fotos (Wikimedia Commons) mit Bildnachweis
-  try {
-    content.fotos = await getJson("fotos.json");
-  } catch (e) {
-    content.fotos = {};
-  }
+  const fotos = await extras.fotos;
+  content.fotos = fotos.data || {};
   setFotos(content.fotos);
   // regeln.json (Deutsch, Mathe) und wissen-hsu.json (Merkkarten Sachunterricht)
-  for (const f of ["regeln.json", "wissen-hsu.json"]) {
+  for (const pending of extras.rules) {
+    const r = await pending;
+    if (r.error) {
+      content.errors.push(r.error);
+      continue;
+    }
     try {
-      attachRules((await getJson(f)).regeln);
+      attachRules(r.data.regeln);
     } catch (e) {
       content.errors.push(e.message);
     }
