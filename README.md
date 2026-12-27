@@ -48,6 +48,10 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
 
+## Version 52
+
+- Elternbereich zeigt beim Kind die eintauschbaren Diamanten statt der Gesamtzahl.
+
 ## Version 51
 
 - Zockzeit-Konto: Kommt ein neuer Stand von einem anderen Gerät (Online-Speicherung), wird der offene Kontostand sofort neu angezeigt.
