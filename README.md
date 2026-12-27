@@ -24,7 +24,7 @@ Damit die Stimme offline britisch spricht: Android-Einstellungen, Suche nach „
 
 ## Nach Änderungen am Code
 
-In `sw.js` die Zahl bei `VERSION` und in `js/app.js` `APP_VERSION` erhöhen, damit installierte Apps das Update laden.
+In `sw.js` die Zahl bei `VERSION` und in `js/app.js` `APP_VERSION` erhöhen, damit installierte Apps das Update laden. Danach **immer** `python3 werkzeug/sw-hashes.py` ausführen: Es schreibt `sw-hashes.js` (Prüfsumme je Datei), damit ein Update nur geänderte Dateien lädt. Neue Dateien zuerst in `FILES` in `sw.js` eintragen. Wird das Skript vergessen, lädt das Update zur Sicherheit wieder alle Dateien.
 
 ## Lokal ansehen
 
@@ -47,6 +47,14 @@ Schul-Einheiten liegen in `inhalte/<fach>/` und haben `"type": "schule"`. Jede E
 - `chain` – Rechenweg in Schritten (`prompt`, `lines` = Liste aus [Text, Ergebnis])
 
 Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pick": "<id-anfang>"` übt eine Auswahl. Falsche Antworten kommen am Ende der Lektion nochmal und landen in der Lernkartei. Eine Stufe mit `"kinder": ["pirat"]` ist nur für diese Kinder voreingestellt, im Elternbereich änderbar.
+
+## Version 52
+
+- Schnellerer Start: Alle Lektionen werden gleichzeitig geladen statt nacheinander.
+- Die Startseite erscheint sofort, der Online-Abgleich läuft im Hintergrund. Nur beim allerersten Start auf einem Gerät wartet sie kurz darauf (sonst stimmen die Diamanten im Zockzeit-Konto nicht).
+- Updates laden nur noch geänderte Dateien statt aller rund 640. Beim normalen Öffnen wird nichts mehr nachgeladen.
+- Kommt ein Update mitten in einer Lektion, startet die App erst beim nächsten Wechsel zur Profilauswahl neu.
+- Herunterwischen lädt die App nicht mehr versehentlich neu.
 
 ## Version 51
 

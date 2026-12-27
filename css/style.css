@@ -20,6 +20,8 @@ html, body {
   color: var(--ink);
   user-select: none;
   -webkit-user-select: none;
+  /* Kein versehentliches Neuladen beim Herunterwischen */
+  overscroll-behavior-y: none;
 }
 
 input { user-select: text; -webkit-user-select: text; }
