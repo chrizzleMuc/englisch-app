@@ -1,8 +1,8 @@
 // Automatisch erzeugt von werkzeug/sw-hashes.py, nicht von Hand ändern.
-self.HASHES_VERSION = "learnino-55";
+self.HASHES_VERSION = "learnino-56";
 self.HASHES = {
 "./": "d89878a021fe",
-"css/style.css": "cefcc97c555c",
+"css/style.css": "de4e4f03a88d",
 "icons/icon-192.png": "ff13cfe36e86",
 "icons/icon-512.png": "a9a9ea867d2b",
 "icons/icon-maskable-512.png": "a3d146399189",
@@ -671,7 +671,7 @@ self.HASHES = {
 "inhalte/regeln.json": "462d74fe830a",
 "inhalte/uebersicht.json": "c05ae4d2cdd5",
 "inhalte/wissen-hsu.json": "91c60cb9c843",
-"js/app.js": "0d7a4ca3fec9",
+"js/app.js": "e189085f9f2d",
 "js/audio.js": "790ca42e5d08",
 "js/cloud-config.js": "37efac2d74b1",
 "js/cloud.js": "c5307f7af2c2",
@@ -682,7 +682,7 @@ self.HASHES = {
 "js/pics.js": "3d0d1a1b787b",
 "js/recorder.js": "b43d522beedb",
 "js/speech.js": "6705cc659bb9",
-"js/store.js": "5dd1e1ef45b6",
+"js/store.js": "01c834b57270",
 "js/zockzeit.js": "b4441eebdc9a",
 "js/zzmedia.js": "e3140caab97c",
 "manifest.webmanifest": "822f094e0c78"

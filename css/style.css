@@ -1175,3 +1175,4 @@ html:has(body.zz-theme), body.zz-theme {
 
 /* Längere Lesetexte (Deutsch 2. Klasse): gut lesbar, linksbündig */
 .long-card .prompt-text { font-size: clamp(20px, 4.6vw, 28px); line-height: 1.5; text-align: left; font-weight: 600; }
+.rw-del { color: var(--bad); text-decoration: none; font-weight: 800; }
