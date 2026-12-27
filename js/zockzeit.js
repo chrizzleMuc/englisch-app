@@ -83,7 +83,14 @@ export function showChoose() {
 }
 
 // ---------- Konto eines Kindes ----------
+// Welche Übersicht gerade offen ist: Nur diese wird bei neuem Stand von anderen Geräten neu gezeichnet
+let shownAccount = null;
+export function refresh() {
+  if (shownAccount && document.body.classList.contains("zz-theme") && document.getElementById("zzacc")) showAccount(shownAccount);
+}
+
 export function showAccount(pid) {
+  shownAccount = pid;
   store.zzInit(pid);
   const { balance, deal } = store.zzStatus(pid);
   const pend = store.zzPending(pid);
@@ -95,7 +102,7 @@ export function showAccount(pid) {
   page(`
     <div class="screen zz">
       <header class="bar"><button class="icon-btn back-btn" id="back" aria-label="Zurück"><span class="back-arrow">←</span></button><span class="who">Zockzeit · ${ctx.esc(kidName(pid))}</span></header>
-      <section class="zz-card zz-balance">
+      <section class="zz-card zz-balance" id="zzacc">
         <p class="small">Auf deinem Konto</p>
         <p class="zz-big ${balance < 0 ? "neg" : ""}">${signed(balance)} <small>Min.</small></p>
         <p class="small">${deal ? `🤝 Vorschuss offen: Bei 0 ist er abbezahlt.` : "kein Vorschuss offen"}</p>
