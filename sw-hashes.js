@@ -2,7 +2,7 @@
 self.HASHES_VERSION = "learnino-59";
 self.HASHES = {
 "./": "d89878a021fe",
-"css/style.css": "8d04f99f04f3",
+"css/style.css": "b65687e7fc66",
 "icons/icon-192.png": "ff13cfe36e86",
 "icons/icon-512.png": "a9a9ea867d2b",
 "icons/icon-maskable-512.png": "a3d146399189",
@@ -683,7 +683,7 @@ self.HASHES = {
 "js/recorder.js": "b43d522beedb",
 "js/speech.js": "6705cc659bb9",
 "js/store.js": "01c834b57270",
-"js/zockzeit.js": "bec3150c1b67",
+"js/zockzeit.js": "b5ee79aa930f",
 "js/zzmedia.js": "e3140caab97c",
 "manifest.webmanifest": "822f094e0c78"
 };

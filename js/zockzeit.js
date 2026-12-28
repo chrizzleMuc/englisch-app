@@ -106,11 +106,11 @@ export function showAccount(pid) {
         <p class="small">Auf deinem Konto</p>
         <p class="zz-big ${balance < 0 ? "neg" : ""}">${signed(balance)} <small>Min.</small></p>
         <p class="small">${deal ? `🤝 Vorschuss offen: Bei 0 ist er abbezahlt.` : "kein Vorschuss offen"}</p>
-        <div class="row zz-row zz-quick">
-          <button class="wide-btn" id="bookgift">🔒 ${ctx.pic("🎁")} Zeit schenken</button>
-          <button class="wide-btn" id="bookplay">🔒 ${ctx.pic("🎮")} Abbuchen</button>
-        </div>
       </section>
+      <div class="row zz-row zz-quick">
+        <button class="wide-btn" id="bookgift" aria-label="Zeit schenken">🔒 ${ctx.pic("🎁")}</button>
+        <button class="wide-btn" id="bookplay" aria-label="Abbuchen">🔒 ${ctx.pic("🎮")}</button>
+      </div>
       ${pend.map((b) => `<button class="zz-card zz-pending" data-id="${b.id}">${ctx.pic(KIND[b.kind].icon)}<span><b>${ctx.esc(KIND[b.kind].short)}: ${mins(b.played ?? b.ran)} Min.</b><small>wartet auf Mama · antippen zum Bestätigen</small></span></button>`).join("")}
       <section class="zz-card zz-dia">
         <span class="zz-gem"><img class="emo" src="img/emoji/1f48e.webp" alt=""></span>
