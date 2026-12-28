@@ -1182,3 +1182,5 @@ html:has(body.zz-theme), body.zz-theme {
 .new-badge { position: absolute; top: -9px; right: 10px; box-shadow: 0 2px 0 rgba(0,0,0,.15); background: var(--gold, #ffc93c); color: #3a2a00; font-size: 13px; font-weight: 800; padding: 3px 9px; border-radius: 999px; letter-spacing: .3px; }
 .topic .badge + .new-badge { right: 44px; }
 .extra-step .node { transform: scale(.82); }
+.zz-quick { flex-wrap: nowrap; gap: 10px; margin-top: 12px; }
+.zz-quick > .wide-btn { margin: 0; padding: 14px 8px; font-size: 19px; }
