@@ -107,6 +107,10 @@ export function showAccount(pid) {
         <p class="zz-big ${balance < 0 ? "neg" : ""}">${signed(balance)} <small>Min.</small></p>
         <p class="small">${deal ? `🤝 Vorschuss offen: Bei 0 ist er abbezahlt.` : "kein Vorschuss offen"}</p>
       </section>
+      <div class="row zz-row zz-quick">
+        <button class="wide-btn" id="bookgift" aria-label="Zeit schenken">🔒 ${ctx.pic("🎁")}</button>
+        <button class="wide-btn" id="bookplay" aria-label="Abbuchen">🔒 ${ctx.pic("🎮")}</button>
+      </div>
       ${pend.map((b) => `<button class="zz-card zz-pending" data-id="${b.id}">${ctx.pic(KIND[b.kind].icon)}<span><b>${ctx.esc(KIND[b.kind].short)}: ${mins(b.played ?? b.ran)} Min.</b><small>wartet auf Mama · antippen zum Bestätigen</small></span></button>`).join("")}
       <section class="zz-card zz-dia">
         <span class="zz-gem"><img class="emo" src="img/emoji/1f48e.webp" alt=""></span>
@@ -115,15 +119,14 @@ export function showAccount(pid) {
       </section>
       <p class="zz-label">Womit willst du Zeit verdienen?</p>
       ${acts.map((k) => `<button class="zz-act" data-k="${k}">${ctx.pic(KIND[k].icon)}<span>${KIND[k].title}</span><em>1 : 1</em></button>`).join("")}
-      <section class="zz-card zz-hist">
-        <h3>Verlauf</h3>
-        ${hist.length ? hist.map((b) => `<div><span>${dayLabel(b.at)} · ${ctx.esc(histText(b))}</span><b class="${b.min > 0 ? "plus" : b.min < 0 ? "minus" : ""}">${signed(b.min)}</b></div>`).join("") : `<p class="small">Noch nichts gebucht.</p>`}
-      </section>
       <div class="row zz-row">
         <button class="wide-btn" id="deal">${ctx.pic("🤝")} Vorschuss-Deal</button>
         ${canCompose(pid) ? `<button class="wide-btn" id="songs">${ctx.pic("🎼")} Meine Lieder</button>` : ""}
       </div>
-      <button class="wide-btn" id="book">🔒 Zeit schenken oder abbuchen</button>
+      <section class="zz-card zz-hist">
+        <h3>Verlauf</h3>
+        ${hist.length ? hist.map((b) => `<div><span>${dayLabel(b.at)} · ${ctx.esc(histText(b))}</span><b class="${b.min > 0 ? "plus" : b.min < 0 ? "minus" : ""}">${signed(b.min)}</b></div>`).join("") : `<p class="small">Noch nichts gebucht.</p>`}
+      </section>
     </div>`);
   ctx.$("back").onclick = showChoose;
   ctx.on(".zz-act", "click", (e) => {
@@ -142,7 +145,8 @@ export function showAccount(pid) {
   };
   ctx.$("deal").onclick = () => showDeal(pid);
   if (ctx.$("songs")) ctx.$("songs").onclick = () => showSongs(pid);
-  ctx.$("book").onclick = () => showBookGate(pid);
+  ctx.$("bookgift").onclick = () => showBookGate(pid, "gift");
+  ctx.$("bookplay").onclick = () => showBookGate(pid, "spiel");
 }
 
 function histText(b) {
@@ -539,17 +543,17 @@ async function showSongs(pid) {
 }
 
 // ---------- Buchen (Eltern): verzockt abbuchen oder Zeit schenken ----------
-function showBookGate(pid) {
+function showBookGate(pid, mode = "spiel") {
   page(`
     <div class="screen zz center">
-      <h2>🔒 Zeit schenken oder abbuchen</h2>
+      <h2>🔒 ${mode === "gift" ? "Zeit schenken" : "Gezockte Zeit abbuchen"}</h2>
       <p class="sub">Für ${ctx.esc(kidName(pid))}</p>
       ${pinField()}
       <button class="go-btn" id="ok">Öffnen</button>
       <button class="link-btn" id="back">Zurück</button>
     </div>`);
   ctx.$("back").onclick = () => showAccount(pid);
-  const go = async () => (await pinOk()) && showBook([pid], () => showAccount(pid));
+  const go = async () => (await pinOk()) && showBook([pid], () => showAccount(pid), "", mode);
   ctx.$("ok").onclick = go;
   ctx.$("zzpin").addEventListener("keydown", (e) => e.key === "Enter" && go());
   ctx.$("zzpin").focus();
