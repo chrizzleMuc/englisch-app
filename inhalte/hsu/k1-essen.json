@@ -368,6 +368,411 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Obst oder Gemüse? · Extra",
+   "icon": "🥕",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Ist das Obst oder Gemüse?",
+     "groups": [
+      "🍎 Obst",
+      "🥕 Gemüse"
+     ],
+     "items": [
+      {
+       "id": "h1x-essen-apfel",
+       "pic": "🍎",
+       "text": "Apfel",
+       "group": "🍎 Obst"
+      },
+      {
+       "id": "h1x-essen-tomate",
+       "pic": "🍅",
+       "text": "Tomate",
+       "group": "🥕 Gemüse"
+      },
+      {
+       "id": "h1x-essen-orange",
+       "pic": "🍊",
+       "text": "Orange",
+       "group": "🍎 Obst"
+      },
+      {
+       "id": "h1x-essen-knoblauch",
+       "pic": "🧄",
+       "text": "Knoblauch",
+       "group": "🥕 Gemüse"
+      },
+      {
+       "id": "h1x-essen-melone",
+       "pic": "🍉",
+       "text": "Melone",
+       "group": "🍎 Obst"
+      },
+      {
+       "id": "h1x-essen-karotte",
+       "pic": "🥕",
+       "text": "Karotte",
+       "group": "🥕 Gemüse"
+      },
+      {
+       "id": "h1x-essen-zitrone",
+       "pic": "🍋",
+       "text": "Zitrone",
+       "group": "🍎 Obst"
+      },
+      {
+       "id": "h1x-essen-ananas",
+       "pic": "🍍",
+       "text": "Ananas",
+       "group": "🍎 Obst"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-ist-obst",
+     "task": "Was ist Obst?",
+     "prompt": "Was ist Obst?",
+     "options": [
+      "🧅",
+      "🥦",
+      "🍐"
+     ],
+     "answer": "🍐",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-ist-gemuese",
+     "task": "Was ist Gemüse?",
+     "prompt": "Was ist Gemüse?",
+     "options": [
+      "🍇",
+      "🍒",
+      "🥒"
+     ],
+     "answer": "🥒",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-die-banane-ist-ein-gemuese",
+     "task": "Stimmt das? Die Banane ist ein Gemüse.",
+     "prompt": "Die Banane ist ein Gemüse.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍌"
+    }
+   ],
+   "extra": 0
+  },
+  {
+   "title": "Jeden Tag oder nur ab und zu? · Extra",
+   "icon": "🍬",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Isst du das jeden Tag oder nur ab und zu?",
+     "groups": [
+      "💪 jeden Tag",
+      "🍬 nur ab und zu"
+     ],
+     "items": [
+      {
+       "id": "h1x-essen-birne",
+       "pic": "🍐",
+       "text": "Birne",
+       "group": "💪 jeden Tag"
+      },
+      {
+       "id": "h1x-essen-gurke",
+       "pic": "🥒",
+       "text": "Gurke",
+       "group": "💪 jeden Tag"
+      },
+      {
+       "id": "h1x-essen-bonbon",
+       "pic": "🍬",
+       "text": "Bonbon",
+       "group": "🍬 nur ab und zu"
+      },
+      {
+       "id": "h1x-essen-torte",
+       "pic": "🍰",
+       "text": "Torte",
+       "group": "🍬 nur ab und zu"
+      },
+      {
+       "id": "h1x-essen-milch",
+       "pic": "🥛",
+       "text": "Milch",
+       "group": "💪 jeden Tag"
+      },
+      {
+       "id": "h1x-essen-kekse",
+       "pic": "🍪",
+       "text": "Kekse",
+       "group": "🍬 nur ab und zu"
+      },
+      {
+       "id": "h1x-essen-kaese",
+       "pic": "🧀",
+       "text": "Käse",
+       "group": "💪 jeden Tag"
+      },
+      {
+       "id": "h1x-essen-eis",
+       "pic": "🍦",
+       "text": "Eis",
+       "group": "🍬 nur ab und zu"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-ist-gesund-fuer-jeden-tag",
+     "task": "Was ist gesund für jeden Tag?",
+     "prompt": "Was ist gesund für jeden Tag?",
+     "options": [
+      "🍩",
+      "🥗",
+      "🍭"
+     ],
+     "answer": "🥗",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-wasser-kann-man-jeden-tag-trinken",
+     "task": "Stimmt das? Wasser kann man jeden Tag trinken.",
+     "prompt": "Wasser kann man jeden Tag trinken.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💧"
+    }
+   ],
+   "extra": 1
+  },
+  {
+   "title": "Gesunde Pause · Extra",
+   "icon": "🥪",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-passt-gut-in-die-brotdose",
+     "task": "Was passt gut in die Brotdose?",
+     "prompt": "Was passt gut in die Brotdose?",
+     "options": [
+      "🍟",
+      "🍬",
+      "🍏"
+     ],
+     "answer": "🍏",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-trinkst-du-in-der-pause",
+     "task": "Was trinkst du in der Pause?",
+     "prompt": "Was trinkst du in der Pause?",
+     "options": [
+      "🥤",
+      "💧",
+      "☕"
+     ],
+     "answer": "💧",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-ist-ein-gesundes-fruehstueck",
+     "task": "Was ist ein gesundes Frühstück?",
+     "prompt": "Was ist ein gesundes Frühstück?",
+     "options": [
+      "🥣",
+      "🍰",
+      "🍭"
+     ],
+     "answer": "🥣",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-welches-gemuese-kannst-du-gut-knab",
+     "task": "Welches Gemüse kannst du gut knabbern?",
+     "prompt": "Welches Gemüse kannst du gut knabbern?",
+     "options": [
+      "🥕",
+      "🍩",
+      "🍫"
+     ],
+     "answer": "🥕",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-vor-dem-essen-wasche-ich-mir-die-h",
+     "task": "Stimmt das? Vor dem Essen wasche ich mir die Hände.",
+     "prompt": "Vor dem Essen wasche ich mir die Hände.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🧼"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-jeden-tag-pommes-ist-gesund",
+     "task": "Stimmt das? Jeden Tag Pommes ist gesund.",
+     "prompt": "Jeden Tag Pommes ist gesund.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍟"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-viel-trinken-hilft-beim-lernen",
+     "task": "Stimmt das? Viel trinken hilft beim Lernen.",
+     "prompt": "Viel trinken hilft beim Lernen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💧"
+    }
+   ],
+   "extra": 2,
+   "mix": true
+  },
+  {
+   "title": "Zähne putzen · Extra",
+   "icon": "🪥",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-brauchst-du-zum-zaehneputzen",
+     "task": "Was brauchst du zum Zähneputzen?",
+     "prompt": "Was brauchst du zum Zähneputzen?",
+     "options": [
+      "🪥",
+      "🧦",
+      "✏️"
+     ],
+     "answer": "🪥",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-die-zahnaerztin-hilft-wenn-ein-zah",
+     "task": "Stimmt das? Die Zahnärztin hilft, wenn ein Zahn weh tut.",
+     "prompt": "Die Zahnärztin hilft, wenn ein Zahn weh tut.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🦷"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-was-ist-schlecht-fuer-die-zaehne",
+     "task": "Was ist schlecht für die Zähne?",
+     "prompt": "Was ist schlecht für die Zähne?",
+     "options": [
+      "🥕",
+      "💧",
+      "🍭"
+     ],
+     "answer": "🍭",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-ich-putze-die-zaehne-nur-einmal-in",
+     "task": "Stimmt das? Ich putze die Zähne nur einmal in der Woche.",
+     "prompt": "Ich putze die Zähne nur einmal in der Woche.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🪥"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-nach-dem-putzen-spuele-ich-den-mun",
+     "task": "Stimmt das? Nach dem Putzen spüle ich den Mund aus.",
+     "prompt": "Nach dem Putzen spüle ich den Mund aus.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "💧"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-kinder-verlieren-ihre-milchzaehne",
+     "task": "Stimmt das? Kinder verlieren ihre Milchzähne.",
+     "prompt": "Kinder verlieren ihre Milchzähne.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🦷"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-essen-zucker-macht-die-zaehne-stark",
+     "task": "Stimmt das? Zucker macht die Zähne stark.",
+     "prompt": "Zucker macht die Zähne stark.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🍬"
+    }
+   ],
+   "extra": 3,
+   "mix": true
   }
  ]
 }

@@ -274,6 +274,275 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Die Ampel · Extra",
+   "icon": "🚦",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-die-ampel-ist-gruen-was-machst-du",
+     "task": "Die Ampel ist grün. Was machst du?",
+     "prompt": "Die Ampel ist grün. Was machst du?",
+     "options": [
+      "🏃",
+      "🧍",
+      "🚶"
+     ],
+     "answer": "🚶",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-welche-farbe-ist-oben-an-der-ampel",
+     "task": "Welche Farbe ist oben an der Ampel?",
+     "prompt": "Welche Farbe ist oben an der Ampel?",
+     "options": [
+      "🔵",
+      "🔴",
+      "🟢"
+     ],
+     "answer": "🔴",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-welches-schild-sagt-hier-duerfen-k",
+     "task": "Welches Schild sagt: Hier dürfen Kinder sicher über die Straße?",
+     "prompt": "Welches Schild sagt: Hier dürfen Kinder sicher über die Straße?",
+     "options": [
+      "🚸",
+      "⛔",
+      "🛑"
+     ],
+     "answer": "🚸",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-bei-rot-bleibe-ich-stehen-auch-wen",
+     "task": "Stimmt das? Bei Rot bleibe ich stehen, auch wenn kein Auto kommt.",
+     "prompt": "Bei Rot bleibe ich stehen, auch wenn kein Auto kommt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🔴"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-bei-gruen-darf-ich-ueber-die-stras",
+     "task": "Stimmt das? Bei Grün darf ich über die Straße rennen, ohne zu schauen.",
+     "prompt": "Bei Grün darf ich über die Straße rennen, ohne zu schauen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🟢"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-ein-polizist-kann-den-verkehr-rege",
+     "task": "Stimmt das? Ein Polizist kann den Verkehr regeln.",
+     "prompt": "Ein Polizist kann den Verkehr regeln.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🚦"
+    }
+   ],
+   "extra": 0,
+   "mix": true
+  },
+  {
+   "title": "Über die Straße · Extra",
+   "icon": "🦓",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-wo-gehst-du-zu-fuss",
+     "task": "Wo gehst du zu Fuß?",
+     "prompt": "Wo gehst du zu Fuß?",
+     "options": [
+      "🚌",
+      "🚗",
+      "🚶"
+     ],
+     "answer": "🚶",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-wo-ist-es-sicher-ueber-die-strasse",
+     "task": "Wo ist es sicher, über die Straße zu gehen?",
+     "prompt": "Wo ist es sicher, über die Straße zu gehen?",
+     "options": [
+      "🦓",
+      "🚗",
+      "🌳"
+     ],
+     "answer": "🦓",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-ich-renne-hinter-einem-ball-auf-di",
+     "task": "Stimmt das? Ich renne hinter einem Ball auf die Straße.",
+     "prompt": "Ich renne hinter einem Ball auf die Straße.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "⚽"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-an-der-bordsteinkante-bleibe-ich-s",
+     "task": "Stimmt das? An der Bordsteinkante bleibe ich stehen.",
+     "prompt": "An der Bordsteinkante bleibe ich stehen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🧍"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-ich-schaue-erst-links-dann-rechts-",
+     "task": "Stimmt das? Ich schaue erst links, dann rechts, dann noch einmal links.",
+     "prompt": "Ich schaue erst links, dann rechts, dann noch einmal links.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "👀"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-ich-gehe-mitten-auf-der-strasse",
+     "task": "Stimmt das? Ich gehe mitten auf der Straße.",
+     "prompt": "Ich gehe mitten auf der Straße.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🚗"
+    }
+   ],
+   "extra": 1,
+   "mix": true
+  },
+  {
+   "title": "Gut sichtbar · Extra",
+   "icon": "🦺",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-was-macht-dich-im-dunkeln-gut-sich",
+     "task": "Was macht dich im Dunkeln gut sichtbar?",
+     "prompt": "Was macht dich im Dunkeln gut sichtbar?",
+     "options": [
+      "🦺",
+      "🧥",
+      "🧦"
+     ],
+     "answer": "🦺",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-womit-siehst-du-im-dunkeln-den-weg",
+     "task": "Womit siehst du im Dunkeln den Weg?",
+     "prompt": "Womit siehst du im Dunkeln den Weg?",
+     "options": [
+      "🧢",
+      "🕶️",
+      "🔦"
+     ],
+     "answer": "🔦",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-am-fahrrad-brauche-ich-ein-licht",
+     "task": "Stimmt das? Am Fahrrad brauche ich ein Licht.",
+     "prompt": "Am Fahrrad brauche ich ein Licht.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🚲"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-im-auto-sitze-ich-ohne-gurt",
+     "task": "Stimmt das? Im Auto sitze ich ohne Gurt.",
+     "prompt": "Im Auto sitze ich ohne Gurt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🚗"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-reflektoren-am-ranzen-leuchten-wen",
+     "task": "Stimmt das? Reflektoren am Ranzen leuchten, wenn Licht darauf fällt.",
+     "prompt": "Reflektoren am Ranzen leuchten, wenn Licht darauf fällt.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🎒"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-verkehr-schwarze-kleidung-sieht-man-im-dun",
+     "task": "Stimmt das? Schwarze Kleidung sieht man im Dunkeln am besten.",
+     "prompt": "Schwarze Kleidung sieht man im Dunkeln am besten.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌙"
+    }
+   ],
+   "extra": 2,
+   "mix": true
   }
  ]
 }

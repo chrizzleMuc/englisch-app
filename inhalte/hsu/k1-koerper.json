@@ -329,6 +329,330 @@
    "icon": "⭐",
    "test": true,
    "count": 10
+  },
+  {
+   "title": "Körperteile · Extra",
+   "icon": "🖐️",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-tipp-auf-die-hand",
+     "task": "Tipp auf die Hand!",
+     "prompt": "Tipp auf die Hand!",
+     "options": [
+      "🖐️",
+      "👄",
+      "🦵"
+     ],
+     "answer": "🖐️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-tipp-auf-die-zunge",
+     "task": "Tipp auf die Zunge!",
+     "prompt": "Tipp auf die Zunge!",
+     "options": [
+      "👀",
+      "👅",
+      "👃"
+     ],
+     "answer": "👅",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-tipp-auf-das-bein",
+     "task": "Tipp auf das Bein!",
+     "prompt": "Tipp auf das Bein!",
+     "options": [
+      "🦷",
+      "👂",
+      "🦵"
+     ],
+     "answer": "🦵",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-tipp-auf-den-fuss",
+     "task": "Tipp auf den Fuß!",
+     "prompt": "Tipp auf den Fuß!",
+     "options": [
+      "👅",
+      "🦶",
+      "🖐️"
+     ],
+     "answer": "🦶",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-laeufst-du",
+     "task": "Womit läufst du?",
+     "prompt": "Womit läufst du?",
+     "options": [
+      "👃",
+      "🦶",
+      "👂"
+     ],
+     "answer": "🦶",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-beisst-du-in-den-apfel",
+     "task": "Womit beißt du in den Apfel?",
+     "prompt": "Womit beißt du in den Apfel?",
+     "options": [
+      "👀",
+      "🦷",
+      "🦶"
+     ],
+     "answer": "🦷",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-wir-haben-zwei-haende",
+     "task": "Stimmt das? Wir haben zwei Hände.",
+     "prompt": "Wir haben zwei Hände.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🖐️"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-wir-haben-drei-augen",
+     "task": "Stimmt das? Wir haben drei Augen.",
+     "prompt": "Wir haben drei Augen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "👀"
+    }
+   ],
+   "extra": 0,
+   "mix": true
+  },
+  {
+   "title": "Die fünf Sinne · Extra",
+   "icon": "👂",
+   "tasks": [
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-hoerst-du-die-glocke",
+     "task": "Womit hörst du die Glocke?",
+     "prompt": "Womit hörst du die Glocke?",
+     "options": [
+      "🖐️",
+      "👂",
+      "👅"
+     ],
+     "answer": "👂",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-siehst-du-den-regenbogen",
+     "task": "Womit siehst du den Regenbogen?",
+     "prompt": "Womit siehst du den Regenbogen?",
+     "options": [
+      "👂",
+      "👀",
+      "👃"
+     ],
+     "answer": "👀",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-riechst-du-die-blume",
+     "task": "Womit riechst du die Blume?",
+     "prompt": "Womit riechst du die Blume?",
+     "options": [
+      "👀",
+      "🖐️",
+      "👃"
+     ],
+     "answer": "👃",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-schmeckst-du-das-eis",
+     "task": "Womit schmeckst du das Eis?",
+     "prompt": "Womit schmeckst du das Eis?",
+     "options": [
+      "👅",
+      "👂",
+      "🦶"
+     ],
+     "answer": "👅",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-womit-fuehlst-du-ob-der-tee-heiss-",
+     "task": "Womit fühlst du, ob der Tee heiß ist?",
+     "prompt": "Womit fühlst du, ob der Tee heiß ist?",
+     "options": [
+      "🖐️",
+      "👂",
+      "👀"
+     ],
+     "answer": "🖐️",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-mit-den-augen-kannst-du-riechen",
+     "task": "Stimmt das? Mit den Augen kannst du riechen.",
+     "prompt": "Mit den Augen kannst du riechen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "👀"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-mit-der-hand-kannst-du-fuehlen",
+     "task": "Stimmt das? Mit der Hand kannst du fühlen.",
+     "prompt": "Mit der Hand kannst du fühlen.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🖐️"
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-laute-musik-direkt-am-ohr-ist-gut-",
+     "task": "Stimmt das? Laute Musik direkt am Ohr ist gut für die Ohren.",
+     "prompt": "Laute Musik direkt am Ohr ist gut für die Ohren.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "❌",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "👂"
+    }
+   ],
+   "extra": 1,
+   "mix": true
+  },
+  {
+   "title": "Was merkst du womit? · Extra",
+   "icon": "🌈",
+   "tasks": [
+    {
+     "kind": "sort",
+     "pics": true,
+     "task": "Womit merkst du das? Tipp auf den richtigen Sinn!",
+     "groups": [
+      "👀 sehen",
+      "👂 hören",
+      "👃 riechen",
+      "👅 schmecken"
+     ],
+     "items": [
+      {
+       "id": "h1x-koerper-schmetterling",
+       "pic": "🦋",
+       "text": "Schmetterling",
+       "group": "👀 sehen"
+      },
+      {
+       "id": "h1x-koerper-wecker",
+       "pic": "⏰",
+       "text": "Wecker",
+       "group": "👂 hören"
+      },
+      {
+       "id": "h1x-koerper-zwiebel",
+       "pic": "🧅",
+       "text": "Zwiebel",
+       "group": "👃 riechen"
+      },
+      {
+       "id": "h1x-koerper-honig",
+       "pic": "🍯",
+       "text": "Honig",
+       "group": "👅 schmecken"
+      },
+      {
+       "id": "h1x-koerper-mond",
+       "pic": "🌙",
+       "text": "Mond",
+       "group": "👀 sehen"
+      },
+      {
+       "id": "h1x-koerper-musik",
+       "pic": "🎵",
+       "text": "Musik",
+       "group": "👂 hören"
+      },
+      {
+       "id": "h1x-koerper-blume",
+       "pic": "🌸",
+       "text": "Blume",
+       "group": "👃 riechen"
+      },
+      {
+       "id": "h1x-koerper-salz",
+       "pic": "🧂",
+       "text": "Salz",
+       "group": "👅 schmecken"
+      }
+     ]
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-es-ist-sehr-laut-was-schuetzt-dein",
+     "task": "Es ist sehr laut. Was schützt deine Ohren?",
+     "prompt": "Es ist sehr laut. Was schützt deine Ohren?",
+     "options": [
+      "🧦",
+      "👐",
+      "🕶️"
+     ],
+     "answer": "👐",
+     "picOptions": true
+    },
+    {
+     "kind": "choice",
+     "id": "h1x-koerper-im-dunkeln-sehen-wir-weniger",
+     "task": "Stimmt das? Im Dunkeln sehen wir weniger.",
+     "prompt": "Im Dunkeln sehen wir weniger.",
+     "options": [
+      "✅",
+      "❌"
+     ],
+     "answer": "✅",
+     "picOptions": true,
+     "keepOrder": true,
+     "pic": "🌙"
+    }
+   ],
+   "extra": 2
   }
  ]
 }
