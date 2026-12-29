@@ -132,10 +132,12 @@ export function grade(pid, id, correct) {
     c.run++;
     if (c.run >= 3) c.wrong = 0;
     if (c.due <= t && c.last !== t) {
-      // Fällige Wiederholung richtig: 1 Diamant, höchstens REV_MAX pro Tag (Version 50)
-      if (p.cards[id] && c.last && (Number(p.rev[t]) || 0) < REV_MAX) {
-        p.rev[t] = (Number(p.rev[t]) || 0) + 1;
-        logDia(p, 1);
+      // Fällige Wiederholung richtig: Diamanten laut diaRules (Voreinstellung 1, höchstens 10 pro Tag)
+      const r = diaRules(pid);
+      const add = Math.min(r.rev, r.revMax - (Number(p.rev[t]) || 0));
+      if (p.cards[id] && c.last && add > 0) {
+        p.rev[t] = (Number(p.rev[t]) || 0) + add;
+        logDia(p, add);
       }
       c.box = Math.min(isTrouble(c) ? 2 : 5, c.box + 1);
       c.due = addDays(t, BOX_DAYS[c.box]);
@@ -208,14 +210,16 @@ function logDia(p, n) {
 }
 export function awardDailyBonus(pid) {
   const p = profile(pid);
-  if (p.bonus[today()]) return 0;
-  p.bonus[today()] = 1;
-  logDia(p, 1);
-  return 1;
+  if (today() in p.bonus) return 0;
+  const n = diaRules(pid).bonus;
+  p.bonus[today()] = n;
+  logDia(p, n);
+  return n;
 }
 export function diamonds(pid) {
   const p = profile(pid);
-  let n = Object.keys(p.bonus).length;
+  let n = 0;
+  for (const v of Object.values(p.bonus)) n += Number(v) || 0;
   for (const v of Object.values(p.rev)) n += Number(v) || 0;
   for (const u of Object.values(p.best)) for (const v of Object.values(u)) n += Number(v) || 0;
   return n;
@@ -269,6 +273,18 @@ export function zzAnton(pid) {
 export function zzInterest(pid) {
   const v = zz(pid).interest;
   return v === undefined ? 50 : Number(v);
+}
+// Diamanten-Regeln je Kind (Version 60), im Elternbereich änderbar. Gelten nur für neu verdiente Diamanten.
+export const DIA_DEFAULT = { top: 3, pass: 2, fail: 1, test: 2, en: 2, probe: [6, 4, 2, 1, 1, 1], rev: 1, revMax: 10, bonus: 1 };
+export function diaRules(pid) {
+  const d = (profile(pid).zz || {}).dr || {};
+  const out = { ...DIA_DEFAULT };
+  for (const k of Object.keys(DIA_DEFAULT)) {
+    if (k === "probe") {
+      if (Array.isArray(d.probe) && d.probe.length === 6) out.probe = d.probe.map((v) => Math.max(0, Math.round(Number(v) || 0)));
+    } else if (d[k] !== undefined && Number(d[k]) >= 0) out[k] = Math.round(Number(d[k]));
+  }
+  return out;
 }
 export function zzSet(pid, key, val) {
   const z = zz(pid);

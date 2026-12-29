@@ -703,6 +703,22 @@ export function tradePopup(pid, then) {
 }
 
 // ---------- Elternbereich: Einstellungen und Mikrofon-Test ----------
+const DR_ROWS = [
+  ["top", "Lektion alles richtig"],
+  ["pass", "Lektion bestanden"],
+  ["fail", "Lektion nicht bestanden"],
+  ["test", "Test-Lektion: mal (×)"],
+  ["en", "Englisch-Wortlektion"],
+  ["p0", "Probe Note 1"],
+  ["p1", "Probe Note 2"],
+  ["p2", "Probe Note 3"],
+  ["p3", "Probe Note 4–6"],
+  ["rev", "Wiederholung je richtiges Kärtchen"],
+  ["revMax", "Wiederholung höchstens pro Tag"],
+  ["bonus", "Tagesbonus"],
+];
+const drVal = (r, k) => (k[0] === "p" && k.length === 2 ? r.probe[Number(k[1])] : r[k]);
+
 export function parentsHtml() {
   return `<details class="psec" data-key="sec-zz"><summary><h3>${ctx.pic("🎮")} Zockzeit-Konto</h3></summary>
     <p class="small">${ctx.profiles.map((p) => `${ctx.esc(ctx.pname(p))}: <b>${signed(store.zzStatus(p.id).balance)} Min.</b>${store.zzPending(p.id).length ? ` (${store.zzPending(p.id).length} wartet auf dich)` : ""}`).join(" · ")}</p>
@@ -721,6 +737,13 @@ export function parentsHtml() {
     <h4>Zinsen beim Vorschuss (Voreinstellung)</h4>
     ${ctx.profiles.map((p) => `<div class="voice-row"><span>${ctx.esc(ctx.pname(p))}</span><select class="input zz-int" data-p="${p.id}">${[0, 25, 50, 100].map((v) => `<option value="${v}" ${store.zzInterest(p.id) === v ? "selected" : ""}>${v} %</option>`).join("")}</select></div>`).join("")}
     <button class="wide-btn" id="zzsave">Kurse und Zinsen speichern</button>
+    <h4>💎 Diamanten-Regeln</h4>
+    <p class="small">So viele Diamanten gibt es wofür. Änderungen gelten nur für neu verdiente Diamanten, schon gesammelte bleiben. Pro Lektion zählt das beste Ergebnis: Wer sie wiederholt, bekommt nur die Differenz zum bisher Besten. Setzt du einen Wert höher, kann eine alte Lektion also noch die Differenz bringen. 0 heißt: dafür keine Diamanten.</p>
+    <table class="words eval zz-dr"><tr><th></th>${ctx.profiles.map((p) => `<th>${ctx.esc(ctx.pname(p))}</th>`).join("")}</tr>
+      ${DR_ROWS.map(([k, label]) => `<tr><td>${label}</td>${ctx.profiles.map((p) => `<td><input class="input zz-num zz-drv" data-p="${p.id}" data-k="${k}" inputmode="numeric" maxlength="2" value="${drVal(store.diaRules(p.id), k)}"></td>`).join("")}</tr>`).join("")}
+    </table>
+    <button class="wide-btn" id="zzdrsave">Diamanten-Regeln speichern</button>
+    <button class="link-btn" id="zzdrdef">Voreinstellung wiederherstellen</button>
     <h4>Mikrofon am Klavier</h4>
     <p class="small">Die App zählt Klavierzeit nur, solange sie Töne hört. Hier testen: Klavier spielen, dann still sein. Der Balken soll beim Spielen über die Linie gehen und bei Stille darunter bleiben. Sonst Empfindlichkeit ändern. Reden kann die App leider nicht sicher von Klavier unterscheiden.</p>
     <div class="voice-row"><span>Empfindlichkeit</span><input type="range" id="zzsens" min="0" max="100" value="${store.zz("pirat").mic ?? 50}"></div>
@@ -738,6 +761,29 @@ export function wireParents() {
     for (const p of ctx.profiles) store.zzDiaReset(p.id);
     store.save();
     ctx.showParents("✅ Eintauschbare Diamanten stehen jetzt bei 0.");
+  };
+  ctx.$("zzdrsave").onclick = () => {
+    for (const p of ctx.profiles) {
+      const dr = { probe: store.diaRules(p.id).probe.slice() };
+      for (const [k] of DR_ROWS) {
+        const v = parseInt(document.querySelector(`.zz-drv[data-p="${p.id}"][data-k="${k}"]`).value, 10);
+        if (!(v >= 0 && v <= 99)) return alert("Bitte bei den Diamanten-Regeln Zahlen von 0 bis 99 eintragen.");
+        if (k[0] === "p" && k.length === 2) {
+          const i = Number(k[1]);
+          if (i === 3) dr.probe[3] = dr.probe[4] = dr.probe[5] = v;
+          else dr.probe[i] = v;
+        } else dr[k] = v;
+      }
+      store.zzSet(p.id, "dr", dr);
+    }
+    store.save();
+    ctx.showParents("✅ Diamanten-Regeln gespeichert.");
+  };
+  ctx.$("zzdrdef").onclick = () => {
+    if (!confirm("Diamanten-Regeln für beide Kinder auf die Voreinstellung zurücksetzen?")) return;
+    for (const p of ctx.profiles) store.zzSet(p.id, "dr", { ...store.DIA_DEFAULT, probe: store.DIA_DEFAULT.probe.slice() });
+    store.save();
+    ctx.showParents("✅ Voreinstellung wiederhergestellt.");
   };
   ctx.$("zzsave").onclick = () => {
     for (const p of ctx.profiles) {

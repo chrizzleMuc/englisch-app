@@ -2,7 +2,7 @@
 self.HASHES_VERSION = "learnino-60";
 self.HASHES = {
 "./": "d89878a021fe",
-"css/style.css": "b65687e7fc66",
+"css/style.css": "77ea93b3d2ed",
 "icons/icon-192.png": "ff13cfe36e86",
 "icons/icon-512.png": "a9a9ea867d2b",
 "icons/icon-maskable-512.png": "a3d146399189",
@@ -671,10 +671,10 @@ self.HASHES = {
 "inhalte/regeln.json": "462d74fe830a",
 "inhalte/uebersicht.json": "c05ae4d2cdd5",
 "inhalte/wissen-hsu.json": "91c60cb9c843",
-"js/app.js": "675a339fe1e6",
+"js/app.js": "6a84e0310658",
 "js/audio.js": "790ca42e5d08",
 "js/cloud-config.js": "37efac2d74b1",
-"js/cloud.js": "c5307f7af2c2",
+"js/cloud.js": "20925be20af6",
 "js/content.js": "c83a32d8303a",
 "js/data.js": "fc5a7ea5f708",
 "js/mathpics.js": "004fc442de25",
@@ -682,8 +682,8 @@ self.HASHES = {
 "js/pics.js": "3d0d1a1b787b",
 "js/recorder.js": "b43d522beedb",
 "js/speech.js": "6705cc659bb9",
-"js/store.js": "01c834b57270",
-"js/zockzeit.js": "b5ee79aa930f",
+"js/store.js": "7210cad6cf4c",
+"js/zockzeit.js": "072446c4f65d",
 "js/zzmedia.js": "e3140caab97c",
 "manifest.webmanifest": "822f094e0c78"
 };

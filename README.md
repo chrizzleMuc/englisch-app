@@ -1,3 +1,7 @@
+## Version 60
+
+- Elternbereich → Zockzeit-Konto: Diamanten-Regeln je Kind einstellbar (Lektion alles richtig/bestanden/nicht bestanden, Test-Faktor, Englisch, Probe je Note, Wiederholung und Tageshöchstwert, Tagesbonus). Gilt nur für neu verdiente Diamanten (diaRules in store.js, Abgleich über zz.dr).
+
 ## Version 59
 
 - Zockzeit-Konto umgebaut: Knöpfe 🔒🎁 (Zeit schenken) und 🔒🎮 (Abbuchen) direkt unter dem Zeit-Feld, Vorschuss-Deal und Meine Lieder weiter oben, Verlauf ganz unten.

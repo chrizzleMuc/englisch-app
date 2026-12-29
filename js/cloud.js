@@ -221,7 +221,7 @@ function mergeZz(a, b) {
   }
   const songs = new Map();
   for (const s of [...(a.songs || []), ...(b.songs || [])]) if (s && s.id) songs.set(s.id, s);
-  const out = { ...a, ...b, rate: set.rate, interest: set.interest, anton: set.anton, mic: set.mic, setAt: set.setAt, diaFrom: dia.diaFrom, diaStart: dia.diaStart };
+  const out = { ...a, ...b, rate: set.rate, interest: set.interest, anton: set.anton, mic: set.mic, dr: set.dr, setAt: set.setAt, diaFrom: dia.diaFrom, diaStart: dia.diaStart };
   out.book = [...book.values()].sort((x, y) => x.at - y.at);
   out.songs = [...songs.values()];
   for (const k of Object.keys(out)) if (out[k] === undefined) delete out[k];
