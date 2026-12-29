@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 61;
+const APP_VERSION = 62;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -2996,7 +2996,7 @@ function finishSchoolLesson(lesson) {
   if (lesson.d0 !== undefined) gained = Math.max(gained, store.diamonds(pid) - lesson.d0);
   store.logAttempt(pid, {
     u: u.id, n: lesson.n, pct, right: lesson.right, total: lesson.total,
-    wrong: lesson.wrongClicks, sec: Math.round((Date.now() - lesson.started) / 1000), ok: passed
+    wrong: lesson.wrongClicks, sec: Math.round((Date.now() - lesson.started) / 1000), ok: passed, dia: gained
   });
   const streak = store.touchStreak(pid);
   store.save();
@@ -3097,9 +3097,11 @@ function finishProbe(lesson) {
   const pid = current.profile;
   const pct = lesson.total ? Math.round((lesson.right / lesson.total) * 100) : 0;
   const note = store.gradeFor(pct);
+  // Diamanten pro Probe nur einmal (bestes Ergebnis). Früheren Durchgang merken, damit die Ergebnisseite erklären kann, warum es keine neuen gibt.
+  const prev = (store.profile(pid).log || []).filter((x) => x.u === "probe:" + lesson.stage.id).sort((a, b) => b.at - a.at)[0];
   const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, 0, store.diaRules(pid).probe[note - 1]);
   store.logAttempt(pid, { u: "probe:" + lesson.stage.id, n: 0, pct, right: lesson.right, total: lesson.total, wrong: lesson.wrongClicks,
-    sec: Math.round((Date.now() - lesson.started) / 1000), ok: note <= 4, note });
+    sec: Math.round((Date.now() - lesson.started) / 1000), ok: note <= 4, note, dia: gained });
   store.touchStreak(pid);
   store.save();
   const missed = lesson.missed.map((id) => item(id)?.q).filter(Boolean);
@@ -3110,7 +3112,7 @@ function finishProbe(lesson) {
       <div class="grade grade-${note}">${note}</div>
       <p class="grade-word">${words[note - 1]}</p>
       <p class="score">${lesson.right} von ${lesson.total} richtig (${pct} %)</p>
-      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : ""}
+      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : `<p class="sub">Keine neuen Diamanten: Für diese Probe gab es schon einmal Diamanten für diese oder eine bessere Note${prev ? ` (zuletzt geschrieben am ${new Date(prev.at).toLocaleDateString("de-DE")}${prev.note ? `, Note ${prev.note}` : ""})` : ""}. Neue gibt es nur für eine bessere Note.</p>`}
       ${missed.length ? `<p class="sub">Das war noch falsch:</p>
         <div class="missed">${missed.map((q) => {
           const [a, b] = describe(q);
@@ -3367,9 +3369,10 @@ function evalChild(p) {
     .sort((a, b) => b[1].miss - a[1].miss)
     .slice(0, 10);
   return `<details class="fold sub-fold" data-key="ev-${p.id}"><summary>📊 Auswertung <span class="small">${week.length ? `· 7 Tage: ${week.length} Durchgänge an ${days} Tagen, ⌀ ${avg} %` : log.length ? `· 7 Tage keine, zuletzt ${new Date(log[0].at).toLocaleDateString("de-DE")}` : "· noch keine Durchgänge"}</span></summary>
-    ${log.length ? `<table class="words eval"><tr><th>Wann</th><th>Lektion</th><th>Ergebnis</th><th>Fehl&shy;klicks</th><th>Dauer</th></tr>
-      ${log.slice(0, 15).map((x) => `<tr class="${x.ok ? "" : "fail"}"><td>${fmt(x.at)}</td><td>${esc(lessonName(x.u, x.n))}</td><td>${x.pct} % ${x.note ? `· Note ${x.note}` : x.ok ? "✓" : "✗"}</td><td>${x.wrong}</td><td>${dur(x.sec)}</td></tr>`).join("")}
-    </table>` : ""}
+    ${log.length ? `<table class="words eval"><tr><th>Wann</th><th>Lektion</th><th>Ergebnis</th><th>Fehl&shy;klicks</th><th>💎</th><th>Dauer</th></tr>
+      ${log.slice(0, 15).map((x) => `<tr class="${x.ok ? "" : "fail"}"><td>${fmt(x.at)}</td><td>${esc(lessonName(x.u, x.n))}</td><td>${x.pct} % ${x.note ? `· Note ${x.note}` : x.ok ? "✓" : "✗"}</td><td>${x.wrong}</td><td>${x.dia === undefined ? "–" : x.dia}</td><td>${dur(x.sec)}</td></tr>`).join("")}
+    </table>
+    <p class="small">Ergebnis: Anteil der Aufgaben, die beim ersten Versuch richtig waren. Fehlklicks: jedes falsche Antippen, auch mehrere Versuche bei derselben Aufgabe und bei den Wiederholungen am Ende der Lektion. Darum können es mehr sein als Fehler. In der Probe ist jeder Fehlklick ein Fehler. 💎: in diesem Durchgang neu verdient (– bei Durchgängen vor Version 62).</p>` : ""}
     ${hard.length ? `<p class="small"><b>Am häufigsten falsch:</b></p><table class="words eval"><tr><th>Aufgabe</th><th>Richtig</th><th>Getippt</th><th>falsch</th></tr>
       ${hard.map(([id, c]) => {
         const it = item(id);

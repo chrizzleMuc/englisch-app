@@ -1,3 +1,7 @@
+## Version 62
+
+- Proben: Ergebnisseite erklärt, wenn es keine neuen Diamanten gibt (schon einmal für diese oder bessere Note bekommen, mit Datum des letzten Durchgangs). Auswertung: neue Spalte 💎 je Durchgang und Erklärung zu Fehlklicks.
+
 ## Version 61
 
 - Elternbereich → Zockzeit-Konto: Diamanten-Regeln je Kind einstellbar (Lektion alles richtig/bestanden/nicht bestanden, Test-Faktor, Englisch, Probe je Note, Wiederholung und Tageshöchstwert, Tagesbonus). Gilt nur für neu verdiente Diamanten (diaRules in store.js, Abgleich über zz.dr).
