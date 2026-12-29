@@ -2,7 +2,7 @@
 // `python3 werkzeug/sw-hashes.py` ausführen (Prüfsummen in sw-hashes.js), damit ein Update
 // nur die geänderten Dateien lädt.
 importScripts("sw-hashes.js");
-const VERSION = "learnino-60";
+const VERSION = "learnino-61";
 const FILES = [
   "./",
   "index.html",

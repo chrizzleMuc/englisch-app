@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 60;
+const APP_VERSION = 61;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
