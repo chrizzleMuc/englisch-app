@@ -26,6 +26,10 @@ const RUN_KEY = "learnino-zz-lauf";
 const SAMPLE_FIRST = 60; // erste Hörprobe nach 1 Minute Spielen
 const SAMPLE_EVERY = 600; // danach alle 10 Minuten
 const SAMPLE_LEN = 10000; // 10 Sekunden
+// Vorlesen: Mikrofon nur für kurze Proben an, zu zufälligen Zeitpunkten (Version 63; ohne Anzeige, wann gerade aufgenommen wird)
+const READ_LEN = 15000; // 15 Sekunden
+const readFirst = () => 45 + Math.random() * 45; // erste Probe nach 45–90 s
+const readNext = () => 180 + Math.random() * 120; // danach alle 3–5 Minuten
 
 const mins = (sec) => Math.round(sec / 60);
 const clock = (sec) => `${Math.floor(sec / 60)}:${String(Math.floor(sec % 60)).padStart(2, "0")}`;
@@ -272,18 +276,28 @@ function showTimer(pid, kind, extra = {}) {
       ${kind === "vorlesen" ? `<input class="input" id="book" maxlength="60" placeholder="Was liest du? (freiwillig)" autocomplete="off">` : ""}
       <div class="zz-ringbox" id="ringbox">${ring(0)}<div class="zz-time"><b id="time">0:00</b><span>${isPiano ? "Minuten am Klavier" : kind === "lied" ? "Minuten komponiert" : "Minuten vorgelesen"}</span></div></div>
       <p class="zz-laps" id="laps"></p>
+      ${kind === "vorlesen" ? `<p class="small zz-hint" id="readmic">🎙 Mikrofon wird vorbereitet …</p>` : ""}
       ${isPiano ? `<section class="zz-card zz-mic"><span id="micicon">${ctx.pic("🎹")}</span><span><b id="micstate">Mikrofon startet …</b><small id="played">wirklich gespielt: 0 Min.</small></span><span class="zz-meter"><i id="meter"></i></span></section>` : ""}
       <div class="row zz-row">
         <button class="wide-btn" id="pause">⏸ Pause</button>
         <button class="go-btn" id="done">Fertig</button>
       </div>
-      <p class="small zz-hint">${isPiano ? "Ab der ersten Minute und dann alle 10 Minuten wird eine kurze Hörprobe (10 Sekunden) für Mama gespeichert. Der Bildschirm bleibt an." : kind === "vorlesen" ? "Vorlesen zählt, Hausaufgaben (Leseblätter) zählen nicht. Mama bestätigt am Ende." : "Hier hört die App nicht mit. Am Ende zeigst du Mama dein Notenblatt oder spielst es kurz vor."}</p>
+      <p class="small zz-hint">${isPiano ? "Ab der ersten Minute und dann alle 10 Minuten wird eine kurze Hörprobe (10 Sekunden) für Mama gespeichert. Der Bildschirm bleibt an." : kind === "vorlesen" ? "Vorlesen zählt, Hausaufgaben (Leseblätter) zählen nicht. Ab und zu nimmt die App 15 Sekunden auf, damit Mama reinhören kann. Mama bestätigt am Ende." : "Hier hört die App nicht mit. Am Ende zeigst du Mama dein Notenblatt oder spielst es kurz vor."}</p>
     </div>`);
   run = { id: Date.now().toString(36) + "r", pid, kind, acc: 0, since: Date.now(), paused: false, played: 0, lastSound: 0, nextSample: SAMPLE_FIRST, media: [], song: extra.song, songId: extra.songId, text: "", screen };
   const r = run;
   wake(true);
   saveRun();
   let mic = null;
+  if (kind === "vorlesen") {
+    r.nextClip = readFirst();
+    media.askMic().then((ok) => {
+      if (run !== r) return;
+      r.noClip = !ok;
+      const el = ctx.$("readmic");
+      if (el) el.textContent = ok ? "🎙 Ab und zu werden 15 Sekunden für Mama aufgenommen." : "Kein Mikrofon: Es werden keine Hörproben aufgenommen.";
+    });
+  }
   if (isPiano) {
     media.listen(store.zz(pid).mic ?? 50).then((m) => {
       if (run !== r) return m && m.stop();
@@ -324,6 +338,21 @@ function showTimer(pid, kind, extra = {}) {
         });
       }
     }
+    if (kind === "vorlesen" && r.noClip === false && !r.paused && !r.clip && sec >= r.nextClip) {
+      r.nextClip = sec + readNext();
+      media.recordUntil(READ_LEN).then(async (h) => {
+        if (!h) return;
+        r.clip = h;
+        const blob = await h.result;
+        r.clip = null;
+        if (!blob) return;
+        const id = await media.add({ pid, run: r.id, type: "audio", blob });
+        if (id) {
+          r.media.push(id);
+          if (run === r) saveRun();
+        }
+      });
+    }
     if (ctx.$("time")) ctx.$("time").textContent = clock(sec);
     ringUpdate(sec);
     if (Math.floor(sec) % 5 === 0) saveRun();
@@ -332,6 +361,7 @@ function showTimer(pid, kind, extra = {}) {
   const stop = () => {
     clearInterval(iv);
     if (mic) mic.stop();
+    if (r.clip) r.clip.stop();
     wake(false);
     run = null;
   };
@@ -386,7 +416,7 @@ async function showConfirm(pid, id) {
           <label class="wide-btn file-btn">${ctx.pic("📷")} Notenblatt<input type="file" id="photo" accept="image/*" capture="environment" hidden></label>
           <button class="wide-btn" id="rec">🎙 Vorspielen</button>
         </div><div id="songmedia" class="zz-media"></div></section>` : ""}
-      <section class="zz-card" id="samplebox" ${b.kind === "klavier" ? "" : "hidden"}><h3>Hörproben</h3><div id="samples" class="zz-chips"><p class="small">Lade …</p></div></section>
+      <section class="zz-card" id="samplebox" ${b.kind === "klavier" || b.kind === "vorlesen" ? "" : "hidden"}><h3>Hörproben</h3><div id="samples" class="zz-chips"><p class="small">Lade …</p></div></section>
       <section class="zz-card">
         <h3>🔒 Mama bestätigt</h3>
         <div class="zz-line"><span>Gutschreiben:</span><input class="input zz-num" id="min" inputmode="numeric" maxlength="3" value="${suggest}"><span>Min.</span></div>
@@ -400,7 +430,7 @@ async function showConfirm(pid, id) {
     const list = await media.forRun(b.id);
     const aud = list.filter((m) => m.type === "audio");
     const box = ctx.$("samples");
-    if (box) box.innerHTML = aud.length ? aud.map((m, i) => `<button class="zz-chip zz-play" data-id="${m.id}">▶ ${i + 1}</button>`).join("") : `<p class="small">Keine Hörprobe (zu kurz gespielt oder kein Mikrofon).</p>`;
+    if (box) box.innerHTML = aud.length ? aud.map((m, i) => `<button class="zz-chip zz-play" data-id="${m.id}">▶ ${i + 1}</button>`).join("") : `<p class="small">Keine Hörprobe (zu kurz oder kein Mikrofon).</p>`;
     if (isSong) {
       ctx.$("songmedia").innerHTML = list.map((m) => (m.type === "photo" ? `<img src="${URL.createObjectURL(m.blob)}" alt="Notenblatt">` : `<button class="zz-chip zz-play" data-id="${m.id}">▶ Vorgespielt</button>`)).join("");
     }

@@ -1,5 +1,5 @@
 // Automatisch erzeugt von werkzeug/sw-hashes.py, nicht von Hand ändern.
-self.HASHES_VERSION = "learnino-62";
+self.HASHES_VERSION = "learnino-63";
 self.HASHES = {
 "./": "d89878a021fe",
 "css/style.css": "77ea93b3d2ed",
@@ -671,7 +671,7 @@ self.HASHES = {
 "inhalte/regeln.json": "462d74fe830a",
 "inhalte/uebersicht.json": "c05ae4d2cdd5",
 "inhalte/wissen-hsu.json": "91c60cb9c843",
-"js/app.js": "f5f51c9cb688",
+"js/app.js": "924757927e52",
 "js/audio.js": "790ca42e5d08",
 "js/cloud-config.js": "37efac2d74b1",
 "js/cloud.js": "20925be20af6",
@@ -683,7 +683,7 @@ self.HASHES = {
 "js/recorder.js": "b43d522beedb",
 "js/speech.js": "6705cc659bb9",
 "js/store.js": "7210cad6cf4c",
-"js/zockzeit.js": "072446c4f65d",
-"js/zzmedia.js": "e3140caab97c",
+"js/zockzeit.js": "f1cf8cd3ac4a",
+"js/zzmedia.js": "24bf3977b36e",
 "manifest.webmanifest": "822f094e0c78"
 };

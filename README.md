@@ -1,3 +1,7 @@
+## Version 63
+
+- Zockzeit Vorlesen: Hörproben wie beim Klavier. Mikrofon nur während der Probe an: 15 Sekunden, erste nach 45–90 s, dann alle 3–5 Minuten zufällig. Anhören beim Bestätigen (nur auf dem aufnehmenden Gerät, Aufnahmen werden nicht abgeglichen).
+
 ## Version 62
 
 - Proben: Ergebnisseite erklärt, wenn es keine neuen Diamanten gibt (schon einmal für diese oder bessere Note bekommen, mit Datum des letzten Durchgangs). Auswertung: neue Spalte 💎 je Durchgang und Erklärung zu Fehlklicks.

@@ -148,6 +148,17 @@ export async function listen(sens = 50) {
 }
 
 // Aufnahme bis Stopp (höchstens maxMs), z. B. ein selbst komponiertes Lied vorspielen
+// Fragt einmal nach dem Mikrofon (damit die Abfrage nicht mitten im Vorlesen kommt). true = erlaubt
+export async function askMic() {
+  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return false;
+  try {
+    const s = await getStream();
+    s.getTracks().forEach((t) => t.stop());
+    return true;
+  } catch (e) {
+    return false;
+  }
+}
 export async function recordUntil(maxMs, onEnd) {
   if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return null;
   let stream;
