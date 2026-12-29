@@ -726,92 +726,356 @@
    ]
   },
   {
-   "title": "Lückentext: Ein besonderes Schulprojekt",
-   "icon": "🎨",
+   "title": "Fehler finden: Ein besonderes Schulprojekt",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-lehrer",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Der [Lerer|Fehler] spricht mit der Klasse über den Frieden.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: Lehrer. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-krieg",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Er erzählt auch kurz vom [Kriek|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Verlängern hilft: die Kriege → also Krieg."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-fuehrt",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Dann [fürt|Fehler] er die Kinder in den Kunstraum.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: führt. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-waehlen",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Die Kinder [wälen|Fehler] bunte Farben aus.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: wählen. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-ruehren",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Sie [rüren|Fehler] die Farben in kleinen Bechern zusammen.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: rühren. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-jemand",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "[Jemant|Fehler] schreibt die schönsten Gedanken auf ein großes Blatt.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Verlängern hilft: jemanden → also Jemand."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-blind",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Ein Junge versucht, [blint|Fehler] ein Bild zu malen.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Verlängern hilft: blinde → also blind."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-zaehlt",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Danach [zält|Fehler] die Klasse alle Bilder.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: zählt. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-stuhl",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Jeder stellt sein Kunstwerk auf einen [Stul|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: Stuhl. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-mehr",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Alle möchten noch [mer|Fehler] über den Frieden lernen.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: mehr. Das ist ein Lernwort mit Dehnungs-h."
+    }
+   ]
+  },
+  {
+   "title": "Fehler finden: Ein besonderes Schulprojekt 2",
+   "icon": "🔍",
+   "tasks": [
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-lehrerin",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Die [Lererin|Fehler] hilft beim Malen.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: Lehrerin. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-nehmen",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Wir [nemen|Fehler] einen dicken Pinsel.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: nehmen. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-sehr",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Die Bilder sind [ser|Fehler] schön geworden.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: sehr. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-fuehlen",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Die Kinder [fülen|Fehler] sich froh und stolz.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: fühlen. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-kehren",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Zum Schluss [keren|Fehler] alle den Boden.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: kehren. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-wohnen",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Ein Bild zeigt, wie Menschen friedlich zusammen [wonen|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: wohnen. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-zahl",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Auf jedes Bild schreiben wir eine [Zal|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: Zahl. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-fahren",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Morgen [faren|Fehler] wir mit den Bildern ins Rathaus.",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: fahren. Das ist ein Lernwort mit Dehnungs-h."
+    },
+    {
+     "kind": "mark",
+     "id": "d3-lw2-fs-zahn",
+     "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+     "text": "Ein Junge malt einen Hund mit einem großen [Zan|Fehler].",
+     "colors": [
+      {
+       "key": "Fehler",
+       "label": "Fehler",
+       "color": "#e07a2e"
+      }
+     ],
+     "explain": "Richtig ist: Zahn. Das ist ein Lernwort mit Dehnungs-h."
+    }
+   ]
+  },
+  {
+   "title": "Fehler verbessern",
+   "icon": "✏️",
    "tasks": [
     {
      "kind": "type",
-     "id": "d3-lw2-der-fuehrt-die-klasse-in-den",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Der ___ führt die Klasse in den Kunstraum.",
+     "id": "d3-lw2-der-lerer-spricht-mit-der-kl",
+     "task": "Das Wort „Lerer“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Der Lerer spricht mit der Klasse über den Frieden.",
      "answer": "Lehrer"
     },
     {
      "kind": "type",
-     "id": "d3-lw2-der-lehrer-die-klasse-in-den",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Der Lehrer ___ die Klasse in den Kunstraum.",
+     "id": "d3-lw2-dann-fuert-er-die-kinder-in",
+     "task": "Das Wort „fürt“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Dann fürt er die Kinder in den Kunstraum.",
      "answer": "führt"
     },
     {
      "kind": "type",
-     "id": "d3-lw2-er-erzaehlt-kurz-vom-und-dav",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Er erzählt kurz vom ___ und davon, wie wichtig Frieden ist.",
-     "answer": "Krieg"
-    },
-    {
-     "kind": "type",
-     "id": "d3-lw2-schreibt-die-schoensten-geda",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "___ schreibt die schönsten Gedanken auf ein großes Blatt.",
-     "answer": "Jemand"
-    },
-    {
-     "kind": "type",
-     "id": "d3-lw2-jemand-die-schoensten-gedank",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Jemand ___ die schönsten Gedanken auf ein großes Blatt.",
-     "answer": "schreibt"
-    },
-    {
-     "kind": "type",
-     "id": "d3-lw2-er-dass-alle-menschen-in-fri",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Er ___, dass alle Menschen in Frieden leben sollen.",
-     "answer": "sagt"
-    },
-    {
-     "kind": "type",
-     "id": "d3-lw2-die-kinder-bunte-farben-aus",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Die Kinder ___ bunte Farben aus.",
-     "answer": "wählen"
-    },
-    {
-     "kind": "type",
-     "id": "d3-lw2-sie-die-farben-in-kleinen-be",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Sie ___ die Farben in kleinen Bechern zusammen.",
+     "id": "d3-lw2-sie-rueren-die-farben-in-kle",
+     "task": "Das Wort „rüren“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Sie rüren die Farben in kleinen Bechern zusammen.",
      "answer": "rühren"
     },
     {
      "kind": "type",
-     "id": "d3-lw2-ein-junge-versucht-ein-bild",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Ein Junge versucht, ___ ein Bild zu malen.",
+     "id": "d3-lw2-ein-junge-versucht-blint-ein",
+     "task": "Das Wort „blint“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Ein Junge versucht, blint ein Bild zu malen.",
      "answer": "blind"
     },
     {
      "kind": "type",
-     "id": "d3-lw2-danach-die-klasse-wie-viele",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Danach ___ die Klasse, wie viele Bilder entstanden sind.",
-     "answer": "zählt"
-    },
-    {
-     "kind": "type",
      "id": "d3-lw2-jeder-stellt-sein-kunstwerk",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Jeder stellt sein Kunstwerk auf einen ___.",
+     "task": "Das Wort „Stul“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Jeder stellt sein Kunstwerk auf einen Stul.",
      "answer": "Stuhl"
     },
     {
      "kind": "type",
-     "id": "d3-lw2-alle-moechten-noch-ueber-den",
-     "task": "Ein besonderes Schulprojekt: Schreib das fehlende Wort.",
-     "prompt": "Alle möchten noch ___ über den Frieden lernen.",
-     "answer": "mehr"
+     "id": "d3-lw2-die-lererin-hilft-beim-malen",
+     "task": "Das Wort „Lererin“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Die Lererin hilft beim Malen.",
+     "answer": "Lehrerin"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-die-bilder-sind-ser-schoen-g",
+     "task": "Das Wort „ser“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Die Bilder sind ser schön geworden.",
+     "answer": "sehr"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-zum-schluss-keren-alle-den-b",
+     "task": "Das Wort „keren“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Zum Schluss keren alle den Boden.",
+     "answer": "kehren"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-auf-jedes-bild-schreiben-wir",
+     "task": "Das Wort „Zal“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Auf jedes Bild schreiben wir eine Zal.",
+     "answer": "Zahl"
+    },
+    {
+     "kind": "type",
+     "id": "d3-lw2-ein-junge-malt-einen-hund-mi",
+     "task": "Das Wort „Zan“ ist falsch geschrieben. Schreib es richtig.",
+     "prompt": "Ein Junge malt einen Hund mit einem großen Zan.",
+     "answer": "Zahn"
     }
    ]
   },

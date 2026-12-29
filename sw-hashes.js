@@ -1,5 +1,5 @@
 // Automatisch erzeugt von werkzeug/sw-hashes.py, nicht von Hand ändern.
-self.HASHES_VERSION = "learnino-59";
+self.HASHES_VERSION = "learnino-60";
 self.HASHES = {
 "./": "d89878a021fe",
 "css/style.css": "b65687e7fc66",
@@ -549,7 +549,7 @@ self.HASHES = {
 "inhalte/deutsch/k3-grossschreibung.json": "aa91b281229d",
 "inhalte/deutsch/k3-lange-selbstlaute.json": "2c2de28977f9",
 "inhalte/deutsch/k3-lernwoerter1.json": "f99c47b9ff49",
-"inhalte/deutsch/k3-lernwoerter2.json": "c275f0e8da2f",
+"inhalte/deutsch/k3-lernwoerter2.json": "528822b483a6",
 "inhalte/deutsch/k3-lese-raetsel.json": "1f48505bcd5a",
 "inhalte/deutsch/k3-lesen.json": "73b6de637575",
 "inhalte/deutsch/k3-merkwoerter.json": "ff8579f28b3e",

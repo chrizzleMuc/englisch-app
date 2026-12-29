@@ -1,7 +1,7 @@
 # Erzeugt Deutsch 3. Klasse für Nathans Probe „Wir wiederholen fleißig!“ (Dezember 2026, Version 48):
 #   k3-lernwoerter2.json   Lernwörter 2 (zählen, fühlen, fahren, der Stuhl, führen, sehr, der Zahn, nehmen, kehren, rühren,
 #                          mehr, die Zahl, der Lehrer, die Lehrerin, wohnen, wählen), Verben beugen (du nimmst!),
-#                          Lückentext zum Diktat „Ein besonderes Schulprojekt“
+#                          Fehlersuche zum Diktat „Ein besonderes Schulprojekt“
 #   k3-probe-wiederholen.json  Probe-Training wie das Übersichtsblatt der Lehrerin: stummes h, Auslautverhärtung,
 #                          Adjektive steigern (Tabelle + Lückentext), Wortstamm und Wortfamilie, Krönchenaufgabe
 # Nur Wörter aus Nathans Unterricht (Lernwörter 1+2, Hefteinträge, Arbeitsblätter, Rechtschreibheft S. 49–51).
@@ -161,20 +161,47 @@ BEUGE = {
 BEUGE_FRAGEN = [("nehmen", 0), ("nehmen", 1), ("nehmen", 2), ("nehmen", 4), ("fahren", 1), ("fahren", 2), ("fahren", 4),
                 ("zählen", 1), ("fühlen", 2), ("führen", 1), ("kehren", 2), ("rühren", 4), ("wohnen", 1), ("wählen", 2), ("wählen", 4)]
 
-DIKTAT = [  # Lückentext zum Diktat „Ein besonderes Schulprojekt“ (Satz mit Lücke, Lösung)
-    ("Der ___ führt die Klasse in den Kunstraum.", "Lehrer"),
-    ("Der Lehrer ___ die Klasse in den Kunstraum.", "führt"),
-    ("Er erzählt kurz vom ___ und davon, wie wichtig Frieden ist.", "Krieg"),
-    ("___ schreibt die schönsten Gedanken auf ein großes Blatt.", "Jemand"),
-    ("Jemand ___ die schönsten Gedanken auf ein großes Blatt.", "schreibt"),
-    ("Er ___, dass alle Menschen in Frieden leben sollen.", "sagt"),
-    ("Die Kinder ___ bunte Farben aus.", "wählen"),
-    ("Sie ___ die Farben in kleinen Bechern zusammen.", "rühren"),
-    ("Ein Junge versucht, ___ ein Bild zu malen.", "blind"),
-    ("Danach ___ die Klasse, wie viele Bilder entstanden sind.", "zählt"),
-    ("Jeder stellt sein Kunstwerk auf einen ___.", "Stuhl"),
-    ("Alle möchten noch ___ über den Frieden lernen.", "mehr"),
+# Fehlersuche zum Diktat „Ein besonderes Schulprojekt“ (statt Lückentext: Christin 2026-12-29, Nathan kennt den
+# Text nicht auswendig, Lücken waren nicht eindeutig). Je Satz genau ein falsch geschriebenes Wort {falsch|richtig}.
+FEHLERSATZ = [
+    "Der {Lerer|Lehrer} spricht mit der Klasse über den Frieden.",
+    "Er erzählt auch kurz vom {Kriek|Krieg}.",
+    "Dann {fürt|führt} er die Kinder in den Kunstraum.",
+    "Die Kinder {wälen|wählen} bunte Farben aus.",
+    "Sie {rüren|rühren} die Farben in kleinen Bechern zusammen.",
+    "{Jemant|Jemand} schreibt die schönsten Gedanken auf ein großes Blatt.",
+    "Ein Junge versucht, {blint|blind} ein Bild zu malen.",
+    "Danach {zält|zählt} die Klasse alle Bilder.",
+    "Jeder stellt sein Kunstwerk auf einen {Stul|Stuhl}.",
+    "Alle möchten noch {mer|mehr} über den Frieden lernen.",
+    "Die {Lererin|Lehrerin} hilft beim Malen.",
+    "Wir {nemen|nehmen} einen dicken Pinsel.",
+    "Die Bilder sind {ser|sehr} schön geworden.",
+    "Die Kinder {fülen|fühlen} sich froh und stolz.",
+    "Zum Schluss {keren|kehren} alle den Boden.",
+    "Ein Bild zeigt, wie Menschen friedlich zusammen {wonen|wohnen}.",
+    "Auf jedes Bild schreiben wir eine {Zal|Zahl}.",
+    "Morgen {faren|fahren} wir mit den Bildern ins Rathaus.",
+    "Ein Junge malt einen Hund mit einem großen {Zan|Zahn}.",
 ]
+FCOL = [{"key": "Fehler", "label": "Fehler", "color": "#e07a2e"}]
+VERL = {"Krieg": "die Kriege", "Jemand": "jemanden", "blind": "blinde"}
+
+
+def fehler_mark(s):
+    falsch, richtig = re.search(r"\{(\w+)\|(\w+)\}", s).groups()
+    text = re.sub(r"\{(\w+)\|\w+\}", r"[\1|Fehler]", s)
+    tipp = (f"Verlängern hilft: {VERL[richtig]} → also {richtig}." if richtig in VERL
+            else f"Richtig ist: {richtig}. Das ist ein Lernwort mit Dehnungs-h.")
+    return {"kind": "mark", "id": uid(f"{p}-fs-{slug(richtig)}"), "task": "Ein besonderes Schulprojekt: Ein Wort ist falsch geschrieben. Tippe es an!",
+            "text": text, "colors": FCOL, "explain": tipp}
+
+
+def fehler_ty(s):
+    falsch, richtig = re.search(r"\{(\w+)\|(\w+)\}", s).groups()
+    satz = re.sub(r"\{(\w+)\|\w+\}", r"\1", s)
+    return ty(p, f"Das Wort „{falsch}“ ist falsch geschrieben. Schreib es richtig.", satz, richtig)
+
 
 lw2 = [
     lesson("Richtig geschrieben?", "🔍", [
@@ -213,9 +240,9 @@ lw2 = [
         for t in [("wohnen", "fahren", "rühren"), ("Zahn", "sehr", "kehren"), ("mehr", "Lehrer", "nehmen"),
                   ("fühlen", "führen", "fahren"), ("Zahl", "Zahn", "zählen"), ("wählen", "wohnen", "Stuhl")]
     ]),
-    lesson("Lückentext: Ein besonderes Schulprojekt", "🎨", [
-        ty(p, "Ein besonderes Schulprojekt: Schreib das fehlende Wort.", s, a) for s, a in DIKTAT
-    ]),
+    lesson("Fehler finden: Ein besonderes Schulprojekt", "🔍", [fehler_mark(s) for s in FEHLERSATZ[:10]]),
+    lesson("Fehler finden: Ein besonderes Schulprojekt 2", "🔍", [fehler_mark(s) for s in FEHLERSATZ[10:]]),
+    lesson("Fehler verbessern", "✏️", [fehler_ty(s) for s in FEHLERSATZ[::2]]),
     lesson("Ins Heft", "✏️", [
         photo("d3-lw2-foto1", "Schreib jedes Lernwort in deiner schönsten Schrift und markiere die schwierigen Stellen mit Buntstift. Mach ein Foto!", show=LW2),
         photo("d3-lw2-foto2", "Beuge drei Verben aus den Lernwörtern mit ich, du, er/sie/es, wir, ihr, sie. Nimm auch nehmen! Mach ein Foto!",
