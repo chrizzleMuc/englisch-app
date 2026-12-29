@@ -1,6 +1,6 @@
 ## Version 62
 
-- Proben geben pro Probe einmal am Tag Diamanten nach Note (bisher nur einmal insgesamt, dadurch gab es bei Wiederholungen nichts). Ergebnisseite sagt, wenn es heute schon Diamanten gab. Auswertung: neue Spalte 💎 je Durchgang und Erklärung zu Fehlklicks.
+- Proben: Ergebnisseite erklärt, wenn es keine neuen Diamanten gibt (schon einmal für diese oder bessere Note bekommen, mit Datum des letzten Durchgangs). Auswertung: neue Spalte 💎 je Durchgang und Erklärung zu Fehlklicks.
 
 ## Version 61
 

@@ -3097,8 +3097,9 @@ function finishProbe(lesson) {
   const pid = current.profile;
   const pct = lesson.total ? Math.round((lesson.right / lesson.total) * 100) : 0;
   const note = store.gradeFor(pct);
-  // Proben werden jedes Mal neu gemischt: Diamanten gibt es pro Probe einmal am Tag (bestes Ergebnis des Tages, Version 62)
-  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, store.today(), store.diaRules(pid).probe[note - 1]);
+  // Diamanten pro Probe nur einmal (bestes Ergebnis). Früheren Durchgang merken, damit die Ergebnisseite erklären kann, warum es keine neuen gibt.
+  const prev = (store.profile(pid).log || []).filter((x) => x.u === "probe:" + lesson.stage.id).sort((a, b) => b.at - a.at)[0];
+  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, 0, store.diaRules(pid).probe[note - 1]);
   store.logAttempt(pid, { u: "probe:" + lesson.stage.id, n: 0, pct, right: lesson.right, total: lesson.total, wrong: lesson.wrongClicks,
     sec: Math.round((Date.now() - lesson.started) / 1000), ok: note <= 4, note, dia: gained });
   store.touchStreak(pid);
@@ -3111,7 +3112,7 @@ function finishProbe(lesson) {
       <div class="grade grade-${note}">${note}</div>
       <p class="grade-word">${words[note - 1]}</p>
       <p class="score">${lesson.right} von ${lesson.total} richtig (${pct} %)</p>
-      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : `<p class="sub">Keine neuen Diamanten: Diese Probe hast du heute schon einmal so gut oder besser geschrieben. Morgen gibt es wieder Diamanten dafür.</p>`}
+      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : `<p class="sub">Keine neuen Diamanten: Für diese Probe gab es schon einmal Diamanten für diese oder eine bessere Note${prev ? ` (zuletzt geschrieben am ${new Date(prev.at).toLocaleDateString("de-DE")}${prev.note ? `, Note ${prev.note}` : ""})` : ""}. Neue gibt es nur für eine bessere Note.</p>`}
       ${missed.length ? `<p class="sub">Das war noch falsch:</p>
         <div class="missed">${missed.map((q) => {
           const [a, b] = describe(q);
