@@ -683,7 +683,7 @@ self.HASHES = {
 "js/recorder.js": "b43d522beedb",
 "js/speech.js": "6705cc659bb9",
 "js/store.js": "7210cad6cf4c",
-"js/zockzeit.js": "369439a58f35",
+"js/zockzeit.js": "f1cf8cd3ac4a",
 "js/zzmedia.js": "24bf3977b36e",
 "manifest.webmanifest": "822f094e0c78"
 };

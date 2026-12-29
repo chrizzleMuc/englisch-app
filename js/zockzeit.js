@@ -26,7 +26,7 @@ const RUN_KEY = "learnino-zz-lauf";
 const SAMPLE_FIRST = 60; // erste Hörprobe nach 1 Minute Spielen
 const SAMPLE_EVERY = 600; // danach alle 10 Minuten
 const SAMPLE_LEN = 10000; // 10 Sekunden
-// Vorlesen: Mikrofon nur für kurze Proben an, zu zufälligen Zeitpunkten (Version 63)
+// Vorlesen: Mikrofon nur für kurze Proben an, zu zufälligen Zeitpunkten (Version 63; ohne Anzeige, wann gerade aufgenommen wird)
 const READ_LEN = 15000; // 15 Sekunden
 const readFirst = () => 45 + Math.random() * 45; // erste Probe nach 45–90 s
 const readNext = () => 180 + Math.random() * 120; // danach alle 3–5 Minuten
@@ -340,15 +340,11 @@ function showTimer(pid, kind, extra = {}) {
     }
     if (kind === "vorlesen" && r.noClip === false && !r.paused && !r.clip && sec >= r.nextClip) {
       r.nextClip = sec + readNext();
-      const el = ctx.$("readmic");
-      if (el) el.textContent = "🔴 Nimmt gerade 15 Sekunden auf …";
       media.recordUntil(READ_LEN).then(async (h) => {
         if (!h) return;
         r.clip = h;
         const blob = await h.result;
         r.clip = null;
-        const e2 = ctx.$("readmic");
-        if (e2) e2.textContent = "🎙 Ab und zu werden 15 Sekunden für Mama aufgenommen.";
         if (!blob) return;
         const id = await media.add({ pid, run: r.id, type: "audio", blob });
         if (id) {
