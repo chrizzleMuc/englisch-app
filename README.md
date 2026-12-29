@@ -467,7 +467,7 @@ Lektionen mit `"test": true` ziehen zufällige Aufgaben der ganzen Einheit, `"pi
 
 - Zockzeit-Konto umgebaut: Knöpfe 🔒🎁 (Zeit schenken) und 🔒🎮 (Abbuchen) direkt unter dem Zeit-Feld, Vorschuss-Deal und Meine Lieder weiter oben, Verlauf ganz unten.
 
-  - **Lernwörter 2** (zählen, fühlen, fahren, der Stuhl, führen, sehr, der Zahn, nehmen, kehren, rühren, mehr, die Zahl, der Lehrer, die Lehrerin, wohnen, wählen): richtig geschrieben?, Silben trennen, Mehrzahl, Verben beugen (du nimmst, er nimmt, ihr nehmt; du fährst), Wortarten, ABC, Lückentext zum Diktat „Ein besonderes Schulprojekt“, Ins Heft, Test.
+  - **Lernwörter 2** (zählen, fühlen, fahren, der Stuhl, führen, sehr, der Zahn, nehmen, kehren, rühren, mehr, die Zahl, der Lehrer, die Lehrerin, wohnen, wählen): richtig geschrieben?, Silben trennen, Mehrzahl, Verben beugen (du nimmst, er nimmt, ihr nehmt; du fährst), Wortarten, ABC, Fehlersuche zum Diktat „Ein besonderes Schulprojekt“ (falsch geschriebenes Wort antippen, dann verbessern), Ins Heft, Test.
 ## Version 59
 
 - Zockzeit-Konto umgebaut: Knöpfe 🔒🎁 (Zeit schenken) und 🔒🎮 (Abbuchen) direkt unter dem Zeit-Feld, Vorschuss-Deal und Meine Lieder weiter oben, Verlauf ganz unten.
