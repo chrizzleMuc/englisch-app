@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 59;
+const APP_VERSION = 61;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -768,7 +768,7 @@ function finishLesson(lesson) {
   const pid = current.profile;
   const first = !store.lessonDone(pid, lesson.u.id, lesson.n);
   store.setLessonDone(pid, lesson.u.id, lesson.n);
-  const gained = Math.max(store.awardLesson(pid, lesson.u.id, lesson.n, 2), store.diamonds(pid) - (lesson.d0 ?? store.diamonds(pid)));
+  const gained = Math.max(store.awardLesson(pid, lesson.u.id, lesson.n, store.diaRules(pid).en), store.diamonds(pid) - (lesson.d0 ?? store.diamonds(pid)));
   const streak = store.touchStreak(pid);
   store.save();
   const isLast = lesson.n === 4;
@@ -2985,9 +2985,10 @@ function finishSchoolLesson(lesson) {
   const pct = lesson.total ? Math.round((lesson.right / lesson.total) * 100) : 100;
   const mark = store.passMark(pid);
   const passed = pct >= mark;
-  // Diamanten für Qualität: alles richtig 3, bestanden 2, darunter 1 (Test-Lektion doppelt)
-  const base = pct === 100 ? 3 : passed ? 2 : 1;
-  let gained = lesson.total ? store.awardLesson(pid, u.id, lesson.n, lesson.isTest ? base * 2 : base) : 0;
+  // Diamanten für Qualität laut diaRules: Voreinstellung alles richtig 3, bestanden 2, darunter 1 (Test-Lektion doppelt)
+  const dr = store.diaRules(pid);
+  const base = pct === 100 ? dr.top : passed ? dr.pass : dr.fail;
+  let gained = lesson.total ? store.awardLesson(pid, u.id, lesson.n, lesson.isTest ? base * dr.test : base) : 0;
   if (passed) {
     store.setLessonDone(pid, u.id, lesson.n);
     if (lesson.reviewCount) gained += store.awardDailyBonus(pid);
@@ -3096,7 +3097,7 @@ function finishProbe(lesson) {
   const pid = current.profile;
   const pct = lesson.total ? Math.round((lesson.right / lesson.total) * 100) : 0;
   const note = store.gradeFor(pct);
-  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, 0, [6, 4, 2, 1, 1, 1][note - 1]);
+  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, 0, store.diaRules(pid).probe[note - 1]);
   store.logAttempt(pid, { u: "probe:" + lesson.stage.id, n: 0, pct, right: lesson.right, total: lesson.total, wrong: lesson.wrongClicks,
     sec: Math.round((Date.now() - lesson.started) / 1000), ok: note <= 4, note });
   store.touchStreak(pid);
