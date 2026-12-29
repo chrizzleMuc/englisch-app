@@ -1,3 +1,7 @@
+## Version 62
+
+- Proben geben pro Probe einmal am Tag Diamanten nach Note (bisher nur einmal insgesamt, dadurch gab es bei Wiederholungen nichts). Ergebnisseite sagt, wenn es heute schon Diamanten gab.
+
 ## Version 61
 
 - Elternbereich → Zockzeit-Konto: Diamanten-Regeln je Kind einstellbar (Lektion alles richtig/bestanden/nicht bestanden, Test-Faktor, Englisch, Probe je Note, Wiederholung und Tageshöchstwert, Tagesbonus). Gilt nur für neu verdiente Diamanten (diaRules in store.js, Abgleich über zz.dr).

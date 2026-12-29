@@ -11,7 +11,7 @@ import * as cloud from "./cloud.js";
 import * as zz from "./zockzeit.js";
 import * as zzmedia from "./zzmedia.js";
 
-const APP_VERSION = 61;
+const APP_VERSION = 62;
 const app = document.getElementById("app");
 const current = { profile: null, subject: null, screen: null };
 
@@ -3097,7 +3097,8 @@ function finishProbe(lesson) {
   const pid = current.profile;
   const pct = lesson.total ? Math.round((lesson.right / lesson.total) * 100) : 0;
   const note = store.gradeFor(pct);
-  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, 0, store.diaRules(pid).probe[note - 1]);
+  // Proben werden jedes Mal neu gemischt: Diamanten gibt es pro Probe einmal am Tag (bestes Ergebnis des Tages, Version 62)
+  const gained = store.awardLesson(pid, "probe:" + lesson.stage.id, store.today(), store.diaRules(pid).probe[note - 1]);
   store.logAttempt(pid, { u: "probe:" + lesson.stage.id, n: 0, pct, right: lesson.right, total: lesson.total, wrong: lesson.wrongClicks,
     sec: Math.round((Date.now() - lesson.started) / 1000), ok: note <= 4, note });
   store.touchStreak(pid);
@@ -3110,7 +3111,7 @@ function finishProbe(lesson) {
       <div class="grade grade-${note}">${note}</div>
       <p class="grade-word">${words[note - 1]}</p>
       <p class="score">${lesson.right} von ${lesson.total} richtig (${pct} %)</p>
-      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : ""}
+      ${gained ? `<div class="gems">${"💎".repeat(gained)}</div><p class="gem-text">+${gained} ${gained === 1 ? "Diamant" : "Diamanten"}</p>` : `<p class="sub">Keine neuen Diamanten: Diese Probe hast du heute schon einmal so gut oder besser geschrieben. Morgen gibt es wieder Diamanten dafür.</p>`}
       ${missed.length ? `<p class="sub">Das war noch falsch:</p>
         <div class="missed">${missed.map((q) => {
           const [a, b] = describe(q);
