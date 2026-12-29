@@ -671,7 +671,7 @@ self.HASHES = {
 "inhalte/regeln.json": "462d74fe830a",
 "inhalte/uebersicht.json": "c05ae4d2cdd5",
 "inhalte/wissen-hsu.json": "91c60cb9c843",
-"js/app.js": "2224910e60f2",
+"js/app.js": "9fb344ba58b3",
 "js/audio.js": "790ca42e5d08",
 "js/cloud-config.js": "37efac2d74b1",
 "js/cloud.js": "20925be20af6",
